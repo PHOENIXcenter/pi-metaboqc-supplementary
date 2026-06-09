@@ -86,7 +86,6 @@ The outputs of each pipeline execution will be saved in the `results/` directory
 **Link:**
 
 + [pi-metaboqc GitHub Repository](https://github.com/KaikunXu/pi-metaboqc)
-+ [pi-metaboqc Demo Data GitHub Repository](https://github.com/KaikunXu/pi-metaboqc-casestudy)
 
 **Data Characteristics:** This dataset is the demo data of the `pi-metaboqc` module, acquired in **positive** ionization mode, comprising a total of **376** detected mass spectral features across **466** injections. To ensure quantification fidelity and monitor system stability, a suite of **5** internal standards (including CA-d4, CDCA-d4, Choline-d4, Phenylalanine-d5, Carnitine C10:0-d3) was systematically incorporated into the experimental design. The sample cohort is strategically distributed across **3** analytical batches, processed in the sequential order of **B1 → B2 → B3**. Specifically, the cohort consists of **398** actual biological samples, **44** pooled Quality Control (QC) samples, and **24** blank samples, establishing a robust foundation for downstream noise removal.
 
