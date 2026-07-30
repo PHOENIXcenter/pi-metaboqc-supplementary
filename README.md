@@ -149,7 +149,7 @@ means pooled quality-control injection.
 | WaveICA 2.0 | Deng et al., *Metabolomics* (2021) | 6,402 | 729 | 4 | 85 | 0 | 644 | Nonlinear drift and global-correction benchmark |
 | hRUV BioHEART | Molania et al., *Nature Communications* (2021) | 100 | 1,166 | 15 | 162 | 0 | 1,004 | Many-batch scalability and unwanted-variation benchmark |
 | ST002251 ESI+ | Pediatric-asthma study / Metabolomics Workbench ST002251 | 2,558 reported source features | 261 | 11 | 36 | 11 | 214 | Biological recurrence case study |
-| ST002251 ESI- | Pediatric-asthma study / Metabolomics Workbench ST002251 | 2,180 reported source features | 261 | 11 | 36 | 11 | Biological recurrence case study |
+| ST002251 ESI- | Pediatric-asthma study / Metabolomics Workbench ST002251 | 2,180 reported source features | 261 | 11 | 36 | 11 | 214 | Biological recurrence case study |
 
 The prepared ST002251 CSV matrices contain 2,562 positive-mode and 2,184
 negative-mode rows because the standardized files retain their exported table
