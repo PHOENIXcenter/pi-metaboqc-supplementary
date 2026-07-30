@@ -1,42 +1,31 @@
-# ==============================================================================
-# pi-metaboqc-casestudy Dependencies
-# This file lists the Python packages required to run the data preparation 
-# and evaluation scripts in this repository.
-# ==============================================================================
+# Python dependencies for pi-metaboqc-casestudy.
+# Install with: python -m pip install -r requirements.txt
 
-# --- Core Data Processing ---
-pandas==3.0.3        # Data manipulation and standardized extraction
-numpy>=1.26.0        # Numerical operations and array handling
-openpyxl>=3.1.2      # Required by pandas for parsing Excel files (e.g., SERRF dataset)
+# Released workflow under evaluation
+pi-metaboqc==1.1.5
 
-# --- Logging & Utilities ---
-loguru==0.7.3        # Elegant, comprehensive logging for pipeline scripts
+# Notebook runtime
+jupyterlab>=4.0
 
-# --- R Integration & Data Parsing ---
-# Note: rpy2 is pinned to 3.6.x to ensure compatibility with the modern
-# localconverter paradigm used in our extraction scripts.
-rpy2==3.6.7          # For extracting data from complex S4 R objects (e.g., notame)
-pyreadr>=0.5.0       # Lightweight library for reading standard .rda/.RData files (e.g., WaveICA)
+# Data handling and scientific computing
+numpy>=1.26,<3
+pandas>=2.0,<3.1
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14
+openpyxl>=3.1.2
 
-# ==============================================================================
-# Required R Packages
-# Note: These cannot be installed via pip. They must be installed directly 
-# within your R environment (R >= 4.5.3) for rpy2 and the R scripts to work.
-# ==============================================================================
-#
-# [CRAN Packages]
-# install.packages(c("tibble"))
-#
-# [Bioconductor Packages]
-# if (!require("BiocManager", quietly = TRUE))
-#     install.packages("BiocManager")
-# BiocManager::install(c("Biobase", "SummarizedExperiment"))
-# ==============================================================================
+# Visualization and figure composition
+matplotlib>=3.8
+patchworklib>=0.6.5
 
-# --- (Optional) Evaluation & Notebook Dependencies ---
-# Uncomment these if you plan to run the Jupyter Notebooks or use the 
-# full pi-metaboqc pipeline locally for evaluation.
-# jupyterlab>=4.0.0
-# matplotlib>=3.8.0
-# seaborn>=0.13.0
-# scikit-learn>=1.4.0
+# Utilities and data bridges
+loguru>=0.7
+rapidfuzz>=3.0
+pyreadr>=0.5.0
+rpy2>=3.6,<3.7
+
+# R dependencies are installed in the external R library used by rpy2,
+# not as Conda r-* packages:
+#   notame bridge: Biobase, SummarizedExperiment, tibble
+#   ST002251 pathway analysis: MetaboAnalystR

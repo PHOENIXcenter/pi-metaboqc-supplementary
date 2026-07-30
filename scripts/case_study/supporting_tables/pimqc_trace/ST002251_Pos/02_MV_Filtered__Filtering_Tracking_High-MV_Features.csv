@@ -1,0 +1,2502 @@
+Feature_ID,Global_MV_Pct,QC_MV_Pct,Min_Group_MV_Pct,Max_Group_MV_Pct,Log2_Intensity,Stage1_Status,Reference_Basis
+"(3Z)-3-(3-Methylbutylidene)-3a,4-dihydro-2-benzofuran-1(3H)-one_1.73",0.0,0.0,0.0,0.0,18.0959,MAR,Health passed
+C22 H33 N P2_1.732,0.0,0.0,0.0,0.0,22.0331,MAR,Health passed
+C17 H38 Cl N6 O4 P S2_1.733,0.0,0.0,0.0,0.0,22.3177,MAR,Health passed
+C11 H23 N O5_1.734,0.0,0.0,0.0,0.0,25.0369,MAR,Health passed
+C16 H23 N8 P_1.734,0.0,0.0,0.0,0.0,23.4152,MAR,Health passed
+C26 H38 O4 S_1.734,0.0,0.0,0.0,0.0,19.522,MAR,Health passed
+C13 H27 N O5_1.735,0.0,0.0,0.0,0.0,22.9323,MAR,Health passed
+521.17723_1.736,0.0,0.0,0.0,0.0,20.0195,MAR,Health passed
+C24 H38 O3_1.736,0.0,0.0,0.0,0.0,19.7457,MAR,Health passed
+C18 H30 O9_1.737,0.0,0.0,0.0,0.0,22.3157,MAR,Health passed
+C34 H50 N8 O2_1.737,0.0,0.0,0.0,0.0,20.0119,MAR,Health passed
+C19 H27 N3 O2 S_1.737,0.0,0.0,0.0,0.0,20.9146,MAR,Health passed
+2-Oxo-6-pentyltetrahydro-2H-pyran-3-carboxylic acid_1.738,0.0,0.0,0.0,0.0,29.4208,MAR,Health passed
+C3 H10 N5 P S2_1.738,0.0,0.0,0.0,0.0,18.4776,MAR,Health passed
+C34 H33 N6 P3_1.74,0.0,0.0,0.0,0.0,19.65,MAR,Health passed
+C14 H32 N9 O3 P_1.74,0.0,0.0,0.0,0.0,21.9785,MAR,Health passed
+146.05948_1.74,0.0,0.0,0.0,0.0,19.1687,MAR,Health passed
+C15 H24 O8_1.741,0.0,0.0,0.0,0.0,25.0917,MAR,Health passed
+C9 H14 N6 O3_1.741,0.0,0.0,0.0,0.0,24.924,MAR,Health passed
+C20 H34 O9_1.741,0.0,0.0,0.0,0.0,22.5126,MAR,Health passed
+"(2E,6E)-2,6-Nonadienal_1.741",0.0,0.0,0.0,0.0,21.2518,MAR,Health passed
+C11 H2 O13 S_1.741,0.0,0.0,0.0,0.0,21.9315,MAR,Health passed
+C32 H39 Cl N2 O10_1.741,0.0,0.0,0.0,0.0,19.9524,MAR,Health passed
+C14 H23 N3 O4_1.741,0.0,0.0,0.0,0.0,24.6146,MAR,Health passed
+C11 H14 O2_1.741,0.0,0.0,0.0,0.0,21.9037,MAR,Health passed
+Hexyl 2-furoate_1.741,0.0,0.0,0.0,0.0,24.4609,MAR,Health passed
+ADIPATE (less likely METHYLGLUTARATE) (may need manual integration),0.0,0.0,0.0,0.0,25.8351,MAR,Health passed
+carbazeran_1.742,0.0,0.0,0.0,0.0,25.8284,MAR,Health passed
+"(2S)-3-Hydroxy-1,2-propanediyl dibutanoate_1.742",0.0,0.0,0.0,0.0,30.5493,MAR,Health passed
+C16 H31 P S_1.742,0.0,0.0,0.0,0.0,18.4267,MAR,Health passed
+C18 H46 N9 O4 P_1.742,0.0,0.0,0.0,0.0,18.6339,MAR,Health passed
+C5 H14 N6 O2 S_1.742,0.0,0.0,0.0,0.0,18.7925,MAR,Health passed
+C10 H21 O5 P_1.742,0.0,0.0,0.0,0.0,24.2435,MAR,Health passed
+521.18523_1.742,0.0,0.0,0.0,0.0,19.0511,MAR,Health passed
+C20 H32 O8_1.742,0.0,0.0,0.0,0.0,20.0914,MAR,Health passed
+6-Hydroxy-2-hexynoic acid_1.742,0.0,0.0,0.0,0.0,25.746,MAR,Health passed
+C11 H27 N4 O6 P_1.742,0.0,0.0,0.0,0.0,21.5752,MAR,Health passed
+C5 H12 O2_1.742,0.0,0.0,0.0,0.0,21.8438,MAR,Health passed
+C12 H21 N O4_1.742,0.0,0.0,0.0,0.0,18.8086,MAR,Health passed
+C12 H14 O2_1.742,0.0,0.0,0.0,0.0,22.0367,MAR,Health passed
+C5 H10 O_1.743,0.0,0.0,0.0,0.0,21.4153,MAR,Health passed
+C9 H12 O2_1.743,0.0,0.0,0.0,0.0,22.7973,MAR,Health passed
+C22 H30 O P2_1.743,0.0,0.0,0.0,0.0,20.1636,MAR,Health passed
+C16 H28 O2 S2_1.743,0.0,0.0,0.0,0.0,19.7113,MAR,Health passed
+C5 H10 N O3 P_1.743,0.0,0.0,0.0,0.0,20.6504,MAR,Health passed
+C24 H36 O2_1.743,0.0,0.0,0.0,0.0,19.5151,MAR,Health passed
+C21 H24 O P2_1.743,0.0,0.0,0.0,0.0,20.217,MAR,Health passed
+"Hexa-2,4-dienedial (1)_1.743",0.0,0.0,0.0,0.0,25.019,MAR,Health passed
+"cis-5,6-dihydroxy-4-isopropylcyclohexa-1,3-dienecarboxylic acid_1.744",0.0,0.0,0.0,0.0,23.2772,MAR,Health passed
+C20 H37 N O9_1.744,0.0,0.0,0.0,0.0,21.9407,MAR,Health passed
+C15 H35 N7 P2 S_1.744,0.0,0.0,0.0,0.0,21.7826,MAR,Health passed
+C5 H14 N8 O2 S_1.744,0.0,0.0,0.0,0.0,20.6567,MAR,Health passed
+C17 H38 N9 O4 P_1.744,0.0,0.0,0.0,0.0,19.2352,MAR,Health passed
+C9 H11 N O P2 S_1.744,0.0,0.0,0.0,0.0,20.9558,MAR,Health passed
+C12 H20 O4_1.744,0.0,0.0,0.0,0.0,18.4662,MAR,Health passed
+(2E)-2-Nonenoic acid_1.745,0.0,0.0,0.0,0.0,19.9242,MAR,Health passed
+2873_1.745,0.0,0.0,0.0,0.0,22.4695,MAR,Health passed
+C5 H15 N9 O2 P2 S_1.745,0.0,0.0,0.0,0.0,21.3445,MAR,Health passed
+522.17645_1.745,0.0,0.0,0.0,0.0,20.7559,MAR,Health passed
+"Phellamurin (mzLogic match, not predicted comp)_1.745",0.0,0.0,0.0,0.0,24.714,MAR,Health passed
+SORBATE,0.0,0.0,0.0,0.0,22.747,MAR,Health passed
+521.17881_1.745,0.0,0.0,0.0,0.0,20.1641,MAR,Health passed
+C30 H64 N5 O2 P3_1.745,0.0,0.0,0.0,0.0,19.1948,MAR,Health passed
+516.1859_1.745,0.0,0.0,0.0,0.0,25.162,MAR,Health passed
+"4-Hydroxy-2,6,6-trimethyl-3-oxo-1,4-cyclohexadiene-1-carbaldehyde_1.745",0.0,0.0,0.0,0.0,22.4079,MAR,Health passed
+71.06133_1.745,0.0,0.0,0.0,0.0,22.3543,MAR,Health passed
+wine lactone_1.745,0.0,0.0,0.0,0.0,22.0267,MAR,Health passed
+"6-Hydroxy-5-methyl-4,11-dioxoundecanoic acid_1.745",0.0,0.0,0.0,0.0,23.6291,MAR,Health passed
+C15 H27 N O8_1.745,0.0,0.0,0.0,0.0,25.0315,MAR,Health passed
+100.0535_1.745,0.0,0.0,0.0,0.0,18.7856,MAR,Health passed
+C23 H56 N9 O6 P_1.745,0.0,0.0,0.0,0.0,18.1096,MAR,Health passed
+C18 H27 N5 O4_1.746,0.0,0.0,0.0,0.0,24.9366,MAR,Health passed
+C8 H13 N P2_1.746,0.0,0.0,0.0,0.0,20.1155,MAR,Health passed
+C22 H41 N P2_1.746,0.0,0.0,0.0,0.0,17.7962,MAR,Health passed
+C14 H29 N O6_1.746,0.0,0.0,0.0,0.0,20.9604,MAR,Health passed
+517.18439_1.746,0.0,0.0,0.0,0.0,23.9576,MAR,Health passed
+C4 H8 N2_1.746,0.0,0.0,0.0,0.0,21.9315,MAR,Health passed
+C11 H14 O3_1.746,0.0,0.0,0.0,0.0,20.8808,MAR,Health passed
+C7 H21 N8 P_1.746,0.0,0.0,0.0,0.0,21.266,MAR,Health passed
+"4-(1,2-Dihydroxy-2-propanyl)-1-methyl-1,2-cyclohexanediol_1.747",0.0,0.0,0.0,0.0,21.9678,MAR,Health passed
+C10 H15 N7 O2 P2_1.747,0.0,0.0,0.0,0.0,24.9271,MAR,Health passed
+C6 H19 N4 O3 P_1.747,0.0,0.0,0.0,0.0,21.5043,MAR,Health passed
+C7 H22 N5 O3 P_1.747,0.0,0.0,0.0,0.0,21.2644,MAR,Health passed
+C12 H11 N8 O2 P_1.747,0.0,0.0,0.0,0.0,19.2312,MAR,Health passed
+"[3-(3,4-methylenedioxyphenyl)-2-(mercaptomethyl)-1-oxoprolyl]alanine_1.747",0.0,0.0,0.0,0.0,22.4502,MAR,Health passed
+2-Methyl-5-propionylfuran_1.747,0.0,0.0,0.0,0.0,25.803,MAR,Health passed
+519.18441_1.747,0.0,0.0,0.0,0.0,22.1421,MAR,Health passed
+AZELATE,0.0,0.0,0.0,0.0,19.4591,MAR,Health passed
+Indole-3-carboxilic acid-O-sulphate (1)_1.747,0.0,0.0,0.0,0.0,21.2504,MAR,Health passed
+"5,8,12-Trihydroxy-2-oxododecanoic acid_1.747",0.0,0.0,0.0,0.0,24.7321,MAR,Health passed
+C11 H28 N8 O P2 S_1.748,0.0,0.0,0.0,0.0,20.5692,MAR,Health passed
+C25 H22 N6 O4_1.748,0.0,0.0,0.0,0.0,17.9358,MAR,Health passed
+C20 H43 N O8_1.748,0.0,0.0,0.0,0.0,20.9674,MAR,Health passed
+C35 H36 Cl N O3 S_1.748,0.0,0.0,0.0,0.0,18.4257,MAR,Health passed
+Bilirubin_1.749,0.0,0.0,0.0,0.0,22.3728,MAR,Health passed
+C13 H31 N4 O7 P_1.749,0.0,0.0,0.0,0.0,19.5996,MAR,Health passed
+C18 H30 O5_1.749,0.0,0.0,0.0,0.0,19.1373,MAR,Health passed
+"(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one_1.749",0.0,0.0,0.0,0.0,23.088,MAR,Health passed
+C4 H14 N5 O2 P_1.75,0.0,0.0,0.0,0.0,19.9223,MAR,Health passed
+8-Nonynoic acid_1.75,0.0,0.0,0.0,0.0,20.1688,MAR,Health passed
+183.55325_1.751,0.0,0.0,0.0,0.0,20.4016,MAR,Health passed
+C27 H44_1.751,0.0,0.0,0.0,0.0,19.916,MAR,Health passed
+C20 H50 N9 O5 P_1.752,0.0,0.0,0.0,0.0,20.4172,MAR,Health passed
+583.25539_1.752,0.0,0.0,0.0,0.0,20.251,MAR,Health passed
+C5 H13 N9 O_1.752,0.0,0.0,0.0,0.0,25.3617,MAR,Health passed
+"Dibenzo-1,4-dioxin_1.752",0.0,0.0,0.0,0.0,23.2229,MAR,Health passed
+349.20952_1.753,0.0,0.0,0.0,0.0,18.0999,MAR,Health passed
+7-Octenoic acid_1.754,0.0,0.0,0.0,0.0,22.6163,MAR,Health passed
+C10 H27 N4 O5 P_1.754,0.0,0.0,0.0,0.0,21.4369,MAR,Health passed
+LU0875000_1.754,0.0,0.0,0.0,0.0,20.8989,MAR,Health passed
+C12 H14 O3_1.754,0.0,0.0,0.0,0.0,21.9287,MAR,Health passed
+C7 H22 N9 O P_1.754,0.0,0.0,0.0,0.0,22.0868,MAR,Health passed
+C12 H27 N O5_1.755,0.0,0.0,0.0,0.0,18.2391,MAR,Health passed
+C29 H60 N9 O2 P S_1.756,0.0,0.0,0.0,0.0,19.1293,MAR,Health passed
+C12 H31 N8 O2 P_1.756,0.0,0.0,0.0,0.0,19.9101,MAR,Health passed
+C17 H37 N O7_1.757,0.0,0.0,0.0,0.0,19.4879,MAR,Health passed
+"(2Z,4Z,6Z)-2,4,6-Nonatrienal_1.759",0.0,0.0,0.0,0.0,19.4809,MAR,Health passed
+C10 H23 N O4_1.759,0.0,0.0,0.0,0.0,19.1671,MAR,Health passed
+C10 H11 N O2_1.76,0.0,0.0,0.0,0.0,19.6814,MAR,Health passed
+C10 H18 O5_1.76,0.0,0.0,0.0,0.0,21.943,MAR,Health passed
+C5 H8 O_1.76,0.0,0.0,0.0,0.0,20.8333,MAR,Health passed
+137.02016_1.761,0.0,0.0,0.0,0.0,19.3458,MAR,Health passed
+C12 H14 N10_1.761,0.0,0.0,0.0,0.0,18.9635,MAR,Health passed
+C9 H7 N O_1.761,0.0,0.0,0.0,0.0,20.4128,MAR,Health passed
+C10 H16 O4_1.761,0.0,0.0,0.0,0.0,21.9502,MAR,Health passed
+C20 H47 N4 O P3_1.762,0.0,0.0,0.0,0.0,21.8284,MAR,Health passed
+C22 H47 N O9_1.762,0.0,0.0,0.0,0.0,21.6981,MAR,Health passed
+C10 H11 N O3_1.763,0.0,0.0,0.0,0.0,19.2737,MAR,Health passed
+C35 H58 N4 O7_1.764,0.0,0.0,0.0,0.0,20.1156,MAR,Health passed
+C8 H12 O_1.764,0.0,0.0,0.0,0.0,22.2356,MAR,Health passed
+C33 H62 N9 O P S_1.766,0.0,0.0,0.0,0.0,19.5624,MAR,Health passed
+"Benzyl (2R,3S)-3-hydroxy-2-methylbutanoate_1.767",0.0,0.0,0.0,0.0,22.4454,MAR,Health passed
+1142.78659_1.767,0.0,0.0,0.0,0.0,20.6324,MAR,Health passed
+C7 H21 N4 O5 P_1.767,0.0,0.0,0.0,0.0,18.3148,MAR,Health passed
+C11 H11 N O2_1.769,0.0,0.0,0.0,0.0,21.6641,MAR,Health passed
+C25 H45 N O3 S_1.77,0.0,0.0,0.0,0.0,17.8935,MAR,Health passed
+C8 H18 O3_1.772,0.0,0.0,0.0,0.0,20.259,MAR,Health passed
+491.15315_1.773,0.0,0.0,0.0,0.0,21.3411,MAR,Health passed
+201.13631_1.773,0.0,0.0,0.0,0.0,19.1139,MAR,Health passed
+C32 H53 N5 O2 S_1.774,0.0,0.0,0.0,0.0,20.6416,MAR,Health passed
+Ethyl 2-pyrrolecarboxylate_1.775,0.0,0.0,0.0,0.0,19.8838,MAR,Health passed
+C15 H24 N10_1.775,0.0,0.0,0.0,0.0,19.067,MAR,Health passed
+C14 H5 N2 O4 P3_1.777,0.0,0.0,0.0,0.0,26.109,MAR,Health passed
+C43 H96 N6 O9 P2 S_1.777,0.0,0.0,0.0,0.0,20.4843,MAR,Health passed
+3-(2-HYDROXYPHENYL)PROPANOATE,0.0,0.0,0.0,0.0,23.8217,MAR,Health passed
+C16 H35 Cl N4 O5 P2 S_1.779,0.0,0.0,0.0,0.0,21.5272,MAR,Health passed
+489.15284_1.779,0.0,0.0,0.0,0.0,23.8605,MAR,Health passed
+"2-(Hydroxymethyl)-3,5-dimethoxyphenol_1.779",0.0,0.0,0.0,0.0,23.9469,MAR,Health passed
+C12 H16 O5_1.779,0.0,0.0,0.0,0.0,19.7513,MAR,Health passed
+C15 H26 O5_1.779,0.0,0.0,0.0,0.0,18.2309,MAR,Health passed
+C19 H41 N O8_1.78,0.0,0.0,0.0,0.0,21.716,MAR,Health passed
+81.04573_1.781,0.0,0.0,0.0,0.0,22.3997,MAR,Health passed
+C14 H22 O5_1.782,0.0,0.0,0.0,0.0,19.0216,MAR,Health passed
+C20 H34 N4 O4_1.782,0.0,0.0,0.0,0.0,21.8919,MAR,Health passed
+2-(Diethoxymethyl)furan_1.782,0.0,0.0,0.0,0.0,18.8898,MAR,Health passed
+Cinoxate_1.784,0.0,0.0,0.0,0.0,19.0802,MAR,Health passed
+C18 H24 N10 O3 P2_1.784,0.0,0.0,0.0,0.0,24.0784,MAR,Health passed
+C7 H13 N2 O2 P_1.784,0.0,0.0,0.0,0.0,21.3049,MAR,Health passed
+2444643WXK_1.785,0.0,0.0,0.0,0.0,20.6622,MAR,Health passed
+C17 H26 S2_1.788,0.0,0.0,0.0,0.0,19.2324,MAR,Health passed
+C8 H17 N8 P_1.788,0.0,0.0,0.0,0.0,21.9499,MAR,Health passed
+C25 H52 O5 S2_1.79,0.0,0.0,0.0,0.0,21.9947,MAR,Health passed
+Massoia lactone_1.79,0.0,0.0,0.0,0.0,19.9885,MAR,Health passed
+C12 H31 N7 O2 P2_1.791,0.0,0.0,0.0,0.0,18.2392,MAR,Health passed
+C15 H24 O6_1.792,0.0,0.0,0.0,0.0,20.9625,MAR,Health passed
+N-Nonanoylglycine_1.792,0.0,0.0,0.0,0.0,20.3686,MAR,Health passed
+C25 H47 N5 O6_1.793,0.0,0.0,0.0,0.0,21.8016,MAR,Health passed
+C10 H14 O3_1.795,0.0,0.0,0.0,0.0,19.1765,MAR,Health passed
+809.674_1.795,0.0,0.0,0.0,0.0,18.9621,MAR,Health passed
+C17 H20 N2 O5_1.795,0.0,0.0,0.0,0.0,22.3519,MAR,Health passed
+4-Methoxybenzaldehyde_1.795,0.0,0.0,0.0,0.0,23.4597,MAR,Health passed
+2-oxohex-4-enoic acid_1.795,0.0,0.0,0.0,0.0,24.2326,MAR,Health passed
+1743187_1.796,0.0,0.0,0.0,0.0,23.93,MAR,Health passed
+CORTISOL,0.0,0.0,0.0,0.0,21.0859,MAR,Health passed
+C15 H31 N O9_1.797,0.0,0.0,0.0,0.0,18.4002,MAR,Health passed
+C17 H29 N5 O2_1.797,0.0,0.0,0.0,0.0,18.8778,MAR,Health passed
+C11 H21 N6 O5 P_1.798,0.0,0.0,0.0,0.0,22.0003,MAR,Health passed
+SALICYLAMIDE,0.0,0.0,0.0,0.0,19.124,MAR,Health passed
+C11 H21 N O4_1.799,0.0,0.0,0.0,0.0,18.0841,MAR,Health passed
+cis-2-Carboxycyclohexyl-acetic acid_1.799,0.0,0.0,0.0,0.0,29.9435,MAR,Health passed
+C6 H6 O2_1.799,0.0,0.0,0.0,0.0,22.9981,MAR,Health passed
+282.14655_1.799,0.0,0.0,0.0,0.0,21.6269,MAR,Health passed
+C9 H17 N O4_1.8,0.0,0.0,0.0,0.0,18.2813,MAR,Health passed
+C30 H70 N5 O5 P3_1.8,0.0,0.0,0.0,0.0,19.3178,MAR,Health passed
+C14 H24 O5_1.8,0.0,0.0,0.0,0.0,23.0469,MAR,Health passed
+C37 H62 N4 O8_1.801,0.0,0.0,0.0,0.0,19.7663,MAR,Health passed
+C9 H10 O2_1.801,0.0,0.0,0.0,0.0,19.7557,MAR,Health passed
+Homovanillyl alcohol_1.801,0.0,0.0,0.0,0.0,21.7184,MAR,Health passed
+C11 H20 N2 O2_1.802,0.0,0.0,0.0,0.0,19.5929,MAR,Health passed
+C14 H22 O4_1.803,0.0,0.0,0.0,0.0,20.214,MAR,Health passed
+C14 H26 O6_1.803,0.0,0.0,0.0,0.0,23.3156,MAR,Health passed
+C7 H5 N O_1.803,0.0,0.0,0.0,0.0,18.5027,MAR,Health passed
+3-(4-Hydroxy-3-methoxyphenyl)-2-methylpropanoic acid_1.803,0.0,0.0,0.0,0.0,21.1548,MAR,Health passed
+C8 H10 O3_1.803,0.0,0.0,0.0,0.0,29.9518,MAR,Health passed
+C16 H35 N O7_1.803,0.0,0.0,0.0,0.0,19.0499,MAR,Health passed
+Diethyl(2R_3R)-2-methyl-3-hydroxysuccinate_1.804,0.0,0.0,0.0,0.0,30.1524,MAR,Health passed
+226.08155_1.804,0.0,0.0,0.0,0.0,22.1664,MAR,Health passed
+4-(Acetyloxy)-�-ethenylbenzenemethanol_1.805,0.0,0.0,0.0,0.0,20.5854,MAR,Health passed
+465.11582_1.806,0.0,0.0,0.0,0.0,20.5059,MAR,Health passed
+C40 H69 N O7 S_1.806,0.0,0.0,0.0,0.0,19.332,MAR,Health passed
+C24 H58 N9 O7 P_1.806,0.0,0.0,0.0,0.0,20.789,MAR,Health passed
+C7 H10_1.807,0.0,0.0,0.0,0.0,19.4915,MAR,Health passed
+C13 H30 Cl N6 O4 P S2_1.807,0.0,0.0,0.0,0.0,23.2227,MAR,Health passed
+C16 H24 O S2_1.807,0.0,0.0,0.0,0.0,18.9926,MAR,Health passed
+1138.77927_1.807,0.0,0.0,0.0,0.0,20.1091,MAR,Health passed
+C9 H29 N10 O2 P3 S2_1.808,0.0,0.0,0.0,0.0,21.3168,MAR,Health passed
+NPPB_1.809,0.0,0.0,0.0,0.0,22.6257,MAR,Health passed
+C6 H18 N9 P_1.81,0.0,0.0,0.0,0.0,20.7659,MAR,Health passed
+461.12155_1.81,0.0,0.0,0.0,0.0,23.958,MAR,Health passed
+C12 H23 N O5_1.811,0.0,0.0,0.0,0.0,19.7584,MAR,Health passed
+C4 H16 N9 P_1.811,0.0,0.0,0.0,0.0,19.8188,MAR,Health passed
+NP-014891 (loss of water)_1.811,0.0,0.0,0.0,0.0,24.2986,MAR,Health passed
+544.03307_1.812,0.0,0.0,0.0,0.0,20.1218,MAR,Health passed
+C4 H12 N7 O3 P3_1.812,0.0,0.0,0.0,0.0,21.2747,MAR,Health passed
+460.12318_1.813,0.0,0.0,0.0,0.0,25.8601,MAR,Health passed
+C8 H12 O2_1.813,0.0,0.0,0.0,0.0,21.4482,MAR,Health passed
+C19 H45 N4 O P3_1.813,0.0,0.0,0.0,0.0,21.8709,MAR,Health passed
+Isoscoparin_1.813,0.0,0.0,0.0,0.0,25.6467,MAR,Health passed
+C21 H45 N O9_1.814,0.0,0.0,0.0,0.0,21.7259,MAR,Health passed
+C29 H42 N6 O2 P2 S_1.815,0.0,0.0,0.0,0.0,19.7839,MAR,Health passed
+N-Acetylgalactosamine 6-sulfate_1.815,0.0,0.0,0.0,0.0,22.6188,MAR,Health passed
+(Z)-_-ocimene_1.816,0.0,0.0,0.0,0.0,18.8614,MAR,Health passed
+C27 H45 N S2_1.816,0.0,0.0,0.0,0.0,20.1657,MAR,Health passed
+"11,12-Dihydroxy-7-methoxy-6,20-epoxyabieta-8(14),9(11),12-trien-20-one_1.817",0.0,0.0,0.0,0.0,18.8997,MAR,Health passed
+158.52805_1.818,0.0,0.0,0.0,0.0,20.6463,MAR,Health passed
+C8 H17 O5 P_1.818,0.0,0.0,0.0,0.0,18.1069,MAR,Health passed
+149.52274_1.819,0.0,0.0,0.0,0.0,25.2568,MAR,Health passed
+C7 H16 N2 O7 P2_1.819,0.0,0.0,0.0,0.0,20.7619,MAR,Health passed
+9-Aminononanoic acid_1.82,0.0,0.0,0.0,0.0,21.7137,MAR,Health passed
+C12 H18 O6_1.821,0.0,0.0,0.0,0.0,21.039,MAR,Health passed
+2-(1-Pyrrolidinyl)-3-pentanone_1.821,0.0,0.0,0.0,0.0,21.106,MAR,Health passed
+9-oxodecenoic acid_1.822,0.0,0.0,0.0,0.0,22.2994,MAR,Health passed
+569.77951_1.823,0.0,0.0,0.0,0.0,21.0889,MAR,Health passed
+C47 H63 N3 O3_1.824,0.0,0.0,0.0,0.0,19.2641,MAR,Health passed
+C8 H13 N O_1.825,0.0,0.0,0.0,0.0,18.2005,MAR,Health passed
+Asparenomycin A_1.825,0.0,0.0,0.0,0.0,23.532,MAR,Health passed
+C8 H11 N7 O2 P2_1.826,0.0,0.0,0.0,0.0,25.6085,MAR,Health passed
+123.07448_1.826,0.0,0.0,0.0,0.0,21.8833,MAR,Health passed
+C5 H7 N4 O P_1.826,0.0,0.0,0.0,0.0,23.3911,MAR,Health passed
+586.80608_1.827,0.0,0.0,0.0,0.0,20.7346,MAR,Health passed
+339.26181_1.827,0.0,0.0,0.0,0.0,17.8312,MAR,Health passed
+C26 H55 N O11_1.828,0.0,0.0,0.0,0.0,21.6845,MAR,Health passed
+614.83745_1.829,0.0,0.0,0.0,0.0,19.9217,MAR,Health passed
+C9 H19 N8 O P_1.829,0.0,0.0,0.0,0.0,22.2741,MAR,Health passed
+C7 H12 N5 O P_1.83,0.0,0.0,0.0,0.0,19.8997,MAR,Health passed
+C9 H17 N8 P_1.83,0.0,0.0,0.0,0.0,21.8833,MAR,Health passed
+C18 H6 N6 O_1.831,0.0,0.0,0.0,0.0,20.9653,MAR,Health passed
+C9 H24 N9 O2 P_1.832,0.0,0.0,0.0,0.0,20.2427,MAR,Health passed
+C17 H30 N3 P S_1.834,0.0,0.0,0.0,0.0,18.2093,MAR,Health passed
+C10 H14_1.835,0.0,0.0,0.0,0.0,19.1658,MAR,Health passed
+C10 H3 N8 O P3 S_1.835,0.0,0.0,0.0,0.0,18.3936,MAR,Health passed
+Isobutylparaben_1.835,0.0,0.0,0.0,0.0,24.4286,MAR,Health passed
+C15 H39 N7 O S2_1.835,0.0,0.0,0.0,0.0,20.6105,MAR,Health passed
+C10 H16 O_1.836,0.0,0.0,0.0,0.0,20.1916,MAR,Health passed
+C13 H36 N9 O4 P_1.836,0.0,0.0,0.0,0.0,18.3959,MAR,Health passed
+Voglibose_1.837,0.0,0.0,0.0,0.0,21.8573,MAR,Health passed
+C39 H66 N4 O9_1.838,0.0,0.0,0.0,0.0,19.1774,MAR,Health passed
+C10 H18 N10 O_1.84,0.0,0.0,0.0,0.0,20.8057,MAR,Health passed
+161.03067_1.84,0.0,0.0,0.0,0.0,20.7834,MAR,Health passed
+C35 H65 N O8 S_1.841,0.0,0.0,0.0,0.0,20.6406,MAR,Health passed
+C13 H22 O5_1.842,0.0,0.0,0.0,0.0,20.3001,MAR,Health passed
+C9 H7 N_1.842,0.0,0.0,0.0,0.0,19.5832,MAR,Health passed
+C13 H24 O6_1.844,0.0,0.0,0.0,0.0,20.347,MAR,Health passed
+N-ACETYLLEUCINE,0.0,0.0,0.0,0.0,19.7037,MAR,Health passed
+gamma-Heptalactone_1.845,0.0,0.0,0.0,0.0,18.1647,MAR,Health passed
+C43 H71 N5 O2 P2_1.845,0.0,0.0,0.0,0.0,18.9173,MAR,Health passed
+C11 H18 N2 O2_1.845,0.0,0.0,0.0,0.0,20.7105,MAR,Health passed
+C23 H49 N O10_1.846,0.0,0.0,0.0,0.0,21.6732,MAR,Health passed
+C11 H18 N2 O10 P2 S_1.847,0.0,0.0,0.0,0.0,19.7969,MAR,Health passed
+C20 H39 N5 O4_1.847,0.0,0.0,0.0,0.0,19.0994,MAR,Health passed
+C13 H29 N O7_1.847,0.0,0.0,0.0,0.0,19.8881,MAR,Health passed
+C11 H22 N10_1.848,0.0,0.0,0.0,0.0,21.8058,MAR,Health passed
+C9 H30 N9 O P_1.851,0.0,0.0,0.0,0.0,20.1053,MAR,Health passed
+C13 H20 O4_1.851,0.0,0.0,0.0,0.0,18.4849,MAR,Health passed
+C41 H81 N O3 S2_1.852,0.0,0.0,0.0,0.0,20.9846,MAR,Health passed
+C20 H43 N O10_1.854,0.0,0.0,0.0,0.0,17.4989,MAR,Health passed
+C9 H17 N O2_1.855,0.0,0.0,0.0,0.0,20.1935,MAR,Health passed
+C8 H12 O4_1.855,0.0,0.0,0.0,0.0,19.2173,MAR,Health passed
+C7 H10 O2_1.856,0.0,0.0,0.0,0.0,20.3776,MAR,Health passed
+C15 H26 N3 P S_1.856,0.0,0.0,0.0,0.0,20.1196,MAR,Health passed
+Gentianamine_1.858,0.0,0.0,0.0,0.0,17.3734,MAR,Health passed
+C10 H27 N8 O3 P_1.859,0.0,0.0,0.0,0.0,20.446,MAR,Health passed
+C32 H59 N O7 S_1.863,0.0,0.0,0.0,0.0,21.2982,MAR,Health passed
+C10 H19 N O3_1.864,0.0,0.0,0.0,0.0,19.1969,MAR,Health passed
+C14 H27 N3 O3_1.866,0.0,0.0,0.0,0.0,18.0338,MAR,Health passed
+C15 H33 N O8_1.867,0.0,0.0,0.0,0.0,20.3237,MAR,Health passed
+C6 H14 O3_1.868,0.0,0.0,0.0,0.0,19.9448,MAR,Health passed
+C20 H43 N O9_1.871,0.0,0.0,0.0,0.0,20.4344,MAR,Health passed
+INDOLE-3-ACETATE,0.0,0.0,0.0,0.0,22.0616,MAR,Health passed
+145.04142_1.873,0.0,0.0,0.0,0.0,20.2396,MAR,Health passed
+Cyanohydroxy butene_1.877,0.0,0.0,0.0,0.0,22.631,MAR,Health passed
+C8 H28 N9 P_1.878,0.0,0.0,0.0,0.0,19.973,MAR,Health passed
+C11 H24 O5_1.879,0.0,0.0,0.0,0.0,23.3633,MAR,Health passed
+C43 H65 N3 O3 S_1.881,0.0,0.0,0.0,0.0,20.2633,MAR,Health passed
+C12 H34 N9 O3 P_1.882,0.0,0.0,0.0,0.0,18.6303,MAR,Health passed
+C16 H34 O7_1.882,0.0,0.0,0.0,0.0,22.0105,MAR,Health passed
+C17 H33 N5 O3_1.882,0.0,0.0,0.0,0.0,21.5947,MAR,Health passed
+"3,4-Methyleneazelaic acid_1.883",0.0,0.0,0.0,0.0,23.5934,MAR,Health passed
+C17 H30 N3 O P S_1.883,0.0,0.0,0.0,0.0,19.6005,MAR,Health passed
+C24 H36 O3_1.885,0.0,0.0,0.0,0.0,22.3944,MAR,Health passed
+C25 H53 N O11_1.886,0.0,0.0,0.0,0.0,21.2766,MAR,Health passed
+C24 H48 N3 O P S_1.887,0.0,0.0,0.0,0.0,20.0083,MAR,Health passed
+C7 H10 O3_1.888,0.0,0.0,0.0,0.0,18.5803,MAR,Health passed
+C25 H45 O4 P_1.888,0.0,0.0,0.0,0.0,20.0714,MAR,Health passed
+C12 H14 O5_1.89,0.0,0.0,0.0,0.0,21.0186,MAR,Health passed
+C36 H70 N6 O12_1.89,0.0,0.0,0.0,0.0,18.1612,MAR,Health passed
+6-Hydroxycaproic acid_1.89,0.0,0.0,0.0,0.0,21.59,MAR,Health passed
+C5 H11 N5 P2_1.89,0.0,0.0,0.0,0.0,19.817,MAR,Health passed
+(3E)-3-Methyl-3-pentenoic acid_1.89,0.0,0.0,0.0,0.0,21.1923,MAR,Health passed
+GLYCOCHENODEOXYCHOLATE (Peak 1),0.0,0.0,0.0,0.0,25.5411,MAR,Health passed
+C47 H78 N3 O P S2_1.891,0.0,0.0,0.0,0.0,17.756,MAR,Health passed
+C22 H51 N6 O4 P_1.891,0.0,0.0,0.0,0.0,19.0442,MAR,Health passed
+C26 H41 N O4_1.891,0.0,0.0,0.0,0.0,24.3729,MAR,Health passed
+C8 H11 N O3 S_1.891,0.0,0.0,0.0,0.0,28.0938,MAR,Health passed
+"5-Acetyl-2,4-dimethylthiazole_1.892",0.0,0.0,0.0,0.0,22.8722,MAR,Health passed
+"4-{(Z)-[(4E,7Z,16Z,19Z)-1-Hydroxy-4,7,10,13,16,19-docosahexaen-1-ylidene]amino}butanoic acid_1.892",0.0,0.0,0.0,0.0,22.323,MAR,Health passed
+C52 H86 N2 O10_1.893,0.0,0.0,0.0,0.0,20.1814,MAR,Health passed
+C12 H34 N9 O4 P_1.893,0.0,0.0,0.0,0.0,19.7601,MAR,Health passed
+C36 H61 O2 P3 S_1.893,0.0,0.0,0.0,0.0,20.1891,MAR,Health passed
+C28 H51 O P S_1.894,0.0,0.0,0.0,0.0,20.8761,MAR,Health passed
+C10 H19 N4 P S_1.894,0.0,0.0,0.0,0.0,19.2487,MAR,Health passed
+C46 H94 N2 O10 P2_1.896,0.0,0.0,0.0,0.0,22.5339,MAR,Health passed
+C10 H5 N2 P_1.897,0.0,0.0,0.0,0.0,19.2832,MAR,Health passed
+C28 H25 N O2 S2_1.897,0.0,0.0,0.0,0.0,17.6531,MAR,Health passed
+C14 H38 N9 O3 P_1.899,0.0,0.0,0.0,0.0,20.1386,MAR,Health passed
+C18 H32 N2 O3_1.899,0.0,0.0,0.0,0.0,20.4674,MAR,Health passed
+C31 H29 N5 O2_1.901,0.0,0.0,0.0,0.0,20.0305,MAR,Health passed
+235.56705_1.901,0.0,0.0,0.0,0.0,17.6808,MAR,Health passed
+C10 H20 O6_1.902,0.0,0.0,0.0,0.0,22.2785,MAR,Health passed
+C10 H23 N O6_1.902,0.0,0.0,0.0,0.0,19.0921,MAR,Health passed
+C20 H30_1.902,0.0,0.0,0.0,0.0,18.0564,MAR,Health passed
+C37 H81 N10 O4 P3_1.903,0.0,0.0,0.0,0.0,20.1721,MAR,Health passed
+C12 H18 O4_1.903,0.0,0.0,0.0,0.0,20.8712,MAR,Health passed
+C22 H53 N7 O9_1.903,0.0,0.0,0.0,0.0,17.6289,MAR,Health passed
+C9 H14 O2_1.903,0.0,0.0,0.0,0.0,21.7278,MAR,Health passed
+C31 H59 N5 O9_1.903,0.0,0.0,0.0,0.0,20.7638,MAR,Health passed
+C8 H9 N O2 S_1.904,0.0,0.0,0.0,0.0,20.2986,MAR,Health passed
+(+)-Retronecine_1.904,0.0,0.0,0.0,0.0,20.1627,MAR,Health passed
+C5 H18 N5 O2 P_1.905,0.0,0.0,0.0,0.0,17.0385,MAR,Health passed
+3448_1.906,0.0,0.0,0.0,0.0,23.7537,MAR,Health passed
+872.85714_1.906,0.0,0.0,0.0,0.0,16.9325,MAR,Health passed
+"(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one_1.907",0.0,0.0,0.0,0.0,20.6694,MAR,Health passed
+"6-Deoxy-2,3-di-O-methyl-D-allopyranose_1.908",0.0,0.0,0.0,0.0,19.9842,MAR,Health passed
+C12 H18 O5_1.909,0.0,0.0,0.0,0.0,18.4912,MAR,Health passed
+C23 H43 N5 O6_1.91,0.0,0.0,0.0,0.0,20.0406,MAR,Health passed
+689.84107_1.911,0.0,0.0,0.0,0.0,19.3309,MAR,Health passed
+C42 H91 N10 O6 P3_1.912,0.0,0.0,0.0,0.0,19.6599,MAR,Health passed
+C7 H13 N O3_1.912,0.0,0.0,0.0,0.0,19.6464,MAR,Health passed
+644.80799_1.912,0.0,0.0,0.0,0.0,22.1073,MAR,Health passed
+671.81116_1.913,0.0,0.0,0.0,0.0,22.4266,MAR,Health passed
+C15 H2 N9 O14 P3 S2_1.913,0.0,0.0,0.0,0.0,22.3169,MAR,Health passed
+C8 H19 N O5_1.913,0.0,0.0,0.0,0.0,19.0502,MAR,Health passed
+C11 H30 N5 O7 P_1.914,0.0,0.0,0.0,0.0,17.0705,MAR,Health passed
+807.78297_1.914,0.0,0.0,0.0,0.0,18.6375,MAR,Health passed
+C19 H34 N4 O4_1.915,0.0,0.0,0.0,0.0,22.2039,MAR,Health passed
+C7 H10 O2_1.915,0.0,0.0,0.0,0.0,20.9291,MAR,Health passed
+C13 H23 Cl N4 S_1.916,0.0,0.0,0.0,0.0,17.6436,MAR,Health passed
+C17 H6 N9 O14 P3 S2_1.917,0.0,0.0,0.0,0.0,20.8355,MAR,Health passed
+C19 H37 N5 O4_1.918,0.0,0.0,0.0,0.0,21.874,MAR,Health passed
+C8 H9 N O3 S_1.918,0.0,0.0,0.0,0.0,20.924,MAR,Health passed
+C13 H28 O6_1.919,0.0,0.0,0.0,0.0,23.8488,MAR,Health passed
+403.89156_1.92,0.0,0.0,0.0,0.0,18.6862,MAR,Health passed
+C13 H28 O7_1.92,0.0,0.0,0.0,0.0,20.9994,MAR,Health passed
+C12 H27 N O7_1.921,0.0,0.0,0.0,0.0,21.1662,MAR,Health passed
+C8 H28 N9 O P_1.921,0.0,0.0,0.0,0.0,22.4896,MAR,Health passed
+C41 H65 N9 O2 S_1.922,0.0,0.0,0.0,0.0,19.6224,MAR,Health passed
+C12 H24 O7_1.922,0.0,0.0,0.0,0.0,21.8079,MAR,Health passed
+C10 H32 N9 O P_1.923,0.0,0.0,0.0,0.0,20.4192,MAR,Health passed
+C8 H6 N6 O5 P2 S_1.923,0.0,0.0,0.0,0.0,19.7124,MAR,Health passed
+C22 H48 N9 P S_1.924,0.0,0.0,0.0,0.0,20.0121,MAR,Health passed
+C11 H22 N6 O4_1.924,0.0,0.0,0.0,0.0,19.3027,MAR,Health passed
+CAFFEINE,0.0,0.0,0.0,0.0,25.8012,MAR,Health passed
+C29 H57 N5 O3 S2_1.926,0.0,0.0,0.0,0.0,20.6222,MAR,Health passed
+C18 H33 N P2_1.927,0.0,0.0,0.0,0.0,19.5551,MAR,Health passed
+81.04451_1.927,0.0,0.0,0.0,0.0,17.1085,MAR,Health passed
+FG7175000_1.927,0.0,0.0,0.0,0.0,19.0762,MAR,Health passed
+501.8342_1.928,0.0,0.0,0.0,0.0,19.9579,MAR,Health passed
+6-(1H-Pyrrol-1-yl)norleucine_1.929,0.0,0.0,0.0,0.0,20.8092,MAR,Health passed
+C19 H41 N O10_1.93,0.0,0.0,0.0,0.0,18.2631,MAR,Health passed
+C24 H36 O3_1.93,0.0,0.0,0.0,0.0,20.1094,MAR,Health passed
+Nicotinuricacid_1.931,0.0,0.0,0.0,0.0,22.3749,MAR,Health passed
+C9 H15 N O2_1.932,0.0,0.0,0.0,0.0,19.8524,MAR,Health passed
+C19 H40 N9 P_1.932,0.0,0.0,0.0,0.0,18.3951,MAR,Health passed
+Northienamycin_1.932,0.0,0.0,0.0,0.0,22.0694,MAR,Health passed
+C16 H8 N3 O8 P3 S_1.935,0.0,0.0,0.0,0.0,21.9942,MAR,Health passed
+C14 H28 O8_1.938,0.0,0.0,0.0,0.0,21.034,MAR,Health passed
+1722018_1.938,0.0,0.0,0.0,0.0,25.1437,MAR,Health passed
+C10 H2 Cl N8 O2 P3_1.938,0.0,0.0,0.0,0.0,18.0517,MAR,Health passed
+C31 H41 N2 O10 P_1.939,0.0,0.0,0.0,0.0,20.6253,MAR,Health passed
+C14 H9 N3 O4 S_1.939,0.0,0.0,0.0,0.0,19.4388,MAR,Health passed
+C H4 N4 O3_1.939,0.0,0.0,0.0,0.0,21.2155,MAR,Health passed
+C29 H3 N10 O10 P3_1.939,0.0,0.0,0.0,0.0,18.661,MAR,Health passed
+C22 H9 N4 O18 P S_1.94,0.0,0.0,0.0,0.0,21.5112,MAR,Health passed
+C31 H68 N3 O11 P_1.94,0.0,0.0,0.0,0.0,20.0767,MAR,Health passed
+141.54149_1.94,0.0,0.0,0.0,0.0,21.5692,MAR,Health passed
+140.54124_1.941,0.0,0.0,0.0,0.0,21.7155,MAR,Health passed
+C7 H15 N O4 P2_1.941,0.0,0.0,0.0,0.0,19.6651,MAR,Health passed
+Indole-3-carboxilic acid-O-sulphate (2)_1.941,0.0,0.0,0.0,0.0,24.5923,MAR,Health passed
+C9 H13 N O3 S_1.941,0.0,0.0,0.0,0.0,19.4367,MAR,Health passed
+157.51522_1.942,0.0,0.0,0.0,0.0,20.1341,MAR,Health passed
+C10 H32 N9 O2 P_1.942,0.0,0.0,0.0,0.0,23.0248,MAR,Health passed
+C12 H6 N2 O4 S_1.942,0.0,0.0,0.0,0.0,20.3293,MAR,Health passed
+C9 H28 N9 O3 P_1.942,0.0,0.0,0.0,0.0,20.6601,MAR,Health passed
+935.17157_1.943,0.0,0.0,0.0,0.0,17.4308,MAR,Health passed
+C12 H9 N7 O2_1.943,0.0,0.0,0.0,0.0,21.6747,MAR,Health passed
+C5 H4 Cl N9 O17 P2 S2_1.943,0.0,0.0,0.0,0.0,19.8619,MAR,Health passed
+662.85556_1.943,0.0,0.0,0.0,0.0,20.3472,MAR,Health passed
+621.82914_1.944,0.0,0.0,0.0,0.0,22.8655,MAR,Health passed
+C9 H17 N O3_1.944,0.0,0.0,0.0,0.0,20.732,MAR,Health passed
+CYCLO(-SER-TYR)_1.944,0.0,0.0,0.0,0.0,17.4714,MAR,Health passed
+Isoprene (1)_1.945,0.0,0.0,0.0,0.0,26.0624,MAR,Health passed
+C15 H31 N4 O P S_1.945,0.0,0.0,0.0,0.0,18.9683,MAR,Health passed
+244.12839_1.945,0.0,0.0,0.0,0.0,19.7645,MAR,Health passed
+247.46252_1.945,0.0,0.0,0.0,0.0,22.1937,MAR,Health passed
+N-Methylcaprolactam_1.945,0.0,0.0,0.0,0.0,23.6977,MAR,Health passed
+C13 H7 N9 O11 P2 S_1.946,0.0,0.0,0.0,0.0,18.2136,MAR,Health passed
+C7 H4 O_1.946,0.0,0.0,0.0,0.0,21.9079,MAR,Health passed
+C8 H7 N_1.946,0.0,0.0,0.0,0.0,19.3256,MAR,Health passed
+108.51512_1.946,0.0,0.0,0.0,0.0,20.0402,MAR,Health passed
+C13 H27 N O9_1.947,0.0,0.0,0.0,0.0,18.6714,MAR,Health passed
+C9 H16 O7_1.947,0.0,0.0,0.0,0.0,20.4378,MAR,Health passed
+988.74117_1.947,0.0,0.0,0.0,0.0,20.7237,MAR,Health passed
+C15 H32 O7_1.947,0.0,0.0,0.0,0.0,23.5816,MAR,Health passed
+C5 H12 O2_1.947,0.0,0.0,0.0,0.0,29.3455,MAR,Health passed
+C12 H36 N9 O2 P_1.947,0.0,0.0,0.0,0.0,19.6622,MAR,Health passed
+C14 H5 N2 O8 P3 S_1.947,0.0,0.0,0.0,0.0,22.593,MAR,Health passed
+C21 H16 N6 O_1.947,0.0,0.0,0.0,0.0,18.5775,MAR,Health passed
+C20 H47 N7 O9_1.947,0.0,0.0,0.0,0.0,19.2816,MAR,Health passed
+2-METHYLBUTANAL,0.0,0.0,0.0,0.0,28.4942,MAR,Health passed
+Pyridine_1.948,0.0,0.0,0.0,0.0,21.7184,MAR,Health passed
+C5 H7 N_1.948,0.0,0.0,0.0,0.0,21.0262,MAR,Health passed
+C6 H20 N9 O3 P_1.948,0.0,0.0,0.0,0.0,19.9006,MAR,Health passed
+"10-Hydroxy-7a-methyl-3-methylenedecahydro-2H-furo[3',2':7,8]cycloocta[1,2-b]pyran-2,6(7H)-dione_1.948",0.0,0.0,0.0,0.0,17.4953,MAR,Health passed
+195.14704_1.948,0.0,0.0,0.0,0.0,21.0983,MAR,Health passed
+C11 H4 N7 O7 P3 S2_1.949,0.0,0.0,0.0,0.0,24.8257,MAR,Health passed
+626.80825_1.949,0.0,0.0,0.0,0.0,19.7871,MAR,Health passed
+C21 H41 N5 O5_1.949,0.0,0.0,0.0,0.0,21.6328,MAR,Health passed
+C11 H25 N O6_1.949,0.0,0.0,0.0,0.0,19.0863,MAR,Health passed
+C8 H12 N3 O16 P3 S_1.949,0.0,0.0,0.0,0.0,22.6504,MAR,Health passed
+C17 H30 N2 O3_1.949,0.0,0.0,0.0,0.0,20.4463,MAR,Health passed
+HIPPURATE,0.0,0.0,0.0,0.0,23.5013,MAR,Health passed
+C10 H14 O4_1.95,0.0,0.0,0.0,0.0,18.5806,MAR,Health passed
+310.91455_1.95,0.0,0.0,0.0,0.0,22.8646,MAR,Health passed
+C7 H26 N9 P_1.95,0.0,0.0,0.0,0.0,21.0048,MAR,Health passed
+C8 H15 N O2_1.951,0.0,0.0,0.0,0.0,19.3233,MAR,Health passed
+C17 H7 N9 O14 P2 S2_1.951,0.0,0.0,0.0,0.0,19.9706,MAR,Health passed
+C10 H16 O5_1.951,0.0,0.0,0.0,0.0,22.37,MAR,Health passed
+99.05509_1.951,0.0,0.0,0.0,0.0,19.3285,MAR,Health passed
+C37 H77 N O16_1.951,0.0,0.0,0.0,0.0,18.4863,MAR,Health passed
+C6 H20 N9 O2 P_1.952,0.0,0.0,0.0,0.0,17.9896,MAR,Health passed
+971.71443_1.952,0.0,0.0,0.0,0.0,24.1273,MAR,Health passed
+C29 H57 N O4 P2_1.952,0.0,0.0,0.0,0.0,19.6297,MAR,Health passed
+C9 H19 N O7_1.952,0.0,0.0,0.0,0.0,20.337,MAR,Health passed
+C16 H8 N3 O8 P3 S_1.952,0.0,0.0,0.0,0.0,21.9942,MAR,Health passed
+C8 H15 N O3_1.952,0.0,0.0,0.0,0.0,20.6506,MAR,Health passed
+C33 H14 N4 O16 P2_1.953,0.0,0.0,0.0,0.0,17.5748,MAR,Health passed
+C17 H31 N5 O5_1.953,0.0,0.0,0.0,0.0,19.411,MAR,Health passed
+C64 H131 N4 O17 P S_1.954,0.0,0.0,0.0,0.0,17.1494,MAR,Health passed
+C14 H40 N9 O3 P_1.954,0.0,0.0,0.0,0.0,17.9624,MAR,Health passed
+973.71997_1.954,0.0,0.0,0.0,0.0,18.7716,MAR,Health passed
+C8 H18 O4_1.954,0.0,0.0,0.0,0.0,21.092,MAR,Health passed
+C30 H57 N5 O9_1.954,0.0,0.0,0.0,0.0,19.6027,MAR,Health passed
+944.63926_1.954,0.0,0.0,0.0,0.0,21.1312,MAR,Health passed
+C4 H13 Br N7 O14 P S4_1.955,0.0,0.0,0.0,0.0,20.8414,MAR,Health passed
+C7 H8 Cl N8 O P_1.955,0.0,0.0,0.0,0.0,19.0462,MAR,Health passed
+C11 H25 N O7_1.955,0.0,0.0,0.0,0.0,19.8763,MAR,Health passed
+485.85704_1.955,0.0,0.0,0.0,0.0,27.5235,MAR,Health passed
+C11 H22 O7_1.956,0.0,0.0,0.0,0.0,20.6332,MAR,Health passed
+C8 H17 N O7_1.956,0.0,0.0,0.0,0.0,17.6061,MAR,Health passed
+C7 H17 N O5_1.956,0.0,0.0,0.0,0.0,19.5938,MAR,Health passed
+C12 H16 O6_1.956,0.0,0.0,0.0,0.0,17.2991,MAR,Health passed
+C9 H18 O6_1.956,0.0,0.0,0.0,0.0,21.4598,MAR,Health passed
+C13 H26 O8_1.956,0.0,0.0,0.0,0.0,19.3446,MAR,Health passed
+C17 H18 N2 O3_1.956,0.0,0.0,0.0,0.0,18.5125,MAR,Health passed
+644.80779_1.956,0.0,0.0,0.0,0.0,19.7846,MAR,Health passed
+C4 H10 N2 O6 P2_1.956,0.0,0.0,0.0,0.0,20.3919,MAR,Health passed
+C46 H89 N O17_1.956,0.0,0.0,0.0,0.0,21.83,MAR,Health passed
+C4 H8 N2 O_1.956,0.0,0.0,0.0,0.0,20.9596,MAR,Health passed
+C11 H8 N2 O4_1.956,0.0,0.0,0.0,0.0,20.1836,MAR,Health passed
+331.4279_1.957,0.0,0.0,0.0,0.0,20.3323,MAR,Health passed
+441.31191_1.957,0.0,0.0,0.0,0.0,21.6304,MAR,Health passed
+C10 H17 Cl O3 S2_1.957,0.0,0.0,0.0,0.0,20.6109,MAR,Health passed
+898.72962_1.957,0.0,0.0,0.0,0.0,17.8248,MAR,Health passed
+C44 H82 N10 O6 S2_1.957,0.0,0.0,0.0,0.0,17.239,MAR,Health passed
+C8 H24 N9 O3 P_1.957,0.0,0.0,0.0,0.0,17.221,MAR,Health passed
+C9 H30 N9 O P_1.957,0.0,0.0,0.0,0.0,20.5691,MAR,Health passed
+C22 H45 N3 O5 P2 S_1.957,0.0,0.0,0.0,0.0,19.2984,MAR,Health passed
+C18 H39 N O10_1.958,0.0,0.0,0.0,0.0,17.9461,MAR,Health passed
+C18 H35 N5 O4_1.958,0.0,0.0,0.0,0.0,22.538,MAR,Health passed
+C17 H36 O8_1.958,0.0,0.0,0.0,0.0,22.8082,MAR,Health passed
+C19 H40 O9_1.958,0.0,0.0,0.0,0.0,22.0092,MAR,Health passed
+C3 H10 Cl N5 O2 P2_1.958,0.0,0.0,0.0,0.0,19.6594,MAR,Health passed
+C5 H4 N O13 P_1.958,0.0,0.0,0.0,0.0,18.9478,MAR,Health passed
+C22 H56 N9 O7 P_1.958,0.0,0.0,0.0,0.0,19.0219,MAR,Health passed
+C28 H60 N9 O3 P S_1.958,0.0,0.0,0.0,0.0,17.9455,MAR,Health passed
+C34 H71 N O15_1.958,0.0,0.0,0.0,0.0,18.9759,MAR,Health passed
+C7 H15 N O6_1.958,0.0,0.0,0.0,0.0,18.8483,MAR,Health passed
+C13 H22 N2 O4_1.958,0.0,0.0,0.0,0.0,19.3317,MAR,Health passed
+C7 H14 O5_1.958,0.0,0.0,0.0,0.0,19.223,MAR,Health passed
+C23 H45 N5 O6_1.958,0.0,0.0,0.0,0.0,20.928,MAR,Health passed
+C12 H26 O6_1.958,0.0,0.0,0.0,0.0,23.7657,MAR,Health passed
+1032.69284_1.959,0.0,0.0,0.0,0.0,20.0408,MAR,Health passed
+C6 H24 N9 P_1.959,0.0,0.0,0.0,0.0,19.1854,MAR,Health passed
+C8 H26 N9 O3 P_1.959,0.0,0.0,0.0,0.0,19.092,MAR,Health passed
+C7 H5 N O3_1.959,0.0,0.0,0.0,0.0,17.5063,MAR,Health passed
+C8 H8 N3 O16 P3 S_1.959,0.0,0.0,0.0,0.0,20.574,MAR,Health passed
+C9 H30 N9 O2 P_1.959,0.0,0.0,0.0,0.0,22.7019,MAR,Health passed
+C9 H N3 O13_1.959,0.0,0.0,0.0,0.0,20.1349,MAR,Health passed
+C5 H9 N O8 S_1.959,0.0,0.0,0.0,0.0,22.2023,MAR,Health passed
+C12 H20 N2 O4_1.96,0.0,0.0,0.0,0.0,17.2706,MAR,Health passed
+C20 H39 N P2_1.96,0.0,0.0,0.0,0.0,19.3934,MAR,Health passed
+C15 H33 N O9_1.96,0.0,0.0,0.0,0.0,17.7743,MAR,Health passed
+C11 H21 N6 O3 P_1.96,0.0,0.0,0.0,0.0,18.8821,MAR,Health passed
+C25 H62 N9 O9 P_1.96,0.0,0.0,0.0,0.0,17.8468,MAR,Health passed
+C28 H6 N5 O8 P3 S_1.96,0.0,0.0,0.0,0.0,19.8895,MAR,Health passed
+C12 H25 N O9_1.961,0.0,0.0,0.0,0.0,19.1882,MAR,Health passed
+C14 H30 O7_1.961,0.0,0.0,0.0,0.0,23.1308,MAR,Health passed
+C14 H29 N O10_1.961,0.0,0.0,0.0,0.0,19.6294,MAR,Health passed
+464.09626_1.961,0.0,0.0,0.0,0.0,20.164,MAR,Health passed
+C2 H6 N6 O6 S_1.961,0.0,0.0,0.0,0.0,20.8345,MAR,Health passed
+C5 H10 N2 O5 P2_1.961,0.0,0.0,0.0,0.0,22.196,MAR,Health passed
+C20 H39 N5 O5_1.961,0.0,0.0,0.0,0.0,21.8825,MAR,Health passed
+C28 H53 N O6 S_1.961,0.0,0.0,0.0,0.0,20.2814,MAR,Health passed
+C56 H108 N6 O10 P2_1.961,0.0,0.0,0.0,0.0,19.6485,MAR,Health passed
+C9 H12 O4_1.961,0.0,0.0,0.0,0.0,18.8661,MAR,Health passed
+C10 H12 N2 O3 S_1.961,0.0,0.0,0.0,0.0,19.2747,MAR,Health passed
+C5 H18 N9 O3 P_1.961,0.0,0.0,0.0,0.0,18.2189,MAR,Health passed
+C16 H33 N O11_1.961,0.0,0.0,0.0,0.0,18.799,MAR,Health passed
+C12 H27 N O8_1.962,0.0,0.0,0.0,0.0,20.1787,MAR,Health passed
+588.78541_1.962,0.0,0.0,0.0,0.0,20.404,MAR,Health passed
+C11 H3 N4 O P_1.962,0.0,0.0,0.0,0.0,23.9046,MAR,Health passed
+C26 H64 N9 O9 P_1.962,0.0,0.0,0.0,0.0,17.5951,MAR,Health passed
+C29 H68 N5 O6 P3_1.962,0.0,0.0,0.0,0.0,18.4381,MAR,Health passed
+C26 H58 N9 O P3_1.962,0.0,0.0,0.0,0.0,18.59,MAR,Health passed
+C H4 N5 O3 P S_1.962,0.0,0.0,0.0,0.0,23.9216,MAR,Health passed
+C10 H23 N O7_1.962,0.0,0.0,0.0,0.0,19.2938,MAR,Health passed
+C6 H14 O3_1.962,0.0,0.0,0.0,0.0,21.3806,MAR,Health passed
+1043.66819_1.962,0.0,0.0,0.0,0.0,20.9444,MAR,Health passed
+C22 H43 N5 O6_1.962,0.0,0.0,0.0,0.0,21.1262,MAR,Health passed
+C30 H57 N O7 S_1.962,0.0,0.0,0.0,0.0,19.586,MAR,Health passed
+C29 H57 N5 O9_1.962,0.0,0.0,0.0,0.0,18.7747,MAR,Health passed
+C10 H20 O7_1.963,0.0,0.0,0.0,0.0,19.9824,MAR,Health passed
+1783697_1.963,0.0,0.0,0.0,0.0,22.4169,MAR,Health passed
+C17 H30 N4 O4_1.963,0.0,0.0,0.0,0.0,22.4307,MAR,Health passed
+C6 H12 O2_1.963,0.0,0.0,0.0,0.0,21.0202,MAR,Health passed
+C19 H33 N5 O8_1.963,0.0,0.0,0.0,0.0,19.028,MAR,Health passed
+802.45172_1.963,0.0,0.0,0.0,0.0,21.1905,MAR,Health passed
+C17 H33 N5 O4_1.963,0.0,0.0,0.0,0.0,22.235,MAR,Health passed
+C23 H52 N9 P3_1.963,0.0,0.0,0.0,0.0,18.4967,MAR,Health passed
+C14 H31 N O9_1.963,0.0,0.0,0.0,0.0,20.6378,MAR,Health passed
+C11 H10 N2 O5 S_1.963,0.0,0.0,0.0,0.0,22.548,MAR,Health passed
+C18 H38 O9_1.963,0.0,0.0,0.0,0.0,21.6311,MAR,Health passed
+Indole-3-carboxilic acid-O-sulphate (3)_1.963,0.0,0.0,0.0,0.0,24.6302,MAR,Health passed
+974.67109_1.963,0.0,0.0,0.0,0.0,20.9205,MAR,Health passed
+C24 H47 N5 O7_1.963,0.0,0.0,0.0,0.0,20.4023,MAR,Health passed
+C21 H7 N4 O18 P S_1.964,0.0,0.0,0.0,0.0,19.6494,MAR,Health passed
+644.81115_1.964,0.0,0.0,0.0,0.0,19.3731,MAR,Health passed
+C13 H38 N9 O4 P_1.964,0.0,0.0,0.0,0.0,21.5322,MAR,Health passed
+"3,6,9,12-tetraoxatridecan-1-ol_1.964",0.0,0.0,0.0,0.0,22.5169,MAR,Health passed
+C16 H35 N O10_1.964,0.0,0.0,0.0,0.0,20.578,MAR,Health passed
+1202.67339_1.964,0.0,0.0,0.0,0.0,20.364,MAR,Health passed
+C9 H18 O4_1.964,0.0,0.0,0.0,0.0,18.1057,MAR,Health passed
+C7 H10_1.964,0.0,0.0,0.0,0.0,18.0533,MAR,Health passed
+Dambonitol_1.964,0.0,0.0,0.0,0.0,19.7427,MAR,Health passed
+C26 H51 N5 O8_1.964,0.0,0.0,0.0,0.0,19.5586,MAR,Health passed
+C12 H24 O8_1.964,0.0,0.0,0.0,0.0,20.4884,MAR,Health passed
+C23 H34 N5 O P3_1.964,0.0,0.0,0.0,0.0,18.1031,MAR,Health passed
+C14 H6 N O14 P3_1.965,0.0,0.0,0.0,0.0,23.3618,MAR,Health passed
+802.52439_1.965,0.0,0.0,0.0,0.0,19.6503,MAR,Health passed
+C17 H33 N P2_1.965,0.0,0.0,0.0,0.0,21.1474,MAR,Health passed
+340.23616_1.965,0.0,0.0,0.0,0.0,20.132,MAR,Health passed
+C8 H16 N10_1.965,0.0,0.0,0.0,0.0,22.4598,MAR,Health passed
+C9 H12 O3_1.965,0.0,0.0,0.0,0.0,20.0191,MAR,Health passed
+C23 H48 N3 P3_1.965,0.0,0.0,0.0,0.0,20.5596,MAR,Health passed
+C13 H28 O7_1.965,0.0,0.0,0.0,0.0,21.582,MAR,Health passed
+C24 H45 Cl N O2 P_1.965,0.0,0.0,0.0,0.0,18.4268,MAR,Health passed
+C10 H32 N9 O3 P_1.965,0.0,0.0,0.0,0.0,20.5515,MAR,Health passed
+C19 H35 N5 O7_1.965,0.0,0.0,0.0,0.0,19.3291,MAR,Health passed
+C11 H18 N2 O4_1.965,0.0,0.0,0.0,0.0,20.3315,MAR,Health passed
+C19 H35 N3 O4 P2 S_1.965,0.0,0.0,0.0,0.0,19.8231,MAR,Health passed
+C20 H40 N3 O P S_1.966,0.0,0.0,0.0,0.0,19.6651,MAR,Health passed
+C7 H13 N O3_1.966,0.0,0.0,0.0,0.0,20.6685,MAR,Health passed
+310.41602_1.966,0.0,0.0,0.0,0.0,20.7123,MAR,Health passed
+C17 H46 N9 O6 P_1.966,0.0,0.0,0.0,0.0,19.49,MAR,Health passed
+135.03331_1.966,0.0,0.0,0.0,0.0,20.7628,MAR,Health passed
+C11 H21 N4 P3 S_1.966,0.0,0.0,0.0,0.0,19.8426,MAR,Health passed
+C16 H39 N7 O10_1.966,0.0,0.0,0.0,0.0,18.2138,MAR,Health passed
+C23 H43 N2 O2 P3_1.966,0.0,0.0,0.0,0.0,18.7464,MAR,Health passed
+576.77273_1.967,0.0,0.0,0.0,0.0,19.6241,MAR,Health passed
+627.78497_1.967,0.0,0.0,0.0,0.0,20.2134,MAR,Health passed
+Paracetamol-cysteine_1.967,0.0,0.0,0.0,0.0,20.8295,MAR,Health passed
+C26 H30 N4 O4_1.967,0.0,0.0,0.0,0.0,20.6966,MAR,Health passed
+C8 H N O15 P2 S_1.967,0.0,0.0,0.0,0.0,19.8799,MAR,Health passed
+C6 H6 O2_1.968,0.0,0.0,0.0,0.0,21.9832,MAR,Health passed
+N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK),0.0,0.0,0.0,0.0,22.1725,MAR,Health passed
+571.75888_1.968,0.0,0.0,0.0,0.0,22.3719,MAR,Health passed
+C36 H76 N7 O3 P3_1.968,0.0,0.0,0.0,0.0,22.0409,MAR,Health passed
+"1-hexadecanoyl-2-(8Z,11Z,14Z-icosatrienoyl)-sn-glycero-3-phosphoethanolamine_1.968",0.0,0.0,0.0,0.0,23.7142,MAR,Health passed
+486.86539_1.968,0.0,0.0,0.0,0.0,22.2853,MAR,Health passed
+C46 H67 N7 O3_1.968,0.0,0.0,0.0,0.0,22.5408,MAR,Health passed
+C46 H69 N3 O6 P2_1.968,0.0,0.0,0.0,0.0,18.6856,MAR,Health passed
+1-(1Z-octadecenyl)-2-linoleoyl-sn-glycero-3-phosphoethanolamine_1.968,0.0,0.0,0.0,0.0,23.6214,MAR,Health passed
+C49 H80 N P3_1.968,0.0,0.0,0.0,0.0,21.6663,MAR,Health passed
+C44 H74 N5 O4 P_1.969,0.0,0.0,0.0,0.0,23.8716,MAR,Health passed
+C6 H7 N O_1.969,0.0,0.0,0.0,0.0,19.5545,MAR,Health passed
+C45 H76 N O P3_1.969,0.0,0.0,0.0,0.0,21.469,MAR,Health passed
+C6 H7 N2 O16 P3 S_1.969,0.0,0.0,0.0,0.0,23.144,MAR,Health passed
+1-(1Z-octadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_1.969,0.0,0.0,0.0,0.0,23.7208,MAR,Health passed
+402.73529_1.969,0.0,0.0,0.0,0.0,19.8353,MAR,Health passed
+C35 H77 N5 O14_1.969,0.0,0.0,0.0,0.0,20.0638,MAR,Health passed
+C46 H76 N5 O3 P_1.969,0.0,0.0,0.0,0.0,20.5669,MAR,Health passed
+C7 H10 N9 O P S_1.969,0.0,0.0,0.0,0.0,20.8792,MAR,Health passed
+C39 H76 N5 O3 P S_1.969,0.0,0.0,0.0,0.0,22.7536,MAR,Health passed
+C38 H75 N3 O5 P2_1.969,0.0,0.0,0.0,0.0,20.6666,MAR,Health passed
+C42 H84 N O P3 S_1.969,0.0,0.0,0.0,0.0,22.8839,MAR,Health passed
+1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_1.97,0.0,0.0,0.0,0.0,23.2097,MAR,Health passed
+C34 H69 N9 O10_1.97,0.0,0.0,0.0,0.0,21.0359,MAR,Health passed
+C31 H73 N9 O4 S2_1.97,0.0,0.0,0.0,0.0,21.193,MAR,Health passed
+4193_1.97,0.0,0.0,0.0,0.0,22.3284,MAR,Health passed
+C14 H7 N2 O5 P3_1.97,0.0,0.0,0.0,0.0,17.0309,MAR,Health passed
+744.55007_1.97,0.0,0.0,0.0,0.0,20.0096,MAR,Health passed
+C H N5 O16 P2_1.97,0.0,0.0,0.0,0.0,20.3229,MAR,Health passed
+1-hexadecanoyl-2-[(Z)-octadec-9-enoyl]-sn-glycerol 3-(2-aminoethylphosphonate)_1.971,0.0,0.0,0.0,0.0,23.2862,MAR,Health passed
+C49 H71 N O4_1.971,0.0,0.0,0.0,0.0,21.216,MAR,Health passed
+747.86339_1.971,0.0,0.0,0.0,0.0,22.8175,MAR,Health passed
+C2 H6 N2 O10 P2 S_1.971,0.0,0.0,0.0,0.0,19.9605,MAR,Health passed
+C38 H82 N7 O5 P S_1.971,0.0,0.0,0.0,0.0,19.2212,MAR,Health passed
+C6 H6 Cl N2 O16 P3 S_1.972,0.0,0.0,0.0,0.0,21.7227,MAR,Health passed
+C8 H10 O6 S_1.972,0.0,0.0,0.0,0.0,18.5349,MAR,Health passed
+C43 H78 N O P3_1.972,0.0,0.0,0.0,0.0,22.2314,MAR,Health passed
+353.86541_1.972,0.0,0.0,0.0,0.0,18.5103,MAR,Health passed
+973.73029_1.973,0.0,0.0,0.0,0.0,19.7927,MAR,Health passed
+813.74647_1.974,0.0,0.0,0.0,0.0,18.4112,MAR,Health passed
+1153.54565_1.974,0.0,0.0,0.0,0.0,19.6469,MAR,Health passed
+C35 H37 N3_1.974,0.0,0.0,0.0,0.0,16.7683,MAR,Health passed
+"3-Acetyl-7-methyl-1,4,5,6,7,7a-hexahydro-2H-pyrrolo[3,2-b]pyridin-2-one_1.974",0.0,0.0,0.0,0.0,18.1573,MAR,Health passed
+707.73075_1.975,0.0,0.0,0.0,0.0,18.5085,MAR,Health passed
+401.72737_1.975,0.0,0.0,0.0,0.0,20.2405,MAR,Health passed
+814.81542_1.975,0.0,0.0,0.0,0.0,19.4947,MAR,Health passed
+C30 H68 N9 O8 P S2_1.975,0.0,0.0,0.0,0.0,19.8197,MAR,Health passed
+C11 H11 N3 O8 S_1.975,0.0,0.0,0.0,0.0,18.7191,MAR,Health passed
+C47 H63 N7 O P2_1.976,0.0,0.0,0.0,0.0,20.2446,MAR,Health passed
+328.90287_1.976,0.0,0.0,0.0,0.0,18.567,MAR,Health passed
+C40 H78 N3 O3 P3 S2_1.977,0.0,0.0,0.0,0.0,19.9059,MAR,Health passed
+C7 H5 N O_1.977,0.0,0.0,0.0,0.0,21.4492,MAR,Health passed
+C8 H18 N O7 P S_1.978,0.0,0.0,0.0,0.0,19.0781,MAR,Health passed
+MM3670000_1.979,0.0,0.0,0.0,0.0,20.8307,MAR,Health passed
+388.71928_1.979,0.0,0.0,0.0,0.0,19.5973,MAR,Health passed
+C15 H29 N5 O4_1.979,0.0,0.0,0.0,0.0,21.1299,MAR,Health passed
+Dihydrothymine (1)_1.981,0.0,0.0,0.0,0.0,18.2547,MAR,Health passed
+C7 H26 N9 O2 P_1.981,0.0,0.0,0.0,0.0,20.3701,MAR,Health passed
+C17 H19 N3 O4 S_1.983,0.0,0.0,0.0,0.0,16.8572,MAR,Health passed
+C7 H16 Br Cl N3 O17 P3 S4_1.983,0.0,0.0,0.0,0.0,24.3162,MAR,Health passed
+C14 H30 O8_1.984,0.0,0.0,0.0,0.0,21.3698,MAR,Health passed
+C17 H33 N5 O5_1.986,0.0,0.0,0.0,0.0,20.9485,MAR,Health passed
+793.83407_1.986,0.0,0.0,0.0,0.0,22.3913,MAR,Health passed
+C8 H11 N3 S_1.986,0.0,0.0,0.0,0.0,20.5417,MAR,Health passed
+374.3723_1.986,0.0,0.0,0.0,0.0,24.3123,MAR,Health passed
+C42 H66 N4_1.987,0.0,0.0,0.0,0.0,19.9738,MAR,Health passed
+C6 H3 Br N4 O17 P2 S3_1.988,0.0,0.0,0.0,0.0,23.7651,MAR,Health passed
+C16 H34 O9_1.989,0.0,0.0,0.0,0.0,21.1686,MAR,Health passed
+C49 H91 N8 O17 P3 S4_1.989,0.0,0.0,0.0,0.0,21.0237,MAR,Health passed
+713.69414_1.989,0.0,0.0,0.0,0.0,21.0853,MAR,Health passed
+673.8263_1.99,0.0,0.0,0.0,0.0,20.6877,MAR,Health passed
+C42 H80 N8 O8 P2_1.991,0.0,0.0,0.0,0.0,19.3366,MAR,Health passed
+C63 H72 O S3_1.991,0.0,0.0,0.0,0.0,19.649,MAR,Health passed
+C7 H10 N2 O9 P2 S_1.992,0.0,0.0,0.0,0.0,21.3206,MAR,Health passed
+615.77435_1.992,0.0,0.0,0.0,0.0,21.8772,MAR,Health passed
+654.79583_1.993,0.0,0.0,0.0,0.0,22.0846,MAR,Health passed
+Diatrizoic acid_1.993,0.0,0.0,0.0,0.0,28.716,MAR,Health passed
+1280.46153_1.994,0.0,0.0,0.0,0.0,23.5576,MAR,Health passed
+753.73636_1.994,0.0,0.0,0.0,0.0,19.7329,MAR,Health passed
+631.77962_1.994,0.0,0.0,0.0,0.0,27.9387,MAR,Health passed
+352.19466_1.995,0.0,0.0,0.0,0.0,20.5989,MAR,Health passed
+640.2308_1.995,0.0,0.0,0.0,0.0,23.2168,MAR,Health passed
+C19 H37 N5 O6_1.995,0.0,0.0,0.0,0.0,20.1519,MAR,Health passed
+C9 H10 N2 O3_1.997,0.0,0.0,0.0,0.0,17.651,MAR,Health passed
+1896.23029_1.997,0.0,0.0,0.0,0.0,21.5155,MAR,Health passed
+C35 H61 O12 P_1.997,0.0,0.0,0.0,0.0,20.9529,MAR,Health passed
+C7 H9 Br N2 O3 P2 S2_1.998,0.0,0.0,0.0,0.0,27.322,MAR,Health passed
+752.73923_1.999,0.0,0.0,0.0,0.0,22.1795,MAR,Health passed
+1895.22803_1.999,0.0,0.0,0.0,0.0,23.1636,MAR,Health passed
+1281.45752_1.999,0.0,0.0,0.0,0.0,25.1507,MAR,Health passed
+749.74144_1.999,0.0,0.0,0.0,0.0,26.8801,MAR,Health passed
+C18 H38 O10_1.999,0.0,0.0,0.0,0.0,20.3956,MAR,Health passed
+C55 H91 N5 O15 P2 S5_1.999,0.0,0.0,0.0,0.0,22.3452,MAR,Health passed
+708.71423_2,0.0,0.0,0.0,0.0,21.699,MAR,Health passed
+726.72535_2.002,0.0,0.0,0.0,0.0,22.8962,MAR,Health passed
+751.74175_2.002,0.0,0.0,0.0,0.0,24.3649,MAR,Health passed
+647.80034_2.002,0.0,0.0,0.0,0.0,20.9003,MAR,Health passed
+C21 H41 N5 O7_2.003,0.0,0.0,0.0,0.0,19.3558,MAR,Health passed
+C21 H38 N4 O7_2.01,0.0,0.0,0.0,0.0,19.6277,MAR,Health passed
+C21 H48 N9 P3_2.011,0.0,0.0,0.0,0.0,17.9727,MAR,Health passed
+645.79533_2.012,0.0,0.0,0.0,0.0,26.9969,MAR,Health passed
+672.80641_2.012,0.0,0.0,0.0,0.0,23.8323,MAR,Health passed
+C18 H42 N6 O10_2.017,0.0,0.0,0.0,0.0,18.3756,MAR,Health passed
+631.77955_2.049,0.0,0.0,0.0,0.0,27.6683,MAR,Health passed
+645.79534_2.067,0.0,0.0,0.0,0.0,26.9958,MAR,Health passed
+646.79867_2.072,0.0,0.0,0.0,0.0,24.2101,MAR,Health passed
+C7 H26 N9 O P_2.074,0.0,0.0,0.0,0.0,22.5249,MAR,Health passed
+656.81142_2.079,0.0,0.0,0.0,0.0,21.4927,MAR,Health passed
+621.82914_2.229,0.0,0.0,0.0,0.0,22.0164,MAR,Health passed
+C14 H4 N O14 P3_2.253,0.0,0.0,0.0,0.0,22.5051,MAR,Health passed
+485.85709_2.255,0.0,0.0,0.0,0.0,26.4564,MAR,Health passed
+494.92504_2.256,0.0,0.0,0.0,0.0,21.062,MAR,Health passed
+C54 H94 N O17 P3 S_2.262,0.0,0.0,0.0,0.0,20.9808,MAR,Health passed
+C10 H3 N2 O15 P S_2.263,0.0,0.0,0.0,0.0,21.2095,MAR,Health passed
+C2 H7 N7 O3 P2_2.299,0.0,0.0,0.0,0.0,20.4818,MAR,Health passed
+813.74674_2.306,0.0,0.0,0.0,0.0,20.9484,MAR,Health passed
+C7 H8 N8 O P2_2.309,0.0,0.0,0.0,0.0,21.5532,MAR,Health passed
+C9 H7 N O5 S_2.316,0.0,0.0,0.0,0.0,23.9955,MAR,Health passed
+C8 H9 N O2_2.355,0.0,0.0,0.0,0.0,20.4003,MAR,Health passed
+C33 H41 O4 P_2.417,0.0,0.0,0.0,0.0,21.1796,MAR,Health passed
+C12 H27 N O8_2.431,0.0,0.0,0.0,0.0,19.1072,MAR,Health passed
+794.83702_2.441,0.0,0.0,0.0,0.0,20.2857,MAR,Health passed
+1283.46042_2.452,0.0,0.0,0.0,0.0,20.6013,MAR,Health passed
+4-Piperidone_2.467,0.0,0.0,0.0,0.0,27.7614,MAR,Health passed
+THEOBROMINE (Peak 2),0.0,0.0,0.0,0.0,25.7965,MAR,Health passed
+BILIVERDIN (Peak 1),0.0,0.0,0.0,0.0,18.3224,MAR,Health passed
+C14 H31 N O9_2.495,0.0,0.0,0.0,0.0,19.5334,MAR,Health passed
+C8 H5 Cl N O2 P_2.553,0.0,0.0,0.0,0.0,22.8593,MAR,Health passed
+C10 H22 O6_2.608,0.0,0.0,0.0,0.0,21.345,MAR,Health passed
+707.73053_2.622,0.0,0.0,0.0,0.0,21.5985,MAR,Health passed
+C4 H2 N8 P2_2.638,0.0,0.0,0.0,0.0,23.2344,MAR,Health passed
+C7 H26 N9 O2 P_2.659,0.0,0.0,0.0,0.0,20.9042,MAR,Health passed
+167.11566_2.679,0.0,0.0,0.0,0.0,21.0465,MAR,Health passed
+588.78539_2.681,0.0,0.0,0.0,0.0,23.0057,MAR,Health passed
+C6 H14 O4_2.685,0.0,0.0,0.0,0.0,22.9713,MAR,Health passed
+C12 H26 O7_2.688,0.0,0.0,0.0,0.0,21.1044,MAR,Health passed
+571.75883_2.691,0.0,0.0,0.0,0.0,24.0768,MAR,Health passed
+707.73069_2.697,0.0,0.0,0.0,0.0,22.5063,MAR,Health passed
+C8 H N O15 P2 S_2.698,0.0,0.0,0.0,0.0,20.9815,MAR,Health passed
+1239.44723_2.7,0.0,0.0,0.0,0.0,21.4583,MAR,Health passed
+C18 H39 N O11_2.702,0.0,0.0,0.0,0.0,17.9936,MAR,Health passed
+C9 H10 N2 O3_2.704,0.0,0.0,0.0,0.0,19.1813,MAR,Health passed
+C8 H11 N7 O2 P2_2.723,0.0,0.0,0.0,0.0,19.1314,MAR,Health passed
+C9 H N6 O6 P3 S2_2.734,0.0,0.0,0.0,0.0,17.916,MAR,Health passed
+149.52274_2.735,0.0,0.0,0.0,0.0,18.9871,MAR,Health passed
+"5-Ethyl-3-methoxy-1,2-benzenediol_2.737",0.0,0.0,0.0,0.0,20.3208,MAR,Health passed
+C8 H9 N7 O P2_2.737,0.0,0.0,0.0,0.0,18.2131,MAR,Health passed
+C52 H110 N3 P S2_2.737,0.0,0.0,0.0,0.0,18.7889,MAR,Health passed
+C11 H9 N O5 S_2.737,0.0,0.0,0.0,0.0,19.8364,MAR,Health passed
+C4 H13 P3_2.739,0.0,0.0,0.0,0.0,19.8526,MAR,Health passed
+C9 H16 O5_2.74,0.0,0.0,0.0,0.0,20.2869,MAR,Health passed
+C9 H14 O4_2.744,0.0,0.0,0.0,0.0,20.5358,MAR,Health passed
+Metrizoic acid (peak 1)_2.748,0.0,0.0,0.0,0.0,21.771,MAR,Health passed
+644.81151_2.753,0.0,0.0,0.0,0.0,21.2351,MAR,Health passed
+763.75674_2.755,0.0,0.0,0.0,0.0,19.9265,MAR,Health passed
+C18 H20 N2 O6_2.756,0.0,0.0,0.0,0.0,17.113,MAR,Health passed
+C18 H46 N5 O4 P3_2.756,0.0,0.0,0.0,0.0,17.2153,MAR,Health passed
+1175.91939_2.758,0.0,0.0,0.0,0.0,16.672,MAR,Health passed
+C9 H30 N9 O3 P_2.759,0.0,0.0,0.0,0.0,21.6003,MAR,Health passed
+4-ACETAMIDOBUTANOATE (Peak 2),0.0,0.0,0.0,0.0,19.5895,MAR,Health passed
+C10 H18 N2 O2_2.759,0.0,0.0,0.0,0.0,18.7342,MAR,Health passed
+C4 H7 N O_2.759,0.0,0.0,0.0,0.0,24.2189,MAR,Health passed
+1769.33091_2.763,0.0,0.0,0.0,0.0,19.8185,MAR,Health passed
+627.78496_2.763,0.0,0.0,0.0,0.0,21.7348,MAR,Health passed
+623.84475_2.764,0.0,0.0,0.0,0.0,22.265,MAR,Health passed
+C8 H14 N3 O16 P3 S_2.764,0.0,0.0,0.0,0.0,19.8517,MAR,Health passed
+C20 H40 O12_2.764,0.0,0.0,0.0,0.0,17.8057,MAR,Health passed
+1155.56109_2.764,0.0,0.0,0.0,0.0,21.3536,MAR,Health passed
+C4 H3 N4 O7 P3_2.764,0.0,0.0,0.0,0.0,22.2436,MAR,Health passed
+C11 H3 N6 O7 P3 S2_2.764,0.0,0.0,0.0,0.0,24.5339,MAR,Health passed
+C22 H35 N7 O8_2.765,0.0,0.0,0.0,0.0,18.8589,MAR,Health passed
+C6 H13 N O6_2.766,0.0,0.0,0.0,0.0,17.3864,MAR,Health passed
+698.82205_2.766,0.0,0.0,0.0,0.0,18.2831,MAR,Health passed
+138.0336_2.767,0.0,0.0,0.0,0.0,18.7289,MAR,Health passed
+C26 H30 N4 O4_2.767,0.0,0.0,0.0,0.0,19.9225,MAR,Health passed
+C11 H11 N O3_2.768,0.0,0.0,0.0,0.0,19.085,MAR,Health passed
+C14 H6 N O14 P3_2.772,0.0,0.0,0.0,0.0,23.658,MAR,Health passed
+C11 H16 O6 S_2.773,0.0,0.0,0.0,0.0,18.7748,MAR,Health passed
+C5 H11 N O2_2.774,0.0,0.0,0.0,0.0,27.9252,MAR,Health passed
+C16 H34 O9_2.775,0.0,0.0,0.0,0.0,21.2222,MAR,Health passed
+C17 H33 N5 O5_2.776,0.0,0.0,0.0,0.0,21.0339,MAR,Health passed
+C14 H3 Cl N O16 P S_2.778,0.0,0.0,0.0,0.0,20.083,MAR,Health passed
+GLYCOCHOLATE (Peak 2),0.0,0.0,0.0,0.0,18.9652,MAR,Health passed
+712.83774_2.779,0.0,0.0,0.0,0.0,21.8742,MAR,Health passed
+alpha-N-Phenylacetyl-L-glutamine_2.78,0.0,0.0,0.0,0.0,22.6665,MAR,Health passed
+N-ACETYLALANINE (Peak 2),0.0,0.0,0.0,0.0,21.1001,MAR,Health passed
+C33 H5 N8 O15 P3 S_2.781,0.0,0.0,0.0,0.0,20.0414,MAR,Health passed
+328.90283_2.783,0.0,0.0,0.0,0.0,18.4678,MAR,Health passed
+C6 H6 Cl N2 O16 P3 S_2.784,0.0,0.0,0.0,0.0,21.4637,MAR,Health passed
+C21 H5 Cl O13 P2 S3_2.784,0.0,0.0,0.0,0.0,18.6502,MAR,Health passed
+C21 H32 N5 O P3_2.785,0.0,0.0,0.0,0.0,19.8748,MAR,Health passed
+632.78337_2.788,0.0,0.0,0.0,0.0,19.8723,MAR,Health passed
+C19 H37 N5 O6_2.79,0.0,0.0,0.0,0.0,18.8047,MAR,Health passed
+C18 H38 O10_2.794,0.0,0.0,0.0,0.0,16.9655,MAR,Health passed
+PANTOTHENATE (Peak 2),0.0,0.0,0.0,0.0,17.9519,MAR,Health passed
+631.77962_2.831,0.0,0.0,0.0,0.0,29.8991,MAR,Health passed
+672.80629_2.837,0.0,0.0,0.0,0.0,24.9186,MAR,Health passed
+654.79575_2.838,0.0,0.0,0.0,0.0,23.5109,MAR,Health passed
+615.77426_2.84,0.0,0.0,0.0,0.0,23.3174,MAR,Health passed
+C10 H3 N O16 P2 S_2.841,0.0,0.0,0.0,0.0,21.5723,MAR,Health passed
+C8 H6 N6 O5 P2 S_2.841,0.0,0.0,0.0,0.0,22.7296,MAR,Health passed
+Diatrizoic acid_2.843,0.0,0.0,0.0,0.0,29.9213,MAR,Health passed
+C5 H7 N O2_2.845,0.0,0.0,0.0,0.0,20.0769,MAR,Health passed
+C43 H89 N7 O4 P2 S_2.851,0.0,0.0,0.0,0.0,17.2839,MAR,Health passed
+656.81146_2.863,0.0,0.0,0.0,0.0,20.7852,MAR,Health passed
+630.79559_2.866,0.0,0.0,0.0,0.0,25.6836,MAR,Health passed
+1896.23101_2.866,0.0,0.0,0.0,0.0,21.4199,MAR,Health passed
+C10 H N6 O5 P3 S2_2.867,0.0,0.0,0.0,0.0,21.6442,MAR,Health passed
+C7 H4 N6 O3 P2 S_2.87,0.0,0.0,0.0,0.0,21.2172,MAR,Health passed
+639.73098_2.876,0.0,0.0,0.0,0.0,22.9238,MAR,Health passed
+640.23078_2.877,0.0,0.0,0.0,0.0,23.0264,MAR,Health passed
+C18 H45 N7 O10_2.878,0.0,0.0,0.0,0.0,18.2498,MAR,Health passed
+C10 H14 N2 O3_2.879,0.0,0.0,0.0,0.0,17.3374,MAR,Health passed
+C5 H14 Br O4 P3 S2_2.879,0.0,0.0,0.0,0.0,25.6459,MAR,Health passed
+1283.4597_2.88,0.0,0.0,0.0,0.0,21.3287,MAR,Health passed
+708.71391_2.881,0.0,0.0,0.0,0.0,20.9387,MAR,Health passed
+750.74411_2.882,0.0,0.0,0.0,0.0,23.4084,MAR,Health passed
+1895.22788_2.884,0.0,0.0,0.0,0.0,22.9907,MAR,Health passed
+374.37235_2.887,0.0,0.0,0.0,0.0,23.5576,MAR,Health passed
+1281.45761_2.888,0.0,0.0,0.0,0.0,24.6536,MAR,Health passed
+730.8119_2.888,0.0,0.0,0.0,0.0,19.2942,MAR,Health passed
+N-ACETYLGLYCINE,0.0,0.0,0.0,0.0,20.9636,MAR,Health passed
+1282.46002_2.901,0.0,0.0,0.0,0.0,22.6734,MAR,Health passed
+C17 H2 N9 O16 P3 S2_2.902,0.0,0.0,0.0,0.0,18.8072,MAR,Health passed
+C5 H9 N O3_2.903,0.0,0.0,0.0,0.0,20.019,MAR,Health passed
+C51 H68 N6 O9 S_2.932,0.0,0.0,0.0,0.0,21.7261,MAR,Health passed
+C9 H9 N O4_2.932,0.0,0.0,0.0,0.0,17.6929,MAR,Health passed
+C7 H4 O2_2.933,0.0,0.0,0.0,0.0,17.2407,MAR,Health passed
+C8 H14 N9 P3_2.934,0.0,0.0,0.0,0.0,18.5213,MAR,Health passed
+C35 H77 N9 O14 P2 S_2.934,0.0,0.0,0.0,0.0,19.6392,MAR,Health passed
+765.82787_2.935,0.0,0.0,0.0,0.0,22.2732,MAR,Health passed
+164.52865_2.938,0.0,0.0,0.0,0.0,18.5213,MAR,Health passed
+KYNURENATE,0.0,0.0,0.0,0.0,19.6363,MAR,Health passed
+C25 H49 N5 O9_2.955,0.0,0.0,0.0,0.0,18.3543,MAR,Health passed
+N-(3-acetamidopropyl)pyrrolidin-2-one_2.976,0.0,0.0,0.0,0.0,23.6752,MAR,Health passed
+C6 H11 N O4_2.984,0.0,0.0,0.0,0.0,20.4454,MAR,Health passed
+C12 H10 N4 O4 S_2.989,0.0,0.0,0.0,0.0,23.98,MAR,Health passed
+742.81196_2.992,0.0,0.0,0.0,0.0,23.8189,MAR,Health passed
+139.02316_2.994,0.0,0.0,0.0,0.0,19.1791,MAR,Health passed
+C4 H5 N O_2.994,0.0,0.0,0.0,0.0,22.2118,MAR,Health passed
+D-PYROGLUTAMATE,0.0,0.0,0.0,0.0,26.4507,MAR,Health passed
+C4 H9 N O2_2.995,0.0,0.0,0.0,0.0,20.8473,MAR,Health passed
+C7 H10 N2 O3_2.995,0.0,0.0,0.0,0.0,20.8831,MAR,Health passed
+837.75724_2.995,0.0,0.0,0.0,0.0,22.0823,MAR,Health passed
+132.50738_2.995,0.0,0.0,0.0,0.0,21.5767,MAR,Health passed
+153.52241_2.995,0.0,0.0,0.0,0.0,20.4045,MAR,Health passed
+C10 H16 N6 O7 P2_2.995,0.0,0.0,0.0,0.0,19.057,MAR,Health passed
+C9 H7 N3 O3 S_2.996,0.0,0.0,0.0,0.0,20.2027,MAR,Health passed
+C5 H14 N O P3_2.997,0.0,0.0,0.0,0.0,19.057,MAR,Health passed
+C6 H5 N9 P2_2.997,0.0,0.0,0.0,0.0,21.5656,MAR,Health passed
+153.02067_2.997,0.0,0.0,0.0,0.0,23.9504,MAR,Health passed
+C5 H4 N8 O2 P2_2.999,0.0,0.0,0.0,0.0,20.8809,MAR,Health passed
+C3 H N7 O2 P2_2.999,0.0,0.0,0.0,0.0,21.0449,MAR,Health passed
+C10 H9 P S2_2.999,0.0,0.0,0.0,0.0,21.7456,MAR,Health passed
+C2 H6 O S_3.042,0.0,0.0,0.0,0.0,19.8461,MAR,Health passed
+C5 H9 N O2_3.05,0.0,0.0,0.0,0.0,20.7967,MAR,Health passed
+779.81851_3.052,0.0,0.0,0.0,0.0,19.8751,MAR,Health passed
+C6 H6 N4 O2_3.052,0.0,0.0,0.0,0.0,22.281,MAR,Health passed
+413.72722_3.069,0.0,0.0,0.0,0.0,21.0584,MAR,Health passed
+C39 H77 N5 O6 P2_3.07,0.0,0.0,0.0,0.0,21.6225,MAR,Health passed
+C40 H75 N9 O2 P2_3.08,0.0,0.0,0.0,0.0,22.4015,MAR,Health passed
+C34 H74 N9 O6 P3 S_3.082,0.0,0.0,0.0,0.0,21.8376,MAR,Health passed
+C35 H75 N O16 P2_3.09,0.0,0.0,0.0,0.0,21.0002,MAR,Health passed
+"(7Z,17Z,21R)-27-Amino-24-hydroxy-24-oxido-19,23,25-trioxa-24lambda~5~-phosphaheptacosa-7,17-dien-21-yl (5Z,8Z,11Z,14Z)-5,8,11,14-icosatetraenoate_3.118",0.0,0.0,0.0,0.0,24.0565,MAR,Health passed
+C44 H70 N O8 P S_3.121,0.0,0.0,0.0,0.0,23.7111,MAR,Health passed
+401.72734_3.123,0.0,0.0,0.0,0.0,23.601,MAR,Health passed
+"(19R)-25-Amino-22-hydroxy-22-oxido-17,21,23-trioxa-22lambda~5~-phosphapentacosan-19-yl (4Z,7Z,10Z,13Z,16Z)-4,7,10,13,16-docosapentaenoate_3.127",0.0,0.0,0.0,0.0,24.2181,MAR,Health passed
+C37 H67 N5 O14_3.132,0.0,0.0,0.0,0.0,23.6945,MAR,Health passed
+C38 H71 N9 O2 P2_3.15,0.0,0.0,0.0,0.0,22.8181,MAR,Health passed
+URACIL,0.0,0.0,0.0,0.0,18.4135,MAR,Health passed
+400.71941_3.155,0.0,0.0,0.0,0.0,22.3761,MAR,Health passed
+C36 H64 N7 O11 P_3.175,0.0,0.0,0.0,0.0,22.4969,MAR,Health passed
+C7 H13 N O3_3.18,0.0,0.0,0.0,0.0,18.8916,MAR,Health passed
+1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_3.199,0.0,0.0,0.0,0.0,24.0899,MAR,Health passed
+C35 H63 N5 O14_3.203,0.0,0.0,0.0,0.0,23.8191,MAR,Health passed
+C40 H73 N9 O5 S_3.232,0.0,0.0,0.0,0.0,20.8841,MAR,Health passed
+C34 H72 N9 O9 P S2_3.239,0.0,0.0,0.0,0.0,20.7499,MAR,Health passed
+C9 H14 N2 O3_3.268,0.0,0.0,0.0,0.0,18.7849,MAR,Health passed
+C46 H69 N7 O3_3.271,0.0,0.0,0.0,0.0,23.3542,MAR,Health passed
+C47 H68 N O9 P_3.272,0.0,0.0,0.0,0.0,23.4584,MAR,Health passed
+409.72475_3.277,0.0,0.0,0.0,0.0,21.7634,MAR,Health passed
+C38 H71 N9 O5 S_3.278,0.0,0.0,0.0,0.0,21.9517,MAR,Health passed
+C5 H9 N O2_3.301,0.0,0.0,0.0,0.0,20.5733,MAR,Health passed
+C34 H69 N9 O10_3.301,0.0,0.0,0.0,0.0,22.1977,MAR,Health passed
+408.71683_3.303,0.0,0.0,0.0,0.0,21.5811,MAR,Health passed
+C46 H65 N3 O6 P2_3.31,0.0,0.0,0.0,0.0,22.168,MAR,Health passed
+C35 H79 N5 O6 P2_3.32,0.0,0.0,0.0,0.0,22.7132,MAR,Health passed
+C37 H67 N9 O5 S2_3.322,0.0,0.0,0.0,0.0,22.4004,MAR,Health passed
+C41 H76 N O7 P_3.324,0.0,0.0,0.0,0.0,22.8432,MAR,Health passed
+C14 H6 N4 O10_3.327,0.0,0.0,0.0,0.0,19.7159,MAR,Health passed
+389.72724_3.33,0.0,0.0,0.0,0.0,22.5591,MAR,Health passed
+C38 H66 N7 O6 P S_3.331,0.0,0.0,0.0,0.0,22.5511,MAR,Health passed
+390.73522_3.342,0.0,0.0,0.0,0.0,22.5327,MAR,Health passed
+C44 H65 N7 O3_3.347,0.0,0.0,0.0,0.0,22.6519,MAR,Health passed
+C30 H68 N9 O9 P S2_3.347,0.0,0.0,0.0,0.0,22.7779,MAR,Health passed
+C21 H3 N O3 S_3.357,0.0,0.0,0.0,0.0,21.8963,MAR,Health passed
+C8 H11 N2 P S_3.367,0.0,0.0,0.0,0.0,21.2675,MAR,Health passed
+C34 H69 N9 O4 S_3.383,0.0,0.0,0.0,0.0,22.476,MAR,Health passed
+376.71933_3.388,0.0,0.0,0.0,0.0,22.1011,MAR,Health passed
+C35 H63 N9 O5 S2_3.389,0.0,0.0,0.0,0.0,22.3238,MAR,Health passed
+C32 H71 N9 O10_3.425,0.0,0.0,0.0,0.0,22.2557,MAR,Health passed
+397.72478_3.428,0.0,0.0,0.0,0.0,22.3496,MAR,Health passed
+C30 H72 N9 O7 P3 S_3.433,0.0,0.0,0.0,0.0,22.5788,MAR,Health passed
+C42 H74 N5 O4 P_3.435,0.0,0.0,0.0,0.0,23.3746,MAR,Health passed
+C43 H68 N5 O5 P S_3.437,0.0,0.0,0.0,0.0,23.6868,MAR,Health passed
+C8 H12 N2 O2_3.452,0.0,0.0,0.0,0.0,20.7137,MAR,Health passed
+C34 H61 N9 O11_3.458,0.0,0.0,0.0,0.0,20.1342,MAR,Health passed
+C34 H73 N9 O3 P2_3.475,0.0,0.0,0.0,0.0,20.378,MAR,Health passed
+C7 H8 N2 O2_3.477,0.0,0.0,0.0,0.0,23.6442,MAR,Health passed
+C32 H76 N7 O4 P3_3.487,0.0,0.0,0.0,0.0,22.4295,MAR,Health passed
+C30 H67 N5 O15 S_3.49,0.0,0.0,0.0,0.0,22.6546,MAR,Health passed
+NICOTINAMIDE,0.0,0.0,0.0,0.0,24.3649,MAR,Health passed
+735.81757_3.564,0.0,0.0,0.0,0.0,20.1083,MAR,Health passed
+C13 H2 N6 O17 P2 S2_3.627,0.0,0.0,0.0,0.0,21.5392,MAR,Health passed
+503.86758_3.627,0.0,0.0,0.0,0.0,21.8902,MAR,Health passed
+598.81332_3.632,0.0,0.0,0.0,0.0,21.9357,MAR,Health passed
+646.79075_3.652,0.0,0.0,0.0,0.0,20.8539,MAR,Health passed
+765.73605_3.662,0.0,0.0,0.0,0.0,22.2507,MAR,Health passed
+629.76416_3.664,0.0,0.0,0.0,0.0,21.7099,MAR,Health passed
+C20 H43 N_3.671,0.0,0.0,0.0,0.0,18.9297,MAR,Health passed
+382.86775_3.671,0.0,0.0,0.0,0.0,22.1143,MAR,Health passed
+1297.4524_3.675,0.0,0.0,0.0,0.0,19.4496,MAR,Health passed
+C27 H57 N7 O2_3.684,0.0,0.0,0.0,0.0,19.0789,MAR,Health passed
+C5 H9 N_3.699,0.0,0.0,0.0,0.0,18.0914,MAR,Health passed
+C7 H13 N O2 S_3.764,0.0,0.0,0.0,0.0,19.0916,MAR,Health passed
+C12 H27 N_3.789,0.0,0.0,0.0,0.0,19.4719,MAR,Health passed
+C5 H6 N8 O P2_3.802,0.0,0.0,0.0,0.0,20.8284,MAR,Health passed
+C7 H9 N9 O P2_3.818,0.0,0.0,0.0,0.0,18.9045,MAR,Health passed
+128.00724_3.821,0.0,0.0,0.0,0.0,20.8241,MAR,Health passed
+C47 H94 N7 P_3.822,0.0,0.0,0.0,0.0,20.1735,MAR,Health passed
+C3 H3 N7 O P2_3.825,0.0,0.0,0.0,0.0,21.6513,MAR,Health passed
+C25 H49 N O4_3.839,0.0,0.0,0.0,0.0,21.2676,MAR,Health passed
+C17 H37 N_3.84,0.0,0.0,0.0,0.0,18.6554,MAR,Health passed
+263.88454_3.841,0.0,0.0,0.0,0.0,25.955,MAR,Health passed
+"NAE 23:2;O2 (60, 85, M+H-59 m/z)_3.864",0.0,0.0,0.0,0.0,23.1042,MAR,Health passed
+C7 H N O9 P2_3.877,0.0,0.0,0.0,0.0,24.4439,MAR,Health passed
+C11 H15 N3 O6_3.879,0.0,0.0,0.0,0.0,20.157,MAR,Health passed
+263.88454_3.89,0.0,0.0,0.0,0.0,25.921,MAR,Health passed
+"CAR 18:2 (85 m/z, no M+H-59 m/z)_3.899",0.0,0.0,0.0,0.0,22.82,MAR,Health passed
+C5 H11 N O2 S_3.9,0.0,0.0,0.0,0.0,21.294,MAR,Health passed
+C2 H8 N2 O7_3.904,0.0,0.0,0.0,0.0,20.9637,MAR,Health passed
+PALMITOYLCARNITINE (Peak 1),0.0,0.0,0.0,0.0,23.0323,MAR,Health passed
+573.62809_3.909,0.0,0.0,0.0,0.0,19.9577,MAR,Health passed
+875.78269_3.91,0.0,0.0,0.0,0.0,19.1659,MAR,Health passed
+C14 H17 O8 P_3.911,0.0,0.0,0.0,0.0,21.0595,MAR,Health passed
+154.96688_3.918,0.0,0.0,0.0,0.0,19.2178,MAR,Health passed
+C23 H43 N O4_3.925,0.0,0.0,0.0,0.0,20.1756,MAR,Health passed
+C21 H41 N O4_3.98,0.0,0.0,0.0,0.0,20.1466,MAR,Health passed
+C12 H7 O8 P_3.981,0.0,0.0,0.0,0.0,18.5666,MAR,Health passed
+C8 H3 N O5 S_3.983,0.0,0.0,0.0,0.0,19.5966,MAR,Health passed
+C21 H39 N O4_4.024,0.0,0.0,0.0,0.0,22.0752,MAR,Health passed
+C9 H7 N O6 S_4.059,0.0,0.0,0.0,0.0,22.015,MAR,Health passed
+C22 H33 N5_4.069,0.0,0.0,0.0,0.0,21.8791,MAR,Health passed
+C21 H23 N O2_4.075,0.0,0.0,0.0,0.0,18.9541,MAR,Health passed
+C20 H43 N O2_4.076,0.0,0.0,0.0,0.0,18.4478,MAR,Health passed
+C20 H37 N O4_4.078,0.0,0.0,0.0,0.0,20.6271,MAR,Health passed
+C21 H25 Cl N2 O3_4.081,0.0,0.0,0.0,0.0,21.0833,MAR,Health passed
+149.01248_4.084,0.0,0.0,0.0,0.0,21.8687,MAR,Health passed
+169.52575_4.085,0.0,0.0,0.0,0.0,21.5975,MAR,Health passed
+C12 H11 O7 P_4.088,0.0,0.0,0.0,0.0,21.8513,MAR,Health passed
+829.74099_4.089,0.0,0.0,0.0,0.0,19.6987,MAR,Health passed
+C7 H16 N7 O3 P3_4.089,0.0,0.0,0.0,0.0,21.7231,MAR,Health passed
+870.76747_4.094,0.0,0.0,0.0,0.0,18.8068,MAR,Health passed
+LAUROYLCARNITINE (Peak 1),0.0,0.0,0.0,0.0,21.8617,MAR,Health passed
+C19 H21 Cl N2 O2_4.134,0.0,0.0,0.0,0.0,21.3561,MAR,Health passed
+C5 H5 N O_4.138,0.0,0.0,0.0,0.0,18.7256,MAR,Health passed
+C20 H31 N5_4.143,0.0,0.0,0.0,0.0,22.33,MAR,Health passed
+C7 H10 N2 O4_4.158,0.0,0.0,0.0,0.0,17.873,MAR,Health passed
+C19 H33 N O4_4.171,0.0,0.0,0.0,0.0,20.0561,MAR,Health passed
+C15 H33 N O_4.18,0.0,0.0,0.0,0.0,19.3127,MAR,Health passed
+C18 H33 N O4_4.207,0.0,0.0,0.0,0.0,20.8341,MAR,Health passed
+C17 H37 N O2_4.213,0.0,0.0,0.0,0.0,19.9967,MAR,Health passed
+Decanoylcarnitine_4.226,0.0,0.0,0.0,0.0,23.6116,MAR,Health passed
+C3 H6 N7 O3 P_4.242,0.0,0.0,0.0,0.0,24.7884,MAR,Health passed
+280.13367_4.25,0.0,0.0,0.0,0.0,20.7723,MAR,Health passed
+C22 H41 N8 O5 P S_4.254,0.0,0.0,0.0,0.0,20.7668,MAR,Health passed
+C22 H47 N3 O5 S_4.255,0.0,0.0,0.0,0.0,21.9147,MAR,Health passed
+601.29364_4.255,0.0,0.0,0.0,0.0,20.3435,MAR,Health passed
+"NAE 15:2;O2 (60, 85, M+H-59 m/z)_4.264",0.0,0.0,0.0,0.0,23.7435,MAR,Health passed
+C22 H45 N3 O5 S_4.272,0.0,0.0,0.0,0.0,20.9743,MAR,Health passed
+C22 H33 N9 O2 P2_4.272,0.0,0.0,0.0,0.0,20.1021,MAR,Health passed
+258.61266_4.273,0.0,0.0,0.0,0.0,20.1103,MAR,Health passed
+C14 H32 N9 P_4.281,0.0,0.0,0.0,0.0,18.4165,MAR,Health passed
+C16 H31 N O4_4.286,0.0,0.0,0.0,0.0,20.2798,MAR,Health passed
+C13 H20 Cl N O_4.3,0.0,0.0,0.0,0.0,21.0084,MAR,Health passed
+184.48539_4.305,0.0,0.0,0.0,0.0,21.5817,MAR,Health passed
+C7 H9 N5 O7 P2 S_4.307,0.0,0.0,0.0,0.0,21.59,MAR,Health passed
+286.6314_4.309,0.0,0.0,0.0,0.0,20.2627,MAR,Health passed
+759.73544_4.31,0.0,0.0,0.0,0.0,22.4777,MAR,Health passed
+800.762_4.31,0.0,0.0,0.0,0.0,21.565,MAR,Health passed
+93.49651_4.31,0.0,0.0,0.0,0.0,24.2838,MAR,Health passed
+113.51138_4.31,0.0,0.0,0.0,0.0,21.6295,MAR,Health passed
+C3 H6 N2 P2 S_4.311,0.0,0.0,0.0,0.0,22.1173,MAR,Health passed
+C7 H20 N6 O P2_4.311,0.0,0.0,0.0,0.0,20.7001,MAR,Health passed
+C10 H13 P S2_4.312,0.0,0.0,0.0,0.0,26.1964,MAR,Health passed
+114.00979_4.313,0.0,0.0,0.0,0.0,26.2802,MAR,Health passed
+C10 H11 N3 O4 S_4.313,0.0,0.0,0.0,0.0,25.0723,MAR,Health passed
+168.98246_4.313,0.0,0.0,0.0,0.0,23.1657,MAR,Health passed
+C6 H7 N O5 S_4.313,0.0,0.0,0.0,0.0,21.6054,MAR,Health passed
+102.50182_4.313,0.0,0.0,0.0,0.0,21.5704,MAR,Health passed
+C27 H32 N8 O2 S_4.313,0.0,0.0,0.0,0.0,20.7033,MAR,Health passed
+C21 H44 N O6 P_4.313,0.0,0.0,0.0,0.0,21.9009,MAR,Health passed
+C8 H6 N2 O3 S_4.313,0.0,0.0,0.0,0.0,22.0358,MAR,Health passed
+C6 H5 N O4 S_4.313,0.0,0.0,0.0,0.0,26.6143,MAR,Health passed
+113.01215_4.313,0.0,0.0,0.0,0.0,21.8613,MAR,Health passed
+C30 H36 N7 O3 P_4.314,0.0,0.0,0.0,0.0,19.9034,MAR,Health passed
+C7 H14 N O8 P_4.314,0.0,0.0,0.0,0.0,22.7304,MAR,Health passed
+123.01512_4.315,0.0,0.0,0.0,0.0,21.6147,MAR,Health passed
+C18 H37 N P2_4.316,0.0,0.0,0.0,0.0,19.5854,MAR,Health passed
+133.52541_4.316,0.0,0.0,0.0,0.0,24.9794,MAR,Health passed
+379.86754_4.318,0.0,0.0,0.0,0.0,22.5708,MAR,Health passed
+400.38105_4.318,0.0,0.0,0.0,0.0,21.2301,MAR,Health passed
+124.01531_4.32,0.0,0.0,0.0,0.0,20.1838,MAR,Health passed
+760.73819_4.323,0.0,0.0,0.0,0.0,20.2033,MAR,Health passed
+C6 H7 N4 O4 P_4.335,0.0,0.0,0.0,0.0,21.6521,MAR,Health passed
+C8 H13 N O2 S_4.34,0.0,0.0,0.0,0.0,21.7813,MAR,Health passed
+C26 H35 N3 O12_4.346,0.0,0.0,0.0,0.0,20.6946,MAR,Health passed
+1-linoleoyl-sn-glycero-3-phosphoethanolamine (2)_4.346,0.0,0.0,0.0,0.0,22.3733,MAR,Health passed
+C16 H29 N O4_4.35,0.0,0.0,0.0,0.0,19.7695,MAR,Health passed
+954.57091_4.35,0.0,0.0,0.0,0.0,22.3881,MAR,Health passed
+C21 H45 N5 O8 S_4.352,0.0,0.0,0.0,0.0,20.7897,MAR,Health passed
+C24 H34 N7 O6 P S_4.357,0.0,0.0,0.0,0.0,22.3374,MAR,Health passed
+PE O-22:6_4.359,0.0,0.0,0.0,0.0,22.4857,MAR,Health passed
+C20 H39 N O2 S_4.36,0.0,0.0,0.0,0.0,19.5911,MAR,Health passed
+C13 H13 N3_4.36,0.0,0.0,0.0,0.0,17.584,MAR,Health passed
+289.60209_4.364,0.0,0.0,0.0,0.0,22.3907,MAR,Health passed
+C22 H36 N7 O4 P3_4.374,0.0,0.0,0.0,0.0,23.6784,MAR,Health passed
+C9 H15 N O2_4.376,0.0,0.0,0.0,0.0,21.2287,MAR,Health passed
+2-arachidonyl-sn-glycero-3-phosphoethanolamine_4.378,0.0,0.0,0.0,0.0,23.9681,MAR,Health passed
+C13 H36 N9 O13 P_4.388,0.0,0.0,0.0,0.0,19.5513,MAR,Health passed
+C24 H45 N3 O6 S_4.391,0.0,0.0,0.0,0.0,20.0733,MAR,Health passed
+C29 H41 N2 O8 P_4.392,0.0,0.0,0.0,0.0,21.6836,MAR,Health passed
+C20 H44 N9 O11 P_4.393,0.0,0.0,0.0,0.0,21.4833,MAR,Health passed
+C6 H21 N6 O5 P_4.394,0.0,0.0,0.0,0.0,21.381,MAR,Health passed
+"NAE 13:1;O2 (60, 85, M+H-59 m/z)_4.394",0.0,0.0,0.0,0.0,22.817,MAR,Health passed
+308.64428_4.394,0.0,0.0,0.0,0.0,21.4004,MAR,Health passed
+C45 H78 N7 O4 P3_4.395,0.0,0.0,0.0,0.0,20.6079,MAR,Health passed
+C33 H36 N4 O6_4.396,0.0,0.0,0.0,0.0,21.9172,MAR,Health passed
+C45 H76 N7 O4 P3_4.398,0.0,0.0,0.0,0.0,21.3371,MAR,Health passed
+1-Stearoyl-2-hydroxy-sn-glycero-3-PE_4.398,0.0,0.0,0.0,0.0,23.2804,MAR,Health passed
+C18 H41 N5 O7 P2 S_4.403,0.0,0.0,0.0,0.0,22.033,MAR,Health passed
+C22 H49 N4 O3 P3 S2_4.404,0.0,0.0,0.0,0.0,20.8534,MAR,Health passed
+C43 H79 N9 O2 P2_4.405,0.0,0.0,0.0,0.0,20.3989,MAR,Health passed
+C8 H22 N3 O6 P_4.406,0.0,0.0,0.0,0.0,20.8233,MAR,Health passed
+XANTHINE,0.0,0.0,0.0,0.0,23.9816,MAR,Health passed
+1-Oleoyl-2-hydroxy-sn-glycero-3-PE_4.408,0.0,0.0,0.0,0.0,23.3998,MAR,Health passed
+C35 H78 N9 O6 P3 S_4.411,0.0,0.0,0.0,0.0,22.7567,MAR,Health passed
+422.75077_4.411,0.0,0.0,0.0,0.0,22.8594,MAR,Health passed
+C17 H27 N O4_4.412,0.0,0.0,0.0,0.0,23.0854,MAR,Health passed
+C50 H69 N7 O3 S_4.413,0.0,0.0,0.0,0.0,22.8197,MAR,Health passed
+C34 H76 N10 O10 S2_4.414,0.0,0.0,0.0,0.0,21.6404,MAR,Health passed
+C45 H67 N9 O3 P2_4.415,0.0,0.0,0.0,0.0,20.9353,MAR,Health passed
+C17 H29 N O4_4.418,0.0,0.0,0.0,0.0,19.9703,MAR,Health passed
+421.74294_4.418,0.0,0.0,0.0,0.0,20.9257,MAR,Health passed
+"2-[(4E,7E,10E,13E,16E,19E)-4,7,10,13,16,19-Docosahexaenoyloxy]-3-(hexadecyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.427",0.0,0.0,0.0,0.0,23.8685,MAR,Health passed
+795.60472_4.429,0.0,0.0,0.0,0.0,19.5535,MAR,Health passed
+442.74833_4.43,0.0,0.0,0.0,0.0,21.6276,MAR,Health passed
+C52 H96 N O7 P_4.43,0.0,0.0,0.0,0.0,20.8032,MAR,Health passed
+C20 H36 N7 O4 P3_4.431,0.0,0.0,0.0,0.0,23.0055,MAR,Health passed
+C44 H75 N9 O6 S2_4.432,0.0,0.0,0.0,0.0,22.0732,MAR,Health passed
+C45 H76 N7 O5 P3_4.433,0.0,0.0,0.0,0.0,23.697,MAR,Health passed
+C40 H81 N5 O6 P2_4.433,0.0,0.0,0.0,0.0,22.0705,MAR,Health passed
+875.67665_4.433,0.0,0.0,0.0,0.0,21.1439,MAR,Health passed
+264.60457_4.434,0.0,0.0,0.0,0.0,19.2243,MAR,Health passed
+C43 H77 N9 O3 P2_4.434,0.0,0.0,0.0,0.0,21.4801,MAR,Health passed
+1-linoleoyl-sn-glycero-3-phosphoethanolamine (1)_4.435,0.0,0.0,0.0,0.0,24.2084,MAR,Health passed
+C38 H69 N5 O14_4.438,0.0,0.0,0.0,0.0,23.2853,MAR,Health passed
+C42 H85 N5 O6 P2_4.44,0.0,0.0,0.0,0.0,22.5645,MAR,Health passed
+C45 H89 N9 O2 P2_4.444,0.0,0.0,0.0,0.0,21.2304,MAR,Health passed
+767.57231_4.446,0.0,0.0,0.0,0.0,20.749,MAR,Health passed
+"1-[(9Z)-octadecenoyl]-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl]-sn-glycero-3-phosphocholine_4.447",0.0,0.0,0.0,0.0,23.0547,MAR,Health passed
+1-STEAROYL-2-DOCOSAHEXANOYL-SN-GLYCERO-3-PHOSPHOCHOLINE_4.449,0.0,0.0,0.0,0.0,25.2944,MAR,Health passed
+"PC(14:1(9Z)/22:2(13Z,16Z))_4.45",0.0,0.0,0.0,0.0,25.2104,MAR,Health passed
+C45 H87 N9 O2 P2_4.45,0.0,0.0,0.0,0.0,20.9442,MAR,Health passed
+C44 H78 N O7 P_4.453,0.0,0.0,0.0,0.0,19.6316,MAR,Health passed
+"3-(Hexadecyloxy)-2-[(5E,8E,11E,14E,17E)-5,8,11,14,17-icosapentaenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.453",0.0,0.0,0.0,0.0,25.1916,MAR,Health passed
+SM 40:4;O4 (184 m/z) (1)_4.454,0.0,0.0,0.0,0.0,20.4095,MAR,Health passed
+C16 H41 N9 O2 P2_4.455,0.0,0.0,0.0,0.0,21.8366,MAR,Health passed
+430.74856_4.455,0.0,0.0,0.0,0.0,24.0366,MAR,Health passed
+C43 H74 N7 O7 P S_4.456,0.0,0.0,0.0,0.0,25.6752,MAR,Health passed
+C43 H77 N6 O8 P_4.458,0.0,0.0,0.0,0.0,21.5825,MAR,Health passed
+837.05461_4.459,0.0,0.0,0.0,0.0,20.6903,MAR,Health passed
+C43 H74 N7 O5 P3_4.46,0.0,0.0,0.0,0.0,24.1278,MAR,Health passed
+811.60196_4.46,0.0,0.0,0.0,0.0,23.9542,MAR,Health passed
+SHexCer 37:2;O3 (184 m/z)_4.461,0.0,0.0,0.0,0.0,20.7493,MAR,Health passed
+"1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3- phosphocholine_4.463",0.0,0.0,0.0,0.0,24.6271,MAR,Health passed
+C42 H87 N5 O6 P2_4.464,0.0,0.0,0.0,0.0,22.5274,MAR,Health passed
+C42 H73 N9 O5 S2_4.466,0.0,0.0,0.0,0.0,20.7863,MAR,Health passed
+C42 H79 N9 O3 P2_4.469,0.0,0.0,0.0,0.0,20.3769,MAR,Health passed
+C48 H88 N O8 P_4.469,0.0,0.0,0.0,0.0,23.6611,MAR,Health passed
+PC 38:4_4.471,0.0,0.0,0.0,0.0,28.0315,MAR,Health passed
+429.74048_4.471,0.0,0.0,0.0,0.0,24.1812,MAR,Health passed
+C43 H85 N9 O2 P2_4.471,0.0,0.0,0.0,0.0,22.1664,MAR,Health passed
+C49 H94 N O2 P S2_4.472,0.0,0.0,0.0,0.0,21.1209,MAR,Health passed
+SM 40:4;O4_4.472,0.0,0.0,0.0,0.0,20.5376,MAR,Health passed
+C8 H10 O5 P2_4.472,0.0,0.0,0.0,0.0,19.5325,MAR,Health passed
+190.02086_4.473,0.0,0.0,0.0,0.0,21.6919,MAR,Health passed
+C43 H75 N6 O8 P_4.474,0.0,0.0,0.0,0.0,21.0345,MAR,Health passed
+C45 H67 N9 O4 P2_4.475,0.0,0.0,0.0,0.0,24.2231,MAR,Health passed
+C15 H13 N2 O8 P_4.475,0.0,0.0,0.0,0.0,21.6748,MAR,Health passed
+"1-hexadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3-phosphocholine_4.476",0.0,0.0,0.0,0.0,26.4736,MAR,Health passed
+URIDINE,0.0,0.0,0.0,0.0,21.7554,MAR,Health passed
+1-Palmitoyl-2-docosahexaenoyl-sn-glycero-3-phosphocholine_4.481,0.0,0.0,0.0,0.0,26.503,MAR,Health passed
+"PC(P-16:0/22:4(7Z,10Z,13Z,16Z))_4.482",0.0,0.0,0.0,0.0,25.1091,MAR,Health passed
+C36 H77 N5 O14_4.484,0.0,0.0,0.0,0.0,20.9915,MAR,Health passed
+C86 H154 N9 O15 P3_4.485,0.0,0.0,0.0,0.0,21.1234,MAR,Health passed
+C46 H77 N6 O P3_4.485,0.0,0.0,0.0,0.0,21.5845,MAR,Health passed
+C39 H77 N10 O5 P_4.485,0.0,0.0,0.0,0.0,21.6808,MAR,Health passed
+C32 H73 N9 O12 P2_4.486,0.0,0.0,0.0,0.0,20.7972,MAR,Health passed
+"(2R)-2-[(7Z,10Z,13Z,16Z)-7,10,13,16-Docosatetraenoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.487",0.0,0.0,0.0,0.0,22.5917,MAR,Health passed
+C87 H154 N8 O15 P2 S_4.488,0.0,0.0,0.0,0.0,22.2119,MAR,Health passed
+C64 H77 N3 O12_4.489,0.0,0.0,0.0,0.0,18.7676,MAR,Health passed
+C41 H71 N9 O10_4.493,0.0,0.0,0.0,0.0,20.4564,MAR,Health passed
+1-O-octadecyl-2-arachidonoyl-sn-glycero-3-phosphocholine_4.497,0.0,0.0,0.0,0.0,24.0117,MAR,Health passed
+417.24314_4.499,0.0,0.0,0.0,0.0,24.1295,MAR,Health passed
+833.48536_4.499,0.0,0.0,0.0,0.0,25.0313,MAR,Health passed
+C32 H21 N5 O15 P2 S_4.5,0.0,0.0,0.0,0.0,20.5953,MAR,Health passed
+C33 H76 N9 O7 P3 S_4.501,0.0,0.0,0.0,0.0,25.4885,MAR,Health passed
+416.74284_4.501,0.0,0.0,0.0,0.0,24.1662,MAR,Health passed
+5212188_4.503,0.0,0.0,0.0,0.0,28.5482,MAR,Health passed
+C40 H81 N10 O4 P_4.503,0.0,0.0,0.0,0.0,22.6676,MAR,Health passed
+836.48386_4.504,0.0,0.0,0.0,0.0,23.9999,MAR,Health passed
+808.52183_4.504,0.0,0.0,0.0,0.0,21.4366,MAR,Health passed
+416.73275_4.508,0.0,0.0,0.0,0.0,20.9815,MAR,Health passed
+C41 H70 N7 O5 P3_4.509,0.0,0.0,0.0,0.0,20.9817,MAR,Health passed
+"PC(14:0/22:5(4Z,7Z,10Z,13Z,16Z))_4.509",0.0,0.0,0.0,0.0,23.9969,MAR,Health passed
+C50 H71 N7 O4 S_4.51,0.0,0.0,0.0,0.0,22.0303,MAR,Health passed
+"1-(9Z)-hexadecenoyl-2-(13Z,16Z)-docosadienoyl-sn-glycero-3-phosphocholine_4.511",0.0,0.0,0.0,0.0,25.4495,MAR,Health passed
+C39 H85 N6 O9 P_4.511,0.0,0.0,0.0,0.0,24.2485,MAR,Health passed
+1-palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine_4.512,0.0,0.0,0.0,0.0,28.6316,MAR,Health passed
+C33 H78 N9 O6 P3 S_4.515,0.0,0.0,0.0,0.0,21.5198,MAR,Health passed
+"PC(P-16:0/20:3(5Z,8Z,11Z))_4.517",0.0,0.0,0.0,0.0,25.2284,MAR,Health passed
+"1-pentadecanoyl-2-[(5Z,8Z,11Z,14Z)-eicosatetraenoyl]-sn-glycero-3-phosphocholine_4.517",0.0,0.0,0.0,0.0,21.0262,MAR,Health passed
+C31 H74 N9 O8 P S2_4.522,0.0,0.0,0.0,0.0,20.2968,MAR,Health passed
+811.03809_4.524,0.0,0.0,0.0,0.0,21.5058,MAR,Health passed
+C44 H81 N2 O5 P3_4.524,0.0,0.0,0.0,0.0,21.8526,MAR,Health passed
+C40 H79 N9 O5 S_4.524,0.0,0.0,0.0,0.0,20.7122,MAR,Health passed
+"1-(1Z-hexadecenyl)-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine_4.527",0.0,0.0,0.0,0.0,24.09,MAR,Health passed
+"1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine (2)_4.527",0.0,0.0,0.0,0.0,19.7947,MAR,Health passed
+769.59134_4.528,0.0,0.0,0.0,0.0,19.1371,MAR,Health passed
+814.62853_4.53,0.0,0.0,0.0,0.0,19.5254,MAR,Health passed
+C40 H73 N9 O4 P2 S_4.533,0.0,0.0,0.0,0.0,24.0835,MAR,Health passed
+HexCer 38:5;O6_4.533,0.0,0.0,0.0,0.0,21.2037,MAR,Health passed
+783.57045_4.533,0.0,0.0,0.0,0.0,26.0479,MAR,Health passed
+418.74844_4.534,0.0,0.0,0.0,0.0,23.9955,MAR,Health passed
+C43 H72 N5 O4 P_4.535,0.0,0.0,0.0,0.0,20.8333,MAR,Health passed
+C35 H77 N5 O15 S_4.536,0.0,0.0,0.0,0.0,24.9198,MAR,Health passed
+C35 H78 N10 O7 P2_4.537,0.0,0.0,0.0,0.0,20.4235,MAR,Health passed
+"PC(16:1(9Z)/20:2(11Z,14Z))_4.537",0.0,0.0,0.0,0.0,27.3412,MAR,Health passed
+C32 H15 N9 O18_4.541,0.0,0.0,0.0,0.0,19.9559,MAR,Health passed
+SM 38:2;O4_4.542,0.0,0.0,0.0,0.0,23.2257,MAR,Health passed
+Dioleoylphosphatidylcholine_4.543,0.0,0.0,0.0,0.0,28.6086,MAR,Health passed
+C38 H81 N10 O5 P_4.543,0.0,0.0,0.0,0.0,23.7405,MAR,Health passed
+(2R)-2-[(15Z)-15-Tetracosenoyloxy]-3-[(9Z)-9-tetradecenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.545,0.0,0.0,0.0,0.0,20.3015,MAR,Health passed
+1-Oleoyl-2-Stearoyl-sn-Glycero-3-Phosphocholine_4.548,0.0,0.0,0.0,0.0,23.1617,MAR,Health passed
+797.5288_4.551,0.0,0.0,0.0,0.0,20.7299,MAR,Health passed
+(4S)-4-[(2E)-2-Octenoyloxy]-4-(trimethylammonio)butanoate_4.553,0.0,0.0,0.0,0.0,23.7186,MAR,Health passed
+C58 H70 O2_4.554,0.0,0.0,0.0,0.0,22.6557,MAR,Health passed
+"PC(o-18:1(9Z)/18:2(9Z,12Z))_4.557",0.0,0.0,0.0,0.0,23.0883,MAR,Health passed
+770.6018_4.557,0.0,0.0,0.0,0.0,22.3638,MAR,Health passed
+C89 H155 N4 O14 P3_4.559,0.0,0.0,0.0,0.0,22.5093,MAR,Health passed
+C90 H148 N7 O15 P_4.559,0.0,0.0,0.0,0.0,21.9466,MAR,Health passed
+C54 H79 N S_4.56,0.0,0.0,0.0,0.0,21.3331,MAR,Health passed
+"(2R)-2-[(11Z,14Z)-11,14-Icosadienoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.562",0.0,0.0,0.0,0.0,23.5823,MAR,Health passed
+PC O-35:3_4.564,0.0,0.0,0.0,0.0,27.104,MAR,Health passed
+1595.11386_4.568,0.0,0.0,0.0,0.0,19.1885,MAR,Health passed
+"PC(o-18:0/18:2(9Z,12Z))_4.569",0.0,0.0,0.0,0.0,21.5791,MAR,Health passed
+C48 H82 N O2 P3_4.573,0.0,0.0,0.0,0.0,19.6146,MAR,Health passed
+C38 H78 N7 O6 P_4.578,0.0,0.0,0.0,0.0,27.6401,MAR,Health passed
+760.58096_4.581,0.0,0.0,0.0,0.0,26.297,MAR,Health passed
+"PC(14:0/20:3(5Z,8Z,11Z))_4.582",0.0,0.0,0.0,0.0,24.3988,MAR,Health passed
+PC 34:2_4.583,0.0,0.0,0.0,0.0,29.4104,MAR,Health passed
+C16 H33 N P2_4.584,0.0,0.0,0.0,0.0,20.127,MAR,Health passed
+405.24293_4.59,0.0,0.0,0.0,0.0,22.4176,MAR,Health passed
+C45 H71 N3 O8 S_4.59,0.0,0.0,0.0,0.0,24.0288,MAR,Health passed
+814.50067_4.591,0.0,0.0,0.0,0.0,22.8602,MAR,Health passed
+"HexCer 36:4;O6 (86, 184 m/z)_4.591",0.0,0.0,0.0,0.0,22.19,MAR,Health passed
+C48 H70 N5 P3_4.592,0.0,0.0,0.0,0.0,26.5575,MAR,Health passed
+813.485_4.592,0.0,0.0,0.0,0.0,21.2854,MAR,Health passed
+404.74281_4.593,0.0,0.0,0.0,0.0,25.4737,MAR,Health passed
+811.48088_4.594,0.0,0.0,0.0,0.0,25.7027,MAR,Health passed
+812.48401_4.594,0.0,0.0,0.0,0.0,24.8337,MAR,Health passed
+785.02269_4.595,0.0,0.0,0.0,0.0,23.8155,MAR,Health passed
+784.5212_4.596,0.0,0.0,0.0,0.0,23.7506,MAR,Health passed
+786.03001_4.597,0.0,0.0,0.0,0.0,22.2526,MAR,Health passed
+1-Pentadecanoyl-2-oleoyl-sn-glycero-3-phosphocholine_4.597,0.0,0.0,0.0,0.0,21.504,MAR,Health passed
+744.58605_4.601,0.0,0.0,0.0,0.0,22.0284,MAR,Health passed
+1-Pentadecanoyl-2-linoleoyl-sn-glycero-3-phosphocholine_4.601,0.0,0.0,0.0,0.0,22.1604,MAR,Health passed
+"1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine (1)_4.604",0.0,0.0,0.0,0.0,23.6948,MAR,Health passed
+1-[(9Z)-octadecenyl]-2-hexadecanoyl-sn-glycero-3-phosphocholine_4.605,0.0,0.0,0.0,0.0,22.9105,MAR,Health passed
+C35 H77 N9 O2 P2_4.606,0.0,0.0,0.0,0.0,21.5347,MAR,Health passed
+C48 H64 N9 P_4.609,0.0,0.0,0.0,0.0,20.7581,MAR,Health passed
+1-Palmitoyl-2-palmitoleoyl-sn-glycero-3-phosphocholine_4.61,0.0,0.0,0.0,0.0,24.2246,MAR,Health passed
+"1-tetradecanoyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine_4.613",0.0,0.0,0.0,0.0,22.94,MAR,Health passed
+C38 H83 N5 O8 P2_4.616,0.0,0.0,0.0,0.0,18.1903,MAR,Health passed
+DL-Dipalmitoylphosphatidylcholine_4.619,0.0,0.0,0.0,0.0,24.1389,MAR,Health passed
+C48 H86 N O2 P3_4.621,0.0,0.0,0.0,0.0,18.9286,MAR,Health passed
+C44 H65 N7 O2 P2_4.623,0.0,0.0,0.0,0.0,21.7327,MAR,Health passed
+C47 H57 N7 O4_4.624,0.0,0.0,0.0,0.0,20.7878,MAR,Health passed
+391.72469_4.625,0.0,0.0,0.0,0.0,20.7749,MAR,Health passed
+C35 H74 N7 O6 P_4.628,0.0,0.0,0.0,0.0,19.8681,MAR,Health passed
+C29 H69 N9 O10_4.631,0.0,0.0,0.0,0.0,19.1784,MAR,Health passed
+C42 H77 N3 O6_4.633,0.0,0.0,0.0,0.0,21.4093,MAR,Health passed
+1714.97318_4.636,0.0,0.0,0.0,0.0,21.517,MAR,Health passed
+C39 H73 N9 O6 P2 S_4.637,0.0,0.0,0.0,0.0,21.5032,MAR,Health passed
+1543.02676_4.638,0.0,0.0,0.0,0.0,20.1514,MAR,Health passed
+C81 H147 N10 O12 P3_4.638,0.0,0.0,0.0,0.0,21.3737,MAR,Health passed
+HYPOXANTHINE,0.0,0.0,0.0,0.0,26.1491,MAR,Health passed
+C45 H74 N4 O6 P2_4.642,0.0,0.0,0.0,0.0,22.1435,MAR,Health passed
+C42 H78 N O P3_4.643,0.0,0.0,0.0,0.0,22.1356,MAR,Health passed
+C40 H78 N9 O5 P3_4.643,0.0,0.0,0.0,0.0,19.8727,MAR,Health passed
+421.74091_4.643,0.0,0.0,0.0,0.0,20.0881,MAR,Health passed
+422.74881_4.645,0.0,0.0,0.0,0.0,21.0304,MAR,Health passed
+C18 H37 N O2_4.646,0.0,0.0,0.0,0.0,19.5719,MAR,Health passed
+C43 H77 N O11 P2_4.647,0.0,0.0,0.0,0.0,21.03,MAR,Health passed
+947.51937_4.649,0.0,0.0,0.0,0.0,21.1451,MAR,Health passed
+C34 H74 N9 O13 P_4.65,0.0,0.0,0.0,0.0,21.3662,MAR,Health passed
+435.2585_4.653,0.0,0.0,0.0,0.0,23.5509,MAR,Health passed
+871.51332_4.656,0.0,0.0,0.0,0.0,24.8297,MAR,Health passed
+C47 H71 N6 O4 P_4.658,0.0,0.0,0.0,0.0,20.2864,MAR,Health passed
+416.76687_4.658,0.0,0.0,0.0,0.0,20.8385,MAR,Health passed
+C34 H73 N8 O7 P S2_4.659,0.0,0.0,0.0,0.0,21.3066,MAR,Health passed
+870.51663_4.659,0.0,0.0,0.0,0.0,23.5759,MAR,Health passed
+C48 H77 N5 O P2 S_4.659,0.0,0.0,0.0,0.0,20.8209,MAR,Health passed
+C44 H80 N3 O10 P S_4.66,0.0,0.0,0.0,0.0,23.013,MAR,Health passed
+C43 H75 N5 O2 P2 S2_4.661,0.0,0.0,0.0,0.0,21.025,MAR,Health passed
+404.73265_4.663,0.0,0.0,0.0,0.0,21.2754,MAR,Health passed
+183.51135_4.663,0.0,0.0,0.0,0.0,17.2097,MAR,Health passed
+C H N8 O3 P S_4.663,0.0,0.0,0.0,0.0,20.8272,MAR,Health passed
+145.50829_4.663,0.0,0.0,0.0,0.0,20.4608,MAR,Health passed
+136.00551_4.663,0.0,0.0,0.0,0.0,20.719,MAR,Health passed
+156.5187_4.664,0.0,0.0,0.0,0.0,20.0557,MAR,Health passed
+C10 H6 N5 O4 P_4.666,0.0,0.0,0.0,0.0,20.441,MAR,Health passed
+C8 H9 N O6 P2_4.667,0.0,0.0,0.0,0.0,20.0524,MAR,Health passed
+C33 H71 N5 O15 S_4.669,0.0,0.0,0.0,0.0,21.1211,MAR,Health passed
+C9 H16 N O7 P S_4.669,0.0,0.0,0.0,0.0,20.0599,MAR,Health passed
+448.76459_4.671,0.0,0.0,0.0,0.0,21.4344,MAR,Health passed
+C13 H5 N10 P_4.671,0.0,0.0,0.0,0.0,17.7916,MAR,Health passed
+C37 H82 N5 O17 P_4.671,0.0,0.0,0.0,0.0,22.9515,MAR,Health passed
+C42 H76 N9 O6 P3_4.673,0.0,0.0,0.0,0.0,21.4626,MAR,Health passed
+C7 H10 N2 O7 P2_4.674,0.0,0.0,0.0,0.0,18.5315,MAR,Health passed
+C36 H81 N5 O8 P2_4.675,0.0,0.0,0.0,0.0,21.3259,MAR,Health passed
+C18 H35 N O2_4.676,0.0,0.0,0.0,0.0,17.9586,MAR,Health passed
+447.75657_4.676,0.0,0.0,0.0,0.0,21.4337,MAR,Health passed
+129.98287_4.678,0.0,0.0,0.0,0.0,22.4295,MAR,Health passed
+C3 H7 N3 O_4.678,0.0,0.0,0.0,0.0,23.7414,MAR,Health passed
+C18 H39 N O2_4.678,0.0,0.0,0.0,0.0,18.4082,MAR,Health passed
+C39 H77 N5 O10 S2_4.679,0.0,0.0,0.0,0.0,22.6085,MAR,Health passed
+C40 H72 N O3 P S_4.68,0.0,0.0,0.0,0.0,18.588,MAR,Health passed
+107.50523_4.681,0.0,0.0,0.0,0.0,21.777,MAR,Health passed
+C7 H13 N O4 P2_4.681,0.0,0.0,0.0,0.0,27.4601,MAR,Health passed
+C3 H8 P2_4.681,0.0,0.0,0.0,0.0,21.1788,MAR,Health passed
+C45 H64 N4 O3 S2_4.681,0.0,0.0,0.0,0.0,18.2786,MAR,Health passed
+107.0076_4.681,0.0,0.0,0.0,0.0,25.5792,MAR,Health passed
+128.01847_4.681,0.0,0.0,0.0,0.0,24.0869,MAR,Health passed
+117.51799_4.682,0.0,0.0,0.0,0.0,23.301,MAR,Health passed
+116.5105_4.682,0.0,0.0,0.0,0.0,22.572,MAR,Health passed
+C7 H8 N6 O3 S_4.682,0.0,0.0,0.0,0.0,24.0617,MAR,Health passed
+C41 H66 N3 O10 P_4.682,0.0,0.0,0.0,0.0,18.2383,MAR,Health passed
+C2 H8 N4 O2_4.683,0.0,0.0,0.0,0.0,22.2355,MAR,Health passed
+C6 H4 N4 O2 S_4.683,0.0,0.0,0.0,0.0,27.6283,MAR,Health passed
+119.0159_4.683,0.0,0.0,0.0,0.0,21.6109,MAR,Health passed
+154.97805_4.683,0.0,0.0,0.0,0.0,25.056,MAR,Health passed
+C7 H2 N O3 P_4.683,0.0,0.0,0.0,0.0,24.5844,MAR,Health passed
+C50 H67 N7 S2_4.683,0.0,0.0,0.0,0.0,21.0626,MAR,Health passed
+106.50916_4.683,0.0,0.0,0.0,0.0,21.5646,MAR,Health passed
+C9 H4 N2 P2_4.684,0.0,0.0,0.0,0.0,22.8624,MAR,Health passed
+C6 H2 N2 O_4.684,0.0,0.0,0.0,0.0,23.4819,MAR,Health passed
+127.52003_4.685,0.0,0.0,0.0,0.0,22.0453,MAR,Health passed
+C44 H80 N9 O6 P3_4.685,0.0,0.0,0.0,0.0,20.4954,MAR,Health passed
+C4 H3 N3 O3 S_4.685,0.0,0.0,0.0,0.0,24.5204,MAR,Health passed
+116.01207_4.686,0.0,0.0,0.0,0.0,20.6568,MAR,Health passed
+413.73764_4.687,0.0,0.0,0.0,0.0,21.6718,MAR,Health passed
+C4 H4 N4 O5 S_4.687,0.0,0.0,0.0,0.0,22.1977,MAR,Health passed
+200.98351_4.687,0.0,0.0,0.0,0.0,28.7189,MAR,Health passed
+177.96757_4.688,0.0,0.0,0.0,0.0,26.4175,MAR,Health passed
+C4 H O5 P_4.688,0.0,0.0,0.0,0.0,28.9045,MAR,Health passed
+C3 H6 N O7 P_4.688,0.0,0.0,0.0,0.0,25.1031,MAR,Health passed
+C41 H67 N9 O5 P2_4.688,0.0,0.0,0.0,0.0,21.5082,MAR,Health passed
+C H3 O7 P_4.689,0.0,0.0,0.0,0.0,25.2993,MAR,Health passed
+C6 H12 O6 P2_4.689,0.0,0.0,0.0,0.0,24.2811,MAR,Health passed
+C7 H13 Cl O2 S2_4.689,0.0,0.0,0.0,0.0,20.7994,MAR,Health passed
+C H N9 O3 S_4.689,0.0,0.0,0.0,0.0,22.8325,MAR,Health passed
+115.96724_4.691,0.0,0.0,0.0,0.0,22.0968,MAR,Health passed
+673.80167_4.692,0.0,0.0,0.0,0.0,20.7781,MAR,Health passed
+C7 H8 Cl N S2_4.693,0.0,0.0,0.0,0.0,21.1217,MAR,Health passed
+C7 H5 O5 P_4.694,0.0,0.0,0.0,0.0,24.8667,MAR,Health passed
+C2 H7 N2 O5 P S_4.694,0.0,0.0,0.0,0.0,22.3918,MAR,Health passed
+C3 H2 N5 O4 P_4.695,0.0,0.0,0.0,0.0,22.6949,MAR,Health passed
+C7 H6 Cl N2 O3 P_4.709,0.0,0.0,0.0,0.0,21.6114,MAR,Health passed
+C5 H3 Cl N O3 P_4.711,0.0,0.0,0.0,0.0,23.9259,MAR,Health passed
+C14 H22 N2 O_4.721,0.0,0.0,0.0,0.0,20.9654,MAR,Health passed
+C13 H25 N O4_4.726,0.0,0.0,0.0,0.0,21.3255,MAR,Health passed
+C17 H33 N O5_4.745,0.0,0.0,0.0,0.0,20.2681,MAR,Health passed
+C7 H10 N6 O5_4.746,0.0,0.0,0.0,0.0,16.7983,MAR,Health passed
+C5 H2 N2 O4 S_4.75,0.0,0.0,0.0,0.0,21.5968,MAR,Health passed
+993.70646_4.751,0.0,0.0,0.0,0.0,20.2617,MAR,Health passed
+C43 H84 N10 O4 S2_4.843,0.0,0.0,0.0,0.0,19.3095,MAR,Health passed
+C18 H16 N2 O3 S2_4.851,0.0,0.0,0.0,0.0,19.8451,MAR,Health passed
+C47 H95 N2 O6 P_4.851,0.0,0.0,0.0,0.0,20.3402,MAR,Health passed
+C5 H7 N4 O2 P_4.854,0.0,0.0,0.0,0.0,20.1204,MAR,Health passed
+C14 H17 N O8_4.859,0.0,0.0,0.0,0.0,19.4445,MAR,Health passed
+C8 H9 N O2_4.86,0.0,0.0,0.0,0.0,19.4229,MAR,Health passed
+430.27454_4.869,0.0,0.0,0.0,0.0,20.9806,MAR,Health passed
+429.26649_4.871,0.0,0.0,0.0,0.0,20.1337,MAR,Health passed
+403.31486_4.872,0.0,0.0,0.0,0.0,21.0878,MAR,Health passed
+402.30697_4.878,0.0,0.0,0.0,0.0,20.1822,MAR,Health passed
+868.60093_4.886,0.0,0.0,0.0,0.0,21.8616,MAR,Health passed
+C42 H88 N6 O6 P2 S_4.894,0.0,0.0,0.0,0.0,25.1559,MAR,Health passed
+C47 H91 N2 O5 P_4.898,0.0,0.0,0.0,0.0,24.7139,MAR,Health passed
+432.29009_4.898,0.0,0.0,0.0,0.0,25.435,MAR,Health passed
+C41 H76 N10 O9_4.901,0.0,0.0,0.0,0.0,23.1054,MAR,Health passed
+N-[(15Z)-tetracosenoyl]sphing-4-enine-1-phosphocholine_4.903,0.0,0.0,0.0,0.0,26.1771,MAR,Health passed
+795.6695_4.903,0.0,0.0,0.0,0.0,22.8532,MAR,Health passed
+814.68197_4.903,0.0,0.0,0.0,0.0,22.5218,MAR,Health passed
+C36 H87 N10 O5 P3 S_4.904,0.0,0.0,0.0,0.0,25.3811,MAR,Health passed
+396.32514_4.904,0.0,0.0,0.0,0.0,23.8775,MAR,Health passed
+405.33047_4.904,0.0,0.0,0.0,0.0,26.1844,MAR,Health passed
+C41 H90 N6 O4 P2_4.905,0.0,0.0,0.0,0.0,23.8303,MAR,Health passed
+793.65342_4.906,0.0,0.0,0.0,0.0,22.4263,MAR,Health passed
+799.66458_4.907,0.0,0.0,0.0,0.0,22.0242,MAR,Health passed
+810.66104_4.909,0.0,0.0,0.0,0.0,26.1879,MAR,Health passed
+C48 H88 N O5 P S2_4.91,0.0,0.0,0.0,0.0,21.4378,MAR,Health passed
+SM 41:2;O2_4.919,0.0,0.0,0.0,0.0,24.1341,MAR,Health passed
+431.28237_4.92,0.0,0.0,0.0,0.0,22.9042,MAR,Health passed
+404.32264_4.921,0.0,0.0,0.0,0.0,23.7871,MAR,Health passed
+C41 H90 N6 O5 P2_4.922,0.0,0.0,0.0,0.0,22.4226,MAR,Health passed
+C42 H88 N6 O3 S4_4.93,0.0,0.0,0.0,0.0,23.3399,MAR,Health passed
+C46 H89 N2 O5 P_4.933,0.0,0.0,0.0,0.0,25.2949,MAR,Health passed
+N-[(13Z)-docosenoyl]sphing-4-enine-1-phosphocholine_4.936,0.0,0.0,0.0,0.0,25.8573,MAR,Health passed
+C40 H84 N6 O6 P2 S_4.938,0.0,0.0,0.0,0.0,24.8776,MAR,Health passed
+C39 H88 N6 O4 P2_4.938,0.0,0.0,0.0,0.0,23.9876,MAR,Health passed
+C17 H42 N8 S_4.938,0.0,0.0,0.0,0.0,25.2047,MAR,Health passed
+C43 H90 O2 P2 S_4.939,0.0,0.0,0.0,0.0,18.9977,MAR,Health passed
+C48 H91 N3 O P2_4.942,0.0,0.0,0.0,0.0,21.5496,MAR,Health passed
+C22 Sphingomyelin (d18:1/22:0)_4.942,0.0,0.0,0.0,0.0,24.0672,MAR,Health passed
+C39 H88 N6 O5 P2_4.944,0.0,0.0,0.0,0.0,22.8566,MAR,Health passed
+785.6489_4.944,0.0,0.0,0.0,0.0,23.5639,MAR,Health passed
+C45 H89 N2 O5 P_4.944,0.0,0.0,0.0,0.0,22.5563,MAR,Health passed
+C50 H83 N5 O6 S_4.944,0.0,0.0,0.0,0.0,22.3567,MAR,Health passed
+391.31482_4.947,0.0,0.0,0.0,0.0,22.7836,MAR,Health passed
+767.63822_4.947,0.0,0.0,0.0,0.0,22.55,MAR,Health passed
+769.65372_4.948,0.0,0.0,0.0,0.0,20.8554,MAR,Health passed
+418.27447_4.949,0.0,0.0,0.0,0.0,22.0854,MAR,Health passed
+C47 H80 N8 O_4.95,0.0,0.0,0.0,0.0,22.1723,MAR,Health passed
+399.76433_4.961,0.0,0.0,0.0,0.0,22.0928,MAR,Health passed
+C13 H36 N8 O3_4.963,0.0,0.0,0.0,0.0,23.0972,MAR,Health passed
+C20 H40 N O5 P_4.963,0.0,0.0,0.0,0.0,23.8017,MAR,Health passed
+C15 H21 N O4_4.964,0.0,0.0,0.0,0.0,20.4479,MAR,Health passed
+C42 H85 N3 O8_4.965,0.0,0.0,0.0,0.0,22.8567,MAR,Health passed
+C20 Sphingomyelin (d18:1/20:0)_4.965,0.0,0.0,0.0,0.0,24.2392,MAR,Health passed
+377.31716_4.966,0.0,0.0,0.0,0.0,23.654,MAR,Health passed
+C38 H80 N10 O2 S_4.966,0.0,0.0,0.0,0.0,23.0408,MAR,Health passed
+C46 H78 N3 O2 P S2_4.967,0.0,0.0,0.0,0.0,21.9872,MAR,Health passed
+739.60696_4.967,0.0,0.0,0.0,0.0,21.4899,MAR,Health passed
+C40 H85 N7 O6 P2 S_4.967,0.0,0.0,0.0,0.0,22.8668,MAR,Health passed
+369.30163_4.967,0.0,0.0,0.0,0.0,23.1265,MAR,Health passed
+C37 H84 N6 O4 P2_4.968,0.0,0.0,0.0,0.0,23.1091,MAR,Health passed
+C17 H41 N5 O4_4.968,0.0,0.0,0.0,0.0,23.4465,MAR,Health passed
+SM 38:2;O2_4.968,0.0,0.0,0.0,0.0,24.5931,MAR,Health passed
+N-PALMITOYLDIHYDROSPHINGOMYELIN_4.968,0.0,0.0,0.0,0.0,23.6351,MAR,Health passed
+C42 H83 N3 O7_4.968,0.0,0.0,0.0,0.0,21.5692,MAR,Health passed
+C40 H75 N8 O5 P S_4.968,0.0,0.0,0.0,0.0,23.7734,MAR,Health passed
+378.30699_4.968,0.0,0.0,0.0,0.0,24.6136,MAR,Health passed
+C35 H79 N9 O S2_4.969,0.0,0.0,0.0,0.0,21.6252,MAR,Health passed
+C41 H84 Cl N6 O8 P_4.974,0.0,0.0,0.0,0.0,21.8667,MAR,Health passed
+C37 H82 N10 O P2_4.978,0.0,0.0,0.0,0.0,20.2858,MAR,Health passed
+C46 H65 N6 O3 P_4.981,0.0,0.0,0.0,0.0,21.612,MAR,Health passed
+390.24307_4.985,0.0,0.0,0.0,0.0,21.5481,MAR,Health passed
+363.28346_4.986,0.0,0.0,0.0,0.0,22.4989,MAR,Health passed
+354.27823_4.989,0.0,0.0,0.0,0.0,21.0963,MAR,Health passed
+C41 H79 N2 O6 P_4.99,0.0,0.0,0.0,0.0,22.5554,MAR,Health passed
+711.57518_4.99,0.0,0.0,0.0,0.0,22.8658,MAR,Health passed
+C40 H76 N9 O5 P S_4.991,0.0,0.0,0.0,0.0,24.3957,MAR,Health passed
+390.25329_4.991,0.0,0.0,0.0,0.0,24.968,MAR,Health passed
+C34 H72 N8 O10 S_4.991,0.0,0.0,0.0,0.0,20.96,MAR,Health passed
+C34 H71 N8 O10 P_4.992,0.0,0.0,0.0,0.0,24.9399,MAR,Health passed
+"NAE 10:1;O2 (60, 85, M+H-59 m/z fragment)_4.992",0.0,0.0,0.0,0.0,23.4675,MAR,Health passed
+C41 H81 N2 O5 P_4.993,0.0,0.0,0.0,0.0,24.5991,MAR,Health passed
+355.28598_4.993,0.0,0.0,0.0,0.0,24.5625,MAR,Health passed
+N-STEAROYLSPHINGOMYELIN_4.994,0.0,0.0,0.0,0.0,25.5778,MAR,Health passed
+364.29138_4.994,0.0,0.0,0.0,0.0,25.8269,MAR,Health passed
+C41 H79 N2 O5 P_4.994,0.0,0.0,0.0,0.0,24.5782,MAR,Health passed
+N-oleoylsphingosine-1-phosphocholine_4.995,0.0,0.0,0.0,0.0,25.8444,MAR,Health passed
+C7 H N3 O_5.004,0.0,0.0,0.0,0.0,19.8609,MAR,Health passed
+1488.08773_5.008,0.0,0.0,0.0,0.0,20.7714,MAR,Health passed
+C77 H157 N4 O16 P3_5.008,0.0,0.0,0.0,0.0,21.7395,MAR,Health passed
+C82 H155 N2 O14 P3_5.008,0.0,0.0,0.0,0.0,22.2297,MAR,Health passed
+1486.0725_5.009,0.0,0.0,0.0,0.0,22.2025,MAR,Health passed
+C35 H76 N10 O3 S_5.013,0.0,0.0,0.0,0.0,22.7769,MAR,Health passed
+C45 H75 N5 O4 P2_5.013,0.0,0.0,0.0,0.0,21.2477,MAR,Health passed
+C40 H83 N O6 S4_5.028,0.0,0.0,0.0,0.0,21.844,MAR,Health passed
+C31 H72 N9 O8 P_5.03,0.0,0.0,0.0,0.0,24.4716,MAR,Health passed
+504.32419_5.031,0.0,0.0,0.0,0.0,21.3139,MAR,Health passed
+C28 H64 N5 P_5.033,0.0,0.0,0.0,0.0,20.9568,MAR,Health passed
+Palmitoyl sphingomyelin_5.033,0.0,0.0,0.0,0.0,28.7095,MAR,Health passed
+C39 H77 N2 O5 P_5.034,0.0,0.0,0.0,0.0,27.8828,MAR,Health passed
+C40 H79 N2 O5 P_5.034,0.0,0.0,0.0,0.0,27.6135,MAR,Health passed
+728.51849_5.034,0.0,0.0,0.0,0.0,22.8287,MAR,Health passed
+C42 H68 N4 O6 S_5.035,0.0,0.0,0.0,0.0,20.8473,MAR,Health passed
+C16 H39 N5 O S_5.035,0.0,0.0,0.0,0.0,27.6285,MAR,Health passed
+398.25902_5.035,0.0,0.0,0.0,0.0,22.9516,MAR,Health passed
+704.57325_5.035,0.0,0.0,0.0,0.0,23.6684,MAR,Health passed
+C5 H14 N O4 P_5.035,0.0,0.0,0.0,0.0,23.4415,MAR,Health passed
+397.75872_5.036,0.0,0.0,0.0,0.0,26.276,MAR,Health passed
+C73 H151 N8 O14 P S2_5.037,0.0,0.0,0.0,0.0,24.4348,MAR,Health passed
+799.51764_5.037,0.0,0.0,0.0,0.0,23.955,MAR,Health passed
+C34 H74 N9 O3 P_5.039,0.0,0.0,0.0,0.0,21.27,MAR,Health passed
+C81 H145 N2 O17 P S2_5.04,0.0,0.0,0.0,0.0,22.2655,MAR,Health passed
+SM 34:2;O2_5.041,0.0,0.0,0.0,0.0,26.4975,MAR,Health passed
+341.77218_5.041,0.0,0.0,0.0,0.0,23.6402,MAR,Health passed
+C73 H145 N9 O15 P2 S2_5.041,0.0,0.0,0.0,0.0,21.3812,MAR,Health passed
+"(9Z,21R,33R,44Z)-24,27,30-Trihydroxy-24,30-dioxido-18,36-dioxo-19,23,25,29,31,35-hexaoxa-24lambda~5~,30lambda~5~-diphosphatripentaconta-9,44-diene-21,33-diyl (9Z,9'Z)bis(-9-octadecenoate)_5.042",0.0,0.0,0.0,0.0,22.7398,MAR,Health passed
+350.27575_5.042,0.0,0.0,0.0,0.0,26.3812,MAR,Health passed
+C44 H71 N5 O6 S_5.043,0.0,0.0,0.0,0.0,27.0942,MAR,Health passed
+350.77736_5.044,0.0,0.0,0.0,0.0,23.8261,MAR,Health passed
+341.27051_5.044,0.0,0.0,0.0,0.0,25.3375,MAR,Health passed
+756.47476_5.045,0.0,0.0,0.0,0.0,21.7758,MAR,Health passed
+C39 H75 N2 O5 P_5.046,0.0,0.0,0.0,0.0,25.4126,MAR,Health passed
+376.73811_5.047,0.0,0.0,0.0,0.0,21.599,MAR,Health passed
+C38 H66 N4 O11_5.048,0.0,0.0,0.0,0.0,25.5989,MAR,Health passed
+376.23758_5.048,0.0,0.0,0.0,0.0,25.7471,MAR,Health passed
+C40 H72 Cl N5 O11 S2_5.055,0.0,0.0,0.0,0.0,22.2454,MAR,Health passed
+"2-Aminoethyl (2S,3R,4E)-2-(docosanoylamino)-3-hydroxy-4-tetradecen-1-yl hydrogen phosphate_5.056",0.0,0.0,0.0,0.0,24.3144,MAR,Health passed
+C33 H69 N9 O5_5.059,0.0,0.0,0.0,0.0,22.432,MAR,Health passed
+1429.00681_5.065,0.0,0.0,0.0,0.0,20.0779,MAR,Health passed
+C39 H77 N O10 S2_5.067,0.0,0.0,0.0,0.0,23.2107,MAR,Health passed
+C29 H70 N10 O7_5.067,0.0,0.0,0.0,0.0,24.8958,MAR,Health passed
+C71 H147 N8 O14 P S2_5.068,0.0,0.0,0.0,0.0,21.9913,MAR,Health passed
+335.77209_5.072,0.0,0.0,0.0,0.0,23.2314,MAR,Health passed
+N-myristoylsphingosine-1-phosphocholine_5.073,0.0,0.0,0.0,0.0,25.5173,MAR,Health passed
+C35 H77 N8 O3 P S3_5.074,0.0,0.0,0.0,0.0,22.1106,MAR,Health passed
+C32 H73 N10 O P S_5.074,0.0,0.0,0.0,0.0,20.2861,MAR,Health passed
+335.2704_5.077,0.0,0.0,0.0,0.0,24.974,MAR,Health passed
+C36 H73 N3 O8_5.077,0.0,0.0,0.0,0.0,22.7699,MAR,Health passed
+C37 H73 N2 O5 P_5.078,0.0,0.0,0.0,0.0,25.1075,MAR,Health passed
+909.61327_5.078,0.0,0.0,0.0,0.0,21.0737,MAR,Health passed
+C10 H26 N9 P_5.078,0.0,0.0,0.0,0.0,21.0755,MAR,Health passed
+771.48686_5.079,0.0,0.0,0.0,0.0,21.2305,MAR,Health passed
+C35 H74 N6 P2 S_5.083,0.0,0.0,0.0,0.0,22.1822,MAR,Health passed
+C34 H71 N7 O8 S2_5.083,0.0,0.0,0.0,0.0,25.0788,MAR,Health passed
+336.26001_5.085,0.0,0.0,0.0,0.0,22.1662,MAR,Health passed
+383.743_5.086,0.0,0.0,0.0,0.0,25.1423,MAR,Health passed
+327.25472_5.087,0.0,0.0,0.0,0.0,21.3575,MAR,Health passed
+C28 H66 N10 O7_5.09,0.0,0.0,0.0,0.0,21.4406,MAR,Health passed
+C39 H66 O10 S_5.091,0.0,0.0,0.0,0.0,21.9222,MAR,Health passed
+C49 H59 N9 S3_5.093,0.0,0.0,0.0,0.0,20.169,MAR,Health passed
+C10 H15 N3_5.101,0.0,0.0,0.0,0.0,21.367,MAR,Health passed
+C26 H64 N10 O7_5.114,0.0,0.0,0.0,0.0,20.7886,MAR,Health passed
+C42 H66 N2 O3_5.114,0.0,0.0,0.0,0.0,20.6999,MAR,Health passed
+C33 H73 N7 O P2 S3_5.118,0.0,0.0,0.0,0.0,21.0078,MAR,Health passed
+C9 H17 N O3_5.164,0.0,0.0,0.0,0.0,20.729,MAR,Health passed
+C40 H38 N6_5.182,0.0,0.0,0.0,0.0,19.5883,MAR,Health passed
+C26 H54 N O6 P_5.19,0.0,0.0,0.0,0.0,20.1577,MAR,Health passed
+C7 H23 N9 O2 P2 S_5.213,0.0,0.0,0.0,0.0,21.3369,MAR,Health passed
+C28 H41 N8 P S2_5.215,0.0,0.0,0.0,0.0,21.7146,MAR,Health passed
+C27 H39 N3 O12_5.217,0.0,0.0,0.0,0.0,23.29,MAR,Health passed
+163.52579_5.221,0.0,0.0,0.0,0.0,20.2622,MAR,Health passed
+C12 H24 N2 O3_5.227,0.0,0.0,0.0,0.0,22.3766,MAR,Health passed
+C22 H51 N8 O6 P S2_5.229,0.0,0.0,0.0,0.0,25.3114,MAR,Health passed
+C32 H56 N7 O4 P3 S_5.23,0.0,0.0,0.0,0.0,18.8921,MAR,Health passed
+151.02819_5.238,0.0,0.0,0.0,0.0,19.8263,MAR,Health passed
+573.27103_5.239,0.0,0.0,0.0,0.0,19.39,MAR,Health passed
+624.2941_5.243,0.0,0.0,0.0,0.0,21.2377,MAR,Health passed
+C18 H20 N2 O3_5.244,0.0,0.0,0.0,0.0,21.2002,MAR,Health passed
+C23 H50 N3 O5 P S3_5.249,0.0,0.0,0.0,0.0,24.2564,MAR,Health passed
+286.63557_5.25,0.0,0.0,0.0,0.0,24.168,MAR,Health passed
+C14 H16 N6 O2_5.253,0.0,0.0,0.0,0.0,18.4727,MAR,Health passed
+312.64131_5.257,0.0,0.0,0.0,0.0,20.2698,MAR,Health passed
+C23 H55 N9 O2 P2_5.258,0.0,0.0,0.0,0.0,19.9615,MAR,Health passed
+C27 H47 N2 O7 P S_5.259,0.0,0.0,0.0,0.0,22.2377,MAR,Health passed
+287.14141_5.261,0.0,0.0,0.0,0.0,22.3694,MAR,Health passed
+307.65467_5.262,0.0,0.0,0.0,0.0,21.1418,MAR,Health passed
+LPC O-16:1 (but missing M+H-18 m/z)_5.263,0.0,0.0,0.0,0.0,23.1786,MAR,Health passed
+361.65187_5.267,0.0,0.0,0.0,0.0,17.5833,MAR,Health passed
+C22 H48 N3 O15 P_5.27,0.0,0.0,0.0,0.0,20.4257,MAR,Health passed
+C29 H52 N O6 P3_5.273,0.0,0.0,0.0,0.0,20.7086,MAR,Health passed
+C18 H44 N10 O8 P2 S_5.274,0.0,0.0,0.0,0.0,20.9298,MAR,Health passed
+C29 H53 N3 O6 S_5.274,0.0,0.0,0.0,0.0,20.5777,MAR,Health passed
+C27 H33 N9 O6 P2 S_5.275,0.0,0.0,0.0,0.0,20.5913,MAR,Health passed
+C26 H45 N9 O15_5.278,0.0,0.0,0.0,0.0,17.5572,MAR,Health passed
+C25 H56 N3 O13 P3_5.279,0.0,0.0,0.0,0.0,17.5035,MAR,Health passed
+C25 H39 N3 O12_5.279,0.0,0.0,0.0,0.0,25.2396,MAR,Health passed
+C34 H37 N7 O3 S_5.28,0.0,0.0,0.0,0.0,21.4994,MAR,Health passed
+PC O-20:1_5.28,0.0,0.0,0.0,0.0,21.6822,MAR,Health passed
+C23 H34 N10 O13 S_5.283,0.0,0.0,0.0,0.0,20.5181,MAR,Health passed
+"(2R)-3-Hydroxy-2-[(9Z,12E)-9,12-octadecadienoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_5.283",0.0,0.0,0.0,0.0,25.5488,MAR,Health passed
+C31 H44 N O8 P S_5.285,0.0,0.0,0.0,0.0,22.9681,MAR,Health passed
+310.62557_5.286,0.0,0.0,0.0,0.0,22.8384,MAR,Health passed
+C33 H43 N7 O2_5.291,0.0,0.0,0.0,0.0,21.971,MAR,Health passed
+522.7935_5.292,0.0,0.0,0.0,0.0,24.8863,MAR,Health passed
+C22 H51 N9 O4 S_5.292,0.0,0.0,0.0,0.0,19.4902,MAR,Health passed
+"1-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine_5.293",0.0,0.0,0.0,0.0,23.1879,MAR,Health passed
+C71 H91 N2 O5 P3_5.293,0.0,0.0,0.0,0.0,19.7772,MAR,Health passed
+C15 H42 N10 O13_5.296,0.0,0.0,0.0,0.0,19.6991,MAR,Health passed
+C9 H23 N6 O2 P_5.298,0.0,0.0,0.0,0.0,19.0213,MAR,Health passed
+C27 H47 N2 O8 P S_5.298,0.0,0.0,0.0,0.0,25.581,MAR,Health passed
+C20 H49 N8 O4 P S3_5.299,0.0,0.0,0.0,0.0,20.3293,MAR,Health passed
+C43 H39 N S_5.302,0.0,0.0,0.0,0.0,20.621,MAR,Health passed
+C7 H15 N_5.303,0.0,0.0,0.0,0.0,20.3388,MAR,Health passed
+DL-_-Aminocaprylic acid_5.305,0.0,0.0,0.0,0.0,22.7713,MAR,Health passed
+375.51109_5.306,0.0,0.0,0.0,0.0,20.7149,MAR,Health passed
+1140.5831_5.309,0.0,0.0,0.0,0.0,19.6928,MAR,Health passed
+1126.53293_5.31,0.0,0.0,0.0,0.0,20.8051,MAR,Health passed
+C53 H93 N4 O14 P S_5.312,0.0,0.0,0.0,0.0,23.4365,MAR,Health passed
+1122.63254_5.312,0.0,0.0,0.0,0.0,19.8917,MAR,Health passed
+297.62804_5.313,0.0,0.0,0.0,0.0,25.3901,MAR,Health passed
+LPC 20:2_5.313,0.0,0.0,0.0,0.0,22.5638,MAR,Health passed
+C47 H98 N9 O8 P3 S2_5.314,0.0,0.0,0.0,0.0,22.46,MAR,Health passed
+C88 H145 N3 O16 S3_5.314,0.0,0.0,0.0,0.0,20.7657,MAR,Health passed
+C46 H26 N10_5.315,0.0,0.0,0.0,0.0,21.5671,MAR,Health passed
+C27 H37 N9 O3 P2_5.316,0.0,0.0,0.0,0.0,25.3166,MAR,Health passed
+617.31331_5.316,0.0,0.0,0.0,0.0,22.9772,MAR,Health passed
+C43 H48 N O3 P_5.318,0.0,0.0,0.0,0.0,25.2712,MAR,Health passed
+C22 H52 N5 O6 P S_5.318,0.0,0.0,0.0,0.0,19.6414,MAR,Health passed
+595.2562_5.318,0.0,0.0,0.0,0.0,25.4186,MAR,Health passed
+C22 H45 N9 O3 P2 S_5.318,0.0,0.0,0.0,0.0,20.8827,MAR,Health passed
+C46 H99 N7 O18 S2_5.319,0.0,0.0,0.0,0.0,22.7816,MAR,Health passed
+1-arachidonoyl-sn-glycero-3-phosphocholine_5.319,0.0,0.0,0.0,0.0,25.9861,MAR,Health passed
+600.2703_5.32,0.0,0.0,0.0,0.0,21.4587,MAR,Health passed
+1625.01279_5.321,0.0,0.0,0.0,0.0,19.2971,MAR,Health passed
+C65 H89 N2 O12 P_5.321,0.0,0.0,0.0,0.0,22.6919,MAR,Health passed
+C88 H143 N9 O12 P2 S2_5.321,0.0,0.0,0.0,0.0,19.5598,MAR,Health passed
+C56 H91 N4 O15 P S2_5.321,0.0,0.0,0.0,0.0,21.9296,MAR,Health passed
+308.15692_5.322,0.0,0.0,0.0,0.0,26.9613,MAR,Health passed
+C29 H58 N4 O S5_5.322,0.0,0.0,0.0,0.0,20.8778,MAR,Health passed
+1121.61789_5.322,0.0,0.0,0.0,0.0,21.7642,MAR,Health passed
+C27 H52 N6 O2 P2 S2_5.322,0.0,0.0,0.0,0.0,27.0227,MAR,Health passed
+_5.323,0.0,0.0,0.0,0.0,25.1542,MAR,Health passed
+C55 H97 N4 O14 P S_5.323,0.0,0.0,0.0,0.0,23.8137,MAR,Health passed
+616.31382_5.323,0.0,0.0,0.0,0.0,27.0868,MAR,Health passed
+C65 H91 N2 O12 P_5.324,0.0,0.0,0.0,0.0,20.2444,MAR,Health passed
+328.67017_5.324,0.0,0.0,0.0,0.0,25.2769,MAR,Health passed
+C13 H17 N O2_5.324,0.0,0.0,0.0,0.0,20.7307,MAR,Health passed
+C80 H156 N9 O10 P3 S4_5.324,0.0,0.0,0.0,0.0,20.3405,MAR,Health passed
+C11 H21 N O4_5.324,0.0,0.0,0.0,0.0,23.3954,MAR,Health passed
+Platelet-activating factor (peak 1)_5.325,0.0,0.0,0.0,0.0,28.2513,MAR,Health passed
+C25 H52 N3 O3 P3 S2_5.325,0.0,0.0,0.0,0.0,23.2676,MAR,Health passed
+C5 H4 N4 O_5.326,0.0,0.0,0.0,0.0,19.8758,MAR,Health passed
+308.65653_5.326,0.0,0.0,0.0,0.0,22.939,MAR,Health passed
+C85 H142 N7 O18 P3_5.326,0.0,0.0,0.0,0.0,19.2548,MAR,Health passed
+C90 H148 N2 O17 P2 S_5.327,0.0,0.0,0.0,0.0,20.1956,MAR,Health passed
+C27 H50 N5 O3 P_5.327,0.0,0.0,0.0,0.0,24.0602,MAR,Health passed
+"1-[(8Z,11Z,14Z)-icosatrienoyl]-sn-glycero-3-phosphocholine_5.328",0.0,0.0,0.0,0.0,24.0602,MAR,Health passed
+1639.94333_5.328,0.0,0.0,0.0,0.0,18.7201,MAR,Health passed
+1097.61948_5.329,0.0,0.0,0.0,0.0,23.3863,MAR,Health passed
+INOSINE,0.0,0.0,0.0,0.0,19.3299,MAR,Health passed
+319.16011_5.33,0.0,0.0,0.0,0.0,20.8677,MAR,Health passed
+1621.99258_5.331,0.0,0.0,0.0,0.0,20.9921,MAR,Health passed
+1099.63396_5.333,0.0,0.0,0.0,0.0,22.0493,MAR,Health passed
+1118.59892_5.333,0.0,0.0,0.0,0.0,21.7869,MAR,Health passed
+1098.63091_5.335,0.0,0.0,0.0,0.0,23.2414,MAR,Health passed
+1152.54989_5.335,0.0,0.0,0.0,0.0,20.8821,MAR,Health passed
+1620.98123_5.335,0.0,0.0,0.0,0.0,20.9433,MAR,Health passed
+C38 H41 N O7_5.335,0.0,0.0,0.0,0.0,20.722,MAR,Health passed
+C29 H53 N3 O16_5.336,0.0,0.0,0.0,0.0,20.3425,MAR,Health passed
+C20 H50 N9 O7 P3_5.337,0.0,0.0,0.0,0.0,20.9665,MAR,Health passed
+C85 H139 N9 O17 P2_5.339,0.0,0.0,0.0,0.0,21.427,MAR,Health passed
+1618.96654_5.339,0.0,0.0,0.0,0.0,20.3555,MAR,Health passed
+C7 H22 N5 O5 P_5.34,0.0,0.0,0.0,0.0,20.5045,MAR,Health passed
+574.27054_5.34,0.0,0.0,0.0,0.0,21.3241,MAR,Health passed
+558.29064_5.342,0.0,0.0,0.0,0.0,21.2929,MAR,Health passed
+C27 H35 N9 O3 P2_5.342,0.0,0.0,0.0,0.0,19.9532,MAR,Health passed
+C25 H39 N9 O3 P2_5.343,0.0,0.0,0.0,0.0,26.3811,MAR,Health passed
+348.66234_5.343,0.0,0.0,0.0,0.0,19.6408,MAR,Health passed
+308.14676_5.343,0.0,0.0,0.0,0.0,21.743,MAR,Health passed
+1617.96111_5.344,0.0,0.0,0.0,0.0,21.0607,MAR,Health passed
+1150.53365_5.344,0.0,0.0,0.0,0.0,21.0783,MAR,Health passed
+4033747_5.345,0.0,0.0,0.0,0.0,27.7171,MAR,Health passed
+C27 H54 N7 O8 P3_5.346,0.0,0.0,0.0,0.0,19.6408,MAR,Health passed
+C27 H42 N10 O3 P2_5.346,0.0,0.0,0.0,0.0,21.7713,MAR,Health passed
+1096.61528_5.347,0.0,0.0,0.0,0.0,23.1815,MAR,Health passed
+548.3074_5.348,0.0,0.0,0.0,0.0,23.2314,MAR,Health passed
+1614.93369_5.348,0.0,0.0,0.0,0.0,20.1497,MAR,Health passed
+C11 H7 N4 O2 P_5.349,0.0,0.0,0.0,0.0,21.4453,MAR,Health passed
+C12 H14 N O6 P_5.349,0.0,0.0,0.0,0.0,19.4139,MAR,Health passed
+297.61777_5.35,0.0,0.0,0.0,0.0,19.9728,MAR,Health passed
+1071.60385_5.35,0.0,0.0,0.0,0.0,23.1999,MAR,Health passed
+807.97325_5.351,0.0,0.0,0.0,0.0,20.1193,MAR,Health passed
+C27 H47 N3 O6 S_5.352,0.0,0.0,0.0,0.0,21.2015,MAR,Health passed
+1094.59354_5.352,0.0,0.0,0.0,0.0,22.3189,MAR,Health passed
+1615.94568_5.354,0.0,0.0,0.0,0.0,21.1449,MAR,Health passed
+1616.95207_5.354,0.0,0.0,0.0,0.0,20.4008,MAR,Health passed
+129.01512_5.355,0.0,0.0,0.0,0.0,21.4447,MAR,Health passed
+C20 H42 Cl N7 O8 S_5.355,0.0,0.0,0.0,0.0,22.3776,MAR,Health passed
+C89 H128 N10 O16_5.356,0.0,0.0,0.0,0.0,20.206,MAR,Health passed
+1094.59968_5.358,0.0,0.0,0.0,0.0,22.7805,MAR,Health passed
+1070.59997_5.36,0.0,0.0,0.0,0.0,22.9363,MAR,Health passed
+1-heptadecanoyl-sn-glycero-3-phosphocholine_5.36,0.0,0.0,0.0,0.0,23.4348,MAR,Health passed
+C88 H143 N3 O14 P2 S2_5.361,0.0,0.0,0.0,0.0,21.262,MAR,Health passed
+546.29181_5.362,0.0,0.0,0.0,0.0,23.3661,MAR,Health passed
+C79 H140 N7 O18 P3_5.362,0.0,0.0,0.0,0.0,18.917,MAR,Health passed
+C31 H48 N4 O2 S3_5.363,0.0,0.0,0.0,0.0,22.4706,MAR,Health passed
+C25 H55 N5 O11 P2 S_5.364,0.0,0.0,0.0,0.0,20.5194,MAR,Health passed
+1613.92775_5.365,0.0,0.0,0.0,0.0,19.6824,MAR,Health passed
+C89 H141 O18 P3_5.367,0.0,0.0,0.0,0.0,21.6193,MAR,Health passed
+C42 H92 N8 O18 P2_5.37,0.0,0.0,0.0,0.0,19.1515,MAR,Health passed
+1611.91546_5.371,0.0,0.0,0.0,0.0,20.2209,MAR,Health passed
+1589.92866_5.371,0.0,0.0,0.0,0.0,21.6022,MAR,Health passed
+C6 H19 Cl N8 O3_5.372,0.0,0.0,0.0,0.0,22.6507,MAR,Health passed
+C7 H23 N6 O5 P_5.373,0.0,0.0,0.0,0.0,22.3122,MAR,Health passed
+C22 H41 N9 O3 P2 S_5.373,0.0,0.0,0.0,0.0,27.5939,MAR,Health passed
+C42 H88 N10 O16 P2 S3_5.373,0.0,0.0,0.0,0.0,21.7591,MAR,Health passed
+1092.58359_5.374,0.0,0.0,0.0,0.0,23.4859,MAR,Health passed
+576.24889_5.374,0.0,0.0,0.0,0.0,21.5092,MAR,Health passed
+285.62811_5.375,0.0,0.0,0.0,0.0,27.5434,MAR,Health passed
+C20 H48 N8 O17_5.375,0.0,0.0,0.0,0.0,19.3889,MAR,Health passed
+334.65654_5.376,0.0,0.0,0.0,0.0,19.4977,MAR,Health passed
+C37 H39 N O S2_5.379,0.0,0.0,0.0,0.0,21.4806,MAR,Health passed
+1-Linoleoyl-2-Hydroxy-sn-glycero-3-PC_5.379,0.0,0.0,0.0,0.0,28.4419,MAR,Health passed
+571.25602_5.38,0.0,0.0,0.0,0.0,27.5781,MAR,Health passed
+575.25756_5.38,0.0,0.0,0.0,0.0,21.3591,MAR,Health passed
+335.65468_5.381,0.0,0.0,0.0,0.0,21.6122,MAR,Health passed
+C80 H143 N5 O16 P2 S3_5.382,0.0,0.0,0.0,0.0,22.4704,MAR,Health passed
+C23 H45 N9 O14_5.384,0.0,0.0,0.0,0.0,21.5314,MAR,Health passed
+C82 H139 N6 O16 P3 S_5.384,0.0,0.0,0.0,0.0,21.9869,MAR,Health passed
+C25 H50 N O7 P_5.384,0.0,0.0,0.0,0.0,20.4019,MAR,Health passed
+C5 H13 N O_5.385,0.0,0.0,0.0,0.0,23.6389,MAR,Health passed
+C3 H2 Cl N8 O10 P3 S3_5.387,0.0,0.0,0.0,0.0,24.5705,MAR,Health passed
+533.29425_5.389,0.0,0.0,0.0,0.0,25.4856,MAR,Health passed
+C50 H91 N10 O5 P3 S2_5.389,0.0,0.0,0.0,0.0,25.5495,MAR,Health passed
+C79 H137 N7 O18 P2 S_5.391,0.0,0.0,0.0,0.0,21.737,MAR,Health passed
+C67 H67 N10 O5 P_5.391,0.0,0.0,0.0,0.0,23.0023,MAR,Health passed
+C78 H143 N5 O16 P2 S3_5.394,0.0,0.0,0.0,0.0,23.5168,MAR,Health passed
+1070.58761_5.397,0.0,0.0,0.0,0.0,21.9425,MAR,Health passed
+C51 H91 N8 O9 P_5.397,0.0,0.0,0.0,0.0,22.4561,MAR,Health passed
+374.16749_5.397,0.0,0.0,0.0,0.0,21.8422,MAR,Health passed
+LPC 16:0_5.398,0.0,0.0,0.0,0.0,29.6633,MAR,Health passed
+1071.58286_5.398,0.0,0.0,0.0,0.0,20.0114,MAR,Health passed
+C40 H48 N P3_5.402,0.0,0.0,0.0,0.0,21.7162,MAR,Health passed
+C21 H49 N5 O8 P2 S_5.402,0.0,0.0,0.0,0.0,22.5055,MAR,Health passed
+C18 H40 N7 O11 P_5.403,0.0,0.0,0.0,0.0,21.4815,MAR,Health passed
+C49 H92 N2 O17 S2_5.403,0.0,0.0,0.0,0.0,26.1364,MAR,Health passed
+521.79581_5.403,0.0,0.0,0.0,0.0,24.4388,MAR,Health passed
+C46 H96 N O17 P3 S3_5.403,0.0,0.0,0.0,0.0,21.084,MAR,Health passed
+C5 H6 Br N2 O14 P3 S_5.403,0.0,0.0,0.0,0.0,21.3162,MAR,Health passed
+C22 H48 Cl N9 O8 S_5.404,0.0,0.0,0.0,0.0,23.1387,MAR,Health passed
+C30 H46 Cl N P2 S_5.404,0.0,0.0,0.0,0.0,22.0534,MAR,Health passed
+C30 H49 N O11 S_5.405,0.0,0.0,0.0,0.0,26.5022,MAR,Health passed
+629.30902_5.405,0.0,0.0,0.0,0.0,26.5065,MAR,Health passed
+294.64085_5.405,0.0,0.0,0.0,0.0,23.2367,MAR,Health passed
+303.64573_5.405,0.0,0.0,0.0,0.0,21.2331,MAR,Health passed
+2114.17152_5.406,0.0,0.0,0.0,0.0,20.3028,MAR,Health passed
+521.29429_5.406,0.0,0.0,0.0,0.0,25.9873,MAR,Health passed
+1046.5885_5.406,0.0,0.0,0.0,0.0,23.0957,MAR,Health passed
+C68 H147 N7 O18 P2 S4_5.406,0.0,0.0,0.0,0.0,23.5634,MAR,Health passed
+C23 H45 N8 O4 P3_5.406,0.0,0.0,0.0,0.0,27.8577,MAR,Health passed
+C29 H55 Cl N2 O S4_5.406,0.0,0.0,0.0,0.0,22.3605,MAR,Health passed
+314.65453_5.408,0.0,0.0,0.0,0.0,26.0559,MAR,Health passed
+"(2S,3R,4E)-3-Hydroxy-2-(tricosanoylamino)-4-octadecen-1-yl 5-acetamido-6-[(1S,2R)-2-({5-acetamido-3,5-dideoxy-6-[(1R,2R)-1,2,3-trihydroxypropyl]-beta-L-threo-hex-2-ulopyranonosyl}oxy)-1,3-dihydroxypro
+pyl]-3,5-dideoxy-beta-L-threo-hex-2-ulopyranonosyl-(2->3)-beta-D-galactopyranosyl-(1->4)-beta-D-glucopyranoside_5.408",0.0,0.0,0.0,0.0,21.6414,MAR,Health passed
+294.1414_5.408,0.0,0.0,0.0,0.0,28.233,MAR,Health passed
+588.28292_5.408,0.0,0.0,0.0,0.0,28.3228,MAR,Health passed
+"LysoPC(18:3(6Z,9Z,12Z))_5.409",0.0,0.0,0.0,0.0,22.5242,MAR,Health passed
+589.28141_5.409,0.0,0.0,0.0,0.0,21.1175,MAR,Health passed
+C11 H24 N5 O P S_5.41,0.0,0.0,0.0,0.0,22.3294,MAR,Health passed
+C19 H42 Cl N7 O12_5.411,0.0,0.0,0.0,0.0,22.0855,MAR,Health passed
+C6 H22 N9 O4 P_5.412,0.0,0.0,0.0,0.0,21.2519,MAR,Health passed
+2113.16624_5.413,0.0,0.0,0.0,0.0,19.404,MAR,Health passed
+2089.16708_5.415,0.0,0.0,0.0,0.0,20.4946,MAR,Health passed
+2090.17074_5.415,0.0,0.0,0.0,0.0,20.0544,MAR,Health passed
+533.28369_5.417,0.0,0.0,0.0,0.0,20.3022,MAR,Health passed
+C45 H90 N5 O15 P S4_5.417,0.0,0.0,0.0,0.0,22.9276,MAR,Health passed
+C62 H80 Cl O13 P_5.418,0.0,0.0,0.0,0.0,23.7473,MAR,Health passed
+589.28623_5.418,0.0,0.0,0.0,0.0,22.5574,MAR,Health passed
+285.61796_5.42,0.0,0.0,0.0,0.0,21.2316,MAR,Health passed
+2-palmitoyl-sn-glycero-3-phosphocholine_5.423,0.0,0.0,0.0,0.0,29.586,MAR,Health passed
+Lyso-PAF C-18_5.425,0.0,0.0,0.0,0.0,20.8826,MAR,Health passed
+521.28384_5.427,0.0,0.0,0.0,0.0,21.3439,MAR,Health passed
+1-[(9Z)-hexadecenoyl]-sn-glycero-3-phosphocholine_5.428,0.0,0.0,0.0,0.0,24.1972,MAR,Health passed
+C22 H44 N3 O8 P3_5.43,0.0,0.0,0.0,0.0,21.2423,MAR,Health passed
+1537.89634_5.431,0.0,0.0,0.0,0.0,17.7756,MAR,Health passed
+1042.5679_5.431,0.0,0.0,0.0,0.0,21.4513,MAR,Health passed
+C9 H13 N_5.436,0.0,0.0,0.0,0.0,19.3597,MAR,Health passed
+C20 H43 N4 O18 P S_5.438,0.0,0.0,0.0,0.0,22.8305,MAR,Health passed
+515.2844_5.438,0.0,0.0,0.0,0.0,19.3908,MAR,Health passed
+C32 H46 N8 P2_5.439,0.0,0.0,0.0,0.0,20.1125,MAR,Health passed
+1-pentadecanoyl-sn-glycero-3-phosphocholine_5.44,0.0,0.0,0.0,0.0,22.4924,MAR,Health passed
+C19 H33 N9 O10_5.44,0.0,0.0,0.0,0.0,23.6331,MAR,Health passed
+LPC O-18:1_5.446,0.0,0.0,0.0,0.0,22.2771,MAR,Health passed
+C24 H46 N6 O2 P2 S2_5.45,0.0,0.0,0.0,0.0,21.5766,MAR,Health passed
+C9 H10_5.451,0.0,0.0,0.0,0.0,19.759,MAR,Health passed
+C6 H21 N6 O5 P_5.452,0.0,0.0,0.0,0.0,21.543,MAR,Health passed
+C27 H48 N O7 P S_5.453,0.0,0.0,0.0,0.0,22.1363,MAR,Health passed
+C14 H39 N10 O3 P_5.453,0.0,0.0,0.0,0.0,21.2125,MAR,Health passed
+C7 H6_5.454,0.0,0.0,0.0,0.0,18.8088,MAR,Health passed
+C15 H42 Cl N10 O5 P_5.455,0.0,0.0,0.0,0.0,18.087,MAR,Health passed
+280.64388_5.456,0.0,0.0,0.0,0.0,22.1395,MAR,Health passed
+C6 H20 N7 O3 P3_5.48,0.0,0.0,0.0,0.0,19.7351,MAR,Health passed
+L-alpha-lysophosphatidylcholine_5.484,0.0,0.0,0.0,0.0,23.4926,MAR,Health passed
+C38 H31 O9 P_5.484,0.0,0.0,0.0,0.0,19.7602,MAR,Health passed
+280.1259_5.485,0.0,0.0,0.0,0.0,18.9713,MAR,Health passed
+C21 H41 N8 O4 P3_5.486,0.0,0.0,0.0,0.0,23.1985,MAR,Health passed
+C20 H46 N9 O6 P S2_5.486,0.0,0.0,0.0,0.0,21.2528,MAR,Health passed
+C37 H48 N O5 P_5.495,0.0,0.0,0.0,0.0,19.7296,MAR,Health passed
+C14 H18 N6 O_5.498,0.0,0.0,0.0,0.0,23.2035,MAR,Health passed
+LPC O-16:0_5.499,0.0,0.0,0.0,0.0,22.9108,MAR,Health passed
+"4-(2-Aminoethyl)benzenesulfonylfluoride (MS2 match, not predicted comp because of fluorine)_5.5",0.0,0.0,0.0,0.0,24.1775,MAR,Health passed
+C18 H43 N9 O12_5.5,0.0,0.0,0.0,0.0,20.9068,MAR,Health passed
+C5 H20 N8 O6_5.501,0.0,0.0,0.0,0.0,22.7945,MAR,Health passed
+C27 H49 N2 O7 P S_5.501,0.0,0.0,0.0,0.0,23.0776,MAR,Health passed
+C8 H15 N O2_5.529,0.0,0.0,0.0,0.0,21.5395,MAR,Health passed
+C19 H43 N8 O12 P_5.544,0.0,0.0,0.0,0.0,20.4618,MAR,Health passed
+hypaphorine_5.559,0.0,0.0,0.0,0.0,23.6343,MAR,Health passed
+C11 H9 N O2_5.56,0.0,0.0,0.0,0.0,19.0928,MAR,Health passed
+C3 H9 N3 O16 P2_5.568,0.0,0.0,0.0,0.0,21.6196,MAR,Health passed
+171.53373_5.573,0.0,0.0,0.0,0.0,22.064,MAR,Health passed
+C8 H18 N3 O10 P3 S_5.573,0.0,0.0,0.0,0.0,23.1542,MAR,Health passed
+C35 H9 O15 P_5.574,0.0,0.0,0.0,0.0,20.7044,MAR,Health passed
+C10 H7 N6 O6 P3_5.574,0.0,0.0,0.0,0.0,23.6197,MAR,Health passed
+154.96681_5.576,0.0,0.0,0.0,0.0,22.305,MAR,Health passed
+150.02035_5.579,0.0,0.0,0.0,0.0,24.2198,MAR,Health passed
+220.49578_5.58,0.0,0.0,0.0,0.0,23.5849,MAR,Health passed
+170.53357_5.58,0.0,0.0,0.0,0.0,24.1861,MAR,Health passed
+C5 H15 N6 O3 P3_5.58,0.0,0.0,0.0,0.0,24.0999,MAR,Health passed
+C9 H11 N9 O4 S_5.582,0.0,0.0,0.0,0.0,24.1823,MAR,Health passed
+C17 H5 N3 O3_5.582,0.0,0.0,0.0,0.0,21.145,MAR,Health passed
+141.01508_5.582,0.0,0.0,0.0,0.0,21.4225,MAR,Health passed
+C7 H4 N2 O3 S_5.583,0.0,0.0,0.0,0.0,21.3991,MAR,Health passed
+C21 H36 N10 O_5.585,0.0,0.0,0.0,0.0,20.0237,MAR,Health passed
+C10 H12 N2 O_5.586,0.0,0.0,0.0,0.0,19.7818,MAR,Health passed
+C10 H15 N O_5.62,0.0,0.0,0.0,0.0,21.0167,MAR,Health passed
+215.89843_5.622,0.0,0.0,0.0,0.0,26.8212,MAR,Health passed
+C2 H3 N3 O6 P2 S_5.663,0.0,0.0,0.0,0.0,24.5466,MAR,Health passed
+158.01777_5.672,0.0,0.0,0.0,0.0,22.1463,MAR,Health passed
+C8 H15 N O3_5.673,0.0,0.0,0.0,0.0,20.9573,MAR,Health passed
+169.52577_5.679,0.0,0.0,0.0,0.0,19.4253,MAR,Health passed
+217.89637_5.682,0.0,0.0,0.0,0.0,26.1634,MAR,Health passed
+C7 H4 Br N3 O S_5.683,0.0,0.0,0.0,0.0,25.0568,MAR,Health passed
+C6 H2 Br O2 P_5.689,0.0,0.0,0.0,0.0,26.8596,MAR,Health passed
+149.0125_5.689,0.0,0.0,0.0,0.0,20.9846,MAR,Health passed
+C21 H40 N7 O7 P S_5.694,0.0,0.0,0.0,0.0,20.2477,MAR,Health passed
+C13 H7 N4 O3 P_5.694,0.0,0.0,0.0,0.0,21.5293,MAR,Health passed
+C19 H47 N9 O3 P2_5.702,0.0,0.0,0.0,0.0,20.4656,MAR,Health passed
+C5 H15 N6 O4 P3_5.72,0.0,0.0,0.0,0.0,22.3602,MAR,Health passed
+C7 H15 N O2_5.741,0.0,0.0,0.0,0.0,21.8865,MAR,Health passed
+Phe-Trp_5.754,0.0,0.0,0.0,0.0,22.2189,MAR,Health passed
+255.67202_5.767,0.0,0.0,0.0,0.0,19.8085,MAR,Health passed
+Pseudouridine_5.788,0.0,0.0,0.0,0.0,22.4262,MAR,Health passed
+C10 H8 N10 O5 S_5.789,0.0,0.0,0.0,0.0,23.6133,MAR,Health passed
+169.50748_5.79,0.0,0.0,0.0,0.0,20.6105,MAR,Health passed
+C11 H22 N2 O3_5.791,0.0,0.0,0.0,0.0,20.3092,MAR,Health passed
+O-Propanoylcarnitine_5.791,0.0,0.0,0.0,0.0,24.6799,MAR,Health passed
+154.96693_5.8,0.0,0.0,0.0,0.0,21.7426,MAR,Health passed
+C10 H16 N2 O2_5.833,0.0,0.0,0.0,0.0,18.7039,MAR,Health passed
+C11 H16 N2 O3 S_5.846,0.0,0.0,0.0,0.0,20.0838,MAR,Health passed
+C9 H10 O3 S_5.849,0.0,0.0,0.0,0.0,24.5145,MAR,Health passed
+C9 H13 N O3 S_5.878,0.0,0.0,0.0,0.0,24.5646,MAR,Health passed
+C15 H13 N O2_5.903,0.0,0.0,0.0,0.0,20.1607,MAR,Health passed
+C8 H4 N O2 P_6.003,0.0,0.0,0.0,0.0,29.6289,MAR,Health passed
+C14 H18 N2 O3_6.003,0.0,0.0,0.0,0.0,19.744,MAR,Health passed
+181.97775_6.04,0.0,0.0,0.0,0.0,29.8459,MAR,Health passed
+C6 H11 N O2 S_6.054,0.0,0.0,0.0,0.0,20.3653,MAR,Health passed
+C11 H11 Br N2 O2_6.077,0.0,0.0,0.0,0.0,21.5173,MAR,Health passed
+C11 H8 O7 S_6.078,0.0,0.0,0.0,0.0,20.5398,MAR,Health passed
+C15 H28 N2 O5_6.133,0.0,0.0,0.0,0.0,18.1347,MAR,Health passed
+140.95123_6.182,0.0,0.0,0.0,0.0,28.8874,MAR,Health passed
+C4 H2 N10 P2_6.245,0.0,0.0,0.0,0.0,18.7464,MAR,Health passed
+C4 H7 N7 O2 P2_6.256,0.0,0.0,0.0,0.0,21.5788,MAR,Health passed
+C17 H7 N6 O P S_6.265,0.0,0.0,0.0,0.0,19.6039,MAR,Health passed
+C7 H17 N2 O11 P_6.266,0.0,0.0,0.0,0.0,20.5225,MAR,Health passed
+C3 H5 N4 O P_6.266,0.0,0.0,0.0,0.0,21.4272,MAR,Health passed
+C5 H14 N7 O5 P3_6.267,0.0,0.0,0.0,0.0,24.8452,MAR,Health passed
+C13 H18 N2 O13 P2_6.268,0.0,0.0,0.0,0.0,21.3396,MAR,Health passed
+C3 H N6 P_6.269,0.0,0.0,0.0,0.0,24.0603,MAR,Health passed
+1116.00772_6.27,0.0,0.0,0.0,0.0,21.1652,MAR,Health passed
+C5 H11 N4 O P3_6.27,0.0,0.0,0.0,0.0,21.3962,MAR,Health passed
+C10 H10 N2 O10 S_6.271,0.0,0.0,0.0,0.0,22.075,MAR,Health passed
+C9 H10 N2 O6 P2_6.271,0.0,0.0,0.0,0.0,25.2348,MAR,Health passed
+C3 H9 N2 O4 P_6.271,0.0,0.0,0.0,0.0,19.6357,MAR,Health passed
+C8 H9 N O8 P2_6.271,0.0,0.0,0.0,0.0,24.3887,MAR,Health passed
+C7 H7 N5 O3_6.271,0.0,0.0,0.0,0.0,24.7429,MAR,Health passed
+611.92302_6.272,0.0,0.0,0.0,0.0,20.8467,MAR,Health passed
+C10 H8 N4 O9 P2_6.272,0.0,0.0,0.0,0.0,24.7571,MAR,Health passed
+URATE,0.0,0.0,0.0,0.0,29.26,MAR,Health passed
+C6 H6 O8 P2_6.274,0.0,0.0,0.0,0.0,24.2721,MAR,Health passed
+C9 H21 N8 O10 P3 S2_6.274,0.0,0.0,0.0,0.0,21.1019,MAR,Health passed
+C21 H9 N3 O4 S2_6.274,0.0,0.0,0.0,0.0,23.4128,MAR,Health passed
+172.51351_6.276,0.0,0.0,0.0,0.0,24.9872,MAR,Health passed
+C6 H14 O15 P2_6.279,0.0,0.0,0.0,0.0,24.4533,MAR,Health passed
+305.00441_6.283,0.0,0.0,0.0,0.0,20.6372,MAR,Health passed
+C8 H9 N_6.284,0.0,0.0,0.0,0.0,28.643,MAR,Health passed
+PHENYLALANINE,0.0,0.0,0.0,0.0,30.6104,MAR,Health passed
+C7 H6 O_6.294,0.0,0.0,0.0,0.0,21.9612,MAR,Health passed
+C8 H6_6.295,0.0,0.0,0.0,0.0,28.7361,MAR,Health passed
+trans-p-Coumaraldehyde_6.295,0.0,0.0,0.0,0.0,30.7331,MAR,Health passed
+Indole_6.296,0.0,0.0,0.0,0.0,22.1667,MAR,Health passed
+C9 H6 O_6.297,0.0,0.0,0.0,0.0,22.4997,MAR,Health passed
+C5 H4 N4 O4_6.301,0.0,0.0,0.0,0.0,22.74,MAR,Health passed
+189.07893_6.312,0.0,0.0,0.0,0.0,21.2905,MAR,Health passed
+C6 H10_6.33,0.0,0.0,0.0,0.0,23.4508,MAR,Health passed
+C13 H25 O P S_6.332,0.0,0.0,0.0,0.0,22.3172,MAR,Health passed
+C10 H17 N O3_6.335,0.0,0.0,0.0,0.0,18.7534,MAR,Health passed
+C7 H4 Cl N3 O S_6.363,0.0,0.0,0.0,0.0,23.3292,MAR,Health passed
+C19 H37 O2 P S_6.382,0.0,0.0,0.0,0.0,18.7743,MAR,Health passed
+C5 H15 N6 O4 P3_6.389,0.0,0.0,0.0,0.0,22.9911,MAR,Health passed
+C5 H9 N7 O4 P2_6.452,0.0,0.0,0.0,0.0,19.5407,MAR,Health passed
+LEUCINE,0.0,0.0,0.0,0.0,31.0198,MAR,Health passed
+Piperidine (1)_6.455,0.0,0.0,0.0,0.0,28.437,MAR,Health passed
+C9 H11 Cl N2 O3 S_6.456,0.0,0.0,0.0,0.0,23.3803,MAR,Health passed
+O-ACETYLCARNITINE,0.0,0.0,0.0,0.0,28.4555,MAR,Health passed
+C8 H16 N2 O2_6.46,0.0,0.0,0.0,0.0,21.577,MAR,Health passed
+158.01781_6.466,0.0,0.0,0.0,0.0,24.7402,MAR,Health passed
+C9 H N4 P_6.469,0.0,0.0,0.0,0.0,21.0464,MAR,Health passed
+C3 H11 P3_6.479,0.0,0.0,0.0,0.0,19.7221,MAR,Health passed
+C13 H9 N4 O4 P_6.483,0.0,0.0,0.0,0.0,24.3923,MAR,Health passed
+C21 H11 N O5_6.483,0.0,0.0,0.0,0.0,22.2924,MAR,Health passed
+C7 H16 N4 O P2 S2_6.484,0.0,0.0,0.0,0.0,23.1992,MAR,Health passed
+149.01257_6.487,0.0,0.0,0.0,0.0,23.0063,MAR,Health passed
+KYNURENINE,0.0,0.0,0.0,0.0,23.8564,MAR,Health passed
+C4 H4 O2_6.491,0.0,0.0,0.0,0.0,21.5,MAR,Health passed
+C6 H8 O4_6.492,0.0,0.0,0.0,0.0,21.51,MAR,Health passed
+169.5257_6.497,0.0,0.0,0.0,0.0,22.5259,MAR,Health passed
+C12 H22 Cl N O5 S2_6.497,0.0,0.0,0.0,0.0,20.1177,MAR,Health passed
+N2-Acetyl-L-aminoadipate_6.499,0.0,0.0,0.0,0.0,19.9406,MAR,Health passed
+C9 H9 N9 O4 S_6.502,0.0,0.0,0.0,0.0,22.6388,MAR,Health passed
+261.1575_6.516,0.0,0.0,0.0,0.0,19.9819,MAR,Health passed
+C8 H5 O4 P_6.549,0.0,0.0,0.0,0.0,20.525,MAR,Health passed
+C4 H6 N O3 P_6.552,0.0,0.0,0.0,0.0,21.2712,MAR,Health passed
+C11 H3 N8 O P_6.556,0.0,0.0,0.0,0.0,21.2878,MAR,Health passed
+ALLANTOIN,0.0,0.0,0.0,0.0,21.1533,MAR,Health passed
+C5 H2 N3 O5 P_6.575,0.0,0.0,0.0,0.0,22.1719,MAR,Health passed
+C5 H4 O P2 S_6.609,0.0,0.0,0.0,0.0,28.1592,MAR,Health passed
+C16 H16 N2 O5 S_6.614,0.0,0.0,0.0,0.0,19.6275,MAR,Health passed
+C6 H13 N O3_6.617,0.0,0.0,0.0,0.0,21.3934,MAR,Health passed
+C17 H15 N7 O S_6.632,0.0,0.0,0.0,0.0,19.3437,MAR,Health passed
+ISOLEUCINE,0.0,0.0,0.0,0.0,29.5914,MAR,Health passed
+C9 H11 Cl N2 O3 S_6.636,0.0,0.0,0.0,0.0,23.1331,MAR,Health passed
+Isoprene (2)_6.636,0.0,0.0,0.0,0.0,27.5657,MAR,Health passed
+C15 H23 P S2_6.663,0.0,0.0,0.0,0.0,18.1698,MAR,Health passed
+C11 H19 N O6_6.716,0.0,0.0,0.0,0.0,19.3313,MAR,Health passed
+C7 H11 N O2_6.716,0.0,0.0,0.0,0.0,18.5344,MAR,Health passed
+TRYPTOPHAN,0.0,0.0,0.0,0.0,28.9987,MAR,Health passed
+C9 H9 N_6.73,0.0,0.0,0.0,0.0,20.5754,MAR,Health passed
+C10 H9 N_6.731,0.0,0.0,0.0,0.0,20.6515,MAR,Health passed
+C9 H7 N O_6.731,0.0,0.0,0.0,0.0,21.8087,MAR,Health passed
+C19 H15 Cl N10 O3 S_6.731,0.0,0.0,0.0,0.0,20.7165,MAR,Health passed
+C9 H7 N_6.731,0.0,0.0,0.0,0.0,21.2657,MAR,Health passed
+C12 H7 Cl N2 O3 S_6.732,0.0,0.0,0.0,0.0,23.7029,MAR,Health passed
+C16 H33 N4 O2 P S2_6.734,0.0,0.0,0.0,0.0,19.125,MAR,Health passed
+C9 H21 N O3_6.755,0.0,0.0,0.0,0.0,19.5138,MAR,Health passed
+171.94901_6.757,0.0,0.0,0.0,0.0,30.1117,MAR,Health passed
+C9 H17 N O2_6.76,0.0,0.0,0.0,0.0,19.1082,MAR,Health passed
+C9 H19 N O_6.771,0.0,0.0,0.0,0.0,19.6526,MAR,Health passed
+C6 H15 N O2_6.789,0.0,0.0,0.0,0.0,22.2038,MAR,Health passed
+C5 H11 N_6.8,0.0,0.0,0.0,0.0,27.5621,MAR,Health passed
+Nitrosoguvacoline (1)_6.816,0.0,0.0,0.0,0.0,18.0821,MAR,Health passed
+C11 H21 N O5_6.819,0.0,0.0,0.0,0.0,19.9509,MAR,Health passed
+C5 H15 N6 O2 P_6.841,0.0,0.0,0.0,0.0,20.2912,MAR,Health passed
+C10 H18 N2 O5_6.843,0.0,0.0,0.0,0.0,21.1251,MAR,Health passed
+C10 H18 N2 O5 S_6.887,0.0,0.0,0.0,0.0,19.4669,MAR,Health passed
+Ecgonine_6.908,0.0,0.0,0.0,0.0,22.8921,MAR,Health passed
+C8 H11 N3 O3 S_6.912,0.0,0.0,0.0,0.0,17.669,MAR,Health passed
+C6 H13 N O2 S_6.927,0.0,0.0,0.0,0.0,18.7506,MAR,Health passed
+THTA_6.93,0.0,0.0,0.0,0.0,19.4486,MAR,Health passed
+3477_6.941,0.0,0.0,0.0,0.0,22.5237,MAR,Health passed
+Prolylleucine_6.947,0.0,0.0,0.0,0.0,25.3783,MAR,Health passed
+METHIONINE,0.0,0.0,0.0,0.0,27.5701,MAR,Health passed
+C6 H6 Cl N O3 S2_6.963,0.0,0.0,0.0,0.0,22.2569,MAR,Health passed
+2-Methylthiazolidine_6.97,0.0,0.0,0.0,0.0,22.7949,MAR,Health passed
+3-Methylsulfolene_6.97,0.0,0.0,0.0,0.0,27.7648,MAR,Health passed
+147.51764_6.987,0.0,0.0,0.0,0.0,23.1265,MAR,Health passed
+C5 H16 N5 O13 P_6.991,0.0,0.0,0.0,0.0,18.27,MAR,Health passed
+154.96684_7.004,0.0,0.0,0.0,0.0,23.1892,MAR,Health passed
+Acetyl-_-methylcholine_7.004,0.0,0.0,0.0,0.0,26.4029,MAR,Health passed
+C12 H29 N4 O4 P3_7.006,0.0,0.0,0.0,0.0,20.4509,MAR,Health passed
+159.52741_7.007,0.0,0.0,0.0,0.0,22.7549,MAR,Health passed
+C5 H13 N6 O2 P_7.015,0.0,0.0,0.0,0.0,20.595,MAR,Health passed
+421.0807_7.017,0.0,0.0,0.0,0.0,20.0461,MAR,Health passed
+C4 H8 N6 O4_7.018,0.0,0.0,0.0,0.0,27.2083,MAR,Health passed
+C13 H26 N P S_7.019,0.0,0.0,0.0,0.0,18.9105,MAR,Health passed
+420.07686_7.02,0.0,0.0,0.0,0.0,22.018,MAR,Health passed
+159.02565_7.027,0.0,0.0,0.0,0.0,26.5069,MAR,Health passed
+453.05593_7.03,0.0,0.0,0.0,0.0,26.6442,MAR,Health passed
+C26 H25 N6 O14 P_7.03,0.0,0.0,0.0,0.0,17.3343,MAR,Health passed
+417.06921_7.031,0.0,0.0,0.0,0.0,21.9083,MAR,Health passed
+C7 H9 N3 O5 P2_7.032,0.0,0.0,0.0,0.0,20.3587,MAR,Health passed
+C8 H10 O9 S_7.032,0.0,0.0,0.0,0.0,20.2469,MAR,Health passed
+C4 H4 O_7.032,0.0,0.0,0.0,0.0,24.0283,MAR,Health passed
+299.57934_7.033,0.0,0.0,0.0,0.0,20.4575,MAR,Health passed
+C11 H16 Cl N8 O8 P_7.033,0.0,0.0,0.0,0.0,26.7918,MAR,Health passed
+452.05837_7.034,0.0,0.0,0.0,0.0,26.301,MAR,Health passed
+C13 H25 N3 O4 P2 S2_7.034,0.0,0.0,0.0,0.0,17.5528,MAR,Health passed
+"(2E)-Penta-2,4-dienoic acid_7.035",0.0,0.0,0.0,0.0,23.5416,MAR,Health passed
+5-Ethyl-4-hydroxy-3(2H)-furanone_7.035,0.0,0.0,0.0,0.0,26.1119,MAR,Health passed
+C8 H19 N3 O5 P2_7.035,0.0,0.0,0.0,0.0,24.9095,MAR,Health passed
+C5 H6 O_7.035,0.0,0.0,0.0,0.0,23.2874,MAR,Health passed
+"Hexa-2,4-dienedial (2)_7.036",0.0,0.0,0.0,0.0,24.3282,MAR,Health passed
+HEXITOL,0.0,0.0,0.0,0.0,29.0964,MAR,Health passed
+2396_7.036,0.0,0.0,0.0,0.0,26.7277,MAR,Health passed
+C7 H9 Cl O7 S_7.036,0.0,0.0,0.0,0.0,27.2169,MAR,Health passed
+C6 H22 N6 O11 P2_7.036,0.0,0.0,0.0,0.0,27.3485,MAR,Health passed
+Levulinic acid_7.036,0.0,0.0,0.0,0.0,23.6465,MAR,Health passed
+2-DEOXY-D-GLUCOSE,0.0,0.0,0.0,0.0,27.4429,MAR,Health passed
+417.08036_7.037,0.0,0.0,0.0,0.0,23.8577,MAR,Health passed
+C3 H5 N8 O P_7.037,0.0,0.0,0.0,0.0,19.4873,MAR,Health passed
+C4 H6 O2_7.038,0.0,0.0,0.0,0.0,24.4041,MAR,Health passed
+400.06632_7.039,0.0,0.0,0.0,0.0,19.4747,MAR,Health passed
+418.0771_7.039,0.0,0.0,0.0,0.0,27.246,MAR,Health passed
+C13 H24 Cl O11 P_7.04,0.0,0.0,0.0,0.0,22.3255,MAR,Health passed
+C9 H21 N5 O10 P2_7.04,0.0,0.0,0.0,0.0,22.3248,MAR,Health passed
+208.54014_7.04,0.0,0.0,0.0,0.0,22.3992,MAR,Health passed
+C7 H14 O3 P2_7.041,0.0,0.0,0.0,0.0,27.3003,MAR,Health passed
+C26 H31 N6 O5 P3_7.041,0.0,0.0,0.0,0.0,24.9411,MAR,Health passed
+C6 H11 N O3_7.042,0.0,0.0,0.0,0.0,19.9033,MAR,Health passed
+C5 H9 N7 O3 P2_7.042,0.0,0.0,0.0,0.0,23.1617,MAR,Health passed
+C12 H17 Cl N4 O13_7.042,0.0,0.0,0.0,0.0,20.1374,MAR,Health passed
+C21 H14 Cl2 N6 S5_7.043,0.0,0.0,0.0,0.0,22.8509,MAR,Health passed
+C4 H16 N9 O P3_7.044,0.0,0.0,0.0,0.0,20.3624,MAR,Health passed
+C9 H12 Cl N O7 S_7.044,0.0,0.0,0.0,0.0,22.7751,MAR,Health passed
+UROCANATE (Peak 2),0.0,0.0,0.0,0.0,23.4511,MAR,Health passed
+150.02036_7.046,0.0,0.0,0.0,0.0,21.6167,MAR,Health passed
+C9 H18 N5 P3 S_7.046,0.0,0.0,0.0,0.0,21.4656,MAR,Health passed
+C14 H18 N2 O4_7.047,0.0,0.0,0.0,0.0,21.3839,MAR,Health passed
+C8 H13 N O4_7.047,0.0,0.0,0.0,0.0,20.7242,MAR,Health passed
+138.51235_7.048,0.0,0.0,0.0,0.0,23.0361,MAR,Health passed
+C5 H11 N3 O2 P2_7.048,0.0,0.0,0.0,0.0,16.889,MAR,Health passed
+C12 H25 Cl O12 P2_7.048,0.0,0.0,0.0,0.0,22.2445,MAR,Health passed
+C5 H8 N O3 P_7.049,0.0,0.0,0.0,0.0,21.87,MAR,Health passed
+C4 H4 O2_7.049,0.0,0.0,0.0,0.0,23.6643,MAR,Health passed
+595.12772_7.05,0.0,0.0,0.0,0.0,17.9654,MAR,Health passed
+C15 H16 N6 O7 S2_7.05,0.0,0.0,0.0,0.0,25.0075,MAR,Health passed
+C7 H18 Cl N9 O10 S_7.051,0.0,0.0,0.0,0.0,23.2304,MAR,Health passed
+C15 H25 N O11 P2_7.052,0.0,0.0,0.0,0.0,19.8365,MAR,Health passed
+C19 H21 N O7 S2_7.053,0.0,0.0,0.0,0.0,20.0167,MAR,Health passed
+158.02799_7.053,0.0,0.0,0.0,0.0,22.1235,MAR,Health passed
+147.51761_7.056,0.0,0.0,0.0,0.0,23.3109,MAR,Health passed
+C3 H7 N5 O6_7.058,0.0,0.0,0.0,0.0,26.9529,MAR,Health passed
+C18 H29 N8 O9 P S2_7.06,0.0,0.0,0.0,0.0,20.4297,MAR,Health passed
+C6 H10 O5_7.06,0.0,0.0,0.0,0.0,21.5202,MAR,Health passed
+199.10544_7.062,0.0,0.0,0.0,0.0,21.7535,MAR,Health passed
+C7 H12 N8 O3 P2_7.065,0.0,0.0,0.0,0.0,26.4347,MAR,Health passed
+C6 H9 N S2_7.067,0.0,0.0,0.0,0.0,21.4761,MAR,Health passed
+C5 H17 Cl N6 O4 P2_7.069,0.0,0.0,0.0,0.0,21.9145,MAR,Health passed
+C8 H6 N2 O4 S_7.069,0.0,0.0,0.0,0.0,20.5785,MAR,Health passed
+478.08861_7.069,0.0,0.0,0.0,0.0,19.0921,MAR,Health passed
+C8 H13 N O2_7.07,0.0,0.0,0.0,0.0,20.214,MAR,Health passed
+C5 H3 N3 O6 S_7.072,0.0,0.0,0.0,0.0,19.7185,MAR,Health passed
+C6 H13 N O_7.072,0.0,0.0,0.0,0.0,20.355,MAR,Health passed
+157.02022_7.072,0.0,0.0,0.0,0.0,21.6042,MAR,Health passed
+C13 H12 N5 O9 P_7.072,0.0,0.0,0.0,0.0,20.6725,MAR,Health passed
+C4 H10 N O6 P_7.073,0.0,0.0,0.0,0.0,20.885,MAR,Health passed
+C8 H15 Cl2 N6 O14 P3_7.073,0.0,0.0,0.0,0.0,22.1907,MAR,Health passed
+C4 H12 N2 O10_7.074,0.0,0.0,0.0,0.0,19.5152,MAR,Health passed
+C H4 N8 O5_7.075,0.0,0.0,0.0,0.0,22.1465,MAR,Health passed
+C7 H4 N2 O3 S_7.075,0.0,0.0,0.0,0.0,23.3951,MAR,Health passed
+C6 H6 O3_7.075,0.0,0.0,0.0,0.0,20.2858,MAR,Health passed
+C8 H17 N8 O8 P S_7.076,0.0,0.0,0.0,0.0,22.279,MAR,Health passed
+C9 H5 O4 P_7.076,0.0,0.0,0.0,0.0,21.2921,MAR,Health passed
+C3 H8 N10 O7_7.077,0.0,0.0,0.0,0.0,20.2453,MAR,Health passed
+C13 H16 O12 S_7.077,0.0,0.0,0.0,0.0,19.6717,MAR,Health passed
+C5 H6 N9 O P_7.078,0.0,0.0,0.0,0.0,19.1843,MAR,Health passed
+168.52817_7.079,0.0,0.0,0.0,0.0,23.9799,MAR,Health passed
+149.01258_7.079,0.0,0.0,0.0,0.0,24.2347,MAR,Health passed
+207.98012_7.079,0.0,0.0,0.0,0.0,15.5553,MAR,Health passed
+158.01782_7.079,0.0,0.0,0.0,0.0,23.9038,MAR,Health passed
+C6 H8 O4_7.079,0.0,0.0,0.0,0.0,21.6403,MAR,Health passed
+169.52578_7.079,0.0,0.0,0.0,0.0,24.2204,MAR,Health passed
+C30 H38 N4 O16 S2_7.079,0.0,0.0,0.0,0.0,18.8646,MAR,Health passed
+C11 H21 N4 O5 P3 S_7.08,0.0,0.0,0.0,0.0,19.9292,MAR,Health passed
+C3 H4 N6 O3 P2_7.08,0.0,0.0,0.0,0.0,19.2912,MAR,Health passed
+D-(+)-Glucose (M+NH4)_7.08,0.0,0.0,0.0,0.0,22.3471,MAR,Health passed
+C13 H9 N4 O4 P_7.08,0.0,0.0,0.0,0.0,23.8997,MAR,Health passed
+C11 H15 N7 O7 P2_7.08,0.0,0.0,0.0,0.0,21.7832,MAR,Health passed
+C3 H3 N8 O P_7.08,0.0,0.0,0.0,0.0,20.4606,MAR,Health passed
+C6 H10 Cl N3 O S_7.08,0.0,0.0,0.0,0.0,19.9511,MAR,Health passed
+149.51422_7.08,0.0,0.0,0.0,0.0,21.1477,MAR,Health passed
+C7 H16 N7 O6 P S_7.08,0.0,0.0,0.0,0.0,23.3961,MAR,Health passed
+C8 H14 N3 O17 P3 S_7.08,0.0,0.0,0.0,0.0,20.4422,MAR,Health passed
+C16 H22 N10 O10 P2_7.081,0.0,0.0,0.0,0.0,19.6302,MAR,Health passed
+C17 H20 N2 O11 S_7.081,0.0,0.0,0.0,0.0,20.2163,MAR,Health passed
+C7 H16 N7 O3 P3_7.081,0.0,0.0,0.0,0.0,24.3042,MAR,Health passed
+C22 H20 N6 O4 S2_7.081,0.0,0.0,0.0,0.0,19.6202,MAR,Health passed
+C11 H19 N7 O9 P2_7.081,0.0,0.0,0.0,0.0,22.4475,MAR,Health passed
+C5 H8 Cl N7 O3 P2_7.081,0.0,0.0,0.0,0.0,19.9041,MAR,Health passed
+C11 H23 Cl S4_7.081,0.0,0.0,0.0,0.0,21.2833,MAR,Health passed
+C2 H N7 P2_7.081,0.0,0.0,0.0,0.0,21.3567,MAR,Health passed
+C25 H22 N8 O6 S2_7.081,0.0,0.0,0.0,0.0,22.1722,MAR,Health passed
+C11 H17 N7 O8 P2_7.082,0.0,0.0,0.0,0.0,21.5724,MAR,Health passed
+C9 H7 N O6 S_7.082,0.0,0.0,0.0,0.0,24.6675,MAR,Health passed
+218.53095_7.082,0.0,0.0,0.0,0.0,21.7273,MAR,Health passed
+C11 H10 N2 O6 S_7.082,0.0,0.0,0.0,0.0,25.3443,MAR,Health passed
+C14 H6 N O15 P3_7.083,0.0,0.0,0.0,0.0,19.6235,MAR,Health passed
+C5 H7 O11 P_7.083,0.0,0.0,0.0,0.0,25.139,MAR,Health passed
+C4 H14 N9 O P3_7.084,0.0,0.0,0.0,0.0,22.2237,MAR,Health passed
+C9 H12 N10 O4_7.084,0.0,0.0,0.0,0.0,20.0415,MAR,Health passed
+C8 H16 N2 O3_7.084,0.0,0.0,0.0,0.0,18.8239,MAR,Health passed
+146.50969_7.084,0.0,0.0,0.0,0.0,19.3049,MAR,Health passed
+C6 H N O3 S_7.085,0.0,0.0,0.0,0.0,21.9549,MAR,Health passed
+C6 H13 N O5_7.085,0.0,0.0,0.0,0.0,19.5704,MAR,Health passed
+C6 H9 N3 O2_7.086,0.0,0.0,0.0,0.0,22.0747,MAR,Health passed
+C12 H23 N3 O5 P2 S2_7.087,0.0,0.0,0.0,0.0,20.3557,MAR,Health passed
+209.52563_7.088,0.0,0.0,0.0,0.0,21.6435,MAR,Health passed
+C8 H16 N2 O3 S_7.089,0.0,0.0,0.0,0.0,19.0845,MAR,Health passed
+C7 H7 Cl O7 S_7.089,0.0,0.0,0.0,0.0,20.2662,MAR,Health passed
+227.53625_7.09,0.0,0.0,0.0,0.0,23.1647,MAR,Health passed
+178.53111_7.094,0.0,0.0,0.0,0.0,23.2447,MAR,Health passed
+C10 H15 Cl N10 O5 P2_7.095,0.0,0.0,0.0,0.0,22.3963,MAR,Health passed
+C3 H7 Cl N6 O3 P2_7.097,0.0,0.0,0.0,0.0,26.9411,MAR,Health passed
+C12 H25 N4 O4 P3_7.102,0.0,0.0,0.0,0.0,19.5107,MAR,Health passed
+C9 H18 N2 O4_7.103,0.0,0.0,0.0,0.0,19.8172,MAR,Health passed
+C6 H19 N3 O P2 S_7.104,0.0,0.0,0.0,0.0,20.1976,MAR,Health passed
+826.07633_7.107,0.0,0.0,0.0,0.0,20.6036,MAR,Health passed
+C8 H16 Cl2 N8 O10_7.107,0.0,0.0,0.0,0.0,20.5722,MAR,Health passed
+C4 H8 N6 O4_7.107,0.0,0.0,0.0,0.0,26.8564,MAR,Health passed
+C11 H20 N2 O4_7.108,0.0,0.0,0.0,0.0,20.5208,MAR,Health passed
+C4 H6 N6 O4_7.109,0.0,0.0,0.0,0.0,24.4659,MAR,Health passed
+C10 H18 N2 O3_7.11,0.0,0.0,0.0,0.0,20.8914,MAR,Health passed
+C5 H14 Cl N5 O2_7.114,0.0,0.0,0.0,0.0,20.6047,MAR,Health passed
+1-Methylguanine_7.118,0.0,0.0,0.0,0.0,22.629,MAR,Health passed
+C8 H18 N2 O_7.131,0.0,0.0,0.0,0.0,17.1643,MAR,Health passed
+C10 H16 N2 O3_7.134,0.0,0.0,0.0,0.0,18.8889,MAR,Health passed
+C7 H13 N O2_7.135,0.0,0.0,0.0,0.0,21.7715,MAR,Health passed
+C6 H13 N O3_7.139,0.0,0.0,0.0,0.0,21.0788,MAR,Health passed
+C11 H23 N O2_7.145,0.0,0.0,0.0,0.0,21.4049,MAR,Health passed
+C14 H27 O P S_7.149,0.0,0.0,0.0,0.0,20.0984,MAR,Health passed
+Piperidine (2)_7.18,0.0,0.0,0.0,0.0,28.967,MAR,Health passed
+C22 H5 N7 O10 P2_7.184,0.0,0.0,0.0,0.0,19.1155,MAR,Health passed
+C10 H23 Cl N2_7.186,0.0,0.0,0.0,0.0,22.4705,MAR,Health passed
+C17 H34 Cl3 N S3_7.187,0.0,0.0,0.0,0.0,17.7079,MAR,Health passed
+C22 H19 Cl2 N5 O2_7.189,0.0,0.0,0.0,0.0,17.1122,MAR,Health passed
+C6 H13 N O3_7.202,0.0,0.0,0.0,0.0,22.832,MAR,Health passed
+118.08222_7.208,0.0,0.0,0.0,0.0,25.5777,MAR,Health passed
+C6 H8 N2 O2_7.218,0.0,0.0,0.0,0.0,21.7561,MAR,Health passed
+C8 H9 Cl N2 O3 S_7.222,0.0,0.0,0.0,0.0,24.4882,MAR,Health passed
+VALINE,0.0,0.0,0.0,0.0,29.8086,MAR,Health passed
+3-Buten-1-amine_7.223,0.0,0.0,0.0,0.0,27.0984,MAR,Health passed
+C6 H6 Cl N O3 S_7.225,0.0,0.0,0.0,0.0,24.6919,MAR,Health passed
+2-(Diethylamino)ethanol_7.231,0.0,0.0,0.0,0.0,24.4207,MAR,Health passed
+C9 H17 N O3_7.252,0.0,0.0,0.0,0.0,19.9568,MAR,Health passed
+C8 H15 N O2_7.268,0.0,0.0,0.0,0.0,22.5386,MAR,Health passed
+DEOXYCARNITINE,0.0,0.0,0.0,0.0,25.9841,MAR,Health passed
+C5 H2 N3 O5 P_7.322,0.0,0.0,0.0,0.0,25.7,MAR,Health passed
+PROPANOLAMINE_7.337,0.0,0.0,0.0,0.0,25.6515,MAR,Health passed
+150.13677_7.343,0.0,0.0,0.0,0.0,22.6083,MAR,Health passed
+C9 H20 N2 O3_7.36,0.0,0.0,0.0,0.0,17.6581,MAR,Health passed
+C6 H10 N2 O2_7.364,0.0,0.0,0.0,0.0,21.7545,MAR,Health passed
+4-Sulfanyldihydro-3(2H)-furanone_7.381,0.0,0.0,0.0,0.0,23.7741,MAR,Health passed
+C7 H14 N2 O3_7.381,0.0,0.0,0.0,0.0,18.7038,MAR,Health passed
+C7 H14 N2 O_7.383,0.0,0.0,0.0,0.0,19.5529,MAR,Health passed
+HOMOCYSTEINE,0.0,0.0,0.0,0.0,21.5829,MAR,Health passed
+4-guanidinobutanal_7.389,0.0,0.0,0.0,0.0,18.8364,MAR,Health passed
+PIPECOLATE,0.0,0.0,0.0,0.0,26.8212,MAR,Health passed
+C8 H15 N O4 S_7.402,0.0,0.0,0.0,0.0,19.1324,MAR,Health passed
+C3 H8 N10 O7_7.404,0.0,0.0,0.0,0.0,19.2124,MAR,Health passed
+4-hydroxy-3-methoxyamphetamine_7.405,0.0,0.0,0.0,0.0,21.6981,MAR,Health passed
+C11 H6 N3 O4 P_7.416,0.0,0.0,0.0,0.0,23.6915,MAR,Health passed
+C7 H4 Cl N3 O S_7.42,0.0,0.0,0.0,0.0,27.6215,MAR,Health passed
+C7 H11 N O2_7.422,0.0,0.0,0.0,0.0,18.6229,MAR,Health passed
+C8 H15 N O3 S_7.422,0.0,0.0,0.0,0.0,18.3335,MAR,Health passed
+288.04943_7.426,0.0,0.0,0.0,0.0,17.6559,MAR,Health passed
+C6 H10 O5_7.429,0.0,0.0,0.0,0.0,21.7636,MAR,Health passed
+C6 H6 O3_7.431,0.0,0.0,0.0,0.0,20.273,MAR,Health passed
+C6 H15 N O6_7.433,0.0,0.0,0.0,0.0,18.5839,MAR,Health passed
+C4 H4 O2_7.433,0.0,0.0,0.0,0.0,20.9505,MAR,Health passed
+C5 H4 O2_7.434,0.0,0.0,0.0,0.0,20.022,MAR,Health passed
+C3 H7 N O_7.436,0.0,0.0,0.0,0.0,26.277,MAR,Health passed
+C9 H3 N3 O10_7.439,0.0,0.0,0.0,0.0,19.7381,MAR,Health passed
+C4 H7 Cl N6 S3_7.441,0.0,0.0,0.0,0.0,22.8205,MAR,Health passed
+C11 H22 Cl N4 O5 P3 S_7.442,0.0,0.0,0.0,0.0,22.1776,MAR,Health passed
+C38 H34 N2 O14 S_7.444,0.0,0.0,0.0,0.0,19.3587,MAR,Health passed
+C5 H8 Cl N7 O3 P2_7.448,0.0,0.0,0.0,0.0,21.6778,MAR,Health passed
+C6 H8 O4_7.45,0.0,0.0,0.0,0.0,20.9622,MAR,Health passed
+C5 H5 N3 O4 P2_7.451,0.0,0.0,0.0,0.0,19.1054,MAR,Health passed
+C6 H9 N S2_7.451,0.0,0.0,0.0,0.0,21.1511,MAR,Health passed
+C12 H20 O10_7.453,0.0,0.0,0.0,0.0,20.9918,MAR,Health passed
+DA9185000_7.453,0.0,0.0,0.0,0.0,25.425,MAR,Health passed
+C11 H17 N3 O10 P2_7.454,0.0,0.0,0.0,0.0,21.4208,MAR,Health passed
+C18 H27 N8 O6 P3 S_7.454,0.0,0.0,0.0,0.0,17.9372,MAR,Health passed
+C13 H15 N3 O7 S_7.454,0.0,0.0,0.0,0.0,21.82,MAR,Health passed
+158.01782_7.454,0.0,0.0,0.0,0.0,23.7614,MAR,Health passed
+4-GUANIDINOBUTANOATE,0.0,0.0,0.0,0.0,20.2201,MAR,Health passed
+C6 H19 N3 O P2 S_7.455,0.0,0.0,0.0,0.0,20.9731,MAR,Health passed
+C17 H18 O8 S2_7.455,0.0,0.0,0.0,0.0,21.3078,MAR,Health passed
+C15 H28 N6 O15 P2_7.456,0.0,0.0,0.0,0.0,22.285,MAR,Health passed
+C5 H12 N O9 P S_7.456,0.0,0.0,0.0,0.0,20.162,MAR,Health passed
+C5 H11 N5 P2_7.456,0.0,0.0,0.0,0.0,21.3783,MAR,Health passed
+Ala-Leu_7.456,0.0,0.0,0.0,0.0,22.5218,MAR,Health passed
+C6 H11 N5 O9_7.457,0.0,0.0,0.0,0.0,22.2611,MAR,Health passed
+C18 H22 N3 O5 P S2_7.457,0.0,0.0,0.0,0.0,21.5191,MAR,Health passed
+227.5362_7.457,0.0,0.0,0.0,0.0,21.4506,MAR,Health passed
+207.02287_7.46,0.0,0.0,0.0,0.0,21.4289,MAR,Health passed
+C13 H9 N4 O4 P_7.462,0.0,0.0,0.0,0.0,23.8602,MAR,Health passed
+C8 H13 N O5_7.464,0.0,0.0,0.0,0.0,20.6133,MAR,Health passed
+C9 H18 N4 O3_7.466,0.0,0.0,0.0,0.0,18.6349,MAR,Health passed
+178.53105_7.466,0.0,0.0,0.0,0.0,22.0138,MAR,Health passed
+"2,4,6-Octatriyn-1-ol_7.467",0.0,0.0,0.0,0.0,26.4959,MAR,Health passed
+C7 H6_7.467,0.0,0.0,0.0,0.0,22.8507,MAR,Health passed
+Indole_7.468,0.0,0.0,0.0,0.0,20.9268,MAR,Health passed
+Benzenol_7.468,0.0,0.0,0.0,0.0,26.3723,MAR,Health passed
+4-Hydroxybenzaldehyde_7.468,0.0,0.0,0.0,0.0,24.5723,MAR,Health passed
+N-Benzylformamide_7.468,0.0,0.0,0.0,0.0,26.5311,MAR,Health passed
+2-Hydroxycinnamic acid_7.468,0.0,0.0,0.0,0.0,29.8559,MAR,Health passed
+phenylpropiolic acid_7.469,0.0,0.0,0.0,0.0,23.4673,MAR,Health passed
+C8 H8 O_7.47,0.0,0.0,0.0,0.0,20.5748,MAR,Health passed
+TYROSINE,0.0,0.0,0.0,0.0,29.6891,MAR,Health passed
+C6 H4 Cl N7 P2_7.482,0.0,0.0,0.0,0.0,22.7817,MAR,Health passed
+C14 H6 Cl N4 O P_7.483,0.0,0.0,0.0,0.0,21.449,MAR,Health passed
+Stachydrine_7.485,0.0,0.0,0.0,0.0,29.7623,MAR,Health passed
+N-Acetylleucylleucine_7.492,0.0,0.0,0.0,0.0,22.3342,MAR,Health passed
+C12 H22 N2 O5_7.495,0.0,0.0,0.0,0.0,21.0267,MAR,Health passed
+Allysine_7.498,0.0,0.0,0.0,0.0,22.7954,MAR,Health passed
+TRIGONELLINE,0.0,0.0,0.0,0.0,22.5224,MAR,Health passed
+C4 H8 N6 O4_7.501,0.0,0.0,0.0,0.0,17.3597,MAR,Health passed
+C10 H20 N2 O3_7.51,0.0,0.0,0.0,0.0,19.3755,MAR,Health passed
+C7 H15 N O3_7.514,0.0,0.0,0.0,0.0,29.3999,MAR,Health passed
+C7 H13 N O3_7.549,0.0,0.0,0.0,0.0,23.9722,MAR,Health passed
+C4 H11 N O2_7.574,0.0,0.0,0.0,0.0,19.7881,MAR,Health passed
+C9 H22 N2 O4_7.602,0.0,0.0,0.0,0.0,18.9494,MAR,Health passed
+BETAINE,0.0,0.0,0.0,0.0,29.6457,MAR,Health passed
+C12 H24 N2 O4_7.617,0.0,0.0,0.0,0.0,19.7544,MAR,Health passed
+C10 H22 N2 O4_7.625,0.0,0.0,0.0,0.0,24.7516,MAR,Health passed
+C8 H16 N8 O2_7.625,0.0,0.0,0.0,0.0,20.08,MAR,Health passed
+C2 H8 Cl N6 O2 P S_7.666,0.0,0.0,0.0,0.0,22.8111,MAR,Health passed
+C10 H11 N O2_7.667,0.0,0.0,0.0,0.0,20.1223,MAR,Health passed
+C4 H7 N_7.669,0.0,0.0,0.0,0.0,24.3433,MAR,Health passed
+PROLINE,0.0,0.0,0.0,0.0,29.4785,MAR,Health passed
+C16 H21 N3 O7 S_7.675,0.0,0.0,0.0,0.0,20.4977,MAR,Health passed
+C7 H11 Cl N8 O P2_7.675,0.0,0.0,0.0,0.0,20.7305,MAR,Health passed
+230.12636_7.677,0.0,0.0,0.0,0.0,18.1197,MAR,Health passed
+C8 H Cl N3 P_7.678,0.0,0.0,0.0,0.0,20.9123,MAR,Health passed
+C9 H18 N2 O3_7.685,0.0,0.0,0.0,0.0,16.8432,MAR,Health passed
+4-chlorobenzenesulfonylurea_7.701,0.0,0.0,0.0,0.0,19.9027,MAR,Health passed
+N-METHYL-ALANINE,0.0,0.0,0.0,0.0,24.3281,MAR,Health passed
+C14 H31 O P S_7.708,0.0,0.0,0.0,0.0,18.0635,MAR,Health passed
+C7 H13 N O3_7.73,0.0,0.0,0.0,0.0,19.7507,MAR,Health passed
+C10 H9 N O_7.739,0.0,0.0,0.0,0.0,18.8159,MAR,Health passed
+L-CARNITINE,0.0,0.0,0.0,0.0,29.4034,MAR,Health passed
+C9 H27 N10 O P_7.759,0.0,0.0,0.0,0.0,17.4262,MAR,Health passed
+CREATINE (peak 2),0.0,0.0,0.0,0.0,27.892,MAR,Health passed
+Dihydrothymine (2)_7.822,0.0,0.0,0.0,0.0,23.805,MAR,Health passed
+C6 H7 N_7.851,0.0,0.0,0.0,0.0,18.2252,MAR,Health passed
+C4 H11 N O_7.852,0.0,0.0,0.0,0.0,18.6261,MAR,Health passed
+N-METHYLGLUTAMATE,0.0,0.0,0.0,0.0,18.1304,MAR,Health passed
+C10 H16 N2 O4_7.883,0.0,0.0,0.0,0.0,21.837,MAR,Health passed
+C13 H21 Cl N3 O9 P_7.884,0.0,0.0,0.0,0.0,22.4673,MAR,Health passed
+CREATININE,0.0,0.0,0.0,0.0,27.621,MAR,Health passed
+C6 H11 Cl O4 P2_7.886,0.0,0.0,0.0,0.0,21.0514,MAR,Health passed
+C6 H11 N O3_7.888,0.0,0.0,0.0,0.0,17.793,MAR,Health passed
+C4 H11 Cl N8 O3 P2_7.891,0.0,0.0,0.0,0.0,20.1271,MAR,Health passed
+C6 H5 Cl N2 O3 S_7.904,0.0,0.0,0.0,0.0,22.0981,MAR,Health passed
+CHOLINE,0.0,0.0,0.0,0.0,28.5477,MAR,Health passed
+beta-Alanine_7.906,0.0,0.0,0.0,0.0,26.1552,MAR,Health passed
+242.17601_7.907,0.0,0.0,0.0,0.0,19.8061,MAR,Health passed
+C7 H8 N2 O_7.931,0.0,0.0,0.0,0.0,19.8351,MAR,Health passed
+C10 H16 N6 O9_7.932,0.0,0.0,0.0,0.0,16.726,MAR,Health passed
+C5 H9 N O3_7.945,0.0,0.0,0.0,0.0,22.6754,MAR,Health passed
+C8 H14 N6 O2_7.951,0.0,0.0,0.0,0.0,24.6564,MAR,Health passed
+C2 H6 Cl N O3 P2_8.005,0.0,0.0,0.0,0.0,18.8218,MAR,Health passed
+C5 H Cl N2 O S_8.025,0.0,0.0,0.0,0.0,26.6042,MAR,Health passed
+C8 H6 Cl O3 P_8.026,0.0,0.0,0.0,0.0,20.5829,MAR,Health passed
+C3 H8 Cl P S2_8.032,0.0,0.0,0.0,0.0,22.7601,MAR,Health passed
+174.94714_8.039,0.0,0.0,0.0,0.0,22.0989,MAR,Health passed
+C13 H18 N8 O10 S_8.061,0.0,0.0,0.0,0.0,18.7218,MAR,Health passed
+C13 H17 Cl O12 S_8.078,0.0,0.0,0.0,0.0,18.1901,MAR,Health passed
+108.01522_8.29,0.0,0.0,0.0,0.0,29.8113,MAR,Health passed
+C8 H14 N2 O5_8.327,0.0,0.0,0.0,0.0,22.8932,MAR,Health passed
+C19 H25 O7 P S2_8.371,0.0,0.0,0.0,0.0,17.1742,MAR,Health passed
+C14 H16 N O8 P_8.397,0.0,0.0,0.0,0.0,18.1125,MAR,Health passed
+178.53093_8.408,0.0,0.0,0.0,0.0,18.043,MAR,Health passed
+150.50838_8.424,0.0,0.0,0.0,0.0,20.1108,MAR,Health passed
+C4 H12 N5 O15 P_8.433,0.0,0.0,0.0,0.0,17.6196,MAR,Health passed
+C7 H17 N7 O5 S3_8.436,0.0,0.0,0.0,0.0,17.956,MAR,Health passed
+C4 H10 N2 O3 S_8.436,0.0,0.0,0.0,0.0,20.8188,MAR,Health passed
+C12 H20 O4 P2 S3_8.438,0.0,0.0,0.0,0.0,19.7613,MAR,Health passed
+C8 H3 N O5_8.439,0.0,0.0,0.0,0.0,19.7611,MAR,Health passed
+C4 H4 N2 O12 S_8.44,0.0,0.0,0.0,0.0,22.7604,MAR,Health passed
+N-ALPHA-ACETYLLYSINE,0.0,0.0,0.0,0.0,20.4647,MAR,Health passed
+C3 H7 O7 P S_8.441,0.0,0.0,0.0,0.0,20.2517,MAR,Health passed
+C4 H8 N10 O P2 S_8.443,0.0,0.0,0.0,0.0,21.1133,MAR,Health passed
+C10 H8 N9 O3 P S3_8.444,0.0,0.0,0.0,0.0,20.4359,MAR,Health passed
+C17 H26 Cl N10 O17 P S3_8.445,0.0,0.0,0.0,0.0,17.55,MAR,Health passed
+C13 H4 N3 O3 P_8.445,0.0,0.0,0.0,0.0,21.4117,MAR,Health passed
+C H3 Cl N8 P2 S_8.447,0.0,0.0,0.0,0.0,22.0078,MAR,Health passed
+TAURINE,0.0,0.0,0.0,0.0,27.6132,MAR,Health passed
+139.49873_8.447,0.0,0.0,0.0,0.0,24.8875,MAR,Health passed
+130.49346_8.447,0.0,0.0,0.0,0.0,24.8908,MAR,Health passed
+C10 H11 N2 O5 P S_8.447,0.0,0.0,0.0,0.0,25.9367,MAR,Health passed
+C6 H5 O5 P S_8.448,0.0,0.0,0.0,0.0,25.6325,MAR,Health passed
+172.48745_8.448,0.0,0.0,0.0,0.0,22.3547,MAR,Health passed
+C8 H12 N O4 P3_8.449,0.0,0.0,0.0,0.0,24.8352,MAR,Health passed
+C8 H12 N O8 P S2_8.449,0.0,0.0,0.0,0.0,21.6625,MAR,Health passed
+C8 H8 N O5 P S_8.449,0.0,0.0,0.0,0.0,26.5145,MAR,Health passed
+138.50108_8.449,0.0,0.0,0.0,0.0,22.2116,MAR,Health passed
+Bisphenol S_8.45,0.0,0.0,0.0,0.0,22.5047,MAR,Health passed
+METHIONINE SULFONE,0.0,0.0,0.0,0.0,20.8753,MAR,Health passed
+C5 H3 N4 P_8.46,0.0,0.0,0.0,0.0,22.0279,MAR,Health passed
+AMINOADIPATE,0.0,0.0,0.0,0.0,22.0487,MAR,Health passed
+C6 H15 N O3_8.602,0.0,0.0,0.0,0.0,22.3819,MAR,Health passed
+C6 H11 N O3_8.622,0.0,0.0,0.0,0.0,20.1088,MAR,Health passed
+C4 H7 N O_8.653,0.0,0.0,0.0,0.0,22.4335,MAR,Health passed
+TRANS-4-HYDROXY-L-PROLINE,0.0,0.0,0.0,0.0,27.4606,MAR,Health passed
+C8 H11 N O3 S_8.659,0.0,0.0,0.0,0.0,22.7515,MAR,Health passed
+C6 H18 N3 O5 P3 S_8.661,0.0,0.0,0.0,0.0,21.6478,MAR,Health passed
+C13 H14 O13_8.661,0.0,0.0,0.0,0.0,19.9659,MAR,Health passed
+168.50906_8.663,0.0,0.0,0.0,0.0,21.4752,MAR,Health passed
+C5 H9 N3 O P2_8.664,0.0,0.0,0.0,0.0,19.7342,MAR,Health passed
+C5 H11 N O3_8.672,0.0,0.0,0.0,0.0,20.6075,MAR,Health passed
+CREATINE (peak 3)_8.71,0.0,0.0,0.0,0.0,26.6623,MAR,Health passed
+C18 H23 N8 O7 P S2_8.77,0.0,0.0,0.0,0.0,19.7291,MAR,Health passed
+C18 H27 Cl N7 O12 P_8.77,0.0,0.0,0.0,0.0,18.5696,MAR,Health passed
+Dihydrothymine (3)_8.773,0.0,0.0,0.0,0.0,26.3352,MAR,Health passed
+158.0178_8.791,0.0,0.0,0.0,0.0,23.8969,MAR,Health passed
+C7 H16 N7 O6 P S_8.794,0.0,0.0,0.0,0.0,23.032,MAR,Health passed
+C7 H10 N8 O3 P2_8.798,0.0,0.0,0.0,0.0,23.967,MAR,Health passed
+178.53099_8.803,0.0,0.0,0.0,0.0,23.1008,MAR,Health passed
+C7 H14 N2 O3_8.855,0.0,0.0,0.0,0.0,22.139,MAR,Health passed
+C4 H13 N10 O P_8.896,0.0,0.0,0.0,0.0,20.5152,MAR,Health passed
+THREONINE,0.0,0.0,0.0,0.0,27.7809,MAR,Health passed
+C3 H7 N O_8.903,0.0,0.0,0.0,0.0,23.3319,MAR,Health passed
+C3 H5 N6 O16 P3_8.98,0.0,0.0,0.0,0.0,22.0412,MAR,Health passed
+C10 H20 O8_8.989,0.0,0.0,0.0,0.0,21.6984,MAR,Health passed
+C8 H Cl N3 O2 P_8.99,0.0,0.0,0.0,0.0,22.0481,MAR,Health passed
+483.99778_8.996,0.0,0.0,0.0,0.0,22.3338,MAR,Health passed
+130.04585_8.999,0.0,0.0,0.0,0.0,22.2816,MAR,Health passed
+Tetrahydro-5-oxo-2- furancarboxyli_9.002,0.0,0.0,0.0,0.0,29.7982,MAR,Health passed
+C11 H12 N2 O9 S_9.002,0.0,0.0,0.0,0.0,21.2752,MAR,Health passed
+C4 H5 N O_9.002,0.0,0.0,0.0,0.0,25.7535,MAR,Health passed
+GLUTAMATE,0.0,0.0,0.0,0.0,30.0075,MAR,Health passed
+C4 H4 N8 O P2_9.003,0.0,0.0,0.0,0.0,22.3686,MAR,Health passed
+L-ALANINE,0.0,0.0,0.0,0.0,29.7633,MAR,Health passed
+C4 H9 N O3 S_9.019,0.0,0.0,0.0,0.0,22.2896,MAR,Health passed
+1-AMINOCYCLOPROPANECARBOXYLATE,0.0,0.0,0.0,0.0,27.3184,MAR,Health passed
+C23 H26 N3 O14 P_9.064,0.0,0.0,0.0,0.0,18.9288,MAR,Health passed
+C3 H6 N7 O3 P_9.096,0.0,0.0,0.0,0.0,25.0291,MAR,Health passed
+HOMOSERINE,0.0,0.0,0.0,0.0,29.7402,MAR,Health passed
+C3 H7 N O_9.102,0.0,0.0,0.0,0.0,25.4234,MAR,Health passed
+C7 H14 N2 O4_9.105,0.0,0.0,0.0,0.0,20.5331,MAR,Health passed
+C3 H4 N8 P2_9.108,0.0,0.0,0.0,0.0,21.1472,MAR,Health passed
+C10 H16 N2 O4_9.112,0.0,0.0,0.0,0.0,25.881,MAR,Health passed
+C5 H11 N O3_9.163,0.0,0.0,0.0,0.0,21.9384,MAR,Health passed
+C7 H12 N2 O5_9.166,0.0,0.0,0.0,0.0,23.1644,MAR,Health passed
+C7 H12 N2 O3_9.208,0.0,0.0,0.0,0.0,19.3465,MAR,Health passed
+C6 H10 N2 O5_9.307,0.0,0.0,0.0,0.0,21.152,MAR,Health passed
+C9 H15 N3 O2 S_9.318,0.0,0.0,0.0,0.0,21.5238,MAR,Health passed
+C9 H15 N3 O3 S_9.325,0.0,0.0,0.0,0.0,21.3261,MAR,Health passed
+122.5416_9.33,0.0,0.0,0.0,0.0,21.2866,MAR,Health passed
+C5 H14 N O6 P_9.346,0.0,0.0,0.0,0.0,20.4785,MAR,Health passed
+METHIONINE SULFOXIDE,0.0,0.0,0.0,0.0,24.6225,MAR,Health passed
+C6 H5 Cl N2 O4 S_9.393,0.0,0.0,0.0,0.0,21.3179,MAR,Health passed
+C8 H19 N O5_9.393,0.0,0.0,0.0,0.0,24.144,MAR,Health passed
+C31 H11 N6 O P S_9.451,0.0,0.0,0.0,0.0,21.3856,MAR,Health passed
+1092.09114_9.458,0.0,0.0,0.0,0.0,21.6024,MAR,Health passed
+C3 H4 N5 P_9.458,0.0,0.0,0.0,0.0,22.356,MAR,Health passed
+C5 H15 N8 O6 P S_9.46,0.0,0.0,0.0,0.0,22.987,MAR,Health passed
+C8 H7 N3 O4 S_9.46,0.0,0.0,0.0,0.0,23.8463,MAR,Health passed
+120.50738_9.46,0.0,0.0,0.0,0.0,24.051,MAR,Health passed
+C4 H5 N O_9.46,0.0,0.0,0.0,0.0,27.4994,MAR,Health passed
+GLUTAMINE,0.0,0.0,0.0,0.0,32.0942,MAR,Health passed
+C18 H25 Cl N4 O10_9.462,0.0,0.0,0.0,0.0,22.3662,MAR,Health passed
+C20 H21 P_9.464,0.0,0.0,0.0,0.0,21.5381,MAR,Health passed
+Nitrosoguvacoline (2)_9.465,0.0,0.0,0.0,0.0,24.0661,MAR,Health passed
+�-L-Glutamyl-L-glutamine_9.482,0.0,0.0,0.0,0.0,24.9548,MAR,Health passed
+C7 H15 N3 O3_9.52,0.0,0.0,0.0,0.0,20.5851,MAR,Health passed
+DIETHANOLAMINE,0.0,0.0,0.0,0.0,21.2619,MAR,Health passed
+C8 H14 N2 O6_9.592,0.0,0.0,0.0,0.0,20.8537,MAR,Health passed
+GUANIDINOSUCCINATE,0.0,0.0,0.0,0.0,21.208,MAR,Health passed
+C5 H11 N O4_9.634,0.0,0.0,0.0,0.0,21.593,MAR,Health passed
+GUANIDINOACETATE,0.0,0.0,0.0,0.0,24.8525,MAR,Health passed
+C8 H17 N O8 S_9.645,0.0,0.0,0.0,0.0,19.8954,MAR,Health passed
+GLYCINE,0.0,0.0,0.0,0.0,28.5479,MAR,Health passed
+C3 H3 N9 P2_9.699,0.0,0.0,0.0,0.0,21.634,MAR,Health passed
+C5 H8 N10 O3 P2_9.709,0.0,0.0,0.0,0.0,19.8354,MAR,Health passed
+C3 H6 N2 O_9.71,0.0,0.0,0.0,0.0,23.2178,MAR,Health passed
+ASPARAGINE,0.0,0.0,0.0,0.0,27.885,MAR,Health passed
+C4 H5 N O3_9.712,0.0,0.0,0.0,0.0,27.8697,MAR,Health passed
+C6 H12 N2 O_9.718,0.0,0.0,0.0,0.0,18.6828,MAR,Health passed
+C2 H2 N8 O_9.744,0.0,0.0,0.0,0.0,20.9898,MAR,Health passed
+C7 H12 N2 O4_9.752,0.0,0.0,0.0,0.0,19.6588,MAR,Health passed
+SERINE,0.0,0.0,0.0,0.0,28.691,MAR,Health passed
+dehydroalanine_9.763,0.0,0.0,0.0,0.0,24.491,MAR,Health passed
+C6 H13 N O4_9.794,0.0,0.0,0.0,0.0,20.1421,MAR,Health passed
+Phosphoric acid_9.906,0.0,0.0,0.0,0.0,20.8776,MAR,Health passed
+CITRULLINE,0.0,0.0,0.0,0.0,28.2124,MAR,Health passed
+4-Methylene-L-glutamine_9.96,0.0,0.0,0.0,0.0,28.2095,MAR,Health passed
+C5 H8 N2 O_9.962,0.0,0.0,0.0,0.0,22.1883,MAR,Health passed
+C12 H23 P3_9.97,0.0,0.0,0.0,0.0,20.9297,MAR,Health passed
+C7 H12 N2 O3_9.989,0.0,0.0,0.0,0.0,18.6694,MAR,Health passed
+C6 H10 N2 O4_10.002,0.0,0.0,0.0,0.0,20.1844,MAR,Health passed
+C6 H12 N2 O4_10.009,0.0,0.0,0.0,0.0,21.169,MAR,Health passed
+C12 H17 N P2_10.019,0.0,0.0,0.0,0.0,20.3042,MAR,Health passed
+C7 H12 N2 O5_10.025,0.0,0.0,0.0,0.0,19.8934,MAR,Health passed
+233.9491_10.047,0.0,0.0,0.0,0.0,19.9949,MAR,Health passed
+C13 H23 N3 O S2_10.086,0.0,0.0,0.0,0.0,20.1637,MAR,Health passed
+C6 H9 O4 P_10.141,0.0,0.0,0.0,0.0,21.1725,MAR,Health passed
+L-alpha-Glycerylphosphorylcholine_10.144,0.0,0.0,0.0,0.0,24.1625,MAR,Health passed
+C5 H18 N6 O6 P2 S_10.145,0.0,0.0,0.0,0.0,21.3409,MAR,Health passed
+C5 H7 N O3_10.147,0.0,0.0,0.0,0.0,21.6976,MAR,Health passed
+1939.42893_10.159,0.0,0.0,0.0,0.0,19.5771,MAR,Health passed
+C4 H10 N2 O6_10.196,0.0,0.0,0.0,0.0,17.3977,MAR,Health passed
+1531.5033_10.198,0.0,0.0,0.0,0.0,20.3131,MAR,Health passed
+C3 H2 Cl O10 P3 S_10.199,0.0,0.0,0.0,0.0,19.212,MAR,Health passed
+1687.54354_10.201,0.0,0.0,0.0,0.0,20.2171,MAR,Health passed
+C50 H110 N5 P3 S3_10.212,0.0,0.0,0.0,0.0,19.8455,MAR,Health passed
+319.86088_10.212,0.0,0.0,0.0,0.0,19.9704,MAR,Health passed
+C3 H2 Cl N6 O5 P3 S3_10.213,0.0,0.0,0.0,0.0,20.0161,MAR,Health passed
+1803.45332_10.216,0.0,0.0,0.0,0.0,20.0841,MAR,Health passed
+C52 H96 Cl N7 O3_10.217,0.0,0.0,0.0,0.0,20.3621,MAR,Health passed
+1619.55714_10.217,0.0,0.0,0.0,0.0,20.0075,MAR,Health passed
+205.87851_10.217,0.0,0.0,0.0,0.0,20.4042,MAR,Health passed
+C7 H Cl N4 O10 P2 S3_10.217,0.0,0.0,0.0,0.0,20.3473,MAR,Health passed
+387.84817_10.217,0.0,0.0,0.0,0.0,19.0344,MAR,Health passed
+1667.47846_10.217,0.0,0.0,0.0,0.0,20.2497,MAR,Health passed
+C11 H4 N2 O11 P2 S5_10.218,0.0,0.0,0.0,0.0,20.3883,MAR,Health passed
+1551.56897_10.218,0.0,0.0,0.0,0.0,19.9419,MAR,Health passed
+C7 H9 N2 O16 P3 S5_10.218,0.0,0.0,0.0,0.0,20.4076,MAR,Health passed
+C4 H Cl O6 P2 S_10.219,0.0,0.0,0.0,0.0,22.8725,MAR,Health passed
+C7 H3 Cl2 N8 O17 P3 S2_10.219,0.0,0.0,0.0,0.0,20.4731,MAR,Health passed
+335.83452_10.219,0.0,0.0,0.0,0.0,17.6916,MAR,Health passed
+C2 H N3 O5 P2_10.219,0.0,0.0,0.0,0.0,18.4565,MAR,Health passed
+341.8532_10.219,0.0,0.0,0.0,0.0,22.1369,MAR,Health passed
+C11 H20 N2 O3_10.22,0.0,0.0,0.0,0.0,17.4727,MAR,Health passed
+833.73915_10.22,0.0,0.0,0.0,0.0,20.4572,MAR,Health passed
+C5 H Cl N2 O12 P2 S_10.22,0.0,0.0,0.0,0.0,22.4588,MAR,Health passed
+765.75162_10.22,0.0,0.0,0.0,0.0,20.4651,MAR,Health passed
+C6 H2 Cl N6 O8 P3 S2_10.221,0.0,0.0,0.0,0.0,22.4297,MAR,Health passed
+121.91715_10.221,0.0,0.0,0.0,0.0,25.0624,MAR,Health passed
+189.90453_10.221,0.0,0.0,0.0,0.0,23.6061,MAR,Health passed
+C8 H8 N2 O12 P2 S5_10.222,0.0,0.0,0.0,0.0,22.1406,MAR,Health passed
+C10 H4 N6 O3_10.222,0.0,0.0,0.0,0.0,22.0518,MAR,Health passed
+C14 H2 Cl N2 O16 P3 S_10.223,0.0,0.0,0.0,0.0,21.9522,MAR,Health passed
+257.89206_10.223,0.0,0.0,0.0,0.0,25.2826,MAR,Health passed
+C17 H2 N2 O18 S5_10.223,0.0,0.0,0.0,0.0,21.7598,MAR,Health passed
+78.98236_10.224,0.0,0.0,0.0,0.0,22.0713,MAR,Health passed
+C6 H O10 P3_10.224,0.0,0.0,0.0,0.0,24.1748,MAR,Health passed
+C25 H5 O14 P3 S4_10.224,0.0,0.0,0.0,0.0,21.7096,MAR,Health passed
+C56 H107 N O3 P2_10.225,0.0,0.0,0.0,0.0,20.0358,MAR,Health passed
+C5 H5 N2 O9 P3 S2_10.225,0.0,0.0,0.0,0.0,24.2125,MAR,Health passed
+C22 H4 N4 O17 P2 S5_10.225,0.0,0.0,0.0,0.0,21.5519,MAR,Health passed
+885.75266_10.226,0.0,0.0,0.0,0.0,21.2818,MAR,Health passed
+C11 H4 N4 O5 P2 S4_10.226,0.0,0.0,0.0,0.0,23.9132,MAR,Health passed
+1635.53014_10.226,0.0,0.0,0.0,0.0,21.3422,MAR,Health passed
+767.79738_10.227,0.0,0.0,0.0,0.0,20.2307,MAR,Health passed
+C7 H N8 O11 P3 S2_10.227,0.0,0.0,0.0,0.0,23.4312,MAR,Health passed
+1907.48015_10.227,0.0,0.0,0.0,0.0,20.594,MAR,Health passed
+1927.54554_10.227,0.0,0.0,0.0,0.0,19.7295,MAR,Health passed
+105.94324_10.228,0.0,0.0,0.0,0.0,25.3545,MAR,Health passed
+C33 H5 N2 O17 P3 S5_10.228,0.0,0.0,0.0,0.0,20.754,MAR,Health passed
+1771.50521_10.228,0.0,0.0,0.0,0.0,21.0286,MAR,Health passed
+C6 H5 N10 O10 P3 S4_10.229,0.0,0.0,0.0,0.0,23.0913,MAR,Health passed
+C15 H9 O18 P3 S3_10.23,0.0,0.0,0.0,0.0,22.7515,MAR,Health passed
+C3 H N2 O P3_10.23,0.0,0.0,0.0,0.0,24.6245,MAR,Health passed
+835.78487_10.23,0.0,0.0,0.0,0.0,20.5331,MAR,Health passed
+1499.55542_10.231,0.0,0.0,0.0,0.0,21.679,MAR,Health passed
+1671.56923_10.231,0.0,0.0,0.0,0.0,19.8575,MAR,Health passed
+733.80376_10.232,0.0,0.0,0.0,0.0,22.529,MAR,Health passed
+877.76543_10.232,0.0,0.0,0.0,0.0,19.4163,MAR,Health passed
+C18 H3 N6 O14 P3 S2_10.232,0.0,0.0,0.0,0.0,20.0267,MAR,Health passed
+1467.60738_10.232,0.0,0.0,0.0,0.0,22.3915,MAR,Health passed
+241.91809_10.233,0.0,0.0,0.0,0.0,27.2718,MAR,Health passed
+C21 H5 N6 O15 P3 S4_10.234,0.0,0.0,0.0,0.0,22.1627,MAR,Health passed
+1603.58236_10.235,0.0,0.0,0.0,0.0,22.1226,MAR,Health passed
+C3 H5 O11 P3_10.235,0.0,0.0,0.0,0.0,25.5129,MAR,Health passed
+869.77868_10.235,0.0,0.0,0.0,0.0,21.9008,MAR,Health passed
+1739.55735_10.236,0.0,0.0,0.0,0.0,21.6964,MAR,Health passed
+1875.53247_10.237,0.0,0.0,0.0,0.0,21.3732,MAR,Health passed
+C6 H5 O13 P3_10.237,0.0,0.0,0.0,0.0,25.4911,MAR,Health passed
+929.77898_10.238,0.0,0.0,0.0,0.0,20.2162,MAR,Health passed
+937.76616_10.238,0.0,0.0,0.0,0.0,21.4798,MAR,Health passed
+725.81666_10.238,0.0,0.0,0.0,0.0,20.1211,MAR,Health passed
+1451.63338_10.238,0.0,0.0,0.0,0.0,20.1735,MAR,Health passed
+C5 H9 N2 O12 P3 S2_10.238,0.0,0.0,0.0,0.0,25.177,MAR,Health passed
+759.8104_10.239,0.0,0.0,0.0,0.0,20.5154,MAR,Health passed
+C11 H5 N2 O14 P3 S_10.239,0.0,0.0,0.0,0.0,24.5941,MAR,Health passed
+581.85502_10.24,0.0,0.0,0.0,0.0,24.1073,MAR,Health passed
+C16 H3 N6 O17 P3 S_10.241,0.0,0.0,0.0,0.0,21.5663,MAR,Health passed
+1519.62078_10.241,0.0,0.0,0.0,0.0,20.4826,MAR,Health passed
+1655.59594_10.242,0.0,0.0,0.0,0.0,20.5697,MAR,Health passed
+1587.60829_10.242,0.0,0.0,0.0,0.0,20.491,MAR,Health passed
+1791.57069_10.242,0.0,0.0,0.0,0.0,20.4735,MAR,Health passed
+1723.58319_10.242,0.0,0.0,0.0,0.0,20.4851,MAR,Health passed
+C15 H4 N6 O14 P2 S3_10.243,0.0,0.0,0.0,0.0,23.7477,MAR,Health passed
+717.82983_10.245,0.0,0.0,0.0,0.0,23.4432,MAR,Health passed
+1367.67206_10.245,0.0,0.0,0.0,0.0,20.0144,MAR,Health passed
+785.81718_10.247,0.0,0.0,0.0,0.0,23.1895,MAR,Health passed
+921.7922_10.247,0.0,0.0,0.0,0.0,22.4864,MAR,Health passed
+1435.65971_10.247,0.0,0.0,0.0,0.0,23.5019,MAR,Health passed
+1571.63445_10.248,0.0,0.0,0.0,0.0,23.0367,MAR,Health passed
+1707.60935_10.249,0.0,0.0,0.0,0.0,22.6272,MAR,Health passed
+861.7922_10.249,0.0,0.0,0.0,0.0,20.4478,MAR,Health passed
+1911.57165_10.249,0.0,0.0,0.0,0.0,20.2783,MAR,Health passed
+853.80468_10.25,0.0,0.0,0.0,0.0,22.8261,MAR,Health passed
+793.80401_10.25,0.0,0.0,0.0,0.0,20.5511,MAR,Health passed
+1503.64679_10.25,0.0,0.0,0.0,0.0,20.8757,MAR,Health passed
+989.77968_10.251,0.0,0.0,0.0,0.0,21.794,MAR,Health passed
+1843.58439_10.251,0.0,0.0,0.0,0.0,22.2705,MAR,Health passed
+1979.55927_10.251,0.0,0.0,0.0,0.0,21.7299,MAR,Health passed
+1639.6217_10.252,0.0,0.0,0.0,0.0,21.02,MAR,Health passed
+C62 H114 N3 O16 P S3_10.255,0.0,0.0,0.0,0.0,20.8184,MAR,Health passed
+1775.59673_10.256,0.0,0.0,0.0,0.0,20.7944,MAR,Health passed
+827.79766_10.256,0.0,0.0,0.0,0.0,20.5311,MAR,Health passed
+895.78526_10.257,0.0,0.0,0.0,0.0,20.3602,MAR,Health passed
+641.85542_10.258,0.0,0.0,0.0,0.0,20.7115,MAR,Health passed
+1419.68542_10.262,0.0,0.0,0.0,0.0,21.9769,MAR,Health passed
+1351.69791_10.263,0.0,0.0,0.0,0.0,21.5488,MAR,Health passed
+1487.67295_10.263,0.0,0.0,0.0,0.0,22.3046,MAR,Health passed
+1895.59775_10.263,0.0,0.0,0.0,0.0,21.6239,MAR,Health passed
+1555.66033_10.266,0.0,0.0,0.0,0.0,22.2762,MAR,Health passed
+1963.58527_10.266,0.0,0.0,0.0,0.0,21.5192,MAR,Health passed
+1759.62255_10.266,0.0,0.0,0.0,0.0,21.9513,MAR,Health passed
+1827.61054_10.266,0.0,0.0,0.0,0.0,22.212,MAR,Health passed
+1623.6478_10.267,0.0,0.0,0.0,0.0,22.2286,MAR,Health passed
+1691.63515_10.267,0.0,0.0,0.0,0.0,22.0666,MAR,Health passed
+C7 H8 N6 O4_10.373,0.0,0.0,0.0,0.0,26.8094,MAR,Health passed
+C6 H6 O14 P2_10.379,0.0,0.0,0.0,0.0,23.832,MAR,Health passed
+C4 H4 O7 P2_10.492,0.0,0.0,0.0,0.0,31.9128,MAR,Health passed
+89.96928_10.546,0.0,0.0,0.0,0.0,31.0025,MAR,Health passed
+104.03499_10.663,0.0,0.0,0.0,0.0,26.3674,MAR,Health passed
+C7 H8 N6 O4_10.729,0.0,0.0,0.0,0.0,26.7217,MAR,Health passed
+104.03498_10.96,0.0,0.0,0.0,0.0,25.5641,MAR,Health passed
+C7 H8 N6 O4_10.981,0.0,0.0,0.0,0.0,26.3671,MAR,Health passed
+C9 H16 N4 O5_11.342,0.0,0.0,0.0,0.0,16.6993,MAR,Health passed
+C7 H13 N3 O5_11.44,0.0,0.0,0.0,0.0,17.398,MAR,Health passed
+C8 H14 N4 O5_11.603,0.0,0.0,0.0,0.0,18.4436,MAR,Health passed
+C41 H70 N5 O15 P_11.619,0.0,0.0,0.0,0.0,20.355,MAR,Health passed
+88.06119_11.726,0.0,0.0,0.0,0.0,18.5003,MAR,Health passed
+C44 H74 N5 O11 P3_11.775,0.0,0.0,0.0,0.0,23.6104,MAR,Health passed
+CYSTINE,0.0,0.0,0.0,0.0,24.5562,MAR,Health passed
+C43 H75 N3 O12 P2 S_12.09,0.0,0.0,0.0,0.0,19.829,MAR,Health passed
+120.01189_12.097,0.0,0.0,0.0,0.0,20.8051,MAR,Health passed
+C24 H49 N6 O9 P_12.599,0.0,0.0,0.0,0.0,16.9799,MAR,Health passed
+C10 H20 O9_12.872,0.0,0.0,0.0,0.0,20.5942,MAR,Health passed
+SYMMETRIC DIMETHYLARGININE (SDMA),0.0,0.0,0.0,0.0,22.5289,MAR,Health passed
+78.06864_13.119,0.0,0.0,0.0,0.0,20.5551,MAR,Health passed
+C27 H40 N8 O6_13.186,0.0,0.0,0.0,0.0,20.3383,MAR,Health passed
+C9 H16 N4 O3_13.199,0.0,0.0,0.0,0.0,20.5634,MAR,Health passed
+"ASYMMETRIC N,N-DIMETHYLARGININE (ADMA)",0.0,0.0,0.0,0.0,23.0396,MAR,Health passed
+151.57707_13.273,0.0,0.0,0.0,0.0,22.1152,MAR,Health passed
+C11 H21 N5 O5_13.277,0.0,0.0,0.0,0.0,22.0859,MAR,Health passed
+C8 H11 N3 O2_13.285,0.0,0.0,0.0,0.0,19.687,MAR,Health passed
+137.57403_13.287,0.0,0.0,0.0,0.0,22.3892,MAR,Health passed
+C11 H21 N3 O5_13.287,0.0,0.0,0.0,0.0,22.4071,MAR,Health passed
+C8 H15 N3 O5 S2_13.379,0.0,0.0,0.0,0.0,22.8298,MAR,Health passed
+C19 H46 N10 O7 P2_13.754,0.0,0.0,0.0,0.0,19.5345,MAR,Health passed
+1-METHYL-L-HISTIDINE,0.0,0.0,0.0,0.0,25.5605,MAR,Health passed
+HISTIDINE,0.0,0.0,0.0,0.0,30.0193,MAR,Health passed
+C4 H3 N9_13.814,0.0,0.0,0.0,0.0,22.3447,MAR,Health passed
+3-METHYL-L-HISTIDINE,0.0,0.0,0.0,0.0,27.0995,MAR,Health passed
+71.06091_14.211,0.0,0.0,0.0,0.0,22.9159,MAR,Health passed
+C6 H14 N4_14.211,0.0,0.0,0.0,0.0,22.9843,MAR,Health passed
+C7 H16 N4 O2_14.213,0.0,0.0,0.0,0.0,22.5488,MAR,Health passed
+80.06054_14.241,0.0,0.0,0.0,0.0,23.9509,MAR,Health passed
+N6-METHYLLYSINE_14.242,0.0,0.0,0.0,0.0,23.7234,MAR,Health passed
+"N~6~,N~6~-Dimethyllysine_14.257",0.0,0.0,0.0,0.0,21.2249,MAR,Health passed
+C19 H45 N3 O3 P2 S_14.427,0.0,0.0,0.0,0.0,16.4521,MAR,Health passed
+84.56629_14.482,0.0,0.0,0.0,0.0,20.3825,MAR,Health passed
+Glutaronitrile (1)_14.486,0.0,0.0,0.0,0.0,23.8486,MAR,Health passed
+Betazole_14.489,0.0,0.0,0.0,0.0,23.6726,MAR,Health passed
+C4 H7 N_14.489,0.0,0.0,0.0,0.0,23.4294,MAR,Health passed
+107.56906_14.491,0.0,0.0,0.0,0.0,20.3857,MAR,Health passed
+ARGININE,0.0,0.0,0.0,0.0,29.449,MAR,Health passed
+C12 H28 N8 O4_14.494,0.0,0.0,0.0,0.0,20.8792,MAR,Health passed
+93.56601_14.511,0.0,0.0,0.0,0.0,22.05,MAR,Health passed
+C15 H23 N5 O3_14.514,0.0,0.0,0.0,0.0,19.1296,MAR,Health passed
+160.58991_14.515,0.0,0.0,0.0,0.0,19.1152,MAR,Health passed
+C6 H13 N O2 S_14.559,0.0,0.0,0.0,0.0,18.3004,MAR,Health passed
+C5 H7 N_14.58,0.0,0.0,0.0,0.0,21.0701,MAR,Health passed
+YV8195000_14.581,0.0,0.0,0.0,0.0,27.3562,MAR,Health passed
+C8 H17 N3 O2_14.581,0.0,0.0,0.0,0.0,22.4161,MAR,Health passed
+70.56326_14.582,0.0,0.0,0.0,0.0,20.6935,MAR,Health passed
+LYSINE,0.0,0.0,0.0,0.0,29.3893,MAR,Health passed
+C6 H12 N2 O_14.587,0.0,0.0,0.0,0.0,22.1254,MAR,Health passed
+C9 H20 N2 O3_14.588,0.0,0.0,0.0,0.0,21.3494,MAR,Health passed
+C5 H12 N2_14.59,0.0,0.0,0.0,0.0,20.8495,MAR,Health passed
+C4 H7 N_14.66,0.0,0.0,0.0,0.0,22.3035,MAR,Health passed
+L-ORNITHINE,0.0,0.0,0.0,0.0,28.6273,MAR,Health passed
+"N,N,N-TRIMETHYLLYSINE",0.0,0.0,0.0,0.0,22.6561,MAR,Health passed
+C4 H9 N_14.832,0.0,0.0,0.0,0.0,20.4161,MAR,Health passed
+5-HYDROXYLYSINE,0.0,0.0,0.0,0.0,21.1,MAR,Health passed
+ANSERINE,0.0,0.0,0.0,0.0,17.6786,MAR,Health passed
+170.57428_15.163,0.0,0.0,0.0,0.0,22.0323,MAR,Health passed
+C17 H19 N5 O3_15.164,0.0,0.0,0.0,0.0,22.0247,MAR,Health passed
+C11 H26 O2 P2 S_15.576,0.0,0.0,0.0,0.0,18.3276,MAR,Health passed
+CARNOSINE,0.0,0.0,0.0,0.0,19.6752,MAR,Health passed
+C9 H14 N4 O4_15.872,0.0,0.0,0.0,0.0,17.4812,MAR,Health passed
+C51 H84 N9 O9 P3_17.118,0.0,0.0,0.0,0.0,19.3434,MAR,Health passed
+C9 H21 N3 O_17.132,0.0,0.0,0.0,0.0,20.024,MAR,Health passed
+C9 H20 N2_17.208,0.0,0.0,0.0,0.0,16.7644,MAR,Health passed
+Glutaronitrile (2)_17.79,0.0,0.0,0.0,0.0,19.505,MAR,Health passed
+HISTAMINE,0.0,0.0,0.0,0.0,19.2023,MAR,Health passed
+221.02838_18.247,0.0,0.0,0.0,0.0,22.9832,MAR,Health passed
+107.51017_18.496,0.0,0.0,0.0,0.0,24.8664,MAR,Health passed
+145.02249_18.594,0.0,0.0,0.0,0.0,17.7093,MAR,Health passed
+C H3 N O5_18.596,0.0,0.0,0.0,0.0,23.8166,MAR,Health passed
+C3 H7 N6 O4 P_18.638,0.0,0.0,0.0,0.0,23.8208,MAR,Health passed
+127.01189_18.683,0.0,0.0,0.0,0.0,21.7654,MAR,Health passed
+C4 H9 N3 O4_18.729,0.0,0.0,0.0,0.0,25.8404,MAR,Health passed
+C4 H7 N3 O3_18.742,0.0,0.0,0.0,0.0,22.4886,MAR,Health passed
+C3 H8 N2 O6_18.744,0.0,0.0,0.0,0.0,23.8932,MAR,Health passed
+C6 H13 O3 P_18.746,0.0,0.0,0.0,0.0,23.6683,MAR,Health passed
+C12 H7 N_18.749,0.0,0.0,0.0,0.0,22.9184,MAR,Health passed
+C2 H8 N2 O2 S_18.765,0.0,0.0,0.0,0.0,23.42,MAR,Health passed
+C2 H8 N2 O5_18.768,0.0,0.0,0.0,0.0,25.1117,MAR,Health passed
+C6 H10 N4 O3_18.768,0.0,0.0,0.0,0.0,26.9585,MAR,Health passed
+99.01697_18.768,0.0,0.0,0.0,0.0,23.8709,MAR,Health passed
+C4 H11 N3 O5_18.769,0.0,0.0,0.0,0.0,21.9167,MAR,Health passed
+123.03378_18.775,0.0,0.0,0.0,0.0,23.1849,MAR,Health passed
+C2 H6 N2 O4_18.775,0.0,0.0,0.0,0.0,26.4,MAR,Health passed
+82.52856_18.78,0.0,0.0,0.0,0.0,22.9848,MAR,Health passed
+C3 H6 N2 O5_18.78,0.0,0.0,0.0,0.0,23.722,MAR,Health passed
+90.53497_18.784,0.0,0.0,0.0,0.0,23.2702,MAR,Health passed
+81.00643_18.796,0.0,0.0,0.0,0.0,24.9076,MAR,Health passed
+C6 H10 N4 O3_18.927,0.0,0.0,0.0,0.0,26.96,MAR,Health passed
+81.52976_19.097,0.0,0.0,0.0,0.0,22.8352,MAR,Health passed
+C H3 N O4 S_19.421,0.0,0.0,0.0,0.0,24.874,MAR,Health passed
+C3 H8 N2 O5 S_19.511,0.0,0.0,0.0,0.0,23.5377,MAR,Health passed
+142.98946_19.533,0.0,0.0,0.0,0.0,24.3156,MAR,Health passed
+78.01054_19.822,0.0,0.0,0.0,0.0,23.1809,MAR,Health passed

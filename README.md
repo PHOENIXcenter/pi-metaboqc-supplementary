@@ -1,192 +1,238 @@
 # pi-metaboqc-casestudy
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
-**A Comprehensive Case Study Repository Validating the Robustness and Reproducibility of the `pi-metaboqc` Pipeline across Diverse High-Throughput Metabolomics Datasets.**
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![pi-metaboqc 1.1.5](https://img.shields.io/badge/pi--metaboqc-1.1.5-2b7bba.svg)](https://github.com/PHOENIXcenter/pi-metaboqc)
 
-> 🔗 **Main Repository**: **[pi-metaboqc](https://github.com/KaikunXu/pi-metaboqc/)**
+Reproducible validation datasets, preparation notebooks, pipeline runs, and a
+published pediatric-asthma reanalysis for
+[pi-metaboqc](https://github.com/PHOENIXcenter/pi-metaboqc).
 
----
+This repository complements the core package. It does not introduce a second
+implementation of the workflow: the notebooks call the released
+`pi-metaboqc` package and preserve the dataset-specific inputs, parameters, and
+outputs used for validation.
 
-## 💡 Key Design Principles
+## Scope
 
-To ensure that the results presented in our publication are completely transparent and easily reproducible, this repository contains:
-- **Diverse Real-World & Benchmark Datasets**: Includes actual metabolomics datasets generated in-house and benchmark data from published tools. Both the originally downloaded raw datasets and the fully pre-processed versions are provided.
-- **Transparent Data Preparation**: We provide all data cleaning and formatting scripts used to convert raw matrices into the standardized input formats required by `pi-metaboqc`. 
-- **Highly Organized Project Structure**: All ready-to-run data is systematically categorized by project under the `data/processed/` directory. Each project directory is self-contained with its specific matrices, metadata, and a dedicated `pipeline_parameters.toml` configuration file.
-- **Project-Specific Analytical Notebooks**: For every dataset, you will find a dedicated, interactive Jupyter Notebook that executes the complete `pi-metaboqc` analytical pipeline under the `scripts/evaluation` directory, providing step-by-step demonstrations and embedded diagnostic visualizations.
+The active datasets serve two related purposes:
 
----
+- **Technical and compatibility validation:** the pi-metaboqc tutorial,
+  MetNormalizer, SERRF, notame, WaveICA 2.0, and hRUV/BioHEART datasets cover
+  single- and multi-batch studies, QC-anchored and global correction settings,
+  nonlinear drift, and matrix-format compatibility.
+- **Biological recurrence case study:** Metabolomics Workbench study
+  **ST002251** is processed independently in positive and negative ion modes,
+  then reanalyzed to audit metabolite- and pathway-level recurrence in a
+  published pediatric-asthma study.
 
-## 📁 Project Structure
+Directories and files whose names begin with `#` are abandoned experiments or
+superseded data and are intentionally excluded from the active project and
+from Git.
+
+## Active Project Layout
 
 ```text
 pi-metaboqc-casestudy/
-├── README.md                 # Project documentation and quick-start guide
-├── requirements.txt          # Explicitly pinned dependencies for reproducibility
-├── data/                     # Data directory (structured by dataset)
-│   ├── raw/                  # Original downloaded data from resouces
-│   │   ├── MetNormalizer/
-│   │   ├── SERFF/
-│   │   ├── notame/
-│   │   ├── WaveICA/
-│   │   └── hRUV_BioHeart/
-│   └── processed/            # Pre-processed input data ready for pi-metaboqc
-│       ├── MetNormalizer/    -> Contains intensity and meta files & config file
-│       │   ├───project_intensity.csv
-│       │   ├───project_meta.csv
-│       │   └───pipeline_parameters.toml
-│       └── ...
-├── scripts/                  # Source code for preparation and evaluation
-│   ├── data_preparation/     # Scripts to clean and format raw data or each dataset
-│   └── evaluation/           # Jupyter Notebooks executing the pi-metaboqc pipeline
-└── results/                  # Empty placeholder. Local execution will populate this 
-                              # with high-res figures and Markdown QC reports.
+|-- README.md
+|-- requirements.txt
+|-- data/
+|   |-- raw/                       # Source matrices and metadata
+|   `-- processed/                 # pi-metaboqc-ready inputs
+|       |-- pi-metaboqc/
+|       |-- MetNormalizer/
+|       |-- SERRF/
+|       |-- notame/
+|       |-- WaveICA/
+|       |-- hRUV_BioHeart/
+|       |-- ST002251_Pos/
+|       `-- ST002251_Neg/
+|-- scripts/
+|   |-- data_preparation/          # Raw-to-standardized input notebooks
+|   |-- evaluation/                # Dataset-specific pi-metaboqc runs
+|   `-- case_study/
+|       |-- ST002251_case_study_feature_pathway_summary.ipynb
+|       `-- supporting_tables/     # Evidence annotations and QC trace inputs
+`-- results/                       # Generated locally; ignored by Git
 ```
 
----
+Each processed dataset directory contains an intensity matrix, sample
+metadata, and a dataset-specific `pipeline_parameters.toml` file. The
+ST002251 positive- and negative-mode directories are kept separate because
+their feature spaces and selected preprocessing strategies can differ.
 
-## 🚀 Getting Started & Reproduction Guide
+## Installation
 
-Clone this repository and install the required dependencies (ensure you have installed the core `pi-metaboqc` module first).
-
-### Step 1: Environment Setup
+Python 3.10 or later is required. A fresh virtual environment is recommended.
 
 ```bash
 git clone https://github.com/KaikunXu/pi-metaboqc-casestudy.git
 cd pi-metaboqc-casestudy
 
-# We strongly recommend using an isolated virtual environment (e.g., conda)
-pip install -r requirements.txt
+python -m venv .venv
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 ```
 
-### Step 2: Data Acquisition
+The Python dependencies are installed with `pip`. The R packages used through
+`rpy2` must be installed in the external R library that `R_HOME` points to;
+they should not be installed as Conda `r-*` packages.
 
-**🎉 Out-of-the-box Ready:** To provide the smoothest experience possible, all required raw metabolomics datasets have been completely pre-packaged and included directly within this repository. 
+Validated development runs used R 4.5.x. The active R-dependent workflows
+require:
 
-You can find the original raw matrices (e.g., `.rda` files, unstructured CSVs) already organized in their respective project folders under the `data/raw/` directory. **No external downloading is required**, allowing you to seamlessly trace the entire workflow from the very beginning.
+- `Biobase`, `SummarizedExperiment`, and `tibble` for the notame data bridge;
+- `MetaboAnalystR` for the ST002251 pathway-enrichment analysis.
 
-### Step 3: Data Preparation (Optional)
+The pathway section of the ST002251 notebook reuses the cached
+`Pathway_enrichment` sheet in its final workbook when that result is already
+available, avoiding an unnecessary repeat of the R analysis.
 
-**🎉 Good news:** To provide a seamless, out-of-the-box experience, we have **already pre-processed** the raw matrices. The meticulously formatted `project_intensity.csv` and `project_meta.csv` are readily available inside each dataset's folder within `data/processed/`. **You can safely skip this step and proceed directly to Step 4.**
+## Reproduction Workflow
 
-**For Absolute Transparency & Reproducibility:** If you wish to trace exactly how the raw data (e.g., `.rda` files or unstructured CSVs) were cleaned and converted into the standardized `pi-metaboqc` input format, you can review or re-execute the exact scripts/notebooks located in `scripts/data_preparation/`. Re-running these scripts will yield outputs identical to the pre-packaged files in the `processed` directory.
+### 1. Use the prepared inputs
 
-### Step 4: Pipeline Execution & Evaluation
+Ready-to-run inputs are stored in `data/processed/<dataset>/`. This is the
+shortest route for reproducing the validation runs.
 
-Navigate to the `scripts/evaluation/` directory. Here you will find dataset-specific Jupyter Notebooks (e.g., `SERRF_pipeline.ipynb`).
-The outputs of each pipeline execution will be saved in the `results/` directory.
+### 2. Optionally reproduce data preparation
 
----
+Run the corresponding notebook in `scripts/data_preparation/` to reconstruct
+the standardized intensity matrix and metadata from `data/raw/`.
 
-## 📦 Datasets Overview
+### 3. Run pi-metaboqc
 
-### 1. pi-metaboqc Dataset
+Open the matching notebook in `scripts/evaluation/`. The ST002251 study has
+separate notebooks for positive and negative ion modes:
 
-**Link:**
+- `scripts/evaluation/ST002251_Pos_pipeline.ipynb`
+- `scripts/evaluation/ST002251_Neg_pipeline.ipynb`
 
-+ [pi-metaboqc GitHub Repository](https://github.com/KaikunXu/pi-metaboqc)
+Generated stage directories, dashboards, and reports are written below
+`results/`.
 
-**Data Characteristics:** This dataset is the demo data of the `pi-metaboqc` module, acquired in **positive** ionization mode, comprising a total of **376** detected mass spectral features across **466** injections. To ensure quantification fidelity and monitor system stability, a suite of **5** internal standards (including CA-d4, CDCA-d4, Choline-d4, Phenylalanine-d5, Carnitine C10:0-d3) was systematically incorporated into the experimental design. The sample cohort is strategically distributed across **3** analytical batches, processed in the sequential order of **B1 → B2 → B3**. Specifically, the cohort consists of **398** actual biological samples, **44** pooled Quality Control (QC) samples, and **24** blank samples, establishing a robust foundation for downstream noise removal.
+### 4. Reproduce the pediatric-asthma case study
 
-| Batch | Total |  QC  | Blank | Sample | Inject Order |
-| :---: | :---: | :--: | :---: | :----: | :----------: |
-|  B1   |  154  |  14  |   8   |  132   |   1 ~ 169    |
-|  B2   |  155  |  14  |   8   |  133   |  170 ~ 338   |
-|  B3   |  157  |  16  |   8   |  133   |  339 ~ 541   |
-|  All  |  466  |  44  |  24   |  398   |      /       |
+After both ion-mode pipelines have completed, run:
 
-### 2. MetNormalizer Dataset
+`scripts/case_study/ST002251_case_study_feature_pathway_summary.ipynb`
 
-**Source:** Normalization and integration of large-scale metabolomics data using support vector regression (***Metabolomics***, 2016)
+The notebook is self-contained apart from the tracked files in
+`scripts/case_study/supporting_tables/`. It:
 
-**Link:**
+1. recomputes differential-metabolite statistics from the study data;
+2. applies mode-aware representative-feature selection after QC;
+3. distinguishes FDR, cohort-dependence, annotation, and filtering outcomes;
+4. performs KEGG and SMPDB enrichment through `MetaboAnalystR` or reuses a
+   cached enrichment sheet;
+5. exports the metabolite/pathway evidence workbook and the Figure 5A/5B
+   panels used in the manuscript.
 
-+ [MetNormalizer GitHub Repository](https://github.com/jaspershen/MetNormalizer)
-+ [demoData GitHub Repository](https://github.com/jaspershen/demoData/tree/master/inst/MetNormalizer)
+The current output directory name,
+`results/case_study_comparsion_ST002251/`, is retained for compatibility with
+the notebook and existing manuscript assets.
 
-**Data Characteristics:** This dataset originates from the study developing MetNormalizer, an R package utilizing Support Vector Regression (SVR) for large-scale metabolomics data normalization. The dataset comprises a total of **1351** detected mass spectral features across **177** injections. The sample cohort is distributed within **1** analytical batch. Specifically, the cohort consists of **154** actual biological samples and **23** pooled QC samples.
+## Validation Datasets
 
-|  Batch  | Total |  QC  | Sample | Inject Order |
-| :-----: | :---: | :--: | :----: | :----------: |
-| Batch-1 |  177  |  23  |  154   |   1 ~ 177    |
+Counts below describe the standardized inputs used by this repository. QC
+means pooled quality-control injection.
 
-### 3. SERRF Dataset
+| Dataset | Source | Features | Injections | Batches | QC | Blank | Biological samples | Validation role |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| pi-metaboqc tutorial | In-house tutorial data distributed with the core package | 376 | 466 | 3 | 44 | 24 | 398 | End-to-end workflow and reporting demonstration |
+| MetNormalizer | Shen et al., *Metabolomics* (2016) | 1,351 | 177 | 1 | 23 | 0 | 154 | Single-batch normalization and drift benchmark |
+| SERRF | Fan et al., *Analytical Chemistry* (2019) | 268 | 1,299 | 4 | 125 | 0 | 1,174 | Large-scale QC-based correction benchmark |
+| notame toy data | Klavus et al., *Metabolites* (2020) | 80 | 50 | 2 | 10 | 0 | 40 | Cross-workflow input and compatibility check |
+| WaveICA 2.0 | Deng et al., *Metabolomics* (2021) | 6,402 | 729 | 4 | 85 | 0 | 644 | Nonlinear drift and global-correction benchmark |
+| hRUV BioHEART | Molania et al., *Nature Communications* (2021) | 100 | 1,166 | 15 | 162 | 0 | 1,004 | Many-batch scalability and unwanted-variation benchmark |
+| ST002251 ESI+ | Pediatric-asthma study / Metabolomics Workbench ST002251 | 2,558 reported source features | 261 | 11 | 36 | 11 | 214 | Biological recurrence case study |
+| ST002251 ESI- | Pediatric-asthma study / Metabolomics Workbench ST002251 | 2,180 reported source features | 261 | 11 | 36 | 11 | Biological recurrence case study |
 
-**Source:** Systematic Error Removal Using Random Forest for Normalizing Large-Scale Untargeted Lipidomics Data (***Anal. Chem.***, 2019)
+The prepared ST002251 CSV matrices contain 2,562 positive-mode and 2,184
+negative-mode rows because the standardized files retain their exported table
+structure. The source-study feature counts above follow the manuscript
+validation table.
 
-**Link:** [SERRF Online Tool & Data](https://slfan2013.github.io/SERRF-online/#)
+### Dataset Sources
 
-**Data Characteristics:** This dataset is derived from a large-scale untargeted metabolomics study acquired in **negative ion mode**. The dataset comprises a total of **268** detected mass spectral features across **1299** injections. The sample cohort is strategically distributed across **4** analytical batches, processed in the sequential order of **Batch-A → Batch-B → Batch-C → Batch-D**.  Specifically, the cohort consists of **1174** actual biological samples and **125** pooled QC samples.
+- **pi-metaboqc tutorial:** [core package repository](https://github.com/PHOENIXcenter/pi-metaboqc).
+- **MetNormalizer:** Shen et al., "Normalization and integration of
+  large-scale metabolomics data using support vector regression,"
+  *Metabolomics* 12, 89 (2016),
+  [doi:10.1007/s11306-016-1026-5](https://doi.org/10.1007/s11306-016-1026-5);
+  [software](https://github.com/jaspershen/MetNormalizer).
+- **SERRF:** Fan et al., "Systematic Error Removal Using Random Forest for
+  Normalizing Large-Scale Untargeted Lipidomics Data," *Analytical Chemistry*
+  (2019), [doi:10.1021/acs.analchem.8b05592](https://doi.org/10.1021/acs.analchem.8b05592);
+  [data/tool](https://slfan2013.github.io/SERRF-online/).
+- **notame:** Klavus et al., "'Notame': Workflow for Non-Targeted LC-MS
+  Metabolic Profiling," *Metabolites* 10, 135 (2020),
+  [doi:10.3390/metabo10040135](https://doi.org/10.3390/metabo10040135);
+  [software](https://github.com/hanhineva-lab/notame).
+- **WaveICA 2.0:** Deng et al., "WaveICA 2.0: a novel batch effect removal
+  method for untargeted metabolomics data without using batch information,"
+  *Metabolomics* (2021),
+  [doi:10.1007/s11306-021-01839-7](https://doi.org/10.1007/s11306-021-01839-7);
+  [software/data](https://github.com/dengkuistat/WaveICA_2.0).
+- **hRUV BioHEART:** Molania et al., "A hierarchical approach to removal of
+  unwanted variation for large-scale metabolomics data," *Nature
+  Communications* (2021),
+  [doi:10.1038/s41467-021-25210-5](https://doi.org/10.1038/s41467-021-25210-5);
+  [hRUV documentation](https://sydneybiox.github.io/hRUV/) and
+  [BioHEART data](https://github.com/SydneyBioX/BioHEART_metabolomics).
+- **ST002251:** Kelly et al., "Exacerbation-prone pediatric asthma is
+  associated with arginine, lysine, and methionine pathway alterations,"
+  *Journal of Allergy and Clinical Immunology* 151, 118-127.e10 (2023),
+  [doi:10.1016/j.jaci.2022.07.027](https://doi.org/10.1016/j.jaci.2022.07.027);
+  [Metabolomics Workbench study ST002251](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002251).
 
-|  Batch  | Total |  QC  | Sample | Inject Order |
-| :-----: | :---: | :--: | :----: | :----------: |
-| Batch-A |  335  |  32  |  303   |   1 ~ 335    |
-| Batch-B |  336  |  33  |  303   |  336 ~ 671   |
-| Batch-C |  335  |  32  |  303   |  672 ~ 1006  |
-| Batch-D |  293  |  28  |  265   | 1007 ~ 1299  |
-|   All   | 1299  | 125  |  1174  |      /       |
+## ST002251 Pediatric-Asthma Reanalysis
 
-### 4. notame Dataset
+ST002251 contains the same 214 biological samples in each ion mode: 173 from
+children with non-exacerbation-prone asthma and 41 from children with
+exacerbation-prone asthma. Each mode also contains 36 pooled-QC and 11 blank
+injections distributed across 11 analytical batches. Study/cohort metadata
+include SARP3, Dietary SAA, SteroidR01, and Genetic R01.
 
-**Source:** "Notame": Workflow for Non-Targeted LC–MS Metabolic Profiling (***Metabolites***, 2020)
+The reanalysis is designed as a recurrence and evidence audit, not as an
+independent discovery cohort. Positive and negative ion data are quality
+controlled independently. Statistical evidence is then recomputed, duplicate
+mode-level metabolite representatives are consolidated only after QC, and
+cohort dependence is evaluated before metabolite and pathway recurrence are
+summarized. This makes clear which published findings are supported by the
+quality-qualified feature set and how pathway enrichment changes when its
+metabolite input list changes.
 
-**Link:** [notame GitHub Repository](https://github.com/hanhineva-lab/notame)
+The final case-study workbook records:
 
-**Data Characteristics:** The `toy_notame_set` is a representative dataset provided within the `notame` R/Bioconductor package ecosystem. It comprises a total of **80** detected mass spectral features (**merged positive and negative ion modes**) across **50** injections. The sample cohort is strategically distributed across **2** analytical batches, processed in the sequential order of **Batch-1 → Batch-2**.  Specifically, the cohort consists of **40** actual biological samples and **10** pooled QC samples.
+- published differential-metabolite recurrence and mode-aware QC traces;
+- pi-metaboqc-derived metabolite representatives and evidence classes;
+- KEGG/SMPDB pathway enrichment and recurrence;
+- external literature evidence used for contextual annotation.
 
-|  Batch  | Total |  QC  | Sample | Inject Order |
-| :-----: | :---: | :--: | :----: | :----------: |
-| Batch-1 |  25   |  5   |   20   |    1 ~ 25    |
-| Batch-2 |  25   |  5   |   20   |   26 ~ 50    |
-|   All   |  50   |  10  |   40   |      /       |
+## Generated Outputs
 
-### 5. WaveICA 2.0 Dataset
+The repository intentionally ignores `results/` because the pipeline creates
+many high-resolution SVG/PDF dashboards, CSV matrices, and Markdown/PDF
+reports. A complete run produces:
 
-**Source:** WaveICA 2.0: a novel batch effect removal method for untargeted metabolomics data without using batch information (***Metabolomics***, 2021)
+- stage-specific corrected, filtered, imputed, and normalized matrices;
+- tracking tables for feature retention and method selection;
+- candidate and selected-method diagnostic dashboards;
+- brief and comprehensive QA reports;
+- ST002251 Figure 5A/5B panels and manuscript-ready supporting tables.
 
-**Link:** [WaveICA 2.0 GitHub Repository](https://github.com/dengkuistat/WaveICA_2.0)
+## Data and Citation Notes
 
-**Data Characteristics:** This dataset features complex, non-linear instrumental signal drift. The original WaveICA 2.0 algorithm was designed to extract and remove these complex technical variations using wavelet analysis without explicitly relying on batch labels. The dataset comprises a total of **6402** detected mass spectral features across **729** injections. The sample cohort is strategically distributed across **4** analytical batches, processed in the sequential order of **Batch-1 → Batch-2 → Batch-3 → Batch-4**.  Specifically, the cohort consists of **644** actual biological samples and **85** pooled QC samples.
+The included public benchmark data remain subject to their original source
+terms and citation requirements. Reuse should cite both this repository and
+the corresponding source publication. In-house tutorial data are provided for
+software demonstration and reproducibility.
 
-|  Batch  | Total |  QC  | Sample | Inject Order |
-| :-----: | :---: | :--: | :----: | :----------: |
-| Batch-1 |  217  |  25  |  192   |   1 ~ 217    |
-| Batch-2 |  217  |  25  |  192   |  218 ~ 434   |
-| Batch-3 |  208  |  24  |  184   |  435 ~ 642   |
-| Batch-4 |  87   |  11  |   76   |  643 ~ 733   |
-|   All   |  729  |  85  |  644   |      /       |
+## License
 
-### 6. hRUV BioHeart Dataset
-
-**Source:** A hierarchical approach to removal of unwanted variation for large-scale metabolomics data (***Nat Commun***, 2021)
-
-**Link:** 
-
-+ [hRUV GitHub Repository](https://sydneybiox.github.io/hRUV/)
-+ [BioHEART Data GitHub Repository](https://github.com/SydneyBioX/BioHEART_metabolomics)
-
-**Data Characteristics:** This dataset originates from the BioHEART-CT cohort and was utilized to demonstrate `hRUV` R package, a hierarchical algorithm designed to remove unwanted variation in large-scale metabolomics studies. Consequently, only pooled QC and actual biological samples were retained.
-
-The dataset represents a massive analytical undertaking, comprising a total of **100** detected mass spectral features across **1166** injections. The sample cohort is strategically distributed across **15** analytical batches, processed in the sequential order from **Batch-1** → **Batch-15 **.  Specifically, the cohort consists of **1004** actual biological samples and **162** pooled QC samples.
-
-**⚠️Tips: We excluded the sample replicates from the dataset to align with the standard injection protocols recommended by the mQACC, including single sample replicates (Replicate), short replicates (SR) and batch replicates (BR).**
-
-| Batch ID | Total |  QC  | Sample | Inject Order |
-| :------: | :---: | :--: | :----: | :----------: |
-| Batch-01 |  83   |  10  |   73   |    1 ~ 89    |
-| Batch-02 |  77   |  11  |   66   |   90 ~ 180   |
-| Batch-03 |  73   |  11  |   62   |  181 ~ 267   |
-| Batch-04 |  81   |  11  |   70   |  268 ~ 362   |
-| Batch-05 |  76   |  10  |   66   |  363 ~ 452   |
-| Batch-06 |  78   |  11  |   67   |  453 ~ 542   |
-| Batch-07 |  77   |  11  |   66   |  543 ~ 632   |
-| Batch-08 |  76   |  10  |   66   |  633 ~ 721   |
-| Batch-09 |  77   |  11  |   66   |  722 ~ 812   |
-| Batch-10 |  77   |  11  |   66   |  813 ~ 903   |
-| Batch-11 |  78   |  11  |   67   |  904 ~ 994   |
-| Batch-12 |  77   |  11  |   66   |  995 ~ 1085  |
-| Batch-13 |  77   |  11  |   66   | 1086 ~ 1176  |
-| Batch-14 |  77   |  11  |   66   | 1177 ~ 1267  |
-| Batch-15 |  82   |  11  |   71   | 1268 ~ 1361  |
-|   All    | 1166  | 162  |  1004  |      /       |
+Repository code and documentation are released under the [MIT License](LICENSE).
+Third-party datasets retain the terms of their original providers.

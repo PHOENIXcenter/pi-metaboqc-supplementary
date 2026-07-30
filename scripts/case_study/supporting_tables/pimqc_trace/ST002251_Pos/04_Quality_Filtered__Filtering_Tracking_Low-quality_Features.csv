@@ -1,0 +1,2502 @@
+Feature_ID,Base_Type,Ratio_Value,Ratio_Check,RSD_Value,RSD_Check,Stage2_Status
+"(3Z)-3-(3-Methylbutylidene)-3a,4-dihydro-2-benzofuran-1(3H)-one_1.73",MAR,0.349,Failed,N/A,Skipped,Drop
+C26 H38 O4 S_1.734,MAR,0.2596,Failed,N/A,Skipped,Drop
+C24 H38 O3_1.736,MAR,0.2251,Failed,N/A,Skipped,Drop
+C34 H50 N8 O2_1.737,MAR,0.3037,Failed,N/A,Skipped,Drop
+C3 H10 N5 P S2_1.738,MAR,0.2416,Failed,N/A,Skipped,Drop
+"(2E,6E)-2,6-Nonadienal_1.741",MAR,0.3174,Failed,N/A,Skipped,Drop
+C16 H31 P S_1.742,MAR,0.2447,Failed,N/A,Skipped,Drop
+C5 H14 N6 O2 S_1.742,MAR,0.2652,Failed,N/A,Skipped,Drop
+C16 H28 O2 S2_1.743,MAR,0.2055,Failed,N/A,Skipped,Drop
+C12 H20 O4_1.744,MAR,0.2367,Failed,N/A,Skipped,Drop
+(2E)-2-Nonenoic acid_1.745,MAR,0.4573,Failed,N/A,Skipped,Drop
+100.0535_1.745,MAR,0.2558,Failed,N/A,Skipped,Drop
+C23 H56 N9 O6 P_1.745,MAR,0.3222,Failed,N/A,Skipped,Drop
+C22 H41 N P2_1.746,MAR,0.4045,Failed,N/A,Skipped,Drop
+2-Methyl-5-propionylfuran_1.747,MAR,0.3725,Failed,N/A,Skipped,Drop
+AZELATE,MAR,0.2829,Failed,N/A,Skipped,Drop
+C25 H22 N6 O4_1.748,MAR,0.4179,Failed,N/A,Skipped,Drop
+C35 H36 Cl N O3 S_1.748,MAR,0.4324,Failed,N/A,Skipped,Drop
+C13 H31 N4 O7 P_1.749,MAR,0.2713,Failed,N/A,Skipped,Drop
+C18 H30 O5_1.749,MAR,0.2501,Failed,N/A,Skipped,Drop
+C4 H14 N5 O2 P_1.75,MAR,0.2319,Failed,N/A,Skipped,Drop
+8-Nonynoic acid_1.75,MAR,0.2022,Failed,N/A,Skipped,Drop
+349.20952_1.753,MAR,0.396,Failed,N/A,Skipped,Drop
+C12 H27 N O5_1.755,MAR,0.2231,Failed,N/A,Skipped,Drop
+C12 H31 N8 O2 P_1.756,MAR,0.216,Failed,N/A,Skipped,Drop
+C10 H11 N O3_1.763,MAR,0.2322,Failed,N/A,Skipped,Drop
+C35 H58 N4 O7_1.764,MAR,0.2482,Failed,N/A,Skipped,Drop
+C7 H21 N4 O5 P_1.767,MAR,0.3577,Failed,N/A,Skipped,Drop
+201.13631_1.773,MAR,0.2077,Failed,N/A,Skipped,Drop
+C15 H24 N10_1.775,MAR,0.2589,Failed,N/A,Skipped,Drop
+C15 H26 O5_1.779,MAR,0.2988,Failed,N/A,Skipped,Drop
+C14 H22 O5_1.782,MAR,0.2022,Failed,N/A,Skipped,Drop
+2-(Diethoxymethyl)furan_1.782,MAR,0.2687,Failed,N/A,Skipped,Drop
+Cinoxate_1.784,MAR,0.3714,Failed,N/A,Skipped,Drop
+Massoia lactone_1.79,MAR,0.2022,Failed,N/A,Skipped,Drop
+C12 H31 N7 O2 P2_1.791,MAR,0.3343,Failed,N/A,Skipped,Drop
+N-Nonanoylglycine_1.792,MAR,0.2857,Failed,N/A,Skipped,Drop
+C15 H31 N O9_1.797,MAR,0.4237,Failed,N/A,Skipped,Drop
+SALICYLAMIDE,MAR,0.3993,Failed,N/A,Skipped,Drop
+C11 H21 N O4_1.799,MAR,0.4189,Failed,N/A,Skipped,Drop
+C9 H17 N O4_1.8,MAR,0.269,Failed,N/A,Skipped,Drop
+C37 H62 N4 O8_1.801,MAR,0.2944,Failed,N/A,Skipped,Drop
+C11 H20 N2 O2_1.802,MAR,0.2257,Failed,N/A,Skipped,Drop
+C7 H5 N O_1.803,MAR,0.3303,Failed,N/A,Skipped,Drop
+C7 H10_1.807,MAR,0.3422,Failed,N/A,Skipped,Drop
+(Z)-_-ocimene_1.816,MAR,0.3276,Failed,N/A,Skipped,Drop
+"11,12-Dihydroxy-7-methoxy-6,20-epoxyabieta-8(14),9(11),12-trien-20-one_1.817",MAR,0.4096,Failed,N/A,Skipped,Drop
+C8 H17 O5 P_1.818,MAR,0.3577,Failed,N/A,Skipped,Drop
+C8 H13 N O_1.825,MAR,0.42,Failed,N/A,Skipped,Drop
+339.26181_1.827,MAR,0.3873,Failed,N/A,Skipped,Drop
+C17 H30 N3 P S_1.834,MAR,0.3779,Failed,N/A,Skipped,Drop
+C10 H14_1.835,MAR,0.2274,Failed,N/A,Skipped,Drop
+C10 H3 N8 O P3 S_1.835,MAR,0.3585,Failed,N/A,Skipped,Drop
+C10 H16 O_1.836,MAR,0.3344,Failed,N/A,Skipped,Drop
+C13 H36 N9 O4 P_1.836,MAR,0.2758,Failed,N/A,Skipped,Drop
+C39 H66 N4 O9_1.838,MAR,0.3272,Failed,N/A,Skipped,Drop
+gamma-Heptalactone_1.845,MAR,0.4286,Failed,N/A,Skipped,Drop
+C43 H71 N5 O2 P2_1.845,MAR,0.2691,Failed,N/A,Skipped,Drop
+C13 H20 O4_1.851,MAR,0.4639,Failed,N/A,Skipped,Drop
+C20 H43 N O10_1.854,MAR,0.4361,Failed,N/A,Skipped,Drop
+C9 H17 N O2_1.855,MAR,0.7396,Failed,N/A,Skipped,Drop
+C7 H10 O2_1.856,MAR,0.204,Failed,N/A,Skipped,Drop
+Gentianamine_1.858,MAR,0.526,Failed,N/A,Skipped,Drop
+C10 H19 N O3_1.864,MAR,0.3546,Failed,N/A,Skipped,Drop
+C14 H27 N3 O3_1.866,MAR,0.3381,Failed,N/A,Skipped,Drop
+C6 H14 O3_1.868,MAR,0.4002,Failed,N/A,Skipped,Drop
+C12 H34 N9 O3 P_1.882,MAR,0.2334,Failed,N/A,Skipped,Drop
+C7 H10 O3_1.888,MAR,0.2513,Failed,N/A,Skipped,Drop
+C36 H70 N6 O12_1.89,MAR,0.5492,Failed,N/A,Skipped,Drop
+C47 H78 N3 O P S2_1.891,MAR,0.4053,Failed,N/A,Skipped,Drop
+C10 H19 N4 P S_1.894,MAR,0.2676,Failed,N/A,Skipped,Drop
+C28 H25 N O2 S2_1.897,MAR,0.4623,Failed,N/A,Skipped,Drop
+235.56705_1.901,MAR,0.5439,Failed,N/A,Skipped,Drop
+C20 H30_1.902,MAR,0.3429,Failed,N/A,Skipped,Drop
+C22 H53 N7 O9_1.903,MAR,0.4099,Failed,N/A,Skipped,Drop
+C5 H18 N5 O2 P_1.905,MAR,0.5192,Failed,N/A,Skipped,Drop
+872.85714_1.906,MAR,0.5133,Failed,N/A,Skipped,Drop
+C12 H18 O5_1.909,MAR,0.2388,Failed,N/A,Skipped,Drop
+C11 H30 N5 O7 P_1.914,MAR,0.5686,Failed,N/A,Skipped,Drop
+C13 H23 Cl N4 S_1.916,MAR,0.5363,Failed,N/A,Skipped,Drop
+81.04451_1.927,MAR,0.6008,Failed,N/A,Skipped,Drop
+C19 H41 N O10_1.93,MAR,0.3475,Failed,N/A,Skipped,Drop
+C9 H15 N O2_1.932,MAR,0.2488,Failed,N/A,Skipped,Drop
+935.17157_1.943,MAR,0.3092,Failed,N/A,Skipped,Drop
+C9 H17 N O3_1.944,MAR,0.2861,Failed,N/A,Skipped,Drop
+CYCLO(-SER-TYR)_1.944,MAR,0.212,Failed,N/A,Skipped,Drop
+C33 H14 N4 O16 P2_1.953,MAR,0.2354,Failed,N/A,Skipped,Drop
+C64 H131 N4 O17 P S_1.954,MAR,0.2187,Failed,N/A,Skipped,Drop
+C12 H16 O6_1.956,MAR,0.2532,Failed,N/A,Skipped,Drop
+C44 H82 N10 O6 S2_1.957,MAR,0.2402,Failed,N/A,Skipped,Drop
+C8 H24 N9 O3 P_1.957,MAR,0.3163,Failed,N/A,Skipped,Drop
+C7 H5 N O3_1.959,MAR,0.356,Failed,N/A,Skipped,Drop
+C12 H20 N2 O4_1.96,MAR,0.2978,Failed,N/A,Skipped,Drop
+C15 H33 N O9_1.96,MAR,0.299,Failed,N/A,Skipped,Drop
+C11 H21 N6 O3 P_1.96,MAR,0.2124,Failed,N/A,Skipped,Drop
+C9 H12 O4_1.961,MAR,0.2182,Failed,N/A,Skipped,Drop
+C26 H64 N9 O9 P_1.962,MAR,0.2502,Failed,N/A,Skipped,Drop
+C9 H18 O4_1.964,MAR,0.2111,Failed,N/A,Skipped,Drop
+C7 H10_1.964,MAR,0.2886,Failed,N/A,Skipped,Drop
+C23 H34 N5 O P3_1.964,MAR,0.2073,Failed,N/A,Skipped,Drop
+C24 H45 Cl N O2 P_1.965,MAR,0.2199,Failed,N/A,Skipped,Drop
+C23 H43 N2 O2 P3_1.966,MAR,0.279,Failed,N/A,Skipped,Drop
+C14 H7 N2 O5 P3_1.97,MAR,0.4702,Failed,N/A,Skipped,Drop
+C35 H37 N3_1.974,MAR,0.3207,Failed,N/A,Skipped,Drop
+814.81542_1.975,MAR,0.2059,Failed,N/A,Skipped,Drop
+MM3670000_1.979,MAR,0.4886,Failed,N/A,Skipped,Drop
+C15 H29 N5 O4_1.979,MAR,0.2673,Failed,N/A,Skipped,Drop
+Dihydrothymine (1)_1.981,MAR,0.5194,Failed,N/A,Skipped,Drop
+C7 H26 N9 O2 P_1.981,MAR,0.522,Failed,N/A,Skipped,Drop
+C17 H19 N3 O4 S_1.983,MAR,0.5643,Failed,N/A,Skipped,Drop
+C14 H30 O8_1.984,MAR,0.2848,Failed,N/A,Skipped,Drop
+C17 H33 N5 O5_1.986,MAR,0.2427,Failed,N/A,Skipped,Drop
+C16 H34 O9_1.989,MAR,0.2576,Failed,N/A,Skipped,Drop
+C19 H37 N5 O6_1.995,MAR,0.2742,Failed,N/A,Skipped,Drop
+C9 H10 N2 O3_1.997,MAR,0.4056,Failed,N/A,Skipped,Drop
+C18 H38 O10_1.999,MAR,0.3681,Failed,N/A,Skipped,Drop
+C21 H41 N5 O7_2.003,MAR,0.2123,Failed,N/A,Skipped,Drop
+C21 H38 N4 O7_2.01,MAR,0.478,Failed,N/A,Skipped,Drop
+C21 H48 N9 P3_2.011,MAR,0.3515,Failed,N/A,Skipped,Drop
+C18 H42 N6 O10_2.017,MAR,0.4468,Failed,N/A,Skipped,Drop
+C12 H27 N O8_2.431,MAR,0.6035,Failed,N/A,Skipped,Drop
+1283.46042_2.452,MAR,0.6048,Failed,N/A,Skipped,Drop
+C14 H31 N O9_2.495,MAR,0.4093,Failed,N/A,Skipped,Drop
+C7 H26 N9 O2 P_2.659,MAR,0.2546,Failed,N/A,Skipped,Drop
+C12 H26 O7_2.688,MAR,0.3057,Failed,N/A,Skipped,Drop
+C18 H39 N O11_2.702,MAR,0.2332,Failed,N/A,Skipped,Drop
+C8 H11 N7 O2 P2_2.723,MAR,0.3007,Failed,N/A,Skipped,Drop
+C9 H N6 O6 P3 S2_2.734,MAR,0.3067,Failed,N/A,Skipped,Drop
+149.52274_2.735,MAR,0.358,Failed,N/A,Skipped,Drop
+C8 H9 N7 O P2_2.737,MAR,0.4249,Failed,N/A,Skipped,Drop
+C18 H20 N2 O6_2.756,MAR,0.3602,Failed,N/A,Skipped,Drop
+C18 H46 N5 O4 P3_2.756,MAR,0.4559,Failed,N/A,Skipped,Drop
+1175.91939_2.758,MAR,0.5046,Failed,N/A,Skipped,Drop
+C20 H40 O12_2.764,MAR,0.5609,Failed,N/A,Skipped,Drop
+C6 H13 N O6_2.766,MAR,0.2406,Failed,N/A,Skipped,Drop
+698.82205_2.766,MAR,0.2367,Failed,N/A,Skipped,Drop
+C11 H16 O6 S_2.773,MAR,0.2185,Failed,N/A,Skipped,Drop
+C16 H34 O9_2.775,MAR,0.2602,Failed,N/A,Skipped,Drop
+C17 H33 N5 O5_2.776,MAR,0.258,Failed,N/A,Skipped,Drop
+C21 H5 Cl O13 P2 S3_2.784,MAR,0.2405,Failed,N/A,Skipped,Drop
+C19 H37 N5 O6_2.79,MAR,0.8928,Failed,N/A,Skipped,Drop
+C18 H38 O10_2.794,MAR,0.5543,Failed,N/A,Skipped,Drop
+PANTOTHENATE (Peak 2),MAR,0.3429,Failed,N/A,Skipped,Drop
+C43 H89 N7 O4 P2 S_2.851,MAR,0.447,Failed,N/A,Skipped,Drop
+C18 H45 N7 O10_2.878,MAR,0.6524,Failed,N/A,Skipped,Drop
+C10 H14 N2 O3_2.879,MAR,0.8561,Failed,N/A,Skipped,Drop
+C9 H9 N O4_2.932,MAR,0.3765,Failed,N/A,Skipped,Drop
+C7 H4 O2_2.933,MAR,0.5341,Failed,N/A,Skipped,Drop
+C8 H14 N9 P3_2.934,MAR,0.23,Failed,N/A,Skipped,Drop
+164.52865_2.938,MAR,0.235,Failed,N/A,Skipped,Drop
+C25 H49 N5 O9_2.955,MAR,0.5512,Failed,N/A,Skipped,Drop
+C5 H9 N O2_3.05,MAR,0.2872,Failed,N/A,Skipped,Drop
+URACIL,MAR,0.3272,Failed,N/A,Skipped,Drop
+C7 H13 N O3_3.18,MAR,0.322,Failed,N/A,Skipped,Drop
+C9 H14 N2 O3_3.268,MAR,0.4063,Failed,N/A,Skipped,Drop
+C5 H9 N O2_3.301,MAR,0.449,Failed,N/A,Skipped,Drop
+C20 H43 N_3.671,MAR,0.215,Failed,N/A,Skipped,Drop
+1297.4524_3.675,MAR,0.2942,Failed,N/A,Skipped,Drop
+C27 H57 N7 O2_3.684,MAR,0.2134,Failed,N/A,Skipped,Drop
+C5 H9 N_3.699,MAR,0.3778,Failed,N/A,Skipped,Drop
+C7 H13 N O2 S_3.764,MAR,0.333,Failed,N/A,Skipped,Drop
+C17 H37 N_3.84,MAR,3.0127,Failed,N/A,Skipped,Drop
+875.78269_3.91,MAR,0.2665,Failed,N/A,Skipped,Drop
+154.96688_3.918,MAR,0.7844,Failed,N/A,Skipped,Drop
+C12 H7 O8 P_3.981,MAR,0.7598,Failed,N/A,Skipped,Drop
+C21 H23 N O2_4.075,MAR,0.5422,Failed,N/A,Skipped,Drop
+C20 H43 N O2_4.076,MAR,0.7637,Failed,N/A,Skipped,Drop
+870.76747_4.094,MAR,0.3892,Failed,N/A,Skipped,Drop
+C5 H5 N O_4.138,MAR,0.5472,Failed,N/A,Skipped,Drop
+C7 H10 N2 O4_4.158,MAR,0.5619,Failed,N/A,Skipped,Drop
+C15 H33 N O_4.18,MAR,0.3041,Failed,N/A,Skipped,Drop
+C3 H6 N7 O3 P_4.242,MAR,0.9245,Failed,N/A,Skipped,Drop
+C14 H32 N9 P_4.281,MAR,0.3908,Failed,N/A,Skipped,Drop
+C18 H37 N P2_4.316,MAR,0.2297,Failed,N/A,Skipped,Drop
+C13 H13 N3_4.36,MAR,0.904,Failed,N/A,Skipped,Drop
+C17 H29 N O4_4.418,MAR,0.2105,Failed,N/A,Skipped,Drop
+1595.11386_4.568,MAR,0.3913,Failed,N/A,Skipped,Drop
+C48 H82 N O2 P3_4.573,MAR,0.2404,Failed,N/A,Skipped,Drop
+C38 H83 N5 O8 P2_4.616,MAR,0.3174,Failed,N/A,Skipped,Drop
+C48 H86 N O2 P3_4.621,MAR,0.2894,Failed,N/A,Skipped,Drop
+183.51135_4.663,MAR,0.595,Failed,N/A,Skipped,Drop
+C13 H5 N10 P_4.671,MAR,0.4772,Failed,N/A,Skipped,Drop
+C7 H10 N2 O7 P2_4.674,MAR,0.3001,Failed,N/A,Skipped,Drop
+C18 H35 N O2_4.676,MAR,0.5336,Failed,N/A,Skipped,Drop
+C18 H39 N O2_4.678,MAR,0.3869,Failed,N/A,Skipped,Drop
+C40 H72 N O3 P S_4.68,MAR,0.302,Failed,N/A,Skipped,Drop
+C45 H64 N4 O3 S2_4.681,MAR,0.3739,Failed,N/A,Skipped,Drop
+C41 H66 N3 O10 P_4.682,MAR,0.2701,Failed,N/A,Skipped,Drop
+C7 H10 N6 O5_4.746,MAR,0.9197,Failed,N/A,Skipped,Drop
+C14 H17 N O8_4.859,MAR,0.4426,Failed,N/A,Skipped,Drop
+C43 H90 O2 P2 S_4.939,MAR,0.2132,Failed,N/A,Skipped,Drop
+C32 H56 N7 O4 P3 S_5.23,MAR,0.425,Failed,N/A,Skipped,Drop
+C14 H16 N6 O2_5.253,MAR,0.5555,Failed,N/A,Skipped,Drop
+361.65187_5.267,MAR,0.6614,Failed,N/A,Skipped,Drop
+C26 H45 N9 O15_5.278,MAR,0.6784,Failed,N/A,Skipped,Drop
+C25 H56 N3 O13 P3_5.279,MAR,0.5292,Failed,N/A,Skipped,Drop
+C15 H42 N10 O13_5.296,MAR,0.2069,Failed,N/A,Skipped,Drop
+C9 H23 N6 O2 P_5.298,MAR,0.3579,Failed,N/A,Skipped,Drop
+1639.94333_5.328,MAR,0.4796,Failed,N/A,Skipped,Drop
+C9 H10_5.451,MAR,0.3244,Failed,N/A,Skipped,Drop
+C7 H6_5.454,MAR,0.3908,Failed,N/A,Skipped,Drop
+C15 H42 Cl N10 O5 P_5.455,MAR,0.5997,Failed,N/A,Skipped,Drop
+280.1259_5.485,MAR,0.2129,Failed,N/A,Skipped,Drop
+C11 H9 N O2_5.56,MAR,0.2234,Failed,N/A,Skipped,Drop
+C10 H12 N2 O_5.586,MAR,0.3789,Failed,N/A,Skipped,Drop
+169.52577_5.679,MAR,0.5473,Failed,N/A,Skipped,Drop
+154.96693_5.8,MAR,0.3069,Failed,N/A,Skipped,Drop
+C10 H16 N2 O2_5.833,MAR,0.2739,Failed,N/A,Skipped,Drop
+181.97775_6.04,MAR,0.2062,Failed,N/A,Skipped,Drop
+C15 H28 N2 O5_6.133,MAR,0.4547,Failed,N/A,Skipped,Drop
+140.95123_6.182,MAR,0.6171,Failed,N/A,Skipped,Drop
+C4 H2 N10 P2_6.245,MAR,0.4674,Failed,N/A,Skipped,Drop
+C6 H10_6.33,MAR,0.5077,Failed,N/A,Skipped,Drop
+C10 H17 N O3_6.335,MAR,0.3358,Failed,N/A,Skipped,Drop
+C19 H37 O2 P S_6.382,MAR,0.3126,Failed,N/A,Skipped,Drop
+C5 H9 N7 O4 P2_6.452,MAR,0.4803,Failed,N/A,Skipped,Drop
+C9 H N4 P_6.469,MAR,0.3164,Failed,N/A,Skipped,Drop
+C3 H11 P3_6.479,MAR,0.6267,Failed,N/A,Skipped,Drop
+C6 H8 O4_6.492,MAR,0.2463,Failed,N/A,Skipped,Drop
+C12 H22 Cl N O5 S2_6.497,MAR,0.4448,Failed,N/A,Skipped,Drop
+N2-Acetyl-L-aminoadipate_6.499,MAR,0.4648,Failed,N/A,Skipped,Drop
+C8 H5 O4 P_6.549,MAR,0.6966,Failed,N/A,Skipped,Drop
+C16 H16 N2 O5 S_6.614,MAR,0.3803,Failed,N/A,Skipped,Drop
+C17 H15 N7 O S_6.632,MAR,0.2043,Failed,N/A,Skipped,Drop
+C15 H23 P S2_6.663,MAR,0.5478,Failed,N/A,Skipped,Drop
+C11 H19 N O6_6.716,MAR,0.2396,Failed,N/A,Skipped,Drop
+C7 H11 N O2_6.716,MAR,0.4073,Failed,N/A,Skipped,Drop
+C16 H33 N4 O2 P S2_6.734,MAR,0.3003,Failed,N/A,Skipped,Drop
+C9 H21 N O3_6.755,MAR,0.2041,Failed,N/A,Skipped,Drop
+C9 H17 N O2_6.76,MAR,0.3147,Failed,N/A,Skipped,Drop
+Nitrosoguvacoline (1)_6.816,MAR,0.543,Failed,N/A,Skipped,Drop
+C10 H18 N2 O5 S_6.887,MAR,0.2879,Failed,N/A,Skipped,Drop
+C8 H11 N3 O3 S_6.912,MAR,1.0151,Failed,N/A,Skipped,Drop
+C6 H13 N O2 S_6.927,MAR,0.3997,Failed,N/A,Skipped,Drop
+THTA_6.93,MAR,0.3715,Failed,N/A,Skipped,Drop
+C5 H16 N5 O13 P_6.991,MAR,0.3873,Failed,N/A,Skipped,Drop
+421.0807_7.017,MAR,0.2009,Failed,N/A,Skipped,Drop
+C13 H26 N P S_7.019,MAR,0.3385,Failed,N/A,Skipped,Drop
+C26 H25 N6 O14 P_7.03,MAR,0.9243,Failed,N/A,Skipped,Drop
+C8 H10 O9 S_7.032,MAR,0.2145,Failed,N/A,Skipped,Drop
+C13 H25 N3 O4 P2 S2_7.034,MAR,0.8131,Failed,N/A,Skipped,Drop
+C3 H5 N8 O P_7.037,MAR,0.346,Failed,N/A,Skipped,Drop
+400.06632_7.039,MAR,0.2928,Failed,N/A,Skipped,Drop
+C6 H11 N O3_7.042,MAR,0.4421,Failed,N/A,Skipped,Drop
+C12 H17 Cl N4 O13_7.042,MAR,0.2111,Failed,N/A,Skipped,Drop
+C5 H11 N3 O2 P2_7.048,MAR,0.7863,Failed,N/A,Skipped,Drop
+595.12772_7.05,MAR,0.3686,Failed,N/A,Skipped,Drop
+478.08861_7.069,MAR,0.2591,Failed,N/A,Skipped,Drop
+C4 H12 N2 O10_7.074,MAR,0.2691,Failed,N/A,Skipped,Drop
+C13 H16 O12 S_7.077,MAR,0.2222,Failed,N/A,Skipped,Drop
+C5 H6 N9 O P_7.078,MAR,0.3594,Failed,N/A,Skipped,Drop
+207.98012_7.079,MAR,0.7529,Failed,N/A,Skipped,Drop
+C30 H38 N4 O16 S2_7.079,MAR,0.2845,Failed,N/A,Skipped,Drop
+C11 H21 N4 O5 P3 S_7.08,MAR,0.2217,Failed,N/A,Skipped,Drop
+C3 H4 N6 O3 P2_7.08,MAR,0.2353,Failed,N/A,Skipped,Drop
+C3 H3 N8 O P_7.08,MAR,0.2403,Failed,N/A,Skipped,Drop
+C6 H10 Cl N3 O S_7.08,MAR,0.2195,Failed,N/A,Skipped,Drop
+C16 H22 N10 O10 P2_7.081,MAR,0.211,Failed,N/A,Skipped,Drop
+C22 H20 N6 O4 S2_7.081,MAR,0.2491,Failed,N/A,Skipped,Drop
+C5 H8 Cl N7 O3 P2_7.081,MAR,0.2004,Failed,N/A,Skipped,Drop
+C14 H6 N O15 P3_7.083,MAR,0.4332,Failed,N/A,Skipped,Drop
+C8 H16 N2 O3_7.084,MAR,0.2992,Failed,N/A,Skipped,Drop
+C6 H13 N O5_7.085,MAR,0.3296,Failed,N/A,Skipped,Drop
+C8 H16 N2 O3 S_7.089,MAR,0.2764,Failed,N/A,Skipped,Drop
+C7 H7 Cl O7 S_7.089,MAR,0.314,Failed,N/A,Skipped,Drop
+C12 H25 N4 O4 P3_7.102,MAR,0.3538,Failed,N/A,Skipped,Drop
+826.07633_7.107,MAR,0.2362,Failed,N/A,Skipped,Drop
+C8 H18 N2 O_7.131,MAR,1.1244,Failed,N/A,Skipped,Drop
+C10 H16 N2 O3_7.134,MAR,0.4401,Failed,N/A,Skipped,Drop
+C14 H27 O P S_7.149,MAR,0.2115,Failed,N/A,Skipped,Drop
+C22 H5 N7 O10 P2_7.184,MAR,0.3901,Failed,N/A,Skipped,Drop
+C17 H34 Cl3 N S3_7.187,MAR,0.41,Failed,N/A,Skipped,Drop
+C22 H19 Cl2 N5 O2_7.189,MAR,0.5109,Failed,N/A,Skipped,Drop
+C9 H20 N2 O3_7.36,MAR,0.6781,Failed,N/A,Skipped,Drop
+C7 H14 N2 O3_7.381,MAR,0.4431,Failed,N/A,Skipped,Drop
+4-guanidinobutanal_7.389,MAR,0.327,Failed,N/A,Skipped,Drop
+C8 H15 N O4 S_7.402,MAR,0.2562,Failed,N/A,Skipped,Drop
+C3 H8 N10 O7_7.404,MAR,0.4155,Failed,N/A,Skipped,Drop
+C8 H15 N O3 S_7.422,MAR,0.4325,Failed,N/A,Skipped,Drop
+288.04943_7.426,MAR,0.9871,Failed,N/A,Skipped,Drop
+C6 H10 O5_7.429,MAR,0.2019,Failed,N/A,Skipped,Drop
+C6 H6 O3_7.431,MAR,0.2879,Failed,N/A,Skipped,Drop
+C6 H15 N O6_7.433,MAR,0.2966,Failed,N/A,Skipped,Drop
+C9 H3 N3 O10_7.439,MAR,0.2414,Failed,N/A,Skipped,Drop
+C5 H5 N3 O4 P2_7.451,MAR,0.2025,Failed,N/A,Skipped,Drop
+C18 H27 N8 O6 P3 S_7.454,MAR,0.6474,Failed,N/A,Skipped,Drop
+C9 H18 N4 O3_7.466,MAR,0.3513,Failed,N/A,Skipped,Drop
+C4 H8 N6 O4_7.501,MAR,0.3023,Failed,N/A,Skipped,Drop
+C10 H20 N2 O3_7.51,MAR,0.2063,Failed,N/A,Skipped,Drop
+C4 H11 N O2_7.574,MAR,0.2212,Failed,N/A,Skipped,Drop
+C9 H22 N2 O4_7.602,MAR,0.2084,Failed,N/A,Skipped,Drop
+230.12636_7.677,MAR,0.2743,Failed,N/A,Skipped,Drop
+C9 H18 N2 O3_7.685,MAR,0.5296,Failed,N/A,Skipped,Drop
+C14 H31 O P S_7.708,MAR,0.9161,Failed,N/A,Skipped,Drop
+C10 H9 N O_7.739,MAR,0.4525,Failed,N/A,Skipped,Drop
+C9 H27 N10 O P_7.759,MAR,0.7421,Failed,N/A,Skipped,Drop
+C6 H7 N_7.851,MAR,0.5977,Failed,N/A,Skipped,Drop
+C4 H11 N O_7.852,MAR,0.706,Failed,N/A,Skipped,Drop
+N-METHYLGLUTAMATE,MAR,0.3397,Failed,N/A,Skipped,Drop
+C6 H11 N O3_7.888,MAR,0.3982,Failed,N/A,Skipped,Drop
+C10 H16 N6 O9_7.932,MAR,0.4765,Failed,N/A,Skipped,Drop
+C2 H6 Cl N O3 P2_8.005,MAR,0.3099,Failed,N/A,Skipped,Drop
+C13 H18 N8 O10 S_8.061,MAR,0.2227,Failed,N/A,Skipped,Drop
+C13 H17 Cl O12 S_8.078,MAR,0.5845,Failed,N/A,Skipped,Drop
+108.01522_8.29,MAR,0.5249,Failed,N/A,Skipped,Drop
+C19 H25 O7 P S2_8.371,MAR,0.559,Failed,N/A,Skipped,Drop
+C14 H16 N O8 P_8.397,MAR,0.5841,Failed,N/A,Skipped,Drop
+178.53093_8.408,MAR,0.566,Failed,N/A,Skipped,Drop
+C4 H12 N5 O15 P_8.433,MAR,0.7103,Failed,N/A,Skipped,Drop
+C7 H17 N7 O5 S3_8.436,MAR,0.671,Failed,N/A,Skipped,Drop
+C12 H20 O4 P2 S3_8.438,MAR,0.2354,Failed,N/A,Skipped,Drop
+C8 H3 N O5_8.439,MAR,0.2373,Failed,N/A,Skipped,Drop
+C17 H26 Cl N10 O17 P S3_8.445,MAR,0.6483,Failed,N/A,Skipped,Drop
+C18 H27 Cl N7 O12 P_8.77,MAR,0.3307,Failed,N/A,Skipped,Drop
+C23 H26 N3 O14 P_9.064,MAR,0.2008,Failed,N/A,Skipped,Drop
+C3 H6 N7 O3 P_9.096,MAR,0.2436,Failed,N/A,Skipped,Drop
+C7 H12 N2 O3_9.208,MAR,0.2125,Failed,N/A,Skipped,Drop
+DIETHANOLAMINE,MAR,0.3562,Failed,N/A,Skipped,Drop
+C6 H12 N2 O_9.718,MAR,0.3156,Failed,N/A,Skipped,Drop
+Phosphoric acid_9.906,MAR,1.7042,Failed,N/A,Skipped,Drop
+233.9491_10.047,MAR,0.7288,Failed,N/A,Skipped,Drop
+C4 H10 N2 O6_10.196,MAR,0.3151,Failed,N/A,Skipped,Drop
+C11 H20 N2 O3_10.22,MAR,0.2207,Failed,N/A,Skipped,Drop
+C9 H16 N4 O5_11.342,MAR,0.5721,Failed,N/A,Skipped,Drop
+C7 H13 N3 O5_11.44,MAR,0.2472,Failed,N/A,Skipped,Drop
+88.06119_11.726,MAR,0.4699,Failed,N/A,Skipped,Drop
+C24 H49 N6 O9 P_12.599,MAR,0.349,Failed,N/A,Skipped,Drop
+C19 H45 N3 O3 P2 S_14.427,MAR,0.3291,Failed,N/A,Skipped,Drop
+C4 H9 N_14.832,MAR,0.7683,Failed,N/A,Skipped,Drop
+ANSERINE,MAR,0.2186,Failed,N/A,Skipped,Drop
+C9 H20 N2_17.208,MAR,0.4696,Failed,N/A,Skipped,Drop
+221.02838_18.247,MAR,2.0646,Failed,N/A,Skipped,Drop
+107.51017_18.496,MAR,0.6389,Failed,N/A,Skipped,Drop
+145.02249_18.594,MAR,0.677,Failed,N/A,Skipped,Drop
+C H3 N O5_18.596,MAR,0.9957,Failed,N/A,Skipped,Drop
+C3 H7 N6 O4 P_18.638,MAR,0.6921,Failed,N/A,Skipped,Drop
+127.01189_18.683,MAR,1.6606,Failed,N/A,Skipped,Drop
+C4 H9 N3 O4_18.729,MAR,1.2973,Failed,N/A,Skipped,Drop
+C4 H7 N3 O3_18.742,MAR,0.8835,Failed,N/A,Skipped,Drop
+C3 H8 N2 O6_18.744,MAR,0.9926,Failed,N/A,Skipped,Drop
+C6 H13 O3 P_18.746,MAR,1.3935,Failed,N/A,Skipped,Drop
+C12 H7 N_18.749,MAR,1.4555,Failed,N/A,Skipped,Drop
+C2 H8 N2 O2 S_18.765,MAR,0.9126,Failed,N/A,Skipped,Drop
+C2 H8 N2 O5_18.768,MAR,0.876,Failed,N/A,Skipped,Drop
+C6 H10 N4 O3_18.768,MAR,1.0006,Failed,N/A,Skipped,Drop
+99.01697_18.768,MAR,0.8435,Failed,N/A,Skipped,Drop
+C4 H11 N3 O5_18.769,MAR,0.9933,Failed,N/A,Skipped,Drop
+123.03378_18.775,MAR,0.8761,Failed,N/A,Skipped,Drop
+C2 H6 N2 O4_18.775,MAR,0.8409,Failed,N/A,Skipped,Drop
+82.52856_18.78,MAR,0.9042,Failed,N/A,Skipped,Drop
+C3 H6 N2 O5_18.78,MAR,1.0301,Failed,N/A,Skipped,Drop
+90.53497_18.784,MAR,0.9321,Failed,N/A,Skipped,Drop
+81.00643_18.796,MAR,0.8835,Failed,N/A,Skipped,Drop
+C6 H10 N4 O3_18.927,MAR,2.2155,Failed,N/A,Skipped,Drop
+81.52976_19.097,MAR,0.3191,Failed,N/A,Skipped,Drop
+C H3 N O4 S_19.421,MAR,0.6731,Failed,N/A,Skipped,Drop
+C3 H8 N2 O5 S_19.511,MAR,1.1825,Failed,N/A,Skipped,Drop
+142.98946_19.533,MAR,0.6906,Failed,N/A,Skipped,Drop
+78.01054_19.822,MAR,0.8304,Failed,N/A,Skipped,Drop
+708.71391_2.881,MAR,0.0202,Passed,0.3455,Failed,Drop
+C5 H2 N2 O4 S_4.75,MAR,0.0528,Passed,0.465,Failed,Drop
+522.7935_5.292,MAR,0.0104,Passed,0.5099,Failed,Drop
+2-palmitoyl-sn-glycero-3-phosphocholine_5.423,MAR,0.0005,Passed,0.3968,Failed,Drop
+147.51764_6.987,MAR,0.0347,Passed,0.3596,Failed,Drop
+1927.54554_10.227,MAR,0.0208,Passed,0.3704,Failed,Drop
+C7 H8 N6 O4_10.981,MAR,0.0379,Passed,0.3835,Failed,Drop
+93.56601_14.511,MAR,0.0208,Passed,0.3152,Failed,Drop
+C22 H33 N P2_1.732,MAR,0.0478,Passed,0.0262,Passed,Keep
+C17 H38 Cl N6 O4 P S2_1.733,MAR,0.017,Passed,0.045,Passed,Keep
+C11 H23 N O5_1.734,MAR,0.0017,Passed,0.0397,Passed,Keep
+C16 H23 N8 P_1.734,MAR,0.009,Passed,0.053,Passed,Keep
+C13 H27 N O5_1.735,MAR,0.0205,Passed,0.0736,Passed,Keep
+521.17723_1.736,MAR,0.0703,Passed,0.0813,Passed,Keep
+C18 H30 O9_1.737,MAR,0.0662,Passed,0.0314,Passed,Keep
+C19 H27 N3 O2 S_1.737,MAR,0.0438,Passed,0.0507,Passed,Keep
+2-Oxo-6-pentyltetrahydro-2H-pyran-3-carboxylic acid_1.738,MAR,0.0005,Passed,0.036,Passed,Keep
+C34 H33 N6 P3_1.74,MAR,0.1355,Passed,0.0824,Passed,Keep
+C14 H32 N9 O3 P_1.74,MAR,0.0264,Passed,0.0299,Passed,Keep
+146.05948_1.74,MAR,0.1336,Passed,0.0495,Passed,Keep
+C15 H24 O8_1.741,MAR,0.0109,Passed,0.0137,Passed,Keep
+C9 H14 N6 O3_1.741,MAR,0.0046,Passed,0.063,Passed,Keep
+C20 H34 O9_1.741,MAR,0.0687,Passed,0.043,Passed,Keep
+C11 H2 O13 S_1.741,MAR,0.0288,Passed,0.0602,Passed,Keep
+C32 H39 Cl N2 O10_1.741,MAR,0.0902,Passed,0.0659,Passed,Keep
+C14 H23 N3 O4_1.741,MAR,0.0105,Passed,0.0262,Passed,Keep
+C11 H14 O2_1.741,MAR,0.0313,Passed,0.0839,Passed,Keep
+Hexyl 2-furoate_1.741,MAR,0.0136,Passed,0.0333,Passed,Keep
+ADIPATE (less likely METHYLGLUTARATE) (may need manual integration),MAR,0.0044,Passed,0.0299,Passed,Keep
+carbazeran_1.742,MAR,0.0067,Passed,0.023,Passed,Keep
+"(2S)-3-Hydroxy-1,2-propanediyl dibutanoate_1.742",MAR,0.0003,Passed,0.0209,Passed,Keep
+C18 H46 N9 O4 P_1.742,MAR,0.1192,Passed,0.1045,Passed,Keep
+C10 H21 O5 P_1.742,MAR,0.0067,Passed,0.0356,Passed,Keep
+521.18523_1.742,MAR,0.0579,Passed,0.1967,Passed,Keep
+C20 H32 O8_1.742,MAR,0.1751,Passed,0.0626,Passed,Keep
+6-Hydroxy-2-hexynoic acid_1.742,MAR,0.005,Passed,0.0357,Passed,Keep
+C11 H27 N4 O6 P_1.742,MAR,0.0381,Passed,0.0402,Passed,Keep
+C5 H12 O2_1.742,MAR,0.0583,Passed,0.0502,Passed,Keep
+C12 H21 N O4_1.742,MAR,0.1904,Passed,0.0749,Passed,Keep
+C12 H14 O2_1.742,MAR,0.0251,Passed,0.0624,Passed,Keep
+C5 H10 O_1.743,MAR,0.0595,Passed,0.0703,Passed,Keep
+C9 H12 O2_1.743,MAR,0.0278,Passed,0.0478,Passed,Keep
+C22 H30 O P2_1.743,MAR,0.0862,Passed,0.1208,Passed,Keep
+C5 H10 N O3 P_1.743,MAR,0.0367,Passed,0.0492,Passed,Keep
+C24 H36 O2_1.743,MAR,0.1527,Passed,0.0401,Passed,Keep
+C21 H24 O P2_1.743,MAR,0.1678,Passed,0.0934,Passed,Keep
+"Hexa-2,4-dienedial (1)_1.743",MAR,0.0084,Passed,0.043,Passed,Keep
+"cis-5,6-dihydroxy-4-isopropylcyclohexa-1,3-dienecarboxylic acid_1.744",MAR,0.027,Passed,0.0512,Passed,Keep
+C20 H37 N O9_1.744,MAR,0.0277,Passed,0.045,Passed,Keep
+C15 H35 N7 P2 S_1.744,MAR,0.0351,Passed,0.0389,Passed,Keep
+C5 H14 N8 O2 S_1.744,MAR,0.0693,Passed,0.0365,Passed,Keep
+C17 H38 N9 O4 P_1.744,MAR,0.1518,Passed,0.0474,Passed,Keep
+C9 H11 N O P2 S_1.744,MAR,0.0416,Passed,0.1063,Passed,Keep
+2873_1.745,MAR,0.053,Passed,0.0407,Passed,Keep
+C5 H15 N9 O2 P2 S_1.745,MAR,0.0535,Passed,0.1379,Passed,Keep
+522.17645_1.745,MAR,0.0566,Passed,0.0289,Passed,Keep
+"Phellamurin (mzLogic match, not predicted comp)_1.745",MAR,0.004,Passed,0.0592,Passed,Keep
+SORBATE,MAR,0.0359,Passed,0.1085,Passed,Keep
+521.17881_1.745,MAR,0.0589,Passed,0.035,Passed,Keep
+C30 H64 N5 O2 P3_1.745,MAR,0.1756,Passed,0.1042,Passed,Keep
+516.1859_1.745,MAR,0.0043,Passed,0.0667,Passed,Keep
+"4-Hydroxy-2,6,6-trimethyl-3-oxo-1,4-cyclohexadiene-1-carbaldehyde_1.745",MAR,0.0509,Passed,0.0384,Passed,Keep
+71.06133_1.745,MAR,0.0242,Passed,0.0406,Passed,Keep
+wine lactone_1.745,MAR,0.0442,Passed,0.0767,Passed,Keep
+"6-Hydroxy-5-methyl-4,11-dioxoundecanoic acid_1.745",MAR,0.025,Passed,0.0601,Passed,Keep
+C15 H27 N O8_1.745,MAR,0.0057,Passed,0.0159,Passed,Keep
+C18 H27 N5 O4_1.746,MAR,0.004,Passed,0.0398,Passed,Keep
+C8 H13 N P2_1.746,MAR,0.1088,Passed,0.0457,Passed,Keep
+C14 H29 N O6_1.746,MAR,0.0797,Passed,0.1099,Passed,Keep
+517.18439_1.746,MAR,0.016,Passed,0.1907,Passed,Keep
+C4 H8 N2_1.746,MAR,0.0401,Passed,0.0514,Passed,Keep
+C11 H14 O3_1.746,MAR,0.1596,Passed,0.0923,Passed,Keep
+C7 H21 N8 P_1.746,MAR,0.0669,Passed,0.0459,Passed,Keep
+"4-(1,2-Dihydroxy-2-propanyl)-1-methyl-1,2-cyclohexanediol_1.747",MAR,0.1046,Passed,0.038,Passed,Keep
+C10 H15 N7 O2 P2_1.747,MAR,0.0103,Passed,0.0336,Passed,Keep
+C6 H19 N4 O3 P_1.747,MAR,0.1138,Passed,0.0756,Passed,Keep
+C7 H22 N5 O3 P_1.747,MAR,0.0382,Passed,0.1114,Passed,Keep
+C12 H11 N8 O2 P_1.747,MAR,0.1628,Passed,0.0366,Passed,Keep
+"[3-(3,4-methylenedioxyphenyl)-2-(mercaptomethyl)-1-oxoprolyl]alanine_1.747",MAR,0.016,Passed,0.054,Passed,Keep
+519.18441_1.747,MAR,0.0258,Passed,0.0416,Passed,Keep
+Indole-3-carboxilic acid-O-sulphate (1)_1.747,MAR,0.0638,Passed,0.1263,Passed,Keep
+"5,8,12-Trihydroxy-2-oxododecanoic acid_1.747",MAR,0.0173,Passed,0.0253,Passed,Keep
+C11 H28 N8 O P2 S_1.748,MAR,0.1582,Passed,0.0739,Passed,Keep
+C20 H43 N O8_1.748,MAR,0.0596,Passed,0.0659,Passed,Keep
+Bilirubin_1.749,MAR,0.0334,Passed,0.0869,Passed,Keep
+"(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one_1.749",MAR,0.014,Passed,0.0277,Passed,Keep
+183.55325_1.751,MAR,0.0506,Passed,0.0574,Passed,Keep
+C27 H44_1.751,MAR,0.126,Passed,0.1238,Passed,Keep
+C20 H50 N9 O5 P_1.752,MAR,0.0716,Passed,0.0898,Passed,Keep
+583.25539_1.752,MAR,0.0794,Passed,0.1353,Passed,Keep
+C5 H13 N9 O_1.752,MAR,0.0028,Passed,0.0346,Passed,Keep
+"Dibenzo-1,4-dioxin_1.752",MAR,0.0097,Passed,0.0895,Passed,Keep
+7-Octenoic acid_1.754,MAR,0.0976,Passed,0.0523,Passed,Keep
+C10 H27 N4 O5 P_1.754,MAR,0.1017,Passed,0.0492,Passed,Keep
+LU0875000_1.754,MAR,0.1054,Passed,0.0691,Passed,Keep
+C12 H14 O3_1.754,MAR,0.0789,Passed,0.0276,Passed,Keep
+C7 H22 N9 O P_1.754,MAR,0.0332,Passed,0.0379,Passed,Keep
+C29 H60 N9 O2 P S_1.756,MAR,0.1295,Passed,0.0501,Passed,Keep
+C17 H37 N O7_1.757,MAR,0.1618,Passed,0.0517,Passed,Keep
+"(2Z,4Z,6Z)-2,4,6-Nonatrienal_1.759",MAR,0.1545,Passed,0.1001,Passed,Keep
+C10 H23 N O4_1.759,MAR,0.1767,Passed,0.0356,Passed,Keep
+C10 H11 N O2_1.76,MAR,0.1713,Passed,0.0274,Passed,Keep
+C10 H18 O5_1.76,MAR,0.0884,Passed,0.0291,Passed,Keep
+C5 H8 O_1.76,MAR,0.1329,Passed,0.0785,Passed,Keep
+137.02016_1.761,MAR,0.1301,Passed,0.0675,Passed,Keep
+C12 H14 N10_1.761,MAR,0.1547,Passed,0.0503,Passed,Keep
+C9 H7 N O_1.761,MAR,0.1385,Passed,0.0429,Passed,Keep
+C10 H16 O4_1.761,MAR,0.1239,Passed,0.0342,Passed,Keep
+C20 H47 N4 O P3_1.762,MAR,0.0814,Passed,0.0303,Passed,Keep
+C22 H47 N O9_1.762,MAR,0.0517,Passed,0.0398,Passed,Keep
+C8 H12 O_1.764,MAR,0.0975,Passed,0.0377,Passed,Keep
+C33 H62 N9 O P S_1.766,MAR,0.131,Passed,0.026,Passed,Keep
+"Benzyl (2R,3S)-3-hydroxy-2-methylbutanoate_1.767",MAR,0.0684,Passed,0.0395,Passed,Keep
+1142.78659_1.767,MAR,0.0912,Passed,0.0473,Passed,Keep
+C11 H11 N O2_1.769,MAR,0.0408,Passed,0.1017,Passed,Keep
+C25 H45 N O3 S_1.77,MAR,0.1352,Passed,0.162,Passed,Keep
+C8 H18 O3_1.772,MAR,0.0867,Passed,0.0794,Passed,Keep
+491.15315_1.773,MAR,0.0295,Passed,0.0668,Passed,Keep
+C32 H53 N5 O2 S_1.774,MAR,0.0913,Passed,0.092,Passed,Keep
+Ethyl 2-pyrrolecarboxylate_1.775,MAR,0.1344,Passed,0.0532,Passed,Keep
+C14 H5 N2 O4 P3_1.777,MAR,0.0017,Passed,0.0494,Passed,Keep
+C43 H96 N6 O9 P2 S_1.777,MAR,0.0612,Passed,0.0381,Passed,Keep
+3-(2-HYDROXYPHENYL)PROPANOATE,MAR,0.0121,Passed,0.0221,Passed,Keep
+C16 H35 Cl N4 O5 P2 S_1.779,MAR,0.0207,Passed,0.0366,Passed,Keep
+489.15284_1.779,MAR,0.0081,Passed,0.1244,Passed,Keep
+"2-(Hydroxymethyl)-3,5-dimethoxyphenol_1.779",MAR,0.0229,Passed,0.0231,Passed,Keep
+C12 H16 O5_1.779,MAR,0.1242,Passed,0.0358,Passed,Keep
+C19 H41 N O8_1.78,MAR,0.0415,Passed,0.0243,Passed,Keep
+81.04573_1.781,MAR,0.0299,Passed,0.032,Passed,Keep
+C20 H34 N4 O4_1.782,MAR,0.0716,Passed,0.0228,Passed,Keep
+C18 H24 N10 O3 P2_1.784,MAR,0.0047,Passed,0.0275,Passed,Keep
+C7 H13 N2 O2 P_1.784,MAR,0.0539,Passed,0.0743,Passed,Keep
+2444643WXK_1.785,MAR,0.1973,Passed,0.0411,Passed,Keep
+C17 H26 S2_1.788,MAR,0.1969,Passed,0.0709,Passed,Keep
+C8 H17 N8 P_1.788,MAR,0.0654,Passed,0.0502,Passed,Keep
+C25 H52 O5 S2_1.79,MAR,0.054,Passed,0.0206,Passed,Keep
+C15 H24 O6_1.792,MAR,0.1352,Passed,0.0288,Passed,Keep
+C25 H47 N5 O6_1.793,MAR,0.0295,Passed,0.0227,Passed,Keep
+C10 H14 O3_1.795,MAR,0.1704,Passed,0.0559,Passed,Keep
+809.674_1.795,MAR,0.1394,Passed,0.1309,Passed,Keep
+C17 H20 N2 O5_1.795,MAR,0.0464,Passed,0.0487,Passed,Keep
+4-Methoxybenzaldehyde_1.795,MAR,0.0356,Passed,0.0435,Passed,Keep
+2-oxohex-4-enoic acid_1.795,MAR,0.0122,Passed,0.133,Passed,Keep
+1743187_1.796,MAR,0.0289,Passed,0.1015,Passed,Keep
+CORTISOL,MAR,0.0378,Passed,0.0309,Passed,Keep
+C17 H29 N5 O2_1.797,MAR,0.1355,Passed,0.0638,Passed,Keep
+C11 H21 N6 O5 P_1.798,MAR,0.0306,Passed,0.042,Passed,Keep
+cis-2-Carboxycyclohexyl-acetic acid_1.799,MAR,0.0007,Passed,0.1483,Passed,Keep
+C6 H6 O2_1.799,MAR,0.0133,Passed,0.0834,Passed,Keep
+282.14655_1.799,MAR,0.0786,Passed,0.0736,Passed,Keep
+C30 H70 N5 O5 P3_1.8,MAR,0.0724,Passed,0.0488,Passed,Keep
+C14 H24 O5_1.8,MAR,0.0222,Passed,0.0268,Passed,Keep
+C9 H10 O2_1.801,MAR,0.1256,Passed,0.042,Passed,Keep
+Homovanillyl alcohol_1.801,MAR,0.083,Passed,0.0724,Passed,Keep
+C14 H22 O4_1.803,MAR,0.0795,Passed,0.0632,Passed,Keep
+C14 H26 O6_1.803,MAR,0.0266,Passed,0.0168,Passed,Keep
+3-(4-Hydroxy-3-methoxyphenyl)-2-methylpropanoic acid_1.803,MAR,0.0946,Passed,0.0485,Passed,Keep
+C8 H10 O3_1.803,MAR,0.0005,Passed,0.0246,Passed,Keep
+C16 H35 N O7_1.803,MAR,0.1778,Passed,0.0518,Passed,Keep
+Diethyl(2R_3R)-2-methyl-3-hydroxysuccinate_1.804,MAR,0.0005,Passed,0.021,Passed,Keep
+226.08155_1.804,MAR,0.0154,Passed,0.0821,Passed,Keep
+4-(Acetyloxy)-�-ethenylbenzenemethanol_1.805,MAR,0.0679,Passed,0.0609,Passed,Keep
+465.11582_1.806,MAR,0.0582,Passed,0.0316,Passed,Keep
+C40 H69 N O7 S_1.806,MAR,0.1752,Passed,0.0351,Passed,Keep
+C24 H58 N9 O7 P_1.806,MAR,0.0428,Passed,0.0321,Passed,Keep
+C13 H30 Cl N6 O4 P S2_1.807,MAR,0.0093,Passed,0.0278,Passed,Keep
+C16 H24 O S2_1.807,MAR,0.1843,Passed,0.0639,Passed,Keep
+1138.77927_1.807,MAR,0.0693,Passed,0.1198,Passed,Keep
+C9 H29 N10 O2 P3 S2_1.808,MAR,0.0365,Passed,0.0355,Passed,Keep
+NPPB_1.809,MAR,0.0757,Passed,0.0416,Passed,Keep
+C6 H18 N9 P_1.81,MAR,0.0574,Passed,0.0425,Passed,Keep
+461.12155_1.81,MAR,0.0082,Passed,0.0743,Passed,Keep
+C12 H23 N O5_1.811,MAR,0.1314,Passed,0.0504,Passed,Keep
+C4 H16 N9 P_1.811,MAR,0.0723,Passed,0.0729,Passed,Keep
+NP-014891 (loss of water)_1.811,MAR,0.0071,Passed,0.0416,Passed,Keep
+544.03307_1.812,MAR,0.0831,Passed,0.0334,Passed,Keep
+C4 H12 N7 O3 P3_1.812,MAR,0.0423,Passed,0.0475,Passed,Keep
+460.12318_1.813,MAR,0.0019,Passed,0.0279,Passed,Keep
+C8 H12 O2_1.813,MAR,0.0932,Passed,0.0792,Passed,Keep
+C19 H45 N4 O P3_1.813,MAR,0.0536,Passed,0.0286,Passed,Keep
+Isoscoparin_1.813,MAR,0.0026,Passed,0.0383,Passed,Keep
+C21 H45 N O9_1.814,MAR,0.0359,Passed,0.0311,Passed,Keep
+C29 H42 N6 O2 P2 S_1.815,MAR,0.0939,Passed,0.0343,Passed,Keep
+N-Acetylgalactosamine 6-sulfate_1.815,MAR,0.0224,Passed,0.0485,Passed,Keep
+C27 H45 N S2_1.816,MAR,0.0768,Passed,0.0268,Passed,Keep
+158.52805_1.818,MAR,0.079,Passed,0.052,Passed,Keep
+149.52274_1.819,MAR,0.011,Passed,0.0471,Passed,Keep
+C7 H16 N2 O7 P2_1.819,MAR,0.0636,Passed,0.0494,Passed,Keep
+9-Aminononanoic acid_1.82,MAR,0.0616,Passed,0.0248,Passed,Keep
+C12 H18 O6_1.821,MAR,0.0459,Passed,0.0564,Passed,Keep
+2-(1-Pyrrolidinyl)-3-pentanone_1.821,MAR,0.0486,Passed,0.0365,Passed,Keep
+9-oxodecenoic acid_1.822,MAR,0.076,Passed,0.1163,Passed,Keep
+569.77951_1.823,MAR,0.087,Passed,0.0295,Passed,Keep
+C47 H63 N3 O3_1.824,MAR,0.1156,Passed,0.0477,Passed,Keep
+Asparenomycin A_1.825,MAR,0.0133,Passed,0.0626,Passed,Keep
+C8 H11 N7 O2 P2_1.826,MAR,0.0106,Passed,0.0406,Passed,Keep
+123.07448_1.826,MAR,0.0287,Passed,0.0338,Passed,Keep
+C5 H7 N4 O P_1.826,MAR,0.0143,Passed,0.0901,Passed,Keep
+586.80608_1.827,MAR,0.0639,Passed,0.0398,Passed,Keep
+C26 H55 N O11_1.828,MAR,0.0291,Passed,0.041,Passed,Keep
+614.83745_1.829,MAR,0.0909,Passed,0.0498,Passed,Keep
+C9 H19 N8 O P_1.829,MAR,0.0421,Passed,0.0358,Passed,Keep
+C7 H12 N5 O P_1.83,MAR,0.0967,Passed,0.0284,Passed,Keep
+C9 H17 N8 P_1.83,MAR,0.0315,Passed,0.0338,Passed,Keep
+C18 H6 N6 O_1.831,MAR,0.0677,Passed,0.0345,Passed,Keep
+C9 H24 N9 O2 P_1.832,MAR,0.082,Passed,0.0489,Passed,Keep
+Isobutylparaben_1.835,MAR,0.0321,Passed,0.0495,Passed,Keep
+C15 H39 N7 O S2_1.835,MAR,0.0518,Passed,0.0468,Passed,Keep
+Voglibose_1.837,MAR,0.0283,Passed,0.0308,Passed,Keep
+C10 H18 N10 O_1.84,MAR,0.143,Passed,0.0319,Passed,Keep
+161.03067_1.84,MAR,0.0863,Passed,0.0437,Passed,Keep
+C35 H65 N O8 S_1.841,MAR,0.0477,Passed,0.0306,Passed,Keep
+C13 H22 O5_1.842,MAR,0.1636,Passed,0.0336,Passed,Keep
+C9 H7 N_1.842,MAR,0.1366,Passed,0.0805,Passed,Keep
+C13 H24 O6_1.844,MAR,0.1344,Passed,0.0348,Passed,Keep
+N-ACETYLLEUCINE,MAR,0.1791,Passed,0.0904,Passed,Keep
+C11 H18 N2 O2_1.845,MAR,0.0714,Passed,0.0483,Passed,Keep
+C23 H49 N O10_1.846,MAR,0.0437,Passed,0.0755,Passed,Keep
+C11 H18 N2 O10 P2 S_1.847,MAR,0.1138,Passed,0.0474,Passed,Keep
+C20 H39 N5 O4_1.847,MAR,0.1442,Passed,0.0498,Passed,Keep
+C13 H29 N O7_1.847,MAR,0.1014,Passed,0.0307,Passed,Keep
+C11 H22 N10_1.848,MAR,0.0442,Passed,0.0495,Passed,Keep
+C9 H30 N9 O P_1.851,MAR,0.0973,Passed,0.0709,Passed,Keep
+C41 H81 N O3 S2_1.852,MAR,0.064,Passed,0.1085,Passed,Keep
+C8 H12 O4_1.855,MAR,0.1759,Passed,0.0398,Passed,Keep
+C15 H26 N3 P S_1.856,MAR,0.1252,Passed,0.0387,Passed,Keep
+C10 H27 N8 O3 P_1.859,MAR,0.1358,Passed,0.0208,Passed,Keep
+C32 H59 N O7 S_1.863,MAR,0.0342,Passed,0.0286,Passed,Keep
+C15 H33 N O8_1.867,MAR,0.0876,Passed,0.0325,Passed,Keep
+C20 H43 N O9_1.871,MAR,0.0625,Passed,0.0544,Passed,Keep
+INDOLE-3-ACETATE,MAR,0.0185,Passed,0.0315,Passed,Keep
+145.04142_1.873,MAR,0.0764,Passed,0.058,Passed,Keep
+Cyanohydroxy butene_1.877,MAR,0.0164,Passed,0.0263,Passed,Keep
+C8 H28 N9 P_1.878,MAR,0.0586,Passed,0.0571,Passed,Keep
+C11 H24 O5_1.879,MAR,0.0201,Passed,0.0293,Passed,Keep
+C43 H65 N3 O3 S_1.881,MAR,0.068,Passed,0.0418,Passed,Keep
+C16 H34 O7_1.882,MAR,0.0451,Passed,0.0464,Passed,Keep
+C17 H33 N5 O3_1.882,MAR,0.0267,Passed,0.0325,Passed,Keep
+"3,4-Methyleneazelaic acid_1.883",MAR,0.031,Passed,0.1114,Passed,Keep
+C17 H30 N3 O P S_1.883,MAR,0.1409,Passed,0.0349,Passed,Keep
+C24 H36 O3_1.885,MAR,0.0158,Passed,0.0356,Passed,Keep
+C25 H53 N O11_1.886,MAR,0.0317,Passed,0.0384,Passed,Keep
+C24 H48 N3 O P S_1.887,MAR,0.0748,Passed,0.0352,Passed,Keep
+C25 H45 O4 P_1.888,MAR,0.0832,Passed,0.0512,Passed,Keep
+C12 H14 O5_1.89,MAR,0.0352,Passed,0.0307,Passed,Keep
+6-Hydroxycaproic acid_1.89,MAR,0.0712,Passed,0.0207,Passed,Keep
+C5 H11 N5 P2_1.89,MAR,0.0808,Passed,0.0253,Passed,Keep
+(3E)-3-Methyl-3-pentenoic acid_1.89,MAR,0.0827,Passed,0.0254,Passed,Keep
+GLYCOCHENODEOXYCHOLATE (Peak 1),MAR,0.0061,Passed,0.0143,Passed,Keep
+C22 H51 N6 O4 P_1.891,MAR,0.1341,Passed,0.0587,Passed,Keep
+C26 H41 N O4_1.891,MAR,0.007,Passed,0.0152,Passed,Keep
+C8 H11 N O3 S_1.891,MAR,0.0009,Passed,0.0902,Passed,Keep
+"5-Acetyl-2,4-dimethylthiazole_1.892",MAR,0.0122,Passed,0.0307,Passed,Keep
+"4-{(Z)-[(4E,7Z,16Z,19Z)-1-Hydroxy-4,7,10,13,16,19-docosahexaen-1-ylidene]amino}butanoic acid_1.892",MAR,0.015,Passed,0.0178,Passed,Keep
+C52 H86 N2 O10_1.893,MAR,0.0662,Passed,0.0314,Passed,Keep
+C12 H34 N9 O4 P_1.893,MAR,0.1167,Passed,0.0422,Passed,Keep
+C36 H61 O2 P3 S_1.893,MAR,0.0521,Passed,0.028,Passed,Keep
+C28 H51 O P S_1.894,MAR,0.0411,Passed,0.0273,Passed,Keep
+C46 H94 N2 O10 P2_1.896,MAR,0.0169,Passed,0.0143,Passed,Keep
+C10 H5 N2 P_1.897,MAR,0.1201,Passed,0.0443,Passed,Keep
+C14 H38 N9 O3 P_1.899,MAR,0.0493,Passed,0.0387,Passed,Keep
+C18 H32 N2 O3_1.899,MAR,0.0757,Passed,0.0577,Passed,Keep
+C31 H29 N5 O2_1.901,MAR,0.0868,Passed,0.0323,Passed,Keep
+C10 H20 O6_1.902,MAR,0.0671,Passed,0.0332,Passed,Keep
+C10 H23 N O6_1.902,MAR,0.1881,Passed,0.0467,Passed,Keep
+C37 H81 N10 O4 P3_1.903,MAR,0.0499,Passed,0.0559,Passed,Keep
+C12 H18 O4_1.903,MAR,0.0418,Passed,0.0318,Passed,Keep
+C9 H14 O2_1.903,MAR,0.0507,Passed,0.0825,Passed,Keep
+C31 H59 N5 O9_1.903,MAR,0.0411,Passed,0.0337,Passed,Keep
+C8 H9 N O2 S_1.904,MAR,0.0627,Passed,0.0405,Passed,Keep
+(+)-Retronecine_1.904,MAR,0.0601,Passed,0.0479,Passed,Keep
+3448_1.906,MAR,0.0218,Passed,0.0222,Passed,Keep
+"(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one_1.907",MAR,0.0358,Passed,0.0207,Passed,Keep
+"6-Deoxy-2,3-di-O-methyl-D-allopyranose_1.908",MAR,0.148,Passed,0.0286,Passed,Keep
+C23 H43 N5 O6_1.91,MAR,0.0595,Passed,0.0296,Passed,Keep
+689.84107_1.911,MAR,0.1578,Passed,0.0685,Passed,Keep
+C42 H91 N10 O6 P3_1.912,MAR,0.1053,Passed,0.0581,Passed,Keep
+C7 H13 N O3_1.912,MAR,0.1576,Passed,0.0642,Passed,Keep
+644.80799_1.912,MAR,0.01,Passed,0.0283,Passed,Keep
+671.81116_1.913,MAR,0.0287,Passed,0.0506,Passed,Keep
+C15 H2 N9 O14 P3 S2_1.913,MAR,0.0153,Passed,0.0501,Passed,Keep
+C8 H19 N O5_1.913,MAR,0.1508,Passed,0.0364,Passed,Keep
+807.78297_1.914,MAR,0.1562,Passed,0.0379,Passed,Keep
+C19 H34 N4 O4_1.915,MAR,0.0357,Passed,0.0289,Passed,Keep
+C7 H10 O2_1.915,MAR,0.1135,Passed,0.0537,Passed,Keep
+C17 H6 N9 O14 P3 S2_1.917,MAR,0.0245,Passed,0.0414,Passed,Keep
+C19 H37 N5 O4_1.918,MAR,0.0308,Passed,0.0298,Passed,Keep
+C8 H9 N O3 S_1.918,MAR,0.0278,Passed,0.0249,Passed,Keep
+C13 H28 O6_1.919,MAR,0.0104,Passed,0.0153,Passed,Keep
+403.89156_1.92,MAR,0.14,Passed,0.0333,Passed,Keep
+C13 H28 O7_1.92,MAR,0.0674,Passed,0.0505,Passed,Keep
+C12 H27 N O7_1.921,MAR,0.0525,Passed,0.0196,Passed,Keep
+C8 H28 N9 O P_1.921,MAR,0.0117,Passed,0.0183,Passed,Keep
+C41 H65 N9 O2 S_1.922,MAR,0.0993,Passed,0.0348,Passed,Keep
+C12 H24 O7_1.922,MAR,0.0801,Passed,0.02,Passed,Keep
+C10 H32 N9 O P_1.923,MAR,0.0688,Passed,0.0446,Passed,Keep
+C8 H6 N6 O5 P2 S_1.923,MAR,0.0583,Passed,0.0395,Passed,Keep
+C22 H48 N9 P S_1.924,MAR,0.0683,Passed,0.0267,Passed,Keep
+C11 H22 N6 O4_1.924,MAR,0.0822,Passed,0.0511,Passed,Keep
+CAFFEINE,MAR,0.0026,Passed,0.017,Passed,Keep
+C29 H57 N5 O3 S2_1.926,MAR,0.0395,Passed,0.027,Passed,Keep
+C18 H33 N P2_1.927,MAR,0.0844,Passed,0.0346,Passed,Keep
+FG7175000_1.927,MAR,0.1279,Passed,0.0499,Passed,Keep
+501.8342_1.928,MAR,0.0702,Passed,0.0343,Passed,Keep
+6-(1H-Pyrrol-1-yl)norleucine_1.929,MAR,0.0297,Passed,0.0256,Passed,Keep
+C24 H36 O3_1.93,MAR,0.0822,Passed,0.1377,Passed,Keep
+Nicotinuricacid_1.931,MAR,0.0226,Passed,0.0159,Passed,Keep
+C19 H40 N9 P_1.932,MAR,0.1533,Passed,0.0598,Passed,Keep
+Northienamycin_1.932,MAR,0.014,Passed,0.0149,Passed,Keep
+C16 H8 N3 O8 P3 S_1.935,MAR,0.0117,Passed,0.0338,Passed,Keep
+C14 H28 O8_1.938,MAR,0.0895,Passed,0.0279,Passed,Keep
+1722018_1.938,MAR,0.0069,Passed,0.0658,Passed,Keep
+C10 H2 Cl N8 O2 P3_1.938,MAR,0.1535,Passed,0.0468,Passed,Keep
+C31 H41 N2 O10 P_1.939,MAR,0.0963,Passed,0.045,Passed,Keep
+C14 H9 N3 O4 S_1.939,MAR,0.0538,Passed,0.0443,Passed,Keep
+C H4 N4 O3_1.939,MAR,0.0471,Passed,0.037,Passed,Keep
+C29 H3 N10 O10 P3_1.939,MAR,0.1332,Passed,0.058,Passed,Keep
+C22 H9 N4 O18 P S_1.94,MAR,0.0118,Passed,0.027,Passed,Keep
+C31 H68 N3 O11 P_1.94,MAR,0.0503,Passed,0.0312,Passed,Keep
+141.54149_1.94,MAR,0.0171,Passed,0.0322,Passed,Keep
+140.54124_1.941,MAR,0.0179,Passed,0.0476,Passed,Keep
+C7 H15 N O4 P2_1.941,MAR,0.0379,Passed,0.058,Passed,Keep
+Indole-3-carboxilic acid-O-sulphate (2)_1.941,MAR,0.0022,Passed,0.2151,Passed,Keep
+C9 H13 N O3 S_1.941,MAR,0.0834,Passed,0.0479,Passed,Keep
+157.51522_1.942,MAR,0.0668,Passed,0.0353,Passed,Keep
+C10 H32 N9 O2 P_1.942,MAR,0.0097,Passed,0.0145,Passed,Keep
+C12 H6 N2 O4 S_1.942,MAR,0.0892,Passed,0.0351,Passed,Keep
+C9 H28 N9 O3 P_1.942,MAR,0.0443,Passed,0.0355,Passed,Keep
+C12 H9 N7 O2_1.943,MAR,0.0203,Passed,0.0546,Passed,Keep
+C5 H4 Cl N9 O17 P2 S2_1.943,MAR,0.0471,Passed,0.0911,Passed,Keep
+662.85556_1.943,MAR,0.0402,Passed,0.0674,Passed,Keep
+621.82914_1.944,MAR,0.008,Passed,0.0861,Passed,Keep
+Isoprene (1)_1.945,MAR,0.004,Passed,0.0904,Passed,Keep
+C15 H31 N4 O P S_1.945,MAR,0.1437,Passed,0.0455,Passed,Keep
+244.12839_1.945,MAR,0.0561,Passed,0.0414,Passed,Keep
+247.46252_1.945,MAR,0.0098,Passed,0.043,Passed,Keep
+N-Methylcaprolactam_1.945,MAR,0.0197,Passed,0.1097,Passed,Keep
+C13 H7 N9 O11 P2 S_1.946,MAR,0.0882,Passed,0.0546,Passed,Keep
+C7 H4 O_1.946,MAR,0.0122,Passed,0.0283,Passed,Keep
+C8 H7 N_1.946,MAR,0.0693,Passed,0.0576,Passed,Keep
+108.51512_1.946,MAR,0.0401,Passed,0.0969,Passed,Keep
+C13 H27 N O9_1.947,MAR,0.1249,Passed,0.0711,Passed,Keep
+C9 H16 O7_1.947,MAR,0.0634,Passed,0.0321,Passed,Keep
+988.74117_1.947,MAR,0.0271,Passed,0.0746,Passed,Keep
+C15 H32 O7_1.947,MAR,0.0173,Passed,0.011,Passed,Keep
+C5 H12 O2_1.947,MAR,0.0003,Passed,0.0301,Passed,Keep
+C12 H36 N9 O2 P_1.947,MAR,0.0522,Passed,0.049,Passed,Keep
+C14 H5 N2 O8 P3 S_1.947,MAR,0.0191,Passed,0.023,Passed,Keep
+C21 H16 N6 O_1.947,MAR,0.1209,Passed,0.0484,Passed,Keep
+C20 H47 N7 O9_1.947,MAR,0.0966,Passed,0.0771,Passed,Keep
+2-METHYLBUTANAL,MAR,0.0011,Passed,0.0161,Passed,Keep
+Pyridine_1.948,MAR,0.0855,Passed,0.1099,Passed,Keep
+C5 H7 N_1.948,MAR,0.0661,Passed,0.0388,Passed,Keep
+C6 H20 N9 O3 P_1.948,MAR,0.0512,Passed,0.0434,Passed,Keep
+"10-Hydroxy-7a-methyl-3-methylenedecahydro-2H-furo[3',2':7,8]cycloocta[1,2-b]pyran-2,6(7H)-dione_1.948",MAR,0.177,Passed,0.0757,Passed,Keep
+195.14704_1.948,MAR,0.0381,Passed,0.0147,Passed,Keep
+C11 H4 N7 O7 P3 S2_1.949,MAR,0.0015,Passed,0.1196,Passed,Keep
+626.80825_1.949,MAR,0.0567,Passed,0.035,Passed,Keep
+C21 H41 N5 O5_1.949,MAR,0.0207,Passed,0.0174,Passed,Keep
+C11 H25 N O6_1.949,MAR,0.0889,Passed,0.0314,Passed,Keep
+C8 H12 N3 O16 P3 S_1.949,MAR,0.0051,Passed,0.0393,Passed,Keep
+C17 H30 N2 O3_1.949,MAR,0.04,Passed,0.0294,Passed,Keep
+HIPPURATE,MAR,0.0068,Passed,0.0205,Passed,Keep
+C10 H14 O4_1.95,MAR,0.108,Passed,0.0564,Passed,Keep
+310.91455_1.95,MAR,0.0072,Passed,0.053,Passed,Keep
+C7 H26 N9 P_1.95,MAR,0.0151,Passed,0.0344,Passed,Keep
+C8 H15 N O2_1.951,MAR,0.14,Passed,0.058,Passed,Keep
+C17 H7 N9 O14 P2 S2_1.951,MAR,0.0405,Passed,0.0451,Passed,Keep
+C10 H16 O5_1.951,MAR,0.0751,Passed,0.0901,Passed,Keep
+99.05509_1.951,MAR,0.0719,Passed,0.0778,Passed,Keep
+C37 H77 N O16_1.951,MAR,0.1617,Passed,0.08,Passed,Keep
+C6 H20 N9 O2 P_1.952,MAR,0.1575,Passed,0.0721,Passed,Keep
+971.71443_1.952,MAR,0.0034,Passed,0.0386,Passed,Keep
+C29 H57 N O4 P2_1.952,MAR,0.0527,Passed,0.0197,Passed,Keep
+C9 H19 N O7_1.952,MAR,0.0377,Passed,0.0772,Passed,Keep
+C16 H8 N3 O8 P3 S_1.952,MAR,0.013,Passed,0.0287,Passed,Keep
+C8 H15 N O3_1.952,MAR,0.0547,Passed,0.0563,Passed,Keep
+C17 H31 N5 O5_1.953,MAR,0.0583,Passed,0.0397,Passed,Keep
+C14 H40 N9 O3 P_1.954,MAR,0.1385,Passed,0.0666,Passed,Keep
+973.71997_1.954,MAR,0.0985,Passed,0.0654,Passed,Keep
+C8 H18 O4_1.954,MAR,0.0361,Passed,0.0147,Passed,Keep
+C30 H57 N5 O9_1.954,MAR,0.0499,Passed,0.042,Passed,Keep
+944.63926_1.954,MAR,0.0244,Passed,0.0192,Passed,Keep
+C4 H13 Br N7 O14 P S4_1.955,MAR,0.0316,Passed,0.0297,Passed,Keep
+C7 H8 Cl N8 O P_1.955,MAR,0.0844,Passed,0.0423,Passed,Keep
+C11 H25 N O7_1.955,MAR,0.0822,Passed,0.041,Passed,Keep
+485.85704_1.955,MAR,0.001,Passed,0.0374,Passed,Keep
+C11 H22 O7_1.956,MAR,0.1067,Passed,0.042,Passed,Keep
+C8 H17 N O7_1.956,MAR,0.1888,Passed,0.0649,Passed,Keep
+C7 H17 N O5_1.956,MAR,0.1408,Passed,0.0337,Passed,Keep
+C9 H18 O6_1.956,MAR,0.0395,Passed,0.0261,Passed,Keep
+C13 H26 O8_1.956,MAR,0.1417,Passed,0.026,Passed,Keep
+C17 H18 N2 O3_1.956,MAR,0.1513,Passed,0.0511,Passed,Keep
+644.80779_1.956,MAR,0.0517,Passed,0.058,Passed,Keep
+C4 H10 N2 O6 P2_1.956,MAR,0.0236,Passed,0.0183,Passed,Keep
+C46 H89 N O17_1.956,MAR,0.0353,Passed,0.0134,Passed,Keep
+C4 H8 N2 O_1.956,MAR,0.0183,Passed,0.0171,Passed,Keep
+C11 H8 N2 O4_1.956,MAR,0.0454,Passed,0.0207,Passed,Keep
+331.4279_1.957,MAR,0.0398,Passed,0.0426,Passed,Keep
+441.31191_1.957,MAR,0.0188,Passed,0.0164,Passed,Keep
+C10 H17 Cl O3 S2_1.957,MAR,0.0263,Passed,0.0326,Passed,Keep
+898.72962_1.957,MAR,0.1189,Passed,0.13,Passed,Keep
+C9 H30 N9 O P_1.957,MAR,0.0213,Passed,0.0248,Passed,Keep
+C22 H45 N3 O5 P2 S_1.957,MAR,0.0667,Passed,0.0438,Passed,Keep
+C18 H39 N O10_1.958,MAR,0.1986,Passed,0.0508,Passed,Keep
+C18 H35 N5 O4_1.958,MAR,0.0063,Passed,0.0132,Passed,Keep
+C17 H36 O8_1.958,MAR,0.0173,Passed,0.0131,Passed,Keep
+C19 H40 O9_1.958,MAR,0.0232,Passed,0.0172,Passed,Keep
+C3 H10 Cl N5 O2 P2_1.958,MAR,0.0795,Passed,0.0431,Passed,Keep
+C5 H4 N O13 P_1.958,MAR,0.0631,Passed,0.0679,Passed,Keep
+C22 H56 N9 O7 P_1.958,MAR,0.0757,Passed,0.0381,Passed,Keep
+C28 H60 N9 O3 P S_1.958,MAR,0.1267,Passed,0.0479,Passed,Keep
+C34 H71 N O15_1.958,MAR,0.0814,Passed,0.0544,Passed,Keep
+C7 H15 N O6_1.958,MAR,0.0822,Passed,0.0621,Passed,Keep
+C13 H22 N2 O4_1.958,MAR,0.0587,Passed,0.036,Passed,Keep
+C7 H14 O5_1.958,MAR,0.1367,Passed,0.0358,Passed,Keep
+C23 H45 N5 O6_1.958,MAR,0.0246,Passed,0.0192,Passed,Keep
+C12 H26 O6_1.958,MAR,0.0411,Passed,0.0126,Passed,Keep
+1032.69284_1.959,MAR,0.0368,Passed,0.0289,Passed,Keep
+C6 H24 N9 P_1.959,MAR,0.0785,Passed,0.0416,Passed,Keep
+C8 H26 N9 O3 P_1.959,MAR,0.101,Passed,0.0304,Passed,Keep
+C8 H8 N3 O16 P3 S_1.959,MAR,0.0229,Passed,0.0303,Passed,Keep
+C9 H30 N9 O2 P_1.959,MAR,0.0332,Passed,0.0595,Passed,Keep
+C9 H N3 O13_1.959,MAR,0.0383,Passed,0.0247,Passed,Keep
+C5 H9 N O8 S_1.959,MAR,0.0181,Passed,0.022,Passed,Keep
+C20 H39 N P2_1.96,MAR,0.0861,Passed,0.0585,Passed,Keep
+C25 H62 N9 O9 P_1.96,MAR,0.1469,Passed,0.0518,Passed,Keep
+C28 H6 N5 O8 P3 S_1.96,MAR,0.0405,Passed,0.031,Passed,Keep
+C12 H25 N O9_1.961,MAR,0.0747,Passed,0.065,Passed,Keep
+C14 H30 O7_1.961,MAR,0.0269,Passed,0.0188,Passed,Keep
+C14 H29 N O10_1.961,MAR,0.0517,Passed,0.0385,Passed,Keep
+464.09626_1.961,MAR,0.0493,Passed,0.0196,Passed,Keep
+C2 H6 N6 O6 S_1.961,MAR,0.0268,Passed,0.0327,Passed,Keep
+C5 H10 N2 O5 P2_1.961,MAR,0.0203,Passed,0.1236,Passed,Keep
+C20 H39 N5 O5_1.961,MAR,0.0148,Passed,0.0159,Passed,Keep
+C28 H53 N O6 S_1.961,MAR,0.0321,Passed,0.0233,Passed,Keep
+C56 H108 N6 O10 P2_1.961,MAR,0.055,Passed,0.0246,Passed,Keep
+C10 H12 N2 O3 S_1.961,MAR,0.0727,Passed,0.0373,Passed,Keep
+C5 H18 N9 O3 P_1.961,MAR,0.161,Passed,0.0652,Passed,Keep
+C16 H33 N O11_1.961,MAR,0.089,Passed,0.0355,Passed,Keep
+C12 H27 N O8_1.962,MAR,0.0976,Passed,0.0299,Passed,Keep
+588.78541_1.962,MAR,0.0355,Passed,0.0559,Passed,Keep
+C11 H3 N4 O P_1.962,MAR,0.0075,Passed,0.1201,Passed,Keep
+C29 H68 N5 O6 P3_1.962,MAR,0.1342,Passed,0.0525,Passed,Keep
+C26 H58 N9 O P3_1.962,MAR,0.0866,Passed,0.0517,Passed,Keep
+C H4 N5 O3 P S_1.962,MAR,0.0059,Passed,0.1206,Passed,Keep
+C10 H23 N O7_1.962,MAR,0.1842,Passed,0.0393,Passed,Keep
+C6 H14 O3_1.962,MAR,0.0812,Passed,0.023,Passed,Keep
+1043.66819_1.962,MAR,0.022,Passed,0.034,Passed,Keep
+C22 H43 N5 O6_1.962,MAR,0.0195,Passed,0.0274,Passed,Keep
+C30 H57 N O7 S_1.962,MAR,0.0437,Passed,0.0276,Passed,Keep
+C29 H57 N5 O9_1.962,MAR,0.0702,Passed,0.0444,Passed,Keep
+C10 H20 O7_1.963,MAR,0.1803,Passed,0.03,Passed,Keep
+1783697_1.963,MAR,0.0297,Passed,0.1128,Passed,Keep
+C17 H30 N4 O4_1.963,MAR,0.0269,Passed,0.0104,Passed,Keep
+C6 H12 O2_1.963,MAR,0.0844,Passed,0.0296,Passed,Keep
+C19 H33 N5 O8_1.963,MAR,0.0774,Passed,0.0367,Passed,Keep
+802.45172_1.963,MAR,0.0376,Passed,0.0414,Passed,Keep
+C17 H33 N5 O4_1.963,MAR,0.0164,Passed,0.0118,Passed,Keep
+C23 H52 N9 P3_1.963,MAR,0.1086,Passed,0.0451,Passed,Keep
+C14 H31 N O9_1.963,MAR,0.0665,Passed,0.0451,Passed,Keep
+C11 H10 N2 O5 S_1.963,MAR,0.0073,Passed,0.0636,Passed,Keep
+C18 H38 O9_1.963,MAR,0.0252,Passed,0.0091,Passed,Keep
+Indole-3-carboxilic acid-O-sulphate (3)_1.963,MAR,0.0034,Passed,0.0209,Passed,Keep
+974.67109_1.963,MAR,0.0262,Passed,0.0366,Passed,Keep
+C24 H47 N5 O7_1.963,MAR,0.027,Passed,0.0261,Passed,Keep
+C21 H7 N4 O18 P S_1.964,MAR,0.0423,Passed,0.0316,Passed,Keep
+644.81115_1.964,MAR,0.1012,Passed,0.0472,Passed,Keep
+C13 H38 N9 O4 P_1.964,MAR,0.0143,Passed,0.0099,Passed,Keep
+"3,6,9,12-tetraoxatridecan-1-ol_1.964",MAR,0.0468,Passed,0.0391,Passed,Keep
+C16 H35 N O10_1.964,MAR,0.0461,Passed,0.0435,Passed,Keep
+1202.67339_1.964,MAR,0.0398,Passed,0.0325,Passed,Keep
+Dambonitol_1.964,MAR,0.1072,Passed,0.0339,Passed,Keep
+C26 H51 N5 O8_1.964,MAR,0.0462,Passed,0.0438,Passed,Keep
+C12 H24 O8_1.964,MAR,0.143,Passed,0.0195,Passed,Keep
+C14 H6 N O14 P3_1.965,MAR,0.0104,Passed,0.0148,Passed,Keep
+802.52439_1.965,MAR,0.0935,Passed,0.0235,Passed,Keep
+C17 H33 N P2_1.965,MAR,0.0157,Passed,0.0228,Passed,Keep
+340.23616_1.965,MAR,0.0372,Passed,0.0304,Passed,Keep
+C8 H16 N10_1.965,MAR,0.0757,Passed,0.0222,Passed,Keep
+C9 H12 O3_1.965,MAR,0.0825,Passed,0.0391,Passed,Keep
+C23 H48 N3 P3_1.965,MAR,0.025,Passed,0.0237,Passed,Keep
+C13 H28 O7_1.965,MAR,0.0315,Passed,0.0363,Passed,Keep
+C10 H32 N9 O3 P_1.965,MAR,0.0474,Passed,0.023,Passed,Keep
+C19 H35 N5 O7_1.965,MAR,0.0886,Passed,0.039,Passed,Keep
+C11 H18 N2 O4_1.965,MAR,0.03,Passed,0.0493,Passed,Keep
+C19 H35 N3 O4 P2 S_1.965,MAR,0.0477,Passed,0.0358,Passed,Keep
+C20 H40 N3 O P S_1.966,MAR,0.098,Passed,0.0226,Passed,Keep
+C7 H13 N O3_1.966,MAR,0.0601,Passed,0.0311,Passed,Keep
+310.41602_1.966,MAR,0.0487,Passed,0.083,Passed,Keep
+C17 H46 N9 O6 P_1.966,MAR,0.0477,Passed,0.0382,Passed,Keep
+135.03331_1.966,MAR,0.0261,Passed,0.0323,Passed,Keep
+C11 H21 N4 P3 S_1.966,MAR,0.0347,Passed,0.0474,Passed,Keep
+C16 H39 N7 O10_1.966,MAR,0.1827,Passed,0.0199,Passed,Keep
+576.77273_1.967,MAR,0.0449,Passed,0.0935,Passed,Keep
+627.78497_1.967,MAR,0.0663,Passed,0.0363,Passed,Keep
+Paracetamol-cysteine_1.967,MAR,0.0281,Passed,0.0536,Passed,Keep
+C26 H30 N4 O4_1.967,MAR,0.0233,Passed,0.0234,Passed,Keep
+C8 H N O15 P2 S_1.967,MAR,0.0433,Passed,0.0238,Passed,Keep
+C6 H6 O2_1.968,MAR,0.0193,Passed,0.0222,Passed,Keep
+N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK),MAR,0.0083,Passed,0.025,Passed,Keep
+571.75888_1.968,MAR,0.0219,Passed,0.0189,Passed,Keep
+C36 H76 N7 O3 P3_1.968,MAR,0.0095,Passed,0.0115,Passed,Keep
+"1-hexadecanoyl-2-(8Z,11Z,14Z-icosatrienoyl)-sn-glycero-3-phosphoethanolamine_1.968",MAR,0.0097,Passed,0.0145,Passed,Keep
+486.86539_1.968,MAR,0.0068,Passed,0.0296,Passed,Keep
+C46 H67 N7 O3_1.968,MAR,0.0148,Passed,0.0134,Passed,Keep
+C46 H69 N3 O6 P2_1.968,MAR,0.1537,Passed,0.069,Passed,Keep
+1-(1Z-octadecenyl)-2-linoleoyl-sn-glycero-3-phosphoethanolamine_1.968,MAR,0.0071,Passed,0.0172,Passed,Keep
+C49 H80 N P3_1.968,MAR,0.0144,Passed,0.023,Passed,Keep
+C44 H74 N5 O4 P_1.969,MAR,0.0058,Passed,0.0135,Passed,Keep
+C6 H7 N O_1.969,MAR,0.1556,Passed,0.0243,Passed,Keep
+C45 H76 N O P3_1.969,MAR,0.0314,Passed,0.0173,Passed,Keep
+C6 H7 N2 O16 P3 S_1.969,MAR,0.009,Passed,0.0142,Passed,Keep
+1-(1Z-octadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_1.969,MAR,0.0064,Passed,0.017,Passed,Keep
+402.73529_1.969,MAR,0.0698,Passed,0.024,Passed,Keep
+C35 H77 N5 O14_1.969,MAR,0.0373,Passed,0.0226,Passed,Keep
+C46 H76 N5 O3 P_1.969,MAR,0.0286,Passed,0.043,Passed,Keep
+C7 H10 N9 O P S_1.969,MAR,0.1071,Passed,0.1304,Passed,Keep
+C39 H76 N5 O3 P S_1.969,MAR,0.0129,Passed,0.011,Passed,Keep
+C38 H75 N3 O5 P2_1.969,MAR,0.0274,Passed,0.0329,Passed,Keep
+C42 H84 N O P3 S_1.969,MAR,0.0178,Passed,0.02,Passed,Keep
+1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_1.97,MAR,0.0047,Passed,0.0161,Passed,Keep
+C34 H69 N9 O10_1.97,MAR,0.0211,Passed,0.0228,Passed,Keep
+C31 H73 N9 O4 S2_1.97,MAR,0.0354,Passed,0.0219,Passed,Keep
+4193_1.97,MAR,0.0357,Passed,0.0282,Passed,Keep
+744.55007_1.97,MAR,0.0442,Passed,0.0392,Passed,Keep
+C H N5 O16 P2_1.97,MAR,0.047,Passed,0.0252,Passed,Keep
+1-hexadecanoyl-2-[(Z)-octadec-9-enoyl]-sn-glycerol 3-(2-aminoethylphosphonate)_1.971,MAR,0.0091,Passed,0.0161,Passed,Keep
+C49 H71 N O4_1.971,MAR,0.0186,Passed,0.0238,Passed,Keep
+747.86339_1.971,MAR,0.0058,Passed,0.0201,Passed,Keep
+C2 H6 N2 O10 P2 S_1.971,MAR,0.043,Passed,0.0422,Passed,Keep
+C38 H82 N7 O5 P S_1.971,MAR,0.0812,Passed,0.0504,Passed,Keep
+C6 H6 Cl N2 O16 P3 S_1.972,MAR,0.1129,Passed,0.033,Passed,Keep
+C8 H10 O6 S_1.972,MAR,0.109,Passed,0.033,Passed,Keep
+C43 H78 N O P3_1.972,MAR,0.0303,Passed,0.0155,Passed,Keep
+353.86541_1.972,MAR,0.1549,Passed,0.0294,Passed,Keep
+973.73029_1.973,MAR,0.0633,Passed,0.0403,Passed,Keep
+813.74647_1.974,MAR,0.1158,Passed,0.0734,Passed,Keep
+1153.54565_1.974,MAR,0.0454,Passed,0.0348,Passed,Keep
+"3-Acetyl-7-methyl-1,4,5,6,7,7a-hexahydro-2H-pyrrolo[3,2-b]pyridin-2-one_1.974",MAR,0.1356,Passed,0.0313,Passed,Keep
+707.73075_1.975,MAR,0.186,Passed,0.0395,Passed,Keep
+401.72737_1.975,MAR,0.0621,Passed,0.0147,Passed,Keep
+C30 H68 N9 O8 P S2_1.975,MAR,0.0799,Passed,0.0494,Passed,Keep
+C11 H11 N3 O8 S_1.975,MAR,0.0571,Passed,0.0326,Passed,Keep
+C47 H63 N7 O P2_1.976,MAR,0.0624,Passed,0.0146,Passed,Keep
+328.90287_1.976,MAR,0.1339,Passed,0.0533,Passed,Keep
+C40 H78 N3 O3 P3 S2_1.977,MAR,0.0769,Passed,0.0232,Passed,Keep
+C7 H5 N O_1.977,MAR,0.0369,Passed,0.0207,Passed,Keep
+C8 H18 N O7 P S_1.978,MAR,0.0653,Passed,0.0463,Passed,Keep
+388.71928_1.979,MAR,0.1009,Passed,0.051,Passed,Keep
+C7 H16 Br Cl N3 O17 P3 S4_1.983,MAR,0.004,Passed,0.0768,Passed,Keep
+793.83407_1.986,MAR,0.0165,Passed,0.0552,Passed,Keep
+C8 H11 N3 S_1.986,MAR,0.0406,Passed,0.0302,Passed,Keep
+374.3723_1.986,MAR,0.0031,Passed,0.127,Passed,Keep
+C42 H66 N4_1.987,MAR,0.0769,Passed,0.0306,Passed,Keep
+C6 H3 Br N4 O17 P2 S3_1.988,MAR,0.0124,Passed,0.1584,Passed,Keep
+C49 H91 N8 O17 P3 S4_1.989,MAR,0.0377,Passed,0.1249,Passed,Keep
+713.69414_1.989,MAR,0.0391,Passed,0.0568,Passed,Keep
+673.8263_1.99,MAR,0.0945,Passed,0.1344,Passed,Keep
+C42 H80 N8 O8 P2_1.991,MAR,0.1091,Passed,0.0459,Passed,Keep
+C63 H72 O S3_1.991,MAR,0.1033,Passed,0.1121,Passed,Keep
+C7 H10 N2 O9 P2 S_1.992,MAR,0.0746,Passed,0.1487,Passed,Keep
+615.77435_1.992,MAR,0.0726,Passed,0.1904,Passed,Keep
+654.79583_1.993,MAR,0.0529,Passed,0.1092,Passed,Keep
+Diatrizoic acid_1.993,MAR,0.0014,Passed,0.0744,Passed,Keep
+1280.46153_1.994,MAR,0.0089,Passed,0.1127,Passed,Keep
+753.73636_1.994,MAR,0.0145,Passed,0.1097,Passed,Keep
+631.77962_1.994,MAR,0.0019,Passed,0.1219,Passed,Keep
+352.19466_1.995,MAR,0.0581,Passed,0.0346,Passed,Keep
+640.2308_1.995,MAR,0.0156,Passed,0.09,Passed,Keep
+1896.23029_1.997,MAR,0.039,Passed,0.1574,Passed,Keep
+C35 H61 O12 P_1.997,MAR,0.1251,Passed,0.0312,Passed,Keep
+C7 H9 Br N2 O3 P2 S2_1.998,MAR,0.0009,Passed,0.0485,Passed,Keep
+752.73923_1.999,MAR,0.0199,Passed,0.0471,Passed,Keep
+1895.22803_1.999,MAR,0.0128,Passed,0.0709,Passed,Keep
+1281.45752_1.999,MAR,0.0028,Passed,0.0398,Passed,Keep
+749.74144_1.999,MAR,0.0012,Passed,0.0481,Passed,Keep
+C55 H91 N5 O15 P2 S5_1.999,MAR,0.0165,Passed,0.0622,Passed,Keep
+708.71423_2,MAR,0.0242,Passed,0.0664,Passed,Keep
+726.72535_2.002,MAR,0.0143,Passed,0.0384,Passed,Keep
+751.74175_2.002,MAR,0.007,Passed,0.0475,Passed,Keep
+647.80034_2.002,MAR,0.1313,Passed,0.1294,Passed,Keep
+645.79533_2.012,MAR,0.0023,Passed,0.0394,Passed,Keep
+672.80641_2.012,MAR,0.0142,Passed,0.0872,Passed,Keep
+631.77955_2.049,MAR,0.0023,Passed,0.1579,Passed,Keep
+645.79534_2.067,MAR,0.0024,Passed,0.0395,Passed,Keep
+646.79867_2.072,MAR,0.0114,Passed,0.0287,Passed,Keep
+C7 H26 N9 O P_2.074,MAR,0.0825,Passed,0.0171,Passed,Keep
+656.81142_2.079,MAR,0.0239,Passed,0.1098,Passed,Keep
+621.82914_2.229,MAR,0.0351,Passed,0.1207,Passed,Keep
+C14 H4 N O14 P3_2.253,MAR,0.023,Passed,0.2685,Passed,Keep
+485.85709_2.255,MAR,0.0027,Passed,0.1776,Passed,Keep
+494.92504_2.256,MAR,0.046,Passed,0.0754,Passed,Keep
+C54 H94 N O17 P3 S_2.262,MAR,0.0487,Passed,0.0915,Passed,Keep
+C10 H3 N2 O15 P S_2.263,MAR,0.0994,Passed,0.1227,Passed,Keep
+C2 H7 N7 O3 P2_2.299,MAR,0.0826,Passed,0.0769,Passed,Keep
+813.74674_2.306,MAR,0.1214,Passed,0.0701,Passed,Keep
+C7 H8 N8 O P2_2.309,MAR,0.0765,Passed,0.0775,Passed,Keep
+C9 H7 N O5 S_2.316,MAR,0.0344,Passed,0.0593,Passed,Keep
+C8 H9 N O2_2.355,MAR,0.0831,Passed,0.0576,Passed,Keep
+C33 H41 O4 P_2.417,MAR,0.031,Passed,0.0528,Passed,Keep
+794.83702_2.441,MAR,0.1566,Passed,0.042,Passed,Keep
+4-Piperidone_2.467,MAR,0.0176,Passed,0.133,Passed,Keep
+THEOBROMINE (Peak 2),MAR,0.0073,Passed,0.0602,Passed,Keep
+BILIVERDIN (Peak 1),MAR,0.1736,Passed,0.1132,Passed,Keep
+C8 H5 Cl N O2 P_2.553,MAR,0.0643,Passed,0.0424,Passed,Keep
+C10 H22 O6_2.608,MAR,0.1832,Passed,0.042,Passed,Keep
+707.73053_2.622,MAR,0.106,Passed,0.2392,Passed,Keep
+C4 H2 N8 P2_2.638,MAR,0.036,Passed,0.0665,Passed,Keep
+167.11566_2.679,MAR,0.0666,Passed,0.049,Passed,Keep
+588.78539_2.681,MAR,0.0124,Passed,0.0633,Passed,Keep
+C6 H14 O4_2.685,MAR,0.0704,Passed,0.0541,Passed,Keep
+571.75883_2.691,MAR,0.0099,Passed,0.0542,Passed,Keep
+707.73069_2.697,MAR,0.0316,Passed,0.2871,Passed,Keep
+C8 H N O15 P2 S_2.698,MAR,0.0341,Passed,0.2455,Passed,Keep
+1239.44723_2.7,MAR,0.0256,Passed,0.27,Passed,Keep
+C9 H10 N2 O3_2.704,MAR,0.0867,Passed,0.1796,Passed,Keep
+"5-Ethyl-3-methoxy-1,2-benzenediol_2.737",MAR,0.1212,Passed,0.0558,Passed,Keep
+C52 H110 N3 P S2_2.737,MAR,0.1148,Passed,0.0903,Passed,Keep
+C11 H9 N O5 S_2.737,MAR,0.127,Passed,0.0833,Passed,Keep
+C4 H13 P3_2.739,MAR,0.1574,Passed,0.0734,Passed,Keep
+C9 H16 O5_2.74,MAR,0.1186,Passed,0.1106,Passed,Keep
+C9 H14 O4_2.744,MAR,0.1556,Passed,0.1068,Passed,Keep
+Metrizoic acid (peak 1)_2.748,MAR,0.0262,Passed,0.022,Passed,Keep
+644.81151_2.753,MAR,0.0263,Passed,0.0554,Passed,Keep
+763.75674_2.755,MAR,0.0301,Passed,0.0508,Passed,Keep
+C9 H30 N9 O3 P_2.759,MAR,0.1493,Passed,0.0252,Passed,Keep
+4-ACETAMIDOBUTANOATE (Peak 2),MAR,0.146,Passed,0.0815,Passed,Keep
+C10 H18 N2 O2_2.759,MAR,0.028,Passed,0.1042,Passed,Keep
+C4 H7 N O_2.759,MAR,0.011,Passed,0.0223,Passed,Keep
+1769.33091_2.763,MAR,0.0633,Passed,0.0984,Passed,Keep
+627.78496_2.763,MAR,0.0318,Passed,0.2418,Passed,Keep
+623.84475_2.764,MAR,0.0182,Passed,0.0279,Passed,Keep
+C8 H14 N3 O16 P3 S_2.764,MAR,0.0537,Passed,0.0651,Passed,Keep
+1155.56109_2.764,MAR,0.0158,Passed,0.0337,Passed,Keep
+C4 H3 N4 O7 P3_2.764,MAR,0.0083,Passed,0.172,Passed,Keep
+C11 H3 N6 O7 P3 S2_2.764,MAR,0.0039,Passed,0.0302,Passed,Keep
+C22 H35 N7 O8_2.765,MAR,0.1117,Passed,0.0602,Passed,Keep
+138.0336_2.767,MAR,0.1586,Passed,0.144,Passed,Keep
+C26 H30 N4 O4_2.767,MAR,0.0412,Passed,0.0256,Passed,Keep
+C11 H11 N O3_2.768,MAR,0.0905,Passed,0.0302,Passed,Keep
+C14 H6 N O14 P3_2.772,MAR,0.0044,Passed,0.03,Passed,Keep
+C5 H11 N O2_2.774,MAR,0.0007,Passed,0.033,Passed,Keep
+C14 H3 Cl N O16 P S_2.778,MAR,0.0484,Passed,0.0284,Passed,Keep
+GLYCOCHOLATE (Peak 2),MAR,0.153,Passed,0.0411,Passed,Keep
+712.83774_2.779,MAR,0.0108,Passed,0.0335,Passed,Keep
+alpha-N-Phenylacetyl-L-glutamine_2.78,MAR,0.0158,Passed,0.0204,Passed,Keep
+N-ACETYLALANINE (Peak 2),MAR,0.0423,Passed,0.2219,Passed,Keep
+C33 H5 N8 O15 P3 S_2.781,MAR,0.0361,Passed,0.029,Passed,Keep
+328.90283_2.783,MAR,0.1792,Passed,0.1033,Passed,Keep
+C6 H6 Cl N2 O16 P3 S_2.784,MAR,0.0316,Passed,0.0167,Passed,Keep
+C21 H32 N5 O P3_2.785,MAR,0.0573,Passed,0.0317,Passed,Keep
+632.78337_2.788,MAR,0.0156,Passed,0.2121,Passed,Keep
+631.77962_2.831,MAR,0.001,Passed,0.1955,Passed,Keep
+672.80629_2.837,MAR,0.0138,Passed,0.0997,Passed,Keep
+654.79575_2.838,MAR,0.0111,Passed,0.0809,Passed,Keep
+615.77426_2.84,MAR,0.0165,Passed,0.0343,Passed,Keep
+C10 H3 N O16 P2 S_2.841,MAR,0.0527,Passed,0.0473,Passed,Keep
+C8 H6 N6 O5 P2 S_2.841,MAR,0.026,Passed,0.037,Passed,Keep
+Diatrizoic acid_2.843,MAR,0.0007,Passed,0.0872,Passed,Keep
+C5 H7 N O2_2.845,MAR,0.1249,Passed,0.1866,Passed,Keep
+656.81146_2.863,MAR,0.0938,Passed,0.132,Passed,Keep
+630.79559_2.866,MAR,0.001,Passed,0.2986,Passed,Keep
+1896.23101_2.866,MAR,0.0414,Passed,0.1136,Passed,Keep
+C10 H N6 O5 P3 S2_2.867,MAR,0.0394,Passed,0.0637,Passed,Keep
+C7 H4 N6 O3 P2 S_2.87,MAR,0.053,Passed,0.0487,Passed,Keep
+639.73098_2.876,MAR,0.0172,Passed,0.0845,Passed,Keep
+640.23078_2.877,MAR,0.0187,Passed,0.0714,Passed,Keep
+C5 H14 Br O4 P3 S2_2.879,MAR,0.001,Passed,0.2086,Passed,Keep
+1283.4597_2.88,MAR,0.0536,Passed,0.1258,Passed,Keep
+750.74411_2.882,MAR,0.0049,Passed,0.133,Passed,Keep
+1895.22788_2.884,MAR,0.0106,Passed,0.0926,Passed,Keep
+374.37235_2.887,MAR,0.0046,Passed,0.1707,Passed,Keep
+1281.45761_2.888,MAR,0.0037,Passed,0.0715,Passed,Keep
+730.8119_2.888,MAR,0.0883,Passed,0.0298,Passed,Keep
+N-ACETYLGLYCINE,MAR,0.0321,Passed,0.0243,Passed,Keep
+1282.46002_2.901,MAR,0.0361,Passed,0.0906,Passed,Keep
+C17 H2 N9 O16 P3 S2_2.902,MAR,0.1376,Passed,0.0314,Passed,Keep
+C5 H9 N O3_2.903,MAR,0.1265,Passed,0.0185,Passed,Keep
+C51 H68 N6 O9 S_2.932,MAR,0.0476,Passed,0.0556,Passed,Keep
+C35 H77 N9 O14 P2 S_2.934,MAR,0.0756,Passed,0.0668,Passed,Keep
+765.82787_2.935,MAR,0.0149,Passed,0.0269,Passed,Keep
+KYNURENATE,MAR,0.1445,Passed,0.0344,Passed,Keep
+N-(3-acetamidopropyl)pyrrolidin-2-one_2.976,MAR,0.0077,Passed,0.0296,Passed,Keep
+C6 H11 N O4_2.984,MAR,0.0573,Passed,0.0427,Passed,Keep
+C12 H10 N4 O4 S_2.989,MAR,0.0377,Passed,0.0195,Passed,Keep
+742.81196_2.992,MAR,0.0065,Passed,0.0198,Passed,Keep
+139.02316_2.994,MAR,0.1663,Passed,0.0393,Passed,Keep
+C4 H5 N O_2.994,MAR,0.0294,Passed,0.0208,Passed,Keep
+D-PYROGLUTAMATE,MAR,0.0102,Passed,0.0155,Passed,Keep
+C4 H9 N O2_2.995,MAR,0.0699,Passed,0.0212,Passed,Keep
+C7 H10 N2 O3_2.995,MAR,0.053,Passed,0.0236,Passed,Keep
+837.75724_2.995,MAR,0.0207,Passed,0.0242,Passed,Keep
+132.50738_2.995,MAR,0.0902,Passed,0.0105,Passed,Keep
+153.52241_2.995,MAR,0.0918,Passed,0.0233,Passed,Keep
+C10 H16 N6 O7 P2_2.995,MAR,0.1674,Passed,0.0233,Passed,Keep
+C9 H7 N3 O3 S_2.996,MAR,0.1101,Passed,0.0308,Passed,Keep
+C5 H14 N O P3_2.997,MAR,0.1617,Passed,0.0233,Passed,Keep
+C6 H5 N9 P2_2.997,MAR,0.0858,Passed,0.0119,Passed,Keep
+153.02067_2.997,MAR,0.0399,Passed,0.0216,Passed,Keep
+C5 H4 N8 O2 P2_2.999,MAR,0.1464,Passed,0.0235,Passed,Keep
+C3 H N7 O2 P2_2.999,MAR,0.1789,Passed,0.0193,Passed,Keep
+C10 H9 P S2_2.999,MAR,0.1214,Passed,0.0164,Passed,Keep
+C2 H6 O S_3.042,MAR,0.1341,Passed,0.0335,Passed,Keep
+779.81851_3.052,MAR,0.0755,Passed,0.0574,Passed,Keep
+C6 H6 N4 O2_3.052,MAR,0.023,Passed,0.0232,Passed,Keep
+413.72722_3.069,MAR,0.067,Passed,0.0352,Passed,Keep
+C39 H77 N5 O6 P2_3.07,MAR,0.037,Passed,0.0205,Passed,Keep
+C40 H75 N9 O2 P2_3.08,MAR,0.0228,Passed,0.0614,Passed,Keep
+C34 H74 N9 O6 P3 S_3.082,MAR,0.0317,Passed,0.0446,Passed,Keep
+C35 H75 N O16 P2_3.09,MAR,0.0633,Passed,0.0182,Passed,Keep
+"(7Z,17Z,21R)-27-Amino-24-hydroxy-24-oxido-19,23,25-trioxa-24lambda~5~-phosphaheptacosa-7,17-dien-21-yl (5Z,8Z,11Z,14Z)-5,8,11,14-icosatetraenoate_3.118",MAR,0.0089,Passed,0.0729,Passed,Keep
+C44 H70 N O8 P S_3.121,MAR,0.0086,Passed,0.0515,Passed,Keep
+401.72734_3.123,MAR,0.0132,Passed,0.05,Passed,Keep
+"(19R)-25-Amino-22-hydroxy-22-oxido-17,21,23-trioxa-22lambda~5~-phosphapentacosan-19-yl (4Z,7Z,10Z,13Z,16Z)-4,7,10,13,16-docosapentaenoate_3.127",MAR,0.0081,Passed,0.0823,Passed,Keep
+C37 H67 N5 O14_3.132,MAR,0.0111,Passed,0.077,Passed,Keep
+C38 H71 N9 O2 P2_3.15,MAR,0.0175,Passed,0.038,Passed,Keep
+400.71941_3.155,MAR,0.0254,Passed,0.0464,Passed,Keep
+C36 H64 N7 O11 P_3.175,MAR,0.0257,Passed,0.0243,Passed,Keep
+1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_3.199,MAR,0.0092,Passed,0.0517,Passed,Keep
+C35 H63 N5 O14_3.203,MAR,0.0094,Passed,0.0795,Passed,Keep
+C40 H73 N9 O5 S_3.232,MAR,0.0706,Passed,0.0276,Passed,Keep
+C34 H72 N9 O9 P S2_3.239,MAR,0.0705,Passed,0.0384,Passed,Keep
+C46 H69 N7 O3_3.271,MAR,0.0175,Passed,0.0541,Passed,Keep
+C47 H68 N O9 P_3.272,MAR,0.0126,Passed,0.0752,Passed,Keep
+409.72475_3.277,MAR,0.0338,Passed,0.036,Passed,Keep
+C38 H71 N9 O5 S_3.278,MAR,0.0396,Passed,0.0306,Passed,Keep
+C34 H69 N9 O10_3.301,MAR,0.0259,Passed,0.0275,Passed,Keep
+408.71683_3.303,MAR,0.0442,Passed,0.0316,Passed,Keep
+C46 H65 N3 O6 P2_3.31,MAR,0.0371,Passed,0.0224,Passed,Keep
+C35 H79 N5 O6 P2_3.32,MAR,0.0273,Passed,0.0669,Passed,Keep
+C37 H67 N9 O5 S2_3.322,MAR,0.0256,Passed,0.0743,Passed,Keep
+C41 H76 N O7 P_3.324,MAR,0.0202,Passed,0.0547,Passed,Keep
+C14 H6 N4 O10_3.327,MAR,0.1523,Passed,0.0487,Passed,Keep
+389.72724_3.33,MAR,0.0244,Passed,0.0295,Passed,Keep
+C38 H66 N7 O6 P S_3.331,MAR,0.031,Passed,0.0479,Passed,Keep
+390.73522_3.342,MAR,0.0221,Passed,0.0536,Passed,Keep
+C44 H65 N7 O3_3.347,MAR,0.0264,Passed,0.0384,Passed,Keep
+C30 H68 N9 O9 P S2_3.347,MAR,0.0261,Passed,0.0829,Passed,Keep
+C21 H3 N O3 S_3.357,MAR,0.0654,Passed,0.0275,Passed,Keep
+C8 H11 N2 P S_3.367,MAR,0.0429,Passed,0.0204,Passed,Keep
+C34 H69 N9 O4 S_3.383,MAR,0.0225,Passed,0.0464,Passed,Keep
+376.71933_3.388,MAR,0.0291,Passed,0.0485,Passed,Keep
+C35 H63 N9 O5 S2_3.389,MAR,0.0245,Passed,0.0322,Passed,Keep
+C32 H71 N9 O10_3.425,MAR,0.0281,Passed,0.0467,Passed,Keep
+397.72478_3.428,MAR,0.0242,Passed,0.0559,Passed,Keep
+C30 H72 N9 O7 P3 S_3.433,MAR,0.0188,Passed,0.0242,Passed,Keep
+C42 H74 N5 O4 P_3.435,MAR,0.0138,Passed,0.0711,Passed,Keep
+C43 H68 N5 O5 P S_3.437,MAR,0.0083,Passed,0.0608,Passed,Keep
+C8 H12 N2 O2_3.452,MAR,0.1584,Passed,0.0356,Passed,Keep
+C34 H61 N9 O11_3.458,MAR,0.1038,Passed,0.0429,Passed,Keep
+C34 H73 N9 O3 P2_3.475,MAR,0.1007,Passed,0.0432,Passed,Keep
+C7 H8 N2 O2_3.477,MAR,0.0248,Passed,0.0237,Passed,Keep
+C32 H76 N7 O4 P3_3.487,MAR,0.0213,Passed,0.0563,Passed,Keep
+C30 H67 N5 O15 S_3.49,MAR,0.021,Passed,0.0568,Passed,Keep
+NICOTINAMIDE,MAR,0.0063,Passed,0.0228,Passed,Keep
+735.81757_3.564,MAR,0.1211,Passed,0.0362,Passed,Keep
+C13 H2 N6 O17 P2 S2_3.627,MAR,0.0468,Passed,0.041,Passed,Keep
+503.86758_3.627,MAR,0.0297,Passed,0.0534,Passed,Keep
+598.81332_3.632,MAR,0.0717,Passed,0.0301,Passed,Keep
+646.79075_3.652,MAR,0.0895,Passed,0.0222,Passed,Keep
+765.73605_3.662,MAR,0.0316,Passed,0.0452,Passed,Keep
+629.76416_3.664,MAR,0.086,Passed,0.0166,Passed,Keep
+382.86775_3.671,MAR,0.0333,Passed,0.0337,Passed,Keep
+C12 H27 N_3.789,MAR,0.1682,Passed,0.0511,Passed,Keep
+C5 H6 N8 O P2_3.802,MAR,0.1152,Passed,0.034,Passed,Keep
+C7 H9 N9 O P2_3.818,MAR,0.1853,Passed,0.0644,Passed,Keep
+128.00724_3.821,MAR,0.047,Passed,0.04,Passed,Keep
+C47 H94 N7 P_3.822,MAR,0.1001,Passed,0.0368,Passed,Keep
+C3 H3 N7 O P2_3.825,MAR,0.0754,Passed,0.0307,Passed,Keep
+C25 H49 N O4_3.839,MAR,0.0447,Passed,0.0285,Passed,Keep
+263.88454_3.841,MAR,0.0045,Passed,0.0751,Passed,Keep
+"NAE 23:2;O2 (60, 85, M+H-59 m/z)_3.864",MAR,0.0147,Passed,0.034,Passed,Keep
+C7 H N O9 P2_3.877,MAR,0.0064,Passed,0.068,Passed,Keep
+C11 H15 N3 O6_3.879,MAR,0.0887,Passed,0.019,Passed,Keep
+263.88454_3.89,MAR,0.006,Passed,0.0503,Passed,Keep
+"CAR 18:2 (85 m/z, no M+H-59 m/z)_3.899",MAR,0.0193,Passed,0.0254,Passed,Keep
+C5 H11 N O2 S_3.9,MAR,0.0487,Passed,0.0309,Passed,Keep
+C2 H8 N2 O7_3.904,MAR,0.0552,Passed,0.0373,Passed,Keep
+PALMITOYLCARNITINE (Peak 1),MAR,0.0361,Passed,0.03,Passed,Keep
+573.62809_3.909,MAR,0.1418,Passed,0.0378,Passed,Keep
+C14 H17 O8 P_3.911,MAR,0.0825,Passed,0.0207,Passed,Keep
+C23 H43 N O4_3.925,MAR,0.1074,Passed,0.034,Passed,Keep
+C21 H41 N O4_3.98,MAR,0.1221,Passed,0.0491,Passed,Keep
+C8 H3 N O5 S_3.983,MAR,0.1582,Passed,0.0301,Passed,Keep
+C21 H39 N O4_4.024,MAR,0.0314,Passed,0.0898,Passed,Keep
+C9 H7 N O6 S_4.059,MAR,0.064,Passed,0.0139,Passed,Keep
+C22 H33 N5_4.069,MAR,0.0387,Passed,0.0366,Passed,Keep
+C20 H37 N O4_4.078,MAR,0.0851,Passed,0.0583,Passed,Keep
+C21 H25 Cl N2 O3_4.081,MAR,0.0765,Passed,0.0348,Passed,Keep
+149.01248_4.084,MAR,0.0354,Passed,0.0228,Passed,Keep
+169.52575_4.085,MAR,0.0434,Passed,0.0414,Passed,Keep
+C12 H11 O7 P_4.088,MAR,0.04,Passed,0.0145,Passed,Keep
+829.74099_4.089,MAR,0.1462,Passed,0.0789,Passed,Keep
+C7 H16 N7 O3 P3_4.089,MAR,0.0359,Passed,0.0251,Passed,Keep
+LAUROYLCARNITINE (Peak 1),MAR,0.0432,Passed,0.0447,Passed,Keep
+C19 H21 Cl N2 O2_4.134,MAR,0.0444,Passed,0.0308,Passed,Keep
+C20 H31 N5_4.143,MAR,0.0304,Passed,0.0434,Passed,Keep
+C19 H33 N O4_4.171,MAR,0.1334,Passed,0.0393,Passed,Keep
+C18 H33 N O4_4.207,MAR,0.0688,Passed,0.041,Passed,Keep
+C17 H37 N O2_4.213,MAR,0.1163,Passed,0.0577,Passed,Keep
+Decanoylcarnitine_4.226,MAR,0.011,Passed,0.0215,Passed,Keep
+280.13367_4.25,MAR,0.0737,Passed,0.019,Passed,Keep
+C22 H41 N8 O5 P S_4.254,MAR,0.075,Passed,0.0204,Passed,Keep
+C22 H47 N3 O5 S_4.255,MAR,0.028,Passed,0.0269,Passed,Keep
+601.29364_4.255,MAR,0.0966,Passed,0.0345,Passed,Keep
+"NAE 15:2;O2 (60, 85, M+H-59 m/z)_4.264",MAR,0.0126,Passed,0.0369,Passed,Keep
+C22 H45 N3 O5 S_4.272,MAR,0.0576,Passed,0.035,Passed,Keep
+C22 H33 N9 O2 P2_4.272,MAR,0.1135,Passed,0.0194,Passed,Keep
+258.61266_4.273,MAR,0.1074,Passed,0.0184,Passed,Keep
+C16 H31 N O4_4.286,MAR,0.1187,Passed,0.0282,Passed,Keep
+C13 H20 Cl N O_4.3,MAR,0.0817,Passed,0.0482,Passed,Keep
+184.48539_4.305,MAR,0.0671,Passed,0.015,Passed,Keep
+C7 H9 N5 O7 P2 S_4.307,MAR,0.067,Passed,0.0134,Passed,Keep
+286.6314_4.309,MAR,0.0878,Passed,0.0326,Passed,Keep
+759.73544_4.31,MAR,0.0229,Passed,0.0713,Passed,Keep
+800.762_4.31,MAR,0.0421,Passed,0.0571,Passed,Keep
+93.49651_4.31,MAR,0.0179,Passed,0.0433,Passed,Keep
+113.51138_4.31,MAR,0.0555,Passed,0.0376,Passed,Keep
+C3 H6 N2 P2 S_4.311,MAR,0.038,Passed,0.0269,Passed,Keep
+C7 H20 N6 O P2_4.311,MAR,0.0733,Passed,0.0158,Passed,Keep
+C10 H13 P S2_4.312,MAR,0.0059,Passed,0.0185,Passed,Keep
+114.00979_4.313,MAR,0.0055,Passed,0.0259,Passed,Keep
+C10 H11 N3 O4 S_4.313,MAR,0.0047,Passed,0.0336,Passed,Keep
+168.98246_4.313,MAR,0.0279,Passed,0.0268,Passed,Keep
+C6 H7 N O5 S_4.313,MAR,0.041,Passed,0.046,Passed,Keep
+102.50182_4.313,MAR,0.0332,Passed,0.0381,Passed,Keep
+C27 H32 N8 O2 S_4.313,MAR,0.0778,Passed,0.0165,Passed,Keep
+C21 H44 N O6 P_4.313,MAR,0.0293,Passed,0.055,Passed,Keep
+C8 H6 N2 O3 S_4.313,MAR,0.0345,Passed,0.0411,Passed,Keep
+C6 H5 N O4 S_4.313,MAR,0.0091,Passed,0.0127,Passed,Keep
+113.01215_4.313,MAR,0.0473,Passed,0.0431,Passed,Keep
+C30 H36 N7 O3 P_4.314,MAR,0.1112,Passed,0.0333,Passed,Keep
+C7 H14 N O8 P_4.314,MAR,0.0204,Passed,0.0218,Passed,Keep
+123.01512_4.315,MAR,0.0359,Passed,0.0362,Passed,Keep
+133.52541_4.316,MAR,0.0046,Passed,0.0274,Passed,Keep
+379.86754_4.318,MAR,0.0189,Passed,0.0476,Passed,Keep
+400.38105_4.318,MAR,0.0527,Passed,0.0419,Passed,Keep
+124.01531_4.32,MAR,0.0933,Passed,0.0431,Passed,Keep
+760.73819_4.323,MAR,0.1261,Passed,0.0488,Passed,Keep
+C6 H7 N4 O4 P_4.335,MAR,0.0379,Passed,0.0318,Passed,Keep
+C8 H13 N O2 S_4.34,MAR,0.0369,Passed,0.0248,Passed,Keep
+C26 H35 N3 O12_4.346,MAR,0.0665,Passed,0.0478,Passed,Keep
+1-linoleoyl-sn-glycero-3-phosphoethanolamine (2)_4.346,MAR,0.028,Passed,0.0474,Passed,Keep
+C16 H29 N O4_4.35,MAR,0.1722,Passed,0.0567,Passed,Keep
+954.57091_4.35,MAR,0.0281,Passed,0.0425,Passed,Keep
+C21 H45 N5 O8 S_4.352,MAR,0.0708,Passed,0.0229,Passed,Keep
+C24 H34 N7 O6 P S_4.357,MAR,0.023,Passed,0.0311,Passed,Keep
+PE O-22:6_4.359,MAR,0.0201,Passed,0.0305,Passed,Keep
+C20 H39 N O2 S_4.36,MAR,0.1389,Passed,0.094,Passed,Keep
+289.60209_4.364,MAR,0.0214,Passed,0.0201,Passed,Keep
+C22 H36 N7 O4 P3_4.374,MAR,0.0081,Passed,0.0234,Passed,Keep
+C9 H15 N O2_4.376,MAR,0.0886,Passed,0.0437,Passed,Keep
+2-arachidonyl-sn-glycero-3-phosphoethanolamine_4.378,MAR,0.0065,Passed,0.0222,Passed,Keep
+C13 H36 N9 O13 P_4.388,MAR,0.0897,Passed,0.0332,Passed,Keep
+C24 H45 N3 O6 S_4.391,MAR,0.0993,Passed,0.0248,Passed,Keep
+C29 H41 N2 O8 P_4.392,MAR,0.0305,Passed,0.0297,Passed,Keep
+C20 H44 N9 O11 P_4.393,MAR,0.0337,Passed,0.0497,Passed,Keep
+C6 H21 N6 O5 P_4.394,MAR,0.0356,Passed,0.0283,Passed,Keep
+"NAE 13:1;O2 (60, 85, M+H-59 m/z)_4.394",MAR,0.0204,Passed,0.0367,Passed,Keep
+308.64428_4.394,MAR,0.0278,Passed,0.0492,Passed,Keep
+C45 H78 N7 O4 P3_4.395,MAR,0.0437,Passed,0.0407,Passed,Keep
+C33 H36 N4 O6_4.396,MAR,0.0315,Passed,0.0342,Passed,Keep
+C45 H76 N7 O4 P3_4.398,MAR,0.0298,Passed,0.0393,Passed,Keep
+1-Stearoyl-2-hydroxy-sn-glycero-3-PE_4.398,MAR,0.0184,Passed,0.0322,Passed,Keep
+C18 H41 N5 O7 P2 S_4.403,MAR,0.0235,Passed,0.0344,Passed,Keep
+C22 H49 N4 O3 P3 S2_4.404,MAR,0.0556,Passed,0.0202,Passed,Keep
+C43 H79 N9 O2 P2_4.405,MAR,0.0575,Passed,0.0228,Passed,Keep
+C8 H22 N3 O6 P_4.406,MAR,0.0574,Passed,0.0179,Passed,Keep
+XANTHINE,MAR,0.0116,Passed,0.0148,Passed,Keep
+1-Oleoyl-2-hydroxy-sn-glycero-3-PE_4.408,MAR,0.0101,Passed,0.0294,Passed,Keep
+C35 H78 N9 O6 P3 S_4.411,MAR,0.0129,Passed,0.0213,Passed,Keep
+422.75077_4.411,MAR,0.0105,Passed,0.0196,Passed,Keep
+C17 H27 N O4_4.412,MAR,0.0212,Passed,0.0335,Passed,Keep
+C50 H69 N7 O3 S_4.413,MAR,0.0188,Passed,0.0766,Passed,Keep
+C34 H76 N10 O10 S2_4.414,MAR,0.03,Passed,0.0492,Passed,Keep
+C45 H67 N9 O3 P2_4.415,MAR,0.0383,Passed,0.0112,Passed,Keep
+421.74294_4.418,MAR,0.0414,Passed,0.0118,Passed,Keep
+"2-[(4E,7E,10E,13E,16E,19E)-4,7,10,13,16,19-Docosahexaenoyloxy]-3-(hexadecyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.427",MAR,0.0086,Passed,0.0592,Passed,Keep
+795.60472_4.429,MAR,0.0918,Passed,0.0396,Passed,Keep
+442.74833_4.43,MAR,0.0307,Passed,0.0222,Passed,Keep
+C52 H96 N O7 P_4.43,MAR,0.0466,Passed,0.0324,Passed,Keep
+C20 H36 N7 O4 P3_4.431,MAR,0.0133,Passed,0.0355,Passed,Keep
+C44 H75 N9 O6 S2_4.432,MAR,0.0169,Passed,0.0553,Passed,Keep
+C45 H76 N7 O5 P3_4.433,MAR,0.0077,Passed,0.021,Passed,Keep
+C40 H81 N5 O6 P2_4.433,MAR,0.0212,Passed,0.031,Passed,Keep
+875.67665_4.433,MAR,0.0396,Passed,0.0271,Passed,Keep
+264.60457_4.434,MAR,0.128,Passed,0.0421,Passed,Keep
+C43 H77 N9 O3 P2_4.434,MAR,0.0376,Passed,0.0251,Passed,Keep
+1-linoleoyl-sn-glycero-3-phosphoethanolamine (1)_4.435,MAR,0.0051,Passed,0.03,Passed,Keep
+C38 H69 N5 O14_4.438,MAR,0.0113,Passed,0.027,Passed,Keep
+C42 H85 N5 O6 P2_4.44,MAR,0.0202,Passed,0.0721,Passed,Keep
+C45 H89 N9 O2 P2_4.444,MAR,0.0388,Passed,0.0314,Passed,Keep
+767.57231_4.446,MAR,0.0277,Passed,0.0421,Passed,Keep
+"1-[(9Z)-octadecenoyl]-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl]-sn-glycero-3-phosphocholine_4.447",MAR,0.0113,Passed,0.0239,Passed,Keep
+1-STEAROYL-2-DOCOSAHEXANOYL-SN-GLYCERO-3-PHOSPHOCHOLINE_4.449,MAR,0.0026,Passed,0.0353,Passed,Keep
+"PC(14:1(9Z)/22:2(13Z,16Z))_4.45",MAR,0.0037,Passed,0.0253,Passed,Keep
+C45 H87 N9 O2 P2_4.45,MAR,0.0546,Passed,0.047,Passed,Keep
+C44 H78 N O7 P_4.453,MAR,0.1128,Passed,0.0354,Passed,Keep
+"3-(Hexadecyloxy)-2-[(5E,8E,11E,14E,17E)-5,8,11,14,17-icosapentaenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.453",MAR,0.0025,Passed,0.014,Passed,Keep
+SM 40:4;O4 (184 m/z) (1)_4.454,MAR,0.0715,Passed,0.0866,Passed,Keep
+C16 H41 N9 O2 P2_4.455,MAR,0.0315,Passed,0.027,Passed,Keep
+430.74856_4.455,MAR,0.0081,Passed,0.0345,Passed,Keep
+C43 H74 N7 O7 P S_4.456,MAR,0.0022,Passed,0.0222,Passed,Keep
+C43 H77 N6 O8 P_4.458,MAR,0.0177,Passed,0.0326,Passed,Keep
+837.05461_4.459,MAR,0.031,Passed,0.0363,Passed,Keep
+C43 H74 N7 O5 P3_4.46,MAR,0.0069,Passed,0.0131,Passed,Keep
+811.60196_4.46,MAR,0.003,Passed,0.0274,Passed,Keep
+SHexCer 37:2;O3 (184 m/z)_4.461,MAR,0.0363,Passed,0.0375,Passed,Keep
+"1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3- phosphocholine_4.463",MAR,0.0097,Passed,0.0296,Passed,Keep
+C42 H87 N5 O6 P2_4.464,MAR,0.0239,Passed,0.0504,Passed,Keep
+C42 H73 N9 O5 S2_4.466,MAR,0.0482,Passed,0.2321,Passed,Keep
+C42 H79 N9 O3 P2_4.469,MAR,0.0655,Passed,0.0229,Passed,Keep
+C48 H88 N O8 P_4.469,MAR,0.0181,Passed,0.0163,Passed,Keep
+PC 38:4_4.471,MAR,0.0014,Passed,0.0371,Passed,Keep
+429.74048_4.471,MAR,0.0058,Passed,0.0195,Passed,Keep
+C43 H85 N9 O2 P2_4.471,MAR,0.0264,Passed,0.0292,Passed,Keep
+C49 H94 N O2 P S2_4.472,MAR,0.0534,Passed,0.0222,Passed,Keep
+SM 40:4;O4_4.472,MAR,0.0283,Passed,0.1529,Passed,Keep
+C8 H10 O5 P2_4.472,MAR,0.1202,Passed,0.0363,Passed,Keep
+190.02086_4.473,MAR,0.0358,Passed,0.0194,Passed,Keep
+C43 H75 N6 O8 P_4.474,MAR,0.015,Passed,0.0771,Passed,Keep
+C45 H67 N9 O4 P2_4.475,MAR,0.005,Passed,0.0217,Passed,Keep
+C15 H13 N2 O8 P_4.475,MAR,0.0362,Passed,0.0296,Passed,Keep
+"1-hexadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3-phosphocholine_4.476",MAR,0.002,Passed,0.0586,Passed,Keep
+URIDINE,MAR,0.0318,Passed,0.0286,Passed,Keep
+1-Palmitoyl-2-docosahexaenoyl-sn-glycero-3-phosphocholine_4.481,MAR,0.0011,Passed,0.0623,Passed,Keep
+"PC(P-16:0/22:4(7Z,10Z,13Z,16Z))_4.482",MAR,0.0035,Passed,0.0263,Passed,Keep
+C36 H77 N5 O14_4.484,MAR,0.051,Passed,0.0261,Passed,Keep
+C86 H154 N9 O15 P3_4.485,MAR,0.037,Passed,0.0297,Passed,Keep
+C46 H77 N6 O P3_4.485,MAR,0.0255,Passed,0.0241,Passed,Keep
+C39 H77 N10 O5 P_4.485,MAR,0.0357,Passed,0.0415,Passed,Keep
+C32 H73 N9 O12 P2_4.486,MAR,0.035,Passed,0.0392,Passed,Keep
+"(2R)-2-[(7Z,10Z,13Z,16Z)-7,10,13,16-Docosatetraenoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.487",MAR,0.0149,Passed,0.0315,Passed,Keep
+C87 H154 N8 O15 P2 S_4.488,MAR,0.0149,Passed,0.0864,Passed,Keep
+C64 H77 N3 O12_4.489,MAR,0.186,Passed,0.0432,Passed,Keep
+C41 H71 N9 O10_4.493,MAR,0.0635,Passed,0.0363,Passed,Keep
+1-O-octadecyl-2-arachidonoyl-sn-glycero-3-phosphocholine_4.497,MAR,0.0068,Passed,0.0325,Passed,Keep
+417.24314_4.499,MAR,0.0043,Passed,0.0185,Passed,Keep
+833.48536_4.499,MAR,0.0035,Passed,0.0351,Passed,Keep
+C32 H21 N5 O15 P2 S_4.5,MAR,0.0462,Passed,0.0339,Passed,Keep
+C33 H76 N9 O7 P3 S_4.501,MAR,0.0027,Passed,0.0451,Passed,Keep
+416.74284_4.501,MAR,0.0051,Passed,0.0701,Passed,Keep
+5212188_4.503,MAR,0.0003,Passed,0.0308,Passed,Keep
+C40 H81 N10 O4 P_4.503,MAR,0.0167,Passed,0.0182,Passed,Keep
+836.48386_4.504,MAR,0.0057,Passed,0.0126,Passed,Keep
+808.52183_4.504,MAR,0.0234,Passed,0.0296,Passed,Keep
+416.73275_4.508,MAR,0.0432,Passed,0.0133,Passed,Keep
+C41 H70 N7 O5 P3_4.509,MAR,0.0442,Passed,0.0118,Passed,Keep
+"PC(14:0/22:5(4Z,7Z,10Z,13Z,16Z))_4.509",MAR,0.0066,Passed,0.0195,Passed,Keep
+C50 H71 N7 O4 S_4.51,MAR,0.0185,Passed,0.0274,Passed,Keep
+"1-(9Z)-hexadecenoyl-2-(13Z,16Z)-docosadienoyl-sn-glycero-3-phosphocholine_4.511",MAR,0.0025,Passed,0.0577,Passed,Keep
+C39 H85 N6 O9 P_4.511,MAR,0.005,Passed,0.026,Passed,Keep
+1-palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine_4.512,MAR,0.0004,Passed,0.0635,Passed,Keep
+C33 H78 N9 O6 P3 S_4.515,MAR,0.0232,Passed,0.0566,Passed,Keep
+"PC(P-16:0/20:3(5Z,8Z,11Z))_4.517",MAR,0.0023,Passed,0.0249,Passed,Keep
+"1-pentadecanoyl-2-[(5Z,8Z,11Z,14Z)-eicosatetraenoyl]-sn-glycero-3-phosphocholine_4.517",MAR,0.0351,Passed,0.0446,Passed,Keep
+C31 H74 N9 O8 P S2_4.522,MAR,0.0639,Passed,0.0379,Passed,Keep
+811.03809_4.524,MAR,0.0198,Passed,0.0336,Passed,Keep
+C44 H81 N2 O5 P3_4.524,MAR,0.0171,Passed,0.0624,Passed,Keep
+C40 H79 N9 O5 S_4.524,MAR,0.0558,Passed,0.0194,Passed,Keep
+"1-(1Z-hexadecenyl)-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine_4.527",MAR,0.0071,Passed,0.0501,Passed,Keep
+"1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine (2)_4.527",MAR,0.0438,Passed,0.087,Passed,Keep
+769.59134_4.528,MAR,0.0858,Passed,0.1939,Passed,Keep
+814.62853_4.53,MAR,0.1376,Passed,0.0868,Passed,Keep
+C40 H73 N9 O4 P2 S_4.533,MAR,0.0051,Passed,0.0174,Passed,Keep
+HexCer 38:5;O6_4.533,MAR,0.0224,Passed,0.0249,Passed,Keep
+783.57045_4.533,MAR,0.0014,Passed,0.0255,Passed,Keep
+418.74844_4.534,MAR,0.0051,Passed,0.0178,Passed,Keep
+C43 H72 N5 O4 P_4.535,MAR,0.0525,Passed,0.0239,Passed,Keep
+C35 H77 N5 O15 S_4.536,MAR,0.0037,Passed,0.0175,Passed,Keep
+C35 H78 N10 O7 P2_4.537,MAR,0.0391,Passed,0.0372,Passed,Keep
+"PC(16:1(9Z)/20:2(11Z,14Z))_4.537",MAR,0.0007,Passed,0.0846,Passed,Keep
+C32 H15 N9 O18_4.541,MAR,0.0493,Passed,0.0376,Passed,Keep
+SM 38:2;O4_4.542,MAR,0.0099,Passed,0.0419,Passed,Keep
+Dioleoylphosphatidylcholine_4.543,MAR,0.0007,Passed,0.081,Passed,Keep
+C38 H81 N10 O5 P_4.543,MAR,0.0197,Passed,0.0189,Passed,Keep
+(2R)-2-[(15Z)-15-Tetracosenoyloxy]-3-[(9Z)-9-tetradecenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.545,MAR,0.0538,Passed,0.0727,Passed,Keep
+1-Oleoyl-2-Stearoyl-sn-Glycero-3-Phosphocholine_4.548,MAR,0.0063,Passed,0.1469,Passed,Keep
+797.5288_4.551,MAR,0.034,Passed,0.0386,Passed,Keep
+(4S)-4-[(2E)-2-Octenoyloxy]-4-(trimethylammonio)butanoate_4.553,MAR,0.0175,Passed,0.0565,Passed,Keep
+C58 H70 O2_4.554,MAR,0.0135,Passed,0.0334,Passed,Keep
+"PC(o-18:1(9Z)/18:2(9Z,12Z))_4.557",MAR,0.0118,Passed,0.0407,Passed,Keep
+770.6018_4.557,MAR,0.0271,Passed,0.0456,Passed,Keep
+C89 H155 N4 O14 P3_4.559,MAR,0.0206,Passed,0.0877,Passed,Keep
+C90 H148 N7 O15 P_4.559,MAR,0.0364,Passed,0.1131,Passed,Keep
+C54 H79 N S_4.56,MAR,0.0349,Passed,0.0337,Passed,Keep
+"(2R)-2-[(11Z,14Z)-11,14-Icosadienoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.562",MAR,0.009,Passed,0.0292,Passed,Keep
+PC O-35:3_4.564,MAR,0.0004,Passed,0.0195,Passed,Keep
+"PC(o-18:0/18:2(9Z,12Z))_4.569",MAR,0.0376,Passed,0.0309,Passed,Keep
+C38 H78 N7 O6 P_4.578,MAR,0.0007,Passed,0.0636,Passed,Keep
+760.58096_4.581,MAR,0.0015,Passed,0.0156,Passed,Keep
+"PC(14:0/20:3(5Z,8Z,11Z))_4.582",MAR,0.0066,Passed,0.0365,Passed,Keep
+PC 34:2_4.583,MAR,0.0003,Passed,0.0933,Passed,Keep
+C16 H33 N P2_4.584,MAR,0.1037,Passed,0.0664,Passed,Keep
+405.24293_4.59,MAR,0.0209,Passed,0.0704,Passed,Keep
+C45 H71 N3 O8 S_4.59,MAR,0.0104,Passed,0.0616,Passed,Keep
+814.50067_4.591,MAR,0.02,Passed,0.0412,Passed,Keep
+"HexCer 36:4;O6 (86, 184 m/z)_4.591",MAR,0.0131,Passed,0.0743,Passed,Keep
+C48 H70 N5 P3_4.592,MAR,0.0016,Passed,0.0753,Passed,Keep
+813.485_4.592,MAR,0.0327,Passed,0.0495,Passed,Keep
+404.74281_4.593,MAR,0.0015,Passed,0.1303,Passed,Keep
+811.48088_4.594,MAR,0.0021,Passed,0.0379,Passed,Keep
+812.48401_4.594,MAR,0.0037,Passed,0.039,Passed,Keep
+785.02269_4.595,MAR,0.0101,Passed,0.0704,Passed,Keep
+784.5212_4.596,MAR,0.006,Passed,0.0799,Passed,Keep
+786.03001_4.597,MAR,0.0287,Passed,0.0804,Passed,Keep
+1-Pentadecanoyl-2-oleoyl-sn-glycero-3-phosphocholine_4.597,MAR,0.0373,Passed,0.0343,Passed,Keep
+744.58605_4.601,MAR,0.027,Passed,0.0245,Passed,Keep
+1-Pentadecanoyl-2-linoleoyl-sn-glycero-3-phosphocholine_4.601,MAR,0.023,Passed,0.0374,Passed,Keep
+"1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine (1)_4.604",MAR,0.0082,Passed,0.0371,Passed,Keep
+1-[(9Z)-octadecenyl]-2-hexadecanoyl-sn-glycero-3-phosphocholine_4.605,MAR,0.0135,Passed,0.0324,Passed,Keep
+C35 H77 N9 O2 P2_4.606,MAR,0.0315,Passed,0.0438,Passed,Keep
+C48 H64 N9 P_4.609,MAR,0.0628,Passed,0.0423,Passed,Keep
+1-Palmitoyl-2-palmitoleoyl-sn-glycero-3-phosphocholine_4.61,MAR,0.0056,Passed,0.0411,Passed,Keep
+"1-tetradecanoyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine_4.613",MAR,0.0142,Passed,0.0526,Passed,Keep
+DL-Dipalmitoylphosphatidylcholine_4.619,MAR,0.0071,Passed,0.0409,Passed,Keep
+C44 H65 N7 O2 P2_4.623,MAR,0.0272,Passed,0.0661,Passed,Keep
+C47 H57 N7 O4_4.624,MAR,0.0627,Passed,0.0219,Passed,Keep
+391.72469_4.625,MAR,0.0578,Passed,0.0209,Passed,Keep
+C35 H74 N7 O6 P_4.628,MAR,0.0992,Passed,0.0298,Passed,Keep
+C29 H69 N9 O10_4.631,MAR,0.1622,Passed,0.0367,Passed,Keep
+C42 H77 N3 O6_4.633,MAR,0.0573,Passed,0.0631,Passed,Keep
+1714.97318_4.636,MAR,0.037,Passed,0.0276,Passed,Keep
+C39 H73 N9 O6 P2 S_4.637,MAR,0.0385,Passed,0.035,Passed,Keep
+1543.02676_4.638,MAR,0.0672,Passed,0.0418,Passed,Keep
+C81 H147 N10 O12 P3_4.638,MAR,0.0264,Passed,0.0366,Passed,Keep
+HYPOXANTHINE,MAR,0.0023,Passed,0.0191,Passed,Keep
+C45 H74 N4 O6 P2_4.642,MAR,0.0246,Passed,0.0364,Passed,Keep
+C42 H78 N O P3_4.643,MAR,0.0251,Passed,0.0343,Passed,Keep
+C40 H78 N9 O5 P3_4.643,MAR,0.1149,Passed,0.0557,Passed,Keep
+421.74091_4.643,MAR,0.068,Passed,0.0536,Passed,Keep
+422.74881_4.645,MAR,0.0376,Passed,0.0482,Passed,Keep
+C18 H37 N O2_4.646,MAR,0.1489,Passed,0.0359,Passed,Keep
+C43 H77 N O11 P2_4.647,MAR,0.0417,Passed,0.0381,Passed,Keep
+947.51937_4.649,MAR,0.0433,Passed,0.0293,Passed,Keep
+C34 H74 N9 O13 P_4.65,MAR,0.0314,Passed,0.0299,Passed,Keep
+435.2585_4.653,MAR,0.0108,Passed,0.0241,Passed,Keep
+871.51332_4.656,MAR,0.0043,Passed,0.0327,Passed,Keep
+C47 H71 N6 O4 P_4.658,MAR,0.0722,Passed,0.0593,Passed,Keep
+416.76687_4.658,MAR,0.0486,Passed,0.0415,Passed,Keep
+C34 H73 N8 O7 P S2_4.659,MAR,0.0341,Passed,0.0222,Passed,Keep
+870.51663_4.659,MAR,0.0118,Passed,0.024,Passed,Keep
+C48 H77 N5 O P2 S_4.659,MAR,0.0513,Passed,0.0431,Passed,Keep
+C44 H80 N3 O10 P S_4.66,MAR,0.0144,Passed,0.0455,Passed,Keep
+C43 H75 N5 O2 P2 S2_4.661,MAR,0.0375,Passed,0.0279,Passed,Keep
+404.73265_4.663,MAR,0.0476,Passed,0.0271,Passed,Keep
+C H N8 O3 P S_4.663,MAR,0.1134,Passed,0.0284,Passed,Keep
+145.50829_4.663,MAR,0.0604,Passed,0.0208,Passed,Keep
+136.00551_4.663,MAR,0.0489,Passed,0.027,Passed,Keep
+156.5187_4.664,MAR,0.0964,Passed,0.0237,Passed,Keep
+C10 H6 N5 O4 P_4.666,MAR,0.0658,Passed,0.0242,Passed,Keep
+C8 H9 N O6 P2_4.667,MAR,0.0716,Passed,0.0338,Passed,Keep
+C33 H71 N5 O15 S_4.669,MAR,0.0642,Passed,0.0276,Passed,Keep
+C9 H16 N O7 P S_4.669,MAR,0.079,Passed,0.0182,Passed,Keep
+448.76459_4.671,MAR,0.0437,Passed,0.0342,Passed,Keep
+C37 H82 N5 O17 P_4.671,MAR,0.0178,Passed,0.0429,Passed,Keep
+C42 H76 N9 O6 P3_4.673,MAR,0.05,Passed,0.0368,Passed,Keep
+C36 H81 N5 O8 P2_4.675,MAR,0.0449,Passed,0.0244,Passed,Keep
+447.75657_4.676,MAR,0.0491,Passed,0.0409,Passed,Keep
+129.98287_4.678,MAR,0.0223,Passed,0.0265,Passed,Keep
+C3 H7 N3 O_4.678,MAR,0.0133,Passed,0.0393,Passed,Keep
+C39 H77 N5 O10 S2_4.679,MAR,0.0269,Passed,0.0538,Passed,Keep
+107.50523_4.681,MAR,0.0242,Passed,0.0445,Passed,Keep
+C7 H13 N O4 P2_4.681,MAR,0.0018,Passed,0.085,Passed,Keep
+C3 H8 P2_4.681,MAR,0.0449,Passed,0.0238,Passed,Keep
+107.0076_4.681,MAR,0.006,Passed,0.0412,Passed,Keep
+128.01847_4.681,MAR,0.0088,Passed,0.0332,Passed,Keep
+117.51799_4.682,MAR,0.0154,Passed,0.0478,Passed,Keep
+116.5105_4.682,MAR,0.0174,Passed,0.0558,Passed,Keep
+C7 H8 N6 O3 S_4.682,MAR,0.0094,Passed,0.0502,Passed,Keep
+C2 H8 N4 O2_4.683,MAR,0.0187,Passed,0.0223,Passed,Keep
+C6 H4 N4 O2 S_4.683,MAR,0.006,Passed,0.0223,Passed,Keep
+119.0159_4.683,MAR,0.0361,Passed,0.0273,Passed,Keep
+154.97805_4.683,MAR,0.0132,Passed,0.033,Passed,Keep
+C7 H2 N O3 P_4.683,MAR,0.0879,Passed,0.0328,Passed,Keep
+C50 H67 N7 S2_4.683,MAR,0.0403,Passed,0.0332,Passed,Keep
+106.50916_4.683,MAR,0.0366,Passed,0.0465,Passed,Keep
+C9 H4 N2 P2_4.684,MAR,0.0197,Passed,0.0283,Passed,Keep
+C6 H2 N2 O_4.684,MAR,0.0073,Passed,0.0421,Passed,Keep
+127.52003_4.685,MAR,0.0186,Passed,0.0368,Passed,Keep
+C44 H80 N9 O6 P3_4.685,MAR,0.1044,Passed,0.0403,Passed,Keep
+C4 H3 N3 O3 S_4.685,MAR,0.0171,Passed,0.0439,Passed,Keep
+116.01207_4.686,MAR,0.0568,Passed,0.0381,Passed,Keep
+413.73764_4.687,MAR,0.0313,Passed,0.0302,Passed,Keep
+C4 H4 N4 O5 S_4.687,MAR,0.025,Passed,0.0531,Passed,Keep
+200.98351_4.687,MAR,0.004,Passed,0.0633,Passed,Keep
+177.96757_4.688,MAR,0.0036,Passed,0.0427,Passed,Keep
+C4 H O5 P_4.688,MAR,0.0023,Passed,0.034,Passed,Keep
+C3 H6 N O7 P_4.688,MAR,0.005,Passed,0.0183,Passed,Keep
+C41 H67 N9 O5 P2_4.688,MAR,0.0331,Passed,0.0387,Passed,Keep
+C H3 O7 P_4.689,MAR,0.0082,Passed,0.0167,Passed,Keep
+C6 H12 O6 P2_4.689,MAR,0.0074,Passed,0.079,Passed,Keep
+C7 H13 Cl O2 S2_4.689,MAR,0.072,Passed,0.0272,Passed,Keep
+C H N9 O3 S_4.689,MAR,0.028,Passed,0.1417,Passed,Keep
+115.96724_4.691,MAR,0.0553,Passed,0.0297,Passed,Keep
+673.80167_4.692,MAR,0.0516,Passed,0.1086,Passed,Keep
+C7 H8 Cl N S2_4.693,MAR,0.0536,Passed,0.0459,Passed,Keep
+C7 H5 O5 P_4.694,MAR,0.0066,Passed,0.0891,Passed,Keep
+C2 H7 N2 O5 P S_4.694,MAR,0.0251,Passed,0.0278,Passed,Keep
+C3 H2 N5 O4 P_4.695,MAR,0.0189,Passed,0.0471,Passed,Keep
+C7 H6 Cl N2 O3 P_4.709,MAR,0.0492,Passed,0.0336,Passed,Keep
+C5 H3 Cl N O3 P_4.711,MAR,0.0256,Passed,0.0366,Passed,Keep
+C14 H22 N2 O_4.721,MAR,0.0815,Passed,0.0289,Passed,Keep
+C13 H25 N O4_4.726,MAR,0.0646,Passed,0.0317,Passed,Keep
+C17 H33 N O5_4.745,MAR,0.1429,Passed,0.0175,Passed,Keep
+993.70646_4.751,MAR,0.1403,Passed,0.0309,Passed,Keep
+C43 H84 N10 O4 S2_4.843,MAR,0.106,Passed,0.1321,Passed,Keep
+C18 H16 N2 O3 S2_4.851,MAR,0.1049,Passed,0.0537,Passed,Keep
+C47 H95 N2 O6 P_4.851,MAR,0.0497,Passed,0.1434,Passed,Keep
+C5 H7 N4 O2 P_4.854,MAR,0.1184,Passed,0.0384,Passed,Keep
+C8 H9 N O2_4.86,MAR,0.1809,Passed,0.0425,Passed,Keep
+430.27454_4.869,MAR,0.0494,Passed,0.0369,Passed,Keep
+429.26649_4.871,MAR,0.1052,Passed,0.0403,Passed,Keep
+403.31486_4.872,MAR,0.0489,Passed,0.0344,Passed,Keep
+402.30697_4.878,MAR,0.0959,Passed,0.0417,Passed,Keep
+868.60093_4.886,MAR,0.0343,Passed,0.09,Passed,Keep
+C42 H88 N6 O6 P2 S_4.894,MAR,0.0033,Passed,0.0739,Passed,Keep
+C47 H91 N2 O5 P_4.898,MAR,0.0098,Passed,0.1002,Passed,Keep
+432.29009_4.898,MAR,0.0027,Passed,0.0223,Passed,Keep
+C41 H76 N10 O9_4.901,MAR,0.0216,Passed,0.0568,Passed,Keep
+N-[(15Z)-tetracosenoyl]sphing-4-enine-1-phosphocholine_4.903,MAR,0.005,Passed,0.0883,Passed,Keep
+795.6695_4.903,MAR,0.0329,Passed,0.0787,Passed,Keep
+814.68197_4.903,MAR,0.076,Passed,0.1,Passed,Keep
+C36 H87 N10 O5 P3 S_4.904,MAR,0.0033,Passed,0.0292,Passed,Keep
+396.32514_4.904,MAR,0.0093,Passed,0.024,Passed,Keep
+405.33047_4.904,MAR,0.0037,Passed,0.0156,Passed,Keep
+C41 H90 N6 O4 P2_4.905,MAR,0.0092,Passed,0.0251,Passed,Keep
+793.65342_4.906,MAR,0.0217,Passed,0.0185,Passed,Keep
+799.66458_4.907,MAR,0.0333,Passed,0.0506,Passed,Keep
+810.66104_4.909,MAR,0.0038,Passed,0.0161,Passed,Keep
+C48 H88 N O5 P S2_4.91,MAR,0.0499,Passed,0.047,Passed,Keep
+SM 41:2;O2_4.919,MAR,0.0225,Passed,0.0665,Passed,Keep
+431.28237_4.92,MAR,0.0168,Passed,0.0366,Passed,Keep
+404.32264_4.921,MAR,0.0172,Passed,0.0322,Passed,Keep
+C41 H90 N6 O5 P2_4.922,MAR,0.0228,Passed,0.0244,Passed,Keep
+C42 H88 N6 O3 S4_4.93,MAR,0.0135,Passed,0.0815,Passed,Keep
+C46 H89 N2 O5 P_4.933,MAR,0.0036,Passed,0.023,Passed,Keep
+N-[(13Z)-docosenoyl]sphing-4-enine-1-phosphocholine_4.936,MAR,0.0055,Passed,0.0317,Passed,Keep
+C40 H84 N6 O6 P2 S_4.938,MAR,0.0056,Passed,0.0562,Passed,Keep
+C39 H88 N6 O4 P2_4.938,MAR,0.0085,Passed,0.0285,Passed,Keep
+C17 H42 N8 S_4.938,MAR,0.0037,Passed,0.0316,Passed,Keep
+C48 H91 N3 O P2_4.942,MAR,0.1029,Passed,0.1202,Passed,Keep
+C22 Sphingomyelin (d18:1/22:0)_4.942,MAR,0.0211,Passed,0.0692,Passed,Keep
+C39 H88 N6 O5 P2_4.944,MAR,0.0286,Passed,0.0172,Passed,Keep
+785.6489_4.944,MAR,0.0118,Passed,0.0228,Passed,Keep
+C45 H89 N2 O5 P_4.944,MAR,0.0161,Passed,0.1549,Passed,Keep
+C50 H83 N5 O6 S_4.944,MAR,0.0342,Passed,0.1108,Passed,Keep
+391.31482_4.947,MAR,0.0317,Passed,0.0275,Passed,Keep
+767.63822_4.947,MAR,0.0236,Passed,0.0242,Passed,Keep
+769.65372_4.948,MAR,0.1022,Passed,0.1106,Passed,Keep
+418.27447_4.949,MAR,0.0259,Passed,0.0265,Passed,Keep
+C47 H80 N8 O_4.95,MAR,0.0626,Passed,0.1429,Passed,Keep
+399.76433_4.961,MAR,0.0229,Passed,0.0353,Passed,Keep
+C13 H36 N8 O3_4.963,MAR,0.0118,Passed,0.0391,Passed,Keep
+C20 H40 N O5 P_4.963,MAR,0.0065,Passed,0.022,Passed,Keep
+C15 H21 N O4_4.964,MAR,0.1111,Passed,0.0345,Passed,Keep
+C42 H85 N3 O8_4.965,MAR,0.0526,Passed,0.0983,Passed,Keep
+C20 Sphingomyelin (d18:1/20:0)_4.965,MAR,0.0209,Passed,0.0912,Passed,Keep
+377.31716_4.966,MAR,0.0134,Passed,0.073,Passed,Keep
+C38 H80 N10 O2 S_4.966,MAR,0.0179,Passed,0.081,Passed,Keep
+C46 H78 N3 O2 P S2_4.967,MAR,0.019,Passed,0.0516,Passed,Keep
+739.60696_4.967,MAR,0.03,Passed,0.0189,Passed,Keep
+C40 H85 N7 O6 P2 S_4.967,MAR,0.0102,Passed,0.0894,Passed,Keep
+369.30163_4.967,MAR,0.0117,Passed,0.0282,Passed,Keep
+C37 H84 N6 O4 P2_4.968,MAR,0.0115,Passed,0.0267,Passed,Keep
+C17 H41 N5 O4_4.968,MAR,0.0128,Passed,0.0863,Passed,Keep
+SM 38:2;O2_4.968,MAR,0.0091,Passed,0.0227,Passed,Keep
+N-PALMITOYLDIHYDROSPHINGOMYELIN_4.968,MAR,0.0164,Passed,0.0472,Passed,Keep
+C42 H83 N3 O7_4.968,MAR,0.0409,Passed,0.0955,Passed,Keep
+C40 H75 N8 O5 P S_4.968,MAR,0.0066,Passed,0.0215,Passed,Keep
+378.30699_4.968,MAR,0.009,Passed,0.0212,Passed,Keep
+C35 H79 N9 O S2_4.969,MAR,0.0381,Passed,0.0332,Passed,Keep
+C41 H84 Cl N6 O8 P_4.974,MAR,0.0276,Passed,0.0912,Passed,Keep
+C37 H82 N10 O P2_4.978,MAR,0.099,Passed,0.0784,Passed,Keep
+C46 H65 N6 O3 P_4.981,MAR,0.0306,Passed,0.0296,Passed,Keep
+390.24307_4.985,MAR,0.0331,Passed,0.0335,Passed,Keep
+363.28346_4.986,MAR,0.0362,Passed,0.0247,Passed,Keep
+354.27823_4.989,MAR,0.0458,Passed,0.0266,Passed,Keep
+C41 H79 N2 O6 P_4.99,MAR,0.0348,Passed,0.0182,Passed,Keep
+711.57518_4.99,MAR,0.0145,Passed,0.0294,Passed,Keep
+C40 H76 N9 O5 P S_4.991,MAR,0.0045,Passed,0.0527,Passed,Keep
+390.25329_4.991,MAR,0.003,Passed,0.0196,Passed,Keep
+C34 H72 N8 O10 S_4.991,MAR,0.0259,Passed,0.0322,Passed,Keep
+C34 H71 N8 O10 P_4.992,MAR,0.0033,Passed,0.0166,Passed,Keep
+"NAE 10:1;O2 (60, 85, M+H-59 m/z fragment)_4.992",MAR,0.0177,Passed,0.0486,Passed,Keep
+C41 H81 N2 O5 P_4.993,MAR,0.0051,Passed,0.0641,Passed,Keep
+355.28598_4.993,MAR,0.0051,Passed,0.0474,Passed,Keep
+N-STEAROYLSPHINGOMYELIN_4.994,MAR,0.0071,Passed,0.073,Passed,Keep
+364.29138_4.994,MAR,0.0038,Passed,0.0214,Passed,Keep
+C41 H79 N2 O5 P_4.994,MAR,0.0043,Passed,0.0273,Passed,Keep
+N-oleoylsphingosine-1-phosphocholine_4.995,MAR,0.0037,Passed,0.0214,Passed,Keep
+C7 H N3 O_5.004,MAR,0.0998,Passed,0.1867,Passed,Keep
+1488.08773_5.008,MAR,0.0697,Passed,0.0916,Passed,Keep
+C77 H157 N4 O16 P3_5.008,MAR,0.0209,Passed,0.0664,Passed,Keep
+C82 H155 N2 O14 P3_5.008,MAR,0.0189,Passed,0.0707,Passed,Keep
+1486.0725_5.009,MAR,0.0187,Passed,0.0365,Passed,Keep
+C35 H76 N10 O3 S_5.013,MAR,0.0343,Passed,0.0387,Passed,Keep
+C45 H75 N5 O4 P2_5.013,MAR,0.0387,Passed,0.0746,Passed,Keep
+C40 H83 N O6 S4_5.028,MAR,0.0424,Passed,0.0414,Passed,Keep
+C31 H72 N9 O8 P_5.03,MAR,0.006,Passed,0.0478,Passed,Keep
+504.32419_5.031,MAR,0.0384,Passed,0.0281,Passed,Keep
+C28 H64 N5 P_5.033,MAR,0.0645,Passed,0.0429,Passed,Keep
+Palmitoyl sphingomyelin_5.033,MAR,0.0007,Passed,0.03,Passed,Keep
+C39 H77 N2 O5 P_5.034,MAR,0.0006,Passed,0.0182,Passed,Keep
+C40 H79 N2 O5 P_5.034,MAR,0.0008,Passed,0.0218,Passed,Keep
+728.51849_5.034,MAR,0.0131,Passed,0.0504,Passed,Keep
+C42 H68 N4 O6 S_5.035,MAR,0.0439,Passed,0.1304,Passed,Keep
+C16 H39 N5 O S_5.035,MAR,0.0008,Passed,0.0227,Passed,Keep
+398.25902_5.035,MAR,0.0176,Passed,0.06,Passed,Keep
+704.57325_5.035,MAR,0.0119,Passed,0.046,Passed,Keep
+C5 H14 N O4 P_5.035,MAR,0.0147,Passed,0.0483,Passed,Keep
+397.75872_5.036,MAR,0.0018,Passed,0.0714,Passed,Keep
+C73 H151 N8 O14 P S2_5.037,MAR,0.0062,Passed,0.0471,Passed,Keep
+799.51764_5.037,MAR,0.0074,Passed,0.0325,Passed,Keep
+C34 H74 N9 O3 P_5.039,MAR,0.0546,Passed,0.0403,Passed,Keep
+C81 H145 N2 O17 P S2_5.04,MAR,0.0232,Passed,0.0926,Passed,Keep
+SM 34:2;O2_5.041,MAR,0.0027,Passed,0.0207,Passed,Keep
+341.77218_5.041,MAR,0.0106,Passed,0.0296,Passed,Keep
+C73 H145 N9 O15 P2 S2_5.041,MAR,0.0288,Passed,0.0589,Passed,Keep
+"(9Z,21R,33R,44Z)-24,27,30-Trihydroxy-24,30-dioxido-18,36-dioxo-19,23,25,29,31,35-hexaoxa-24lambda~5~,30lambda~5~-diphosphatripentaconta-9,44-diene-21,33-diyl (9Z,9'Z)bis(-9-octadecenoate)_5.042",MAR,0.0137,Passed,0.0529,Passed,Keep
+350.27575_5.042,MAR,0.0027,Passed,0.0329,Passed,Keep
+C44 H71 N5 O6 S_5.043,MAR,0.0012,Passed,0.027,Passed,Keep
+350.77736_5.044,MAR,0.009,Passed,0.0366,Passed,Keep
+341.27051_5.044,MAR,0.0028,Passed,0.0438,Passed,Keep
+756.47476_5.045,MAR,0.0327,Passed,0.0429,Passed,Keep
+C39 H75 N2 O5 P_5.046,MAR,0.0032,Passed,0.0236,Passed,Keep
+376.73811_5.047,MAR,0.0287,Passed,0.0582,Passed,Keep
+C38 H66 N4 O11_5.048,MAR,0.0035,Passed,0.0614,Passed,Keep
+376.23758_5.048,MAR,0.0029,Passed,0.073,Passed,Keep
+C40 H72 Cl N5 O11 S2_5.055,MAR,0.0356,Passed,0.0466,Passed,Keep
+"2-Aminoethyl (2S,3R,4E)-2-(docosanoylamino)-3-hydroxy-4-tetradecen-1-yl hydrogen phosphate_5.056",MAR,0.0127,Passed,0.0359,Passed,Keep
+C33 H69 N9 O5_5.059,MAR,0.0205,Passed,0.0292,Passed,Keep
+1429.00681_5.065,MAR,0.0986,Passed,0.0581,Passed,Keep
+C39 H77 N O10 S2_5.067,MAR,0.0124,Passed,0.0499,Passed,Keep
+C29 H70 N10 O7_5.067,MAR,0.0036,Passed,0.0699,Passed,Keep
+C71 H147 N8 O14 P S2_5.068,MAR,0.0263,Passed,0.0426,Passed,Keep
+335.77209_5.072,MAR,0.0133,Passed,0.0965,Passed,Keep
+N-myristoylsphingosine-1-phosphocholine_5.073,MAR,0.0048,Passed,0.03,Passed,Keep
+C35 H77 N8 O3 P S3_5.074,MAR,0.0313,Passed,0.0407,Passed,Keep
+C32 H73 N10 O P S_5.074,MAR,0.0545,Passed,0.0313,Passed,Keep
+335.2704_5.077,MAR,0.0061,Passed,0.1098,Passed,Keep
+C36 H73 N3 O8_5.077,MAR,0.0172,Passed,0.0468,Passed,Keep
+C37 H73 N2 O5 P_5.078,MAR,0.0033,Passed,0.03,Passed,Keep
+909.61327_5.078,MAR,0.0784,Passed,0.0332,Passed,Keep
+C10 H26 N9 P_5.078,MAR,0.0827,Passed,0.032,Passed,Keep
+771.48686_5.079,MAR,0.0404,Passed,0.0369,Passed,Keep
+C35 H74 N6 P2 S_5.083,MAR,0.0475,Passed,0.0212,Passed,Keep
+C34 H71 N7 O8 S2_5.083,MAR,0.0032,Passed,0.0207,Passed,Keep
+336.26001_5.085,MAR,0.047,Passed,0.019,Passed,Keep
+383.743_5.086,MAR,0.0031,Passed,0.0246,Passed,Keep
+327.25472_5.087,MAR,0.0451,Passed,0.0382,Passed,Keep
+C28 H66 N10 O7_5.09,MAR,0.0418,Passed,0.0355,Passed,Keep
+C39 H66 O10 S_5.091,MAR,0.0238,Passed,0.0313,Passed,Keep
+C49 H59 N9 S3_5.093,MAR,0.0866,Passed,0.0564,Passed,Keep
+C10 H15 N3_5.101,MAR,0.0615,Passed,0.0323,Passed,Keep
+C26 H64 N10 O7_5.114,MAR,0.0637,Passed,0.0294,Passed,Keep
+C42 H66 N2 O3_5.114,MAR,0.1216,Passed,0.0351,Passed,Keep
+C33 H73 N7 O P2 S3_5.118,MAR,0.0518,Passed,0.0356,Passed,Keep
+C9 H17 N O3_5.164,MAR,0.167,Passed,0.0447,Passed,Keep
+C40 H38 N6_5.182,MAR,0.1203,Passed,0.0454,Passed,Keep
+C26 H54 N O6 P_5.19,MAR,0.1156,Passed,0.0449,Passed,Keep
+C7 H23 N9 O2 P2 S_5.213,MAR,0.0421,Passed,0.0283,Passed,Keep
+C28 H41 N8 P S2_5.215,MAR,0.0749,Passed,0.037,Passed,Keep
+C27 H39 N3 O12_5.217,MAR,0.0119,Passed,0.0353,Passed,Keep
+163.52579_5.221,MAR,0.1879,Passed,0.0395,Passed,Keep
+C12 H24 N2 O3_5.227,MAR,0.0246,Passed,0.0334,Passed,Keep
+C22 H51 N8 O6 P S2_5.229,MAR,0.003,Passed,0.0497,Passed,Keep
+151.02819_5.238,MAR,0.1898,Passed,0.0387,Passed,Keep
+573.27103_5.239,MAR,0.0374,Passed,0.1337,Passed,Keep
+624.2941_5.243,MAR,0.0528,Passed,0.0399,Passed,Keep
+C18 H20 N2 O3_5.244,MAR,0.0558,Passed,0.0319,Passed,Keep
+C23 H50 N3 O5 P S3_5.249,MAR,0.006,Passed,0.0312,Passed,Keep
+286.63557_5.25,MAR,0.0036,Passed,0.0371,Passed,Keep
+312.64131_5.257,MAR,0.0737,Passed,0.0348,Passed,Keep
+C23 H55 N9 O2 P2_5.258,MAR,0.1221,Passed,0.0471,Passed,Keep
+C27 H47 N2 O7 P S_5.259,MAR,0.0168,Passed,0.0526,Passed,Keep
+287.14141_5.261,MAR,0.0157,Passed,0.0661,Passed,Keep
+307.65467_5.262,MAR,0.0413,Passed,0.0486,Passed,Keep
+LPC O-16:1 (but missing M+H-18 m/z)_5.263,MAR,0.0124,Passed,0.0284,Passed,Keep
+C22 H48 N3 O15 P_5.27,MAR,0.0737,Passed,0.0331,Passed,Keep
+C29 H52 N O6 P3_5.273,MAR,0.0614,Passed,0.0365,Passed,Keep
+C18 H44 N10 O8 P2 S_5.274,MAR,0.0552,Passed,0.0255,Passed,Keep
+C29 H53 N3 O6 S_5.274,MAR,0.0739,Passed,0.0251,Passed,Keep
+C27 H33 N9 O6 P2 S_5.275,MAR,0.0622,Passed,0.053,Passed,Keep
+C25 H39 N3 O12_5.279,MAR,0.0024,Passed,0.0469,Passed,Keep
+C34 H37 N7 O3 S_5.28,MAR,0.047,Passed,0.0498,Passed,Keep
+PC O-20:1_5.28,MAR,0.0716,Passed,0.0202,Passed,Keep
+C23 H34 N10 O13 S_5.283,MAR,0.0537,Passed,0.0465,Passed,Keep
+"(2R)-3-Hydroxy-2-[(9Z,12E)-9,12-octadecadienoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_5.283",MAR,0.0031,Passed,0.0363,Passed,Keep
+C31 H44 N O8 P S_5.285,MAR,0.0137,Passed,0.0307,Passed,Keep
+310.62557_5.286,MAR,0.0187,Passed,0.0444,Passed,Keep
+C33 H43 N7 O2_5.291,MAR,0.0378,Passed,0.0602,Passed,Keep
+C22 H51 N9 O4 S_5.292,MAR,0.1113,Passed,0.0384,Passed,Keep
+"1-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine_5.293",MAR,0.0139,Passed,0.0407,Passed,Keep
+C71 H91 N2 O5 P3_5.293,MAR,0.1203,Passed,0.0646,Passed,Keep
+C27 H47 N2 O8 P S_5.298,MAR,0.003,Passed,0.0601,Passed,Keep
+C20 H49 N8 O4 P S3_5.299,MAR,0.0393,Passed,0.0847,Passed,Keep
+C43 H39 N S_5.302,MAR,0.0646,Passed,0.0384,Passed,Keep
+C7 H15 N_5.303,MAR,0.0945,Passed,0.0333,Passed,Keep
+DL-_-Aminocaprylic acid_5.305,MAR,0.0198,Passed,0.0365,Passed,Keep
+375.51109_5.306,MAR,0.0462,Passed,0.0578,Passed,Keep
+1140.5831_5.309,MAR,0.1454,Passed,0.0352,Passed,Keep
+1126.53293_5.31,MAR,0.0613,Passed,0.0469,Passed,Keep
+C53 H93 N4 O14 P S_5.312,MAR,0.0122,Passed,0.0748,Passed,Keep
+1122.63254_5.312,MAR,0.1449,Passed,0.0769,Passed,Keep
+297.62804_5.313,MAR,0.0059,Passed,0.1781,Passed,Keep
+LPC 20:2_5.313,MAR,0.0383,Passed,0.0435,Passed,Keep
+C47 H98 N9 O8 P3 S2_5.314,MAR,0.0196,Passed,0.0543,Passed,Keep
+C88 H145 N3 O16 S3_5.314,MAR,0.0436,Passed,0.0454,Passed,Keep
+C46 H26 N10_5.315,MAR,0.0399,Passed,0.0519,Passed,Keep
+C27 H37 N9 O3 P2_5.316,MAR,0.0038,Passed,0.0454,Passed,Keep
+617.31331_5.316,MAR,0.0212,Passed,0.0234,Passed,Keep
+C43 H48 N O3 P_5.318,MAR,0.0032,Passed,0.0281,Passed,Keep
+C22 H52 N5 O6 P S_5.318,MAR,0.1135,Passed,0.0998,Passed,Keep
+595.2562_5.318,MAR,0.0045,Passed,0.074,Passed,Keep
+C22 H45 N9 O3 P2 S_5.318,MAR,0.0556,Passed,0.0536,Passed,Keep
+C46 H99 N7 O18 S2_5.319,MAR,0.0142,Passed,0.0233,Passed,Keep
+1-arachidonoyl-sn-glycero-3-phosphocholine_5.319,MAR,0.0023,Passed,0.0469,Passed,Keep
+600.2703_5.32,MAR,0.0483,Passed,0.0256,Passed,Keep
+1625.01279_5.321,MAR,0.1172,Passed,0.0323,Passed,Keep
+C65 H89 N2 O12 P_5.321,MAR,0.0161,Passed,0.0414,Passed,Keep
+C88 H143 N9 O12 P2 S2_5.321,MAR,0.1022,Passed,0.0588,Passed,Keep
+C56 H91 N4 O15 P S2_5.321,MAR,0.0363,Passed,0.0297,Passed,Keep
+308.15692_5.322,MAR,0.0016,Passed,0.1019,Passed,Keep
+C29 H58 N4 O S5_5.322,MAR,0.0502,Passed,0.0268,Passed,Keep
+1121.61789_5.322,MAR,0.0291,Passed,0.0241,Passed,Keep
+C27 H52 N6 O2 P2 S2_5.322,MAR,0.0012,Passed,0.0465,Passed,Keep
+_5.323,MAR,0.0032,Passed,0.028,Passed,Keep
+C55 H97 N4 O14 P S_5.323,MAR,0.0062,Passed,0.0185,Passed,Keep
+616.31382_5.323,MAR,0.0012,Passed,0.0739,Passed,Keep
+C65 H91 N2 O12 P_5.324,MAR,0.1006,Passed,0.0803,Passed,Keep
+328.67017_5.324,MAR,0.0029,Passed,0.0238,Passed,Keep
+C13 H17 N O2_5.324,MAR,0.0896,Passed,0.0308,Passed,Keep
+C80 H156 N9 O10 P3 S4_5.324,MAR,0.0468,Passed,0.0299,Passed,Keep
+C11 H21 N O4_5.324,MAR,0.0173,Passed,0.0397,Passed,Keep
+Platelet-activating factor (peak 1)_5.325,MAR,0.0008,Passed,0.0252,Passed,Keep
+C25 H52 N3 O3 P3 S2_5.325,MAR,0.0151,Passed,0.0569,Passed,Keep
+C5 H4 N4 O_5.326,MAR,0.1126,Passed,0.023,Passed,Keep
+308.65653_5.326,MAR,0.0183,Passed,0.0226,Passed,Keep
+C85 H142 N7 O18 P3_5.326,MAR,0.1103,Passed,0.0741,Passed,Keep
+C90 H148 N2 O17 P2 S_5.327,MAR,0.0301,Passed,0.0414,Passed,Keep
+C27 H50 N5 O3 P_5.327,MAR,0.0086,Passed,0.0264,Passed,Keep
+"1-[(8Z,11Z,14Z)-icosatrienoyl]-sn-glycero-3-phosphocholine_5.328",MAR,0.0087,Passed,0.0264,Passed,Keep
+1097.61948_5.329,MAR,0.0074,Passed,0.0216,Passed,Keep
+INOSINE,MAR,0.1887,Passed,0.0384,Passed,Keep
+319.16011_5.33,MAR,0.0588,Passed,0.0231,Passed,Keep
+1621.99258_5.331,MAR,0.029,Passed,0.0325,Passed,Keep
+1099.63396_5.333,MAR,0.0219,Passed,0.0353,Passed,Keep
+1118.59892_5.333,MAR,0.0127,Passed,0.1141,Passed,Keep
+1098.63091_5.335,MAR,0.0104,Passed,0.0407,Passed,Keep
+1152.54989_5.335,MAR,0.0133,Passed,0.0899,Passed,Keep
+1620.98123_5.335,MAR,0.0302,Passed,0.0342,Passed,Keep
+C38 H41 N O7_5.335,MAR,0.0399,Passed,0.0542,Passed,Keep
+C29 H53 N3 O16_5.336,MAR,0.073,Passed,0.0521,Passed,Keep
+C20 H50 N9 O7 P3_5.337,MAR,0.0473,Passed,0.0381,Passed,Keep
+C85 H139 N9 O17 P2_5.339,MAR,0.0241,Passed,0.0488,Passed,Keep
+1618.96654_5.339,MAR,0.0562,Passed,0.0423,Passed,Keep
+C7 H22 N5 O5 P_5.34,MAR,0.0364,Passed,0.0959,Passed,Keep
+574.27054_5.34,MAR,0.0319,Passed,0.0552,Passed,Keep
+558.29064_5.342,MAR,0.0428,Passed,0.0996,Passed,Keep
+C27 H35 N9 O3 P2_5.342,MAR,0.1004,Passed,0.0192,Passed,Keep
+C25 H39 N9 O3 P2_5.343,MAR,0.0022,Passed,0.0751,Passed,Keep
+348.66234_5.343,MAR,0.1272,Passed,0.0323,Passed,Keep
+308.14676_5.343,MAR,0.0304,Passed,0.0238,Passed,Keep
+1617.96111_5.344,MAR,0.0348,Passed,0.0581,Passed,Keep
+1150.53365_5.344,MAR,0.0556,Passed,0.0616,Passed,Keep
+4033747_5.345,MAR,0.0014,Passed,0.0544,Passed,Keep
+C27 H54 N7 O8 P3_5.346,MAR,0.1236,Passed,0.0323,Passed,Keep
+C27 H42 N10 O3 P2_5.346,MAR,0.0302,Passed,0.0143,Passed,Keep
+1096.61528_5.347,MAR,0.0115,Passed,0.0399,Passed,Keep
+548.3074_5.348,MAR,0.0098,Passed,0.0498,Passed,Keep
+1614.93369_5.348,MAR,0.0892,Passed,0.0643,Passed,Keep
+C11 H7 N4 O2 P_5.349,MAR,0.0883,Passed,0.0474,Passed,Keep
+C12 H14 N O6 P_5.349,MAR,0.1402,Passed,0.0558,Passed,Keep
+297.61777_5.35,MAR,0.1116,Passed,0.0212,Passed,Keep
+1071.60385_5.35,MAR,0.0174,Passed,0.0951,Passed,Keep
+807.97325_5.351,MAR,0.0909,Passed,0.0535,Passed,Keep
+C27 H47 N3 O6 S_5.352,MAR,0.0642,Passed,0.0641,Passed,Keep
+1094.59354_5.352,MAR,0.0205,Passed,0.076,Passed,Keep
+1615.94568_5.354,MAR,0.0335,Passed,0.0635,Passed,Keep
+1616.95207_5.354,MAR,0.0366,Passed,0.0674,Passed,Keep
+129.01512_5.355,MAR,0.0472,Passed,0.0389,Passed,Keep
+C20 H42 Cl N7 O8 S_5.355,MAR,0.017,Passed,0.0366,Passed,Keep
+C89 H128 N10 O16_5.356,MAR,0.0467,Passed,0.0799,Passed,Keep
+1094.59968_5.358,MAR,0.0125,Passed,0.0429,Passed,Keep
+1070.59997_5.36,MAR,0.012,Passed,0.1107,Passed,Keep
+1-heptadecanoyl-sn-glycero-3-phosphocholine_5.36,MAR,0.0109,Passed,0.0354,Passed,Keep
+C88 H143 N3 O14 P2 S2_5.361,MAR,0.0305,Passed,0.0845,Passed,Keep
+546.29181_5.362,MAR,0.0109,Passed,0.0329,Passed,Keep
+C79 H140 N7 O18 P3_5.362,MAR,0.0706,Passed,0.0898,Passed,Keep
+C31 H48 N4 O2 S3_5.363,MAR,0.0245,Passed,0.1078,Passed,Keep
+C25 H55 N5 O11 P2 S_5.364,MAR,0.0657,Passed,0.0628,Passed,Keep
+1613.92775_5.365,MAR,0.1196,Passed,0.0766,Passed,Keep
+C89 H141 O18 P3_5.367,MAR,0.026,Passed,0.0513,Passed,Keep
+C42 H92 N8 O18 P2_5.37,MAR,0.0485,Passed,0.1692,Passed,Keep
+1611.91546_5.371,MAR,0.0935,Passed,0.0625,Passed,Keep
+1589.92866_5.371,MAR,0.0223,Passed,0.036,Passed,Keep
+C6 H19 Cl N8 O3_5.372,MAR,0.0182,Passed,0.0444,Passed,Keep
+C7 H23 N6 O5 P_5.373,MAR,0.0186,Passed,0.0452,Passed,Keep
+C22 H41 N9 O3 P2 S_5.373,MAR,0.0015,Passed,0.017,Passed,Keep
+C42 H88 N10 O16 P2 S3_5.373,MAR,0.0605,Passed,0.0414,Passed,Keep
+1092.58359_5.374,MAR,0.0117,Passed,0.0504,Passed,Keep
+576.24889_5.374,MAR,0.0333,Passed,0.0427,Passed,Keep
+285.62811_5.375,MAR,0.0009,Passed,0.2141,Passed,Keep
+C20 H48 N8 O17_5.375,MAR,0.1946,Passed,0.0528,Passed,Keep
+334.65654_5.376,MAR,0.1565,Passed,0.0448,Passed,Keep
+C37 H39 N O S2_5.379,MAR,0.0432,Passed,0.0326,Passed,Keep
+1-Linoleoyl-2-Hydroxy-sn-glycero-3-PC_5.379,MAR,0.0008,Passed,0.0231,Passed,Keep
+571.25602_5.38,MAR,0.0007,Passed,0.0185,Passed,Keep
+575.25756_5.38,MAR,0.0273,Passed,0.0427,Passed,Keep
+335.65468_5.381,MAR,0.0422,Passed,0.0474,Passed,Keep
+C80 H143 N5 O16 P2 S3_5.382,MAR,0.0174,Passed,0.0532,Passed,Keep
+C23 H45 N9 O14_5.384,MAR,0.0496,Passed,0.0532,Passed,Keep
+C82 H139 N6 O16 P3 S_5.384,MAR,0.0145,Passed,0.0375,Passed,Keep
+C25 H50 N O7 P_5.384,MAR,0.0961,Passed,0.0387,Passed,Keep
+C5 H13 N O_5.385,MAR,0.1163,Passed,0.0959,Passed,Keep
+C3 H2 Cl N8 O10 P3 S3_5.387,MAR,0.0046,Passed,0.1559,Passed,Keep
+533.29425_5.389,MAR,0.003,Passed,0.0709,Passed,Keep
+C50 H91 N10 O5 P3 S2_5.389,MAR,0.0034,Passed,0.0708,Passed,Keep
+C79 H137 N7 O18 P2 S_5.391,MAR,0.0274,Passed,0.036,Passed,Keep
+C67 H67 N10 O5 P_5.391,MAR,0.029,Passed,0.0452,Passed,Keep
+C78 H143 N5 O16 P2 S3_5.394,MAR,0.0092,Passed,0.0477,Passed,Keep
+1070.58761_5.397,MAR,0.0262,Passed,0.04,Passed,Keep
+C51 H91 N8 O9 P_5.397,MAR,0.0114,Passed,0.051,Passed,Keep
+374.16749_5.397,MAR,0.0343,Passed,0.0338,Passed,Keep
+LPC 16:0_5.398,MAR,0.0004,Passed,0.0202,Passed,Keep
+1071.58286_5.398,MAR,0.052,Passed,0.0746,Passed,Keep
+C40 H48 N P3_5.402,MAR,0.0375,Passed,0.037,Passed,Keep
+C21 H49 N5 O8 P2 S_5.402,MAR,0.0281,Passed,0.031,Passed,Keep
+C18 H40 N7 O11 P_5.403,MAR,0.0533,Passed,0.0485,Passed,Keep
+C49 H92 N2 O17 S2_5.403,MAR,0.0019,Passed,0.0374,Passed,Keep
+521.79581_5.403,MAR,0.0113,Passed,0.2663,Passed,Keep
+C46 H96 N O17 P3 S3_5.403,MAR,0.0656,Passed,0.0412,Passed,Keep
+C5 H6 Br N2 O14 P3 S_5.403,MAR,0.0421,Passed,0.0422,Passed,Keep
+C22 H48 Cl N9 O8 S_5.404,MAR,0.0166,Passed,0.0197,Passed,Keep
+C30 H46 Cl N P2 S_5.404,MAR,0.0336,Passed,0.0615,Passed,Keep
+C30 H49 N O11 S_5.405,MAR,0.0031,Passed,0.1292,Passed,Keep
+629.30902_5.405,MAR,0.0017,Passed,0.0989,Passed,Keep
+294.64085_5.405,MAR,0.0142,Passed,0.0545,Passed,Keep
+303.64573_5.405,MAR,0.0602,Passed,0.0286,Passed,Keep
+2114.17152_5.406,MAR,0.0627,Passed,0.0475,Passed,Keep
+521.29429_5.406,MAR,0.0022,Passed,0.0901,Passed,Keep
+1046.5885_5.406,MAR,0.0146,Passed,0.0242,Passed,Keep
+C68 H147 N7 O18 P2 S4_5.406,MAR,0.0087,Passed,0.0461,Passed,Keep
+C23 H45 N8 O4 P3_5.406,MAR,0.0008,Passed,0.0934,Passed,Keep
+C29 H55 Cl N2 O S4_5.406,MAR,0.0243,Passed,0.0612,Passed,Keep
+314.65453_5.408,MAR,0.0028,Passed,0.1759,Passed,Keep
+"(2S,3R,4E)-3-Hydroxy-2-(tricosanoylamino)-4-octadecen-1-yl 5-acetamido-6-[(1S,2R)-2-({5-acetamido-3,5-dideoxy-6-[(1R,2R)-1,2,3-trihydroxypropyl]-beta-L-threo-hex-2-ulopyranonosyl}oxy)-1,3-dihydroxypro
+pyl]-3,5-dideoxy-beta-L-threo-hex-2-ulopyranonosyl-(2->3)-beta-D-galactopyranosyl-(1->4)-beta-D-glucopyranoside_5.408",MAR,0.0282,Passed,0.0381,Passed,Keep
+294.1414_5.408,MAR,0.0009,Passed,0.1733,Passed,Keep
+588.28292_5.408,MAR,0.0006,Passed,0.0948,Passed,Keep
+"LysoPC(18:3(6Z,9Z,12Z))_5.409",MAR,0.0305,Passed,0.0589,Passed,Keep
+589.28141_5.409,MAR,0.0451,Passed,0.1247,Passed,Keep
+C11 H24 N5 O P S_5.41,MAR,0.024,Passed,0.0306,Passed,Keep
+C19 H42 Cl N7 O12_5.411,MAR,0.0311,Passed,0.0606,Passed,Keep
+C6 H22 N9 O4 P_5.412,MAR,0.0326,Passed,0.0726,Passed,Keep
+2113.16624_5.413,MAR,0.0828,Passed,0.2363,Passed,Keep
+2089.16708_5.415,MAR,0.0498,Passed,0.0391,Passed,Keep
+2090.17074_5.415,MAR,0.112,Passed,0.0595,Passed,Keep
+533.28369_5.417,MAR,0.0871,Passed,0.0353,Passed,Keep
+C45 H90 N5 O15 P S4_5.417,MAR,0.0391,Passed,0.0239,Passed,Keep
+C62 H80 Cl O13 P_5.418,MAR,0.0204,Passed,0.0551,Passed,Keep
+589.28623_5.418,MAR,0.0388,Passed,0.0399,Passed,Keep
+285.61796_5.42,MAR,0.0553,Passed,0.0425,Passed,Keep
+Lyso-PAF C-18_5.425,MAR,0.0664,Passed,0.0341,Passed,Keep
+521.28384_5.427,MAR,0.0376,Passed,0.0402,Passed,Keep
+1-[(9Z)-hexadecenoyl]-sn-glycero-3-phosphocholine_5.428,MAR,0.0078,Passed,0.0357,Passed,Keep
+C22 H44 N3 O8 P3_5.43,MAR,0.0465,Passed,0.0517,Passed,Keep
+1537.89634_5.431,MAR,0.1726,Passed,0.1499,Passed,Keep
+1042.5679_5.431,MAR,0.0272,Passed,0.0445,Passed,Keep
+C9 H13 N_5.436,MAR,0.1746,Passed,0.0369,Passed,Keep
+C20 H43 N4 O18 P S_5.438,MAR,0.0147,Passed,0.0899,Passed,Keep
+515.2844_5.438,MAR,0.1643,Passed,0.0809,Passed,Keep
+C32 H46 N8 P2_5.439,MAR,0.1036,Passed,0.024,Passed,Keep
+1-pentadecanoyl-sn-glycero-3-phosphocholine_5.44,MAR,0.0224,Passed,0.039,Passed,Keep
+C19 H33 N9 O10_5.44,MAR,0.0148,Passed,0.0723,Passed,Keep
+LPC O-18:1_5.446,MAR,0.0305,Passed,0.0413,Passed,Keep
+C24 H46 N6 O2 P2 S2_5.45,MAR,0.0368,Passed,0.0357,Passed,Keep
+C6 H21 N6 O5 P_5.452,MAR,0.0383,Passed,0.0362,Passed,Keep
+C27 H48 N O7 P S_5.453,MAR,0.0282,Passed,0.0271,Passed,Keep
+C14 H39 N10 O3 P_5.453,MAR,0.0575,Passed,0.0504,Passed,Keep
+280.64388_5.456,MAR,0.0248,Passed,0.021,Passed,Keep
+C6 H20 N7 O3 P3_5.48,MAR,0.1128,Passed,0.0229,Passed,Keep
+L-alpha-lysophosphatidylcholine_5.484,MAR,0.0096,Passed,0.0317,Passed,Keep
+C38 H31 O9 P_5.484,MAR,0.1053,Passed,0.0276,Passed,Keep
+C21 H41 N8 O4 P3_5.486,MAR,0.0133,Passed,0.0354,Passed,Keep
+C20 H46 N9 O6 P S2_5.486,MAR,0.0427,Passed,0.0706,Passed,Keep
+C37 H48 N O5 P_5.495,MAR,0.1108,Passed,0.0432,Passed,Keep
+C14 H18 N6 O_5.498,MAR,0.0124,Passed,0.0192,Passed,Keep
+LPC O-16:0_5.499,MAR,0.0156,Passed,0.0288,Passed,Keep
+"4-(2-Aminoethyl)benzenesulfonylfluoride (MS2 match, not predicted comp because of fluorine)_5.5",MAR,0.0111,Passed,0.0903,Passed,Keep
+C18 H43 N9 O12_5.5,MAR,0.0645,Passed,0.0402,Passed,Keep
+C5 H20 N8 O6_5.501,MAR,0.0163,Passed,0.0184,Passed,Keep
+C27 H49 N2 O7 P S_5.501,MAR,0.0162,Passed,0.0337,Passed,Keep
+C8 H15 N O2_5.529,MAR,0.0428,Passed,0.0261,Passed,Keep
+C19 H43 N8 O12 P_5.544,MAR,0.0756,Passed,0.0329,Passed,Keep
+hypaphorine_5.559,MAR,0.0186,Passed,0.0434,Passed,Keep
+C3 H9 N3 O16 P2_5.568,MAR,0.0583,Passed,0.0456,Passed,Keep
+171.53373_5.573,MAR,0.045,Passed,0.03,Passed,Keep
+C8 H18 N3 O10 P3 S_5.573,MAR,0.0175,Passed,0.0561,Passed,Keep
+C35 H9 O15 P_5.574,MAR,0.0785,Passed,0.0458,Passed,Keep
+C10 H7 N6 O6 P3_5.574,MAR,0.023,Passed,0.0702,Passed,Keep
+154.96681_5.576,MAR,0.069,Passed,0.0325,Passed,Keep
+150.02035_5.579,MAR,0.008,Passed,0.0457,Passed,Keep
+220.49578_5.58,MAR,0.0098,Passed,0.024,Passed,Keep
+170.53357_5.58,MAR,0.0069,Passed,0.0537,Passed,Keep
+C5 H15 N6 O3 P3_5.58,MAR,0.0103,Passed,0.0988,Passed,Keep
+C9 H11 N9 O4 S_5.582,MAR,0.0087,Passed,0.0486,Passed,Keep
+C17 H5 N3 O3_5.582,MAR,0.0391,Passed,0.0552,Passed,Keep
+141.01508_5.582,MAR,0.0547,Passed,0.0474,Passed,Keep
+C7 H4 N2 O3 S_5.583,MAR,0.0552,Passed,0.0352,Passed,Keep
+C21 H36 N10 O_5.585,MAR,0.1754,Passed,0.0789,Passed,Keep
+C10 H15 N O_5.62,MAR,0.1354,Passed,0.0327,Passed,Keep
+215.89843_5.622,MAR,0.0051,Passed,0.0521,Passed,Keep
+C2 H3 N3 O6 P2 S_5.663,MAR,0.0125,Passed,0.0517,Passed,Keep
+158.01777_5.672,MAR,0.0489,Passed,0.0506,Passed,Keep
+C8 H15 N O3_5.673,MAR,0.122,Passed,0.0445,Passed,Keep
+217.89637_5.682,MAR,0.0068,Passed,0.0284,Passed,Keep
+C7 H4 Br N3 O S_5.683,MAR,0.0142,Passed,0.0901,Passed,Keep
+C6 H2 Br O2 P_5.689,MAR,0.0065,Passed,0.0564,Passed,Keep
+149.0125_5.689,MAR,0.0756,Passed,0.0591,Passed,Keep
+C21 H40 N7 O7 P S_5.694,MAR,0.1217,Passed,0.034,Passed,Keep
+C13 H7 N4 O3 P_5.694,MAR,0.0779,Passed,0.0503,Passed,Keep
+C19 H47 N9 O3 P2_5.702,MAR,0.0844,Passed,0.0334,Passed,Keep
+C5 H15 N6 O4 P3_5.72,MAR,0.0465,Passed,0.0647,Passed,Keep
+C7 H15 N O2_5.741,MAR,0.0428,Passed,0.0496,Passed,Keep
+Phe-Trp_5.754,MAR,0.0278,Passed,0.0372,Passed,Keep
+255.67202_5.767,MAR,0.1243,Passed,0.0453,Passed,Keep
+Pseudouridine_5.788,MAR,0.0274,Passed,0.0485,Passed,Keep
+C10 H8 N10 O5 S_5.789,MAR,0.0146,Passed,0.0503,Passed,Keep
+169.50748_5.79,MAR,0.0865,Passed,0.0404,Passed,Keep
+C11 H22 N2 O3_5.791,MAR,0.1141,Passed,0.0308,Passed,Keep
+O-Propanoylcarnitine_5.791,MAR,0.0058,Passed,0.0402,Passed,Keep
+C11 H16 N2 O3 S_5.846,MAR,0.1871,Passed,0.0481,Passed,Keep
+C9 H10 O3 S_5.849,MAR,0.0343,Passed,0.0308,Passed,Keep
+C9 H13 N O3 S_5.878,MAR,0.0317,Passed,0.0287,Passed,Keep
+C15 H13 N O2_5.903,MAR,0.092,Passed,0.0318,Passed,Keep
+C8 H4 N O2 P_6.003,MAR,0.173,Passed,0.2351,Passed,Keep
+C14 H18 N2 O3_6.003,MAR,0.1423,Passed,0.0651,Passed,Keep
+C6 H11 N O2 S_6.054,MAR,0.1305,Passed,0.0512,Passed,Keep
+C11 H11 Br N2 O2_6.077,MAR,0.041,Passed,0.0268,Passed,Keep
+C11 H8 O7 S_6.078,MAR,0.0797,Passed,0.0233,Passed,Keep
+C4 H7 N7 O2 P2_6.256,MAR,0.1313,Passed,0.0365,Passed,Keep
+C17 H7 N6 O P S_6.265,MAR,0.1842,Passed,0.0337,Passed,Keep
+C7 H17 N2 O11 P_6.266,MAR,0.0837,Passed,0.0473,Passed,Keep
+C3 H5 N4 O P_6.266,MAR,0.0665,Passed,0.037,Passed,Keep
+C5 H14 N7 O5 P3_6.267,MAR,0.0093,Passed,0.1038,Passed,Keep
+C13 H18 N2 O13 P2_6.268,MAR,0.0503,Passed,0.0476,Passed,Keep
+C3 H N6 P_6.269,MAR,0.015,Passed,0.0834,Passed,Keep
+1116.00772_6.27,MAR,0.0467,Passed,0.0472,Passed,Keep
+C5 H11 N4 O P3_6.27,MAR,0.0541,Passed,0.029,Passed,Keep
+C10 H10 N2 O10 S_6.271,MAR,0.0487,Passed,0.0457,Passed,Keep
+C9 H10 N2 O6 P2_6.271,MAR,0.0166,Passed,0.0682,Passed,Keep
+C3 H9 N2 O4 P_6.271,MAR,0.1952,Passed,0.0348,Passed,Keep
+C8 H9 N O8 P2_6.271,MAR,0.0205,Passed,0.0216,Passed,Keep
+C7 H7 N5 O3_6.271,MAR,0.0046,Passed,0.0381,Passed,Keep
+611.92302_6.272,MAR,0.0902,Passed,0.0413,Passed,Keep
+C10 H8 N4 O9 P2_6.272,MAR,0.0102,Passed,0.0448,Passed,Keep
+URATE,MAR,0.0007,Passed,0.0317,Passed,Keep
+C6 H6 O8 P2_6.274,MAR,0.0224,Passed,0.0216,Passed,Keep
+C9 H21 N8 O10 P3 S2_6.274,MAR,0.0504,Passed,0.0519,Passed,Keep
+C21 H9 N3 O4 S2_6.274,MAR,0.0326,Passed,0.0325,Passed,Keep
+172.51351_6.276,MAR,0.0055,Passed,0.0399,Passed,Keep
+C6 H14 O15 P2_6.279,MAR,0.007,Passed,0.0311,Passed,Keep
+305.00441_6.283,MAR,0.0812,Passed,0.0791,Passed,Keep
+C8 H9 N_6.284,MAR,0.0005,Passed,0.0802,Passed,Keep
+PHENYLALANINE,MAR,0.0004,Passed,0.1441,Passed,Keep
+C7 H6 O_6.294,MAR,0.0379,Passed,0.0275,Passed,Keep
+C8 H6_6.295,MAR,0.0012,Passed,0.0635,Passed,Keep
+trans-p-Coumaraldehyde_6.295,MAR,0.0005,Passed,0.0373,Passed,Keep
+Indole_6.296,MAR,0.0329,Passed,0.0374,Passed,Keep
+C9 H6 O_6.297,MAR,0.0275,Passed,0.0376,Passed,Keep
+C5 H4 N4 O4_6.301,MAR,0.0259,Passed,0.0362,Passed,Keep
+189.07893_6.312,MAR,0.0893,Passed,0.0346,Passed,Keep
+C13 H25 O P S_6.332,MAR,0.0369,Passed,0.039,Passed,Keep
+C7 H4 Cl N3 O S_6.363,MAR,0.1464,Passed,0.2257,Passed,Keep
+C5 H15 N6 O4 P3_6.389,MAR,0.0424,Passed,0.1939,Passed,Keep
+LEUCINE,MAR,0.0004,Passed,0.1421,Passed,Keep
+Piperidine (1)_6.455,MAR,0.0027,Passed,0.0838,Passed,Keep
+C9 H11 Cl N2 O3 S_6.456,MAR,0.0136,Passed,0.0605,Passed,Keep
+O-ACETYLCARNITINE,MAR,0.0008,Passed,0.1375,Passed,Keep
+C8 H16 N2 O2_6.46,MAR,0.0737,Passed,0.0354,Passed,Keep
+158.01781_6.466,MAR,0.0115,Passed,0.0883,Passed,Keep
+C13 H9 N4 O4 P_6.483,MAR,0.0085,Passed,0.0678,Passed,Keep
+C21 H11 N O5_6.483,MAR,0.0751,Passed,0.0496,Passed,Keep
+C7 H16 N4 O P2 S2_6.484,MAR,0.0375,Passed,0.0354,Passed,Keep
+149.01257_6.487,MAR,0.0399,Passed,0.0466,Passed,Keep
+KYNURENINE,MAR,0.0106,Passed,0.0187,Passed,Keep
+C4 H4 O2_6.491,MAR,0.119,Passed,0.0481,Passed,Keep
+169.5257_6.497,MAR,0.0668,Passed,0.0532,Passed,Keep
+C9 H9 N9 O4 S_6.502,MAR,0.059,Passed,0.0449,Passed,Keep
+261.1575_6.516,MAR,0.1759,Passed,0.0427,Passed,Keep
+C4 H6 N O3 P_6.552,MAR,0.1104,Passed,0.0241,Passed,Keep
+C11 H3 N8 O P_6.556,MAR,0.11,Passed,0.0189,Passed,Keep
+ALLANTOIN,MAR,0.1007,Passed,0.039,Passed,Keep
+C5 H2 N3 O5 P_6.575,MAR,0.1155,Passed,0.2398,Passed,Keep
+C5 H4 O P2 S_6.609,MAR,0.021,Passed,0.181,Passed,Keep
+C6 H13 N O3_6.617,MAR,0.0662,Passed,0.0226,Passed,Keep
+ISOLEUCINE,MAR,0.0004,Passed,0.1593,Passed,Keep
+C9 H11 Cl N2 O3 S_6.636,MAR,0.02,Passed,0.0432,Passed,Keep
+Isoprene (2)_6.636,MAR,0.0029,Passed,0.0358,Passed,Keep
+TRYPTOPHAN,MAR,0.0008,Passed,0.0148,Passed,Keep
+C9 H9 N_6.73,MAR,0.1064,Passed,0.0218,Passed,Keep
+C10 H9 N_6.731,MAR,0.1031,Passed,0.0308,Passed,Keep
+C9 H7 N O_6.731,MAR,0.0419,Passed,0.0241,Passed,Keep
+C19 H15 Cl N10 O3 S_6.731,MAR,0.0883,Passed,0.0297,Passed,Keep
+C9 H7 N_6.731,MAR,0.0434,Passed,0.0526,Passed,Keep
+C12 H7 Cl N2 O3 S_6.732,MAR,0.014,Passed,0.0293,Passed,Keep
+171.94901_6.757,MAR,0.0316,Passed,0.2027,Passed,Keep
+C9 H19 N O_6.771,MAR,0.1882,Passed,0.036,Passed,Keep
+C6 H15 N O2_6.789,MAR,0.0424,Passed,0.0388,Passed,Keep
+C5 H11 N_6.8,MAR,0.0007,Passed,0.2511,Passed,Keep
+C11 H21 N O5_6.819,MAR,0.1439,Passed,0.0392,Passed,Keep
+C5 H15 N6 O2 P_6.841,MAR,0.1265,Passed,0.0248,Passed,Keep
+C10 H18 N2 O5_6.843,MAR,0.0894,Passed,0.0223,Passed,Keep
+Ecgonine_6.908,MAR,0.0233,Passed,0.0296,Passed,Keep
+3477_6.941,MAR,0.039,Passed,0.079,Passed,Keep
+Prolylleucine_6.947,MAR,0.0055,Passed,0.06,Passed,Keep
+METHIONINE,MAR,0.0008,Passed,0.0101,Passed,Keep
+C6 H6 Cl N O3 S2_6.963,MAR,0.038,Passed,0.0268,Passed,Keep
+2-Methylthiazolidine_6.97,MAR,0.0299,Passed,0.0398,Passed,Keep
+3-Methylsulfolene_6.97,MAR,0.002,Passed,0.0103,Passed,Keep
+154.96684_7.004,MAR,0.0468,Passed,0.2152,Passed,Keep
+Acetyl-_-methylcholine_7.004,MAR,0.0038,Passed,0.1088,Passed,Keep
+C12 H29 N4 O4 P3_7.006,MAR,0.19,Passed,0.0439,Passed,Keep
+159.52741_7.007,MAR,0.0402,Passed,0.0188,Passed,Keep
+C5 H13 N6 O2 P_7.015,MAR,0.124,Passed,0.0475,Passed,Keep
+C4 H8 N6 O4_7.018,MAR,0.0024,Passed,0.0882,Passed,Keep
+420.07686_7.02,MAR,0.0507,Passed,0.0346,Passed,Keep
+159.02565_7.027,MAR,0.0031,Passed,0.0781,Passed,Keep
+453.05593_7.03,MAR,0.0029,Passed,0.0234,Passed,Keep
+417.06921_7.031,MAR,0.0495,Passed,0.0342,Passed,Keep
+C7 H9 N3 O5 P2_7.032,MAR,0.1666,Passed,0.0501,Passed,Keep
+C4 H4 O_7.032,MAR,0.022,Passed,0.1084,Passed,Keep
+299.57934_7.033,MAR,0.1411,Passed,0.041,Passed,Keep
+C11 H16 Cl N8 O8 P_7.033,MAR,0.002,Passed,0.0352,Passed,Keep
+452.05837_7.034,MAR,0.0024,Passed,0.1476,Passed,Keep
+"(2E)-Penta-2,4-dienoic acid_7.035",MAR,0.1079,Passed,0.0399,Passed,Keep
+5-Ethyl-4-hydroxy-3(2H)-furanone_7.035,MAR,0.0091,Passed,0.0186,Passed,Keep
+C8 H19 N3 O5 P2_7.035,MAR,0.0093,Passed,0.1016,Passed,Keep
+C5 H6 O_7.035,MAR,0.0426,Passed,0.0829,Passed,Keep
+"Hexa-2,4-dienedial (2)_7.036",MAR,0.0172,Passed,0.0799,Passed,Keep
+HEXITOL,MAR,0.0017,Passed,0.0209,Passed,Keep
+2396_7.036,MAR,0.0076,Passed,0.0567,Passed,Keep
+C7 H9 Cl O7 S_7.036,MAR,0.0037,Passed,0.1351,Passed,Keep
+C6 H22 N6 O11 P2_7.036,MAR,0.0042,Passed,0.013,Passed,Keep
+Levulinic acid_7.036,MAR,0.1,Passed,0.0288,Passed,Keep
+2-DEOXY-D-GLUCOSE,MAR,0.0029,Passed,0.0976,Passed,Keep
+417.08036_7.037,MAR,0.0175,Passed,0.0193,Passed,Keep
+C4 H6 O2_7.038,MAR,0.0248,Passed,0.0147,Passed,Keep
+418.0771_7.039,MAR,0.0028,Passed,0.0172,Passed,Keep
+C13 H24 Cl O11 P_7.04,MAR,0.0926,Passed,0.0195,Passed,Keep
+C9 H21 N5 O10 P2_7.04,MAR,0.0986,Passed,0.0325,Passed,Keep
+208.54014_7.04,MAR,0.0376,Passed,0.0306,Passed,Keep
+C7 H14 O3 P2_7.041,MAR,0.0028,Passed,0.0139,Passed,Keep
+C26 H31 N6 O5 P3_7.041,MAR,0.0056,Passed,0.0501,Passed,Keep
+C5 H9 N7 O3 P2_7.042,MAR,0.0438,Passed,0.0508,Passed,Keep
+C21 H14 Cl2 N6 S5_7.043,MAR,0.0362,Passed,0.0497,Passed,Keep
+C4 H16 N9 O P3_7.044,MAR,0.0826,Passed,0.0685,Passed,Keep
+C9 H12 Cl N O7 S_7.044,MAR,0.0396,Passed,0.0432,Passed,Keep
+UROCANATE (Peak 2),MAR,0.0268,Passed,0.0605,Passed,Keep
+150.02036_7.046,MAR,0.0773,Passed,0.0333,Passed,Keep
+C9 H18 N5 P3 S_7.046,MAR,0.1281,Passed,0.0415,Passed,Keep
+C14 H18 N2 O4_7.047,MAR,0.061,Passed,0.0299,Passed,Keep
+C8 H13 N O4_7.047,MAR,0.122,Passed,0.0389,Passed,Keep
+138.51235_7.048,MAR,0.0379,Passed,0.0455,Passed,Keep
+C12 H25 Cl O12 P2_7.048,MAR,0.0559,Passed,0.0208,Passed,Keep
+C5 H8 N O3 P_7.049,MAR,0.0662,Passed,0.027,Passed,Keep
+C4 H4 O2_7.049,MAR,0.04,Passed,0.0327,Passed,Keep
+C15 H16 N6 O7 S2_7.05,MAR,0.0062,Passed,0.0266,Passed,Keep
+C7 H18 Cl N9 O10 S_7.051,MAR,0.0273,Passed,0.0241,Passed,Keep
+C15 H25 N O11 P2_7.052,MAR,0.1449,Passed,0.1138,Passed,Keep
+C19 H21 N O7 S2_7.053,MAR,0.1601,Passed,0.0281,Passed,Keep
+158.02799_7.053,MAR,0.055,Passed,0.0505,Passed,Keep
+147.51761_7.056,MAR,0.0285,Passed,0.0716,Passed,Keep
+C3 H7 N5 O6_7.058,MAR,0.001,Passed,0.0179,Passed,Keep
+C18 H29 N8 O9 P S2_7.06,MAR,0.0923,Passed,0.0386,Passed,Keep
+C6 H10 O5_7.06,MAR,0.1886,Passed,0.0243,Passed,Keep
+199.10544_7.062,MAR,0.0623,Passed,0.0536,Passed,Keep
+C7 H12 N8 O3 P2_7.065,MAR,0.0031,Passed,0.0476,Passed,Keep
+C6 H9 N S2_7.067,MAR,0.111,Passed,0.0382,Passed,Keep
+C5 H17 Cl N6 O4 P2_7.069,MAR,0.0633,Passed,0.0667,Passed,Keep
+C8 H6 N2 O4 S_7.069,MAR,0.1463,Passed,0.0242,Passed,Keep
+C8 H13 N O2_7.07,MAR,0.1345,Passed,0.0516,Passed,Keep
+C5 H3 N3 O6 S_7.072,MAR,0.1876,Passed,0.0978,Passed,Keep
+C6 H13 N O_7.072,MAR,0.1593,Passed,0.0328,Passed,Keep
+157.02022_7.072,MAR,0.0754,Passed,0.0366,Passed,Keep
+C13 H12 N5 O9 P_7.072,MAR,0.1179,Passed,0.0397,Passed,Keep
+C4 H10 N O6 P_7.073,MAR,0.0717,Passed,0.0455,Passed,Keep
+C8 H15 Cl2 N6 O14 P3_7.073,MAR,0.0905,Passed,0.0341,Passed,Keep
+C H4 N8 O5_7.075,MAR,0.0371,Passed,0.0658,Passed,Keep
+C7 H4 N2 O3 S_7.075,MAR,0.0418,Passed,0.0879,Passed,Keep
+C6 H6 O3_7.075,MAR,0.1715,Passed,0.0253,Passed,Keep
+C8 H17 N8 O8 P S_7.076,MAR,0.038,Passed,0.0273,Passed,Keep
+C9 H5 O4 P_7.076,MAR,0.1049,Passed,0.0263,Passed,Keep
+C3 H8 N10 O7_7.077,MAR,0.1391,Passed,0.0317,Passed,Keep
+168.52817_7.079,MAR,0.0079,Passed,0.0296,Passed,Keep
+149.01258_7.079,MAR,0.0263,Passed,0.0985,Passed,Keep
+158.01782_7.079,MAR,0.0165,Passed,0.0484,Passed,Keep
+C6 H8 O4_7.079,MAR,0.1298,Passed,0.0272,Passed,Keep
+169.52578_7.079,MAR,0.0092,Passed,0.0256,Passed,Keep
+D-(+)-Glucose (M+NH4)_7.08,MAR,0.0788,Passed,0.0741,Passed,Keep
+C13 H9 N4 O4 P_7.08,MAR,0.0166,Passed,0.0261,Passed,Keep
+C11 H15 N7 O7 P2_7.08,MAR,0.0553,Passed,0.0293,Passed,Keep
+149.51422_7.08,MAR,0.0992,Passed,0.0265,Passed,Keep
+C7 H16 N7 O6 P S_7.08,MAR,0.0285,Passed,0.0377,Passed,Keep
+C8 H14 N3 O17 P3 S_7.08,MAR,0.0963,Passed,0.0426,Passed,Keep
+C17 H20 N2 O11 S_7.081,MAR,0.1656,Passed,0.0318,Passed,Keep
+C7 H16 N7 O3 P3_7.081,MAR,0.0209,Passed,0.0959,Passed,Keep
+C11 H19 N7 O9 P2_7.081,MAR,0.0351,Passed,0.0294,Passed,Keep
+C11 H23 Cl S4_7.081,MAR,0.0996,Passed,0.0445,Passed,Keep
+C2 H N7 P2_7.081,MAR,0.1456,Passed,0.0237,Passed,Keep
+C25 H22 N8 O6 S2_7.081,MAR,0.0376,Passed,0.0557,Passed,Keep
+C11 H17 N7 O8 P2_7.082,MAR,0.0619,Passed,0.0452,Passed,Keep
+C9 H7 N O6 S_7.082,MAR,0.0324,Passed,0.0306,Passed,Keep
+218.53095_7.082,MAR,0.0516,Passed,0.0268,Passed,Keep
+C11 H10 N2 O6 S_7.082,MAR,0.0218,Passed,0.0359,Passed,Keep
+C5 H7 O11 P_7.083,MAR,0.0058,Passed,0.0364,Passed,Keep
+C4 H14 N9 O P3_7.084,MAR,0.0314,Passed,0.0338,Passed,Keep
+C9 H12 N10 O4_7.084,MAR,0.1204,Passed,0.0313,Passed,Keep
+146.50969_7.084,MAR,0.1818,Passed,0.1366,Passed,Keep
+C6 H N O3 S_7.085,MAR,0.0986,Passed,0.0314,Passed,Keep
+C6 H9 N3 O2_7.086,MAR,0.0674,Passed,0.0407,Passed,Keep
+C12 H23 N3 O5 P2 S2_7.087,MAR,0.0618,Passed,0.0952,Passed,Keep
+209.52563_7.088,MAR,0.0587,Passed,0.0431,Passed,Keep
+227.53625_7.09,MAR,0.0389,Passed,0.0273,Passed,Keep
+178.53111_7.094,MAR,0.0165,Passed,0.0498,Passed,Keep
+C10 H15 Cl N10 O5 P2_7.095,MAR,0.03,Passed,0.0682,Passed,Keep
+C3 H7 Cl N6 O3 P2_7.097,MAR,0.0033,Passed,0.1759,Passed,Keep
+C9 H18 N2 O4_7.103,MAR,0.1962,Passed,0.0288,Passed,Keep
+C6 H19 N3 O P2 S_7.104,MAR,0.1638,Passed,0.0365,Passed,Keep
+C8 H16 Cl2 N8 O10_7.107,MAR,0.1422,Passed,0.0812,Passed,Keep
+C4 H8 N6 O4_7.107,MAR,0.0041,Passed,0.1625,Passed,Keep
+C11 H20 N2 O4_7.108,MAR,0.1472,Passed,0.0563,Passed,Keep
+C4 H6 N6 O4_7.109,MAR,0.0208,Passed,0.0371,Passed,Keep
+C10 H18 N2 O3_7.11,MAR,0.168,Passed,0.0374,Passed,Keep
+C5 H14 Cl N5 O2_7.114,MAR,0.1095,Passed,0.03,Passed,Keep
+1-Methylguanine_7.118,MAR,0.024,Passed,0.0212,Passed,Keep
+C7 H13 N O2_7.135,MAR,0.0779,Passed,0.0997,Passed,Keep
+C6 H13 N O3_7.139,MAR,0.0451,Passed,0.1414,Passed,Keep
+C11 H23 N O2_7.145,MAR,0.0624,Passed,0.0281,Passed,Keep
+Piperidine (2)_7.18,MAR,0.0032,Passed,0.0968,Passed,Keep
+C10 H23 Cl N2_7.186,MAR,0.0182,Passed,0.037,Passed,Keep
+C6 H13 N O3_7.202,MAR,0.0314,Passed,0.0357,Passed,Keep
+118.08222_7.208,MAR,0.0036,Passed,0.0269,Passed,Keep
+C6 H8 N2 O2_7.218,MAR,0.0443,Passed,0.044,Passed,Keep
+C8 H9 Cl N2 O3 S_7.222,MAR,0.013,Passed,0.025,Passed,Keep
+VALINE,MAR,0.0003,Passed,0.0205,Passed,Keep
+3-Buten-1-amine_7.223,MAR,0.0103,Passed,0.1075,Passed,Keep
+C6 H6 Cl N O3 S_7.225,MAR,0.0228,Passed,0.0235,Passed,Keep
+2-(Diethylamino)ethanol_7.231,MAR,0.0876,Passed,0.1468,Passed,Keep
+C9 H17 N O3_7.252,MAR,0.1833,Passed,0.0312,Passed,Keep
+C8 H15 N O2_7.268,MAR,0.0413,Passed,0.0423,Passed,Keep
+DEOXYCARNITINE,MAR,0.0027,Passed,0.0262,Passed,Keep
+C5 H2 N3 O5 P_7.322,MAR,0.0531,Passed,0.3,Passed,Keep
+PROPANOLAMINE_7.337,MAR,0.0067,Passed,0.0313,Passed,Keep
+150.13677_7.343,MAR,0.0154,Passed,0.0389,Passed,Keep
+C6 H10 N2 O2_7.364,MAR,0.1021,Passed,0.0245,Passed,Keep
+4-Sulfanyldihydro-3(2H)-furanone_7.381,MAR,0.038,Passed,0.0384,Passed,Keep
+C7 H14 N2 O_7.383,MAR,0.1814,Passed,0.0298,Passed,Keep
+HOMOCYSTEINE,MAR,0.0707,Passed,0.0316,Passed,Keep
+PIPECOLATE,MAR,0.003,Passed,0.0735,Passed,Keep
+4-hydroxy-3-methoxyamphetamine_7.405,MAR,0.0583,Passed,0.0494,Passed,Keep
+C11 H6 N3 O4 P_7.416,MAR,0.0472,Passed,0.0257,Passed,Keep
+C7 H4 Cl N3 O S_7.42,MAR,0.0327,Passed,0.2898,Passed,Keep
+C7 H11 N O2_7.422,MAR,0.1836,Passed,0.0785,Passed,Keep
+C4 H4 O2_7.433,MAR,0.1031,Passed,0.0394,Passed,Keep
+C5 H4 O2_7.434,MAR,0.1778,Passed,0.0378,Passed,Keep
+C3 H7 N O_7.436,MAR,0.0191,Passed,0.0826,Passed,Keep
+C4 H7 Cl N6 S3_7.441,MAR,0.0502,Passed,0.0324,Passed,Keep
+C11 H22 Cl N4 O5 P3 S_7.442,MAR,0.0271,Passed,0.0736,Passed,Keep
+C38 H34 N2 O14 S_7.444,MAR,0.1814,Passed,0.053,Passed,Keep
+C5 H8 Cl N7 O3 P2_7.448,MAR,0.0613,Passed,0.0322,Passed,Keep
+C6 H8 O4_7.45,MAR,0.0862,Passed,0.0211,Passed,Keep
+C6 H9 N S2_7.451,MAR,0.0673,Passed,0.0352,Passed,Keep
+C12 H20 O10_7.453,MAR,0.0674,Passed,0.0256,Passed,Keep
+DA9185000_7.453,MAR,0.0125,Passed,0.0823,Passed,Keep
+C11 H17 N3 O10 P2_7.454,MAR,0.052,Passed,0.0442,Passed,Keep
+C13 H15 N3 O7 S_7.454,MAR,0.0459,Passed,0.0365,Passed,Keep
+158.01782_7.454,MAR,0.0127,Passed,0.0598,Passed,Keep
+4-GUANIDINOBUTANOATE,MAR,0.1111,Passed,0.0251,Passed,Keep
+C6 H19 N3 O P2 S_7.455,MAR,0.1039,Passed,0.0392,Passed,Keep
+C17 H18 O8 S2_7.455,MAR,0.0585,Passed,0.0763,Passed,Keep
+C15 H28 N6 O15 P2_7.456,MAR,0.0249,Passed,0.0388,Passed,Keep
+C5 H12 N O9 P S_7.456,MAR,0.0939,Passed,0.0467,Passed,Keep
+C5 H11 N5 P2_7.456,MAR,0.1063,Passed,0.043,Passed,Keep
+Ala-Leu_7.456,MAR,0.0211,Passed,0.0203,Passed,Keep
+C6 H11 N5 O9_7.457,MAR,0.0285,Passed,0.0635,Passed,Keep
+C18 H22 N3 O5 P S2_7.457,MAR,0.0495,Passed,0.0612,Passed,Keep
+227.5362_7.457,MAR,0.0442,Passed,0.0485,Passed,Keep
+207.02287_7.46,MAR,0.0464,Passed,0.0395,Passed,Keep
+C13 H9 N4 O4 P_7.462,MAR,0.0119,Passed,0.0315,Passed,Keep
+C8 H13 N O5_7.464,MAR,0.0885,Passed,0.0304,Passed,Keep
+178.53105_7.466,MAR,0.1003,Passed,0.0342,Passed,Keep
+"2,4,6-Octatriyn-1-ol_7.467",MAR,0.0048,Passed,0.029,Passed,Keep
+C7 H6_7.467,MAR,0.0768,Passed,0.034,Passed,Keep
+Indole_7.468,MAR,0.1346,Passed,0.043,Passed,Keep
+Benzenol_7.468,MAR,0.0053,Passed,0.0287,Passed,Keep
+4-Hydroxybenzaldehyde_7.468,MAR,0.0148,Passed,0.0848,Passed,Keep
+N-Benzylformamide_7.468,MAR,0.0078,Passed,0.0289,Passed,Keep
+2-Hydroxycinnamic acid_7.468,MAR,0.0006,Passed,0.0251,Passed,Keep
+phenylpropiolic acid_7.469,MAR,0.0191,Passed,0.0318,Passed,Keep
+C8 H8 O_7.47,MAR,0.161,Passed,0.0247,Passed,Keep
+TYROSINE,MAR,0.0003,Passed,0.0256,Passed,Keep
+C6 H4 Cl N7 P2_7.482,MAR,0.0443,Passed,0.022,Passed,Keep
+C14 H6 Cl N4 O P_7.483,MAR,0.0413,Passed,0.0325,Passed,Keep
+Stachydrine_7.485,MAR,0.0006,Passed,0.1188,Passed,Keep
+N-Acetylleucylleucine_7.492,MAR,0.0505,Passed,0.084,Passed,Keep
+C12 H22 N2 O5_7.495,MAR,0.0681,Passed,0.0317,Passed,Keep
+Allysine_7.498,MAR,0.0168,Passed,0.0413,Passed,Keep
+TRIGONELLINE,MAR,0.0264,Passed,0.0285,Passed,Keep
+C7 H15 N O3_7.514,MAR,0.0007,Passed,0.1748,Passed,Keep
+C7 H13 N O3_7.549,MAR,0.0104,Passed,0.0846,Passed,Keep
+BETAINE,MAR,0.0013,Passed,0.1152,Passed,Keep
+C12 H24 N2 O4_7.617,MAR,0.1948,Passed,0.0341,Passed,Keep
+C10 H22 N2 O4_7.625,MAR,0.0094,Passed,0.0262,Passed,Keep
+C8 H16 N8 O2_7.625,MAR,0.1252,Passed,0.0551,Passed,Keep
+C2 H8 Cl N6 O2 P S_7.666,MAR,0.0256,Passed,0.0413,Passed,Keep
+C10 H11 N O2_7.667,MAR,0.1296,Passed,0.0308,Passed,Keep
+C4 H7 N_7.669,MAR,0.0561,Passed,0.1749,Passed,Keep
+PROLINE,MAR,0.0009,Passed,0.0139,Passed,Keep
+C16 H21 N3 O7 S_7.675,MAR,0.0983,Passed,0.0322,Passed,Keep
+C7 H11 Cl N8 O P2_7.675,MAR,0.0869,Passed,0.0194,Passed,Keep
+C8 H Cl N3 P_7.678,MAR,0.0622,Passed,0.0344,Passed,Keep
+4-chlorobenzenesulfonylurea_7.701,MAR,0.1019,Passed,0.0228,Passed,Keep
+N-METHYL-ALANINE,MAR,0.0116,Passed,0.1142,Passed,Keep
+C7 H13 N O3_7.73,MAR,0.1773,Passed,0.0372,Passed,Keep
+L-CARNITINE,MAR,0.0006,Passed,0.0769,Passed,Keep
+CREATINE (peak 2),MAR,0.0008,Passed,0.0111,Passed,Keep
+Dihydrothymine (2)_7.822,MAR,0.0064,Passed,0.0111,Passed,Keep
+C10 H16 N2 O4_7.883,MAR,0.0248,Passed,0.0195,Passed,Keep
+C13 H21 Cl N3 O9 P_7.884,MAR,0.0153,Passed,0.0324,Passed,Keep
+CREATININE,MAR,0.0009,Passed,0.0102,Passed,Keep
+C6 H11 Cl O4 P2_7.886,MAR,0.0484,Passed,0.0279,Passed,Keep
+C4 H11 Cl N8 O3 P2_7.891,MAR,0.0795,Passed,0.0262,Passed,Keep
+C6 H5 Cl N2 O3 S_7.904,MAR,0.0207,Passed,0.0264,Passed,Keep
+CHOLINE,MAR,0.0027,Passed,0.0152,Passed,Keep
+beta-Alanine_7.906,MAR,0.0013,Passed,0.0114,Passed,Keep
+242.17601_7.907,MAR,0.0613,Passed,0.0331,Passed,Keep
+C7 H8 N2 O_7.931,MAR,0.0511,Passed,0.0299,Passed,Keep
+C5 H9 N O3_7.945,MAR,0.0195,Passed,0.0804,Passed,Keep
+C8 H14 N6 O2_7.951,MAR,0.0058,Passed,0.018,Passed,Keep
+C5 H Cl N2 O S_8.025,MAR,0.0468,Passed,0.1518,Passed,Keep
+C8 H6 Cl O3 P_8.026,MAR,0.1137,Passed,0.0741,Passed,Keep
+C3 H8 Cl P S2_8.032,MAR,0.0584,Passed,0.038,Passed,Keep
+174.94714_8.039,MAR,0.1436,Passed,0.0734,Passed,Keep
+C8 H14 N2 O5_8.327,MAR,0.035,Passed,0.0971,Passed,Keep
+150.50838_8.424,MAR,0.1167,Passed,0.0469,Passed,Keep
+C4 H10 N2 O3 S_8.436,MAR,0.0512,Passed,0.036,Passed,Keep
+C4 H4 N2 O12 S_8.44,MAR,0.0771,Passed,0.0182,Passed,Keep
+N-ALPHA-ACETYLLYSINE,MAR,0.0964,Passed,0.0465,Passed,Keep
+C3 H7 O7 P S_8.441,MAR,0.1248,Passed,0.0451,Passed,Keep
+C4 H8 N10 O P2 S_8.443,MAR,0.0447,Passed,0.0381,Passed,Keep
+C10 H8 N9 O3 P S3_8.444,MAR,0.1323,Passed,0.0331,Passed,Keep
+C13 H4 N3 O3 P_8.445,MAR,0.0475,Passed,0.0462,Passed,Keep
+C H3 Cl N8 P2 S_8.447,MAR,0.0318,Passed,0.0429,Passed,Keep
+TAURINE,MAR,0.0039,Passed,0.0246,Passed,Keep
+139.49873_8.447,MAR,0.0042,Passed,0.036,Passed,Keep
+130.49346_8.447,MAR,0.0075,Passed,0.0165,Passed,Keep
+C10 H11 N2 O5 P S_8.447,MAR,0.002,Passed,0.021,Passed,Keep
+C6 H5 O5 P S_8.448,MAR,0.0074,Passed,0.0225,Passed,Keep
+172.48745_8.448,MAR,0.0528,Passed,0.0156,Passed,Keep
+C8 H12 N O4 P3_8.449,MAR,0.0045,Passed,0.0299,Passed,Keep
+C8 H12 N O8 P S2_8.449,MAR,0.0271,Passed,0.0186,Passed,Keep
+C8 H8 N O5 P S_8.449,MAR,0.004,Passed,0.0195,Passed,Keep
+138.50108_8.449,MAR,0.0302,Passed,0.0428,Passed,Keep
+Bisphenol S_8.45,MAR,0.0151,Passed,0.0309,Passed,Keep
+METHIONINE SULFONE,MAR,0.0767,Passed,0.0312,Passed,Keep
+C5 H3 N4 P_8.46,MAR,0.0358,Passed,0.0386,Passed,Keep
+AMINOADIPATE,MAR,0.0286,Passed,0.0304,Passed,Keep
+C6 H15 N O3_8.602,MAR,0.1128,Passed,0.2182,Passed,Keep
+C6 H11 N O3_8.622,MAR,0.0937,Passed,0.0404,Passed,Keep
+C4 H7 N O_8.653,MAR,0.0357,Passed,0.0993,Passed,Keep
+TRANS-4-HYDROXY-L-PROLINE,MAR,0.0008,Passed,0.0437,Passed,Keep
+C8 H11 N O3 S_8.659,MAR,0.0423,Passed,0.0527,Passed,Keep
+C6 H18 N3 O5 P3 S_8.661,MAR,0.036,Passed,0.0268,Passed,Keep
+C13 H14 O13_8.661,MAR,0.1018,Passed,0.0388,Passed,Keep
+168.50906_8.663,MAR,0.0378,Passed,0.0333,Passed,Keep
+C5 H9 N3 O P2_8.664,MAR,0.1183,Passed,0.0492,Passed,Keep
+C5 H11 N O3_8.672,MAR,0.1678,Passed,0.052,Passed,Keep
+CREATINE (peak 3)_8.71,MAR,0.0015,Passed,0.022,Passed,Keep
+C18 H23 N8 O7 P S2_8.77,MAR,0.1222,Passed,0.0377,Passed,Keep
+Dihydrothymine (3)_8.773,MAR,0.0016,Passed,0.0272,Passed,Keep
+158.0178_8.791,MAR,0.0076,Passed,0.0375,Passed,Keep
+C7 H16 N7 O6 P S_8.794,MAR,0.011,Passed,0.0256,Passed,Keep
+C7 H10 N8 O3 P2_8.798,MAR,0.0063,Passed,0.026,Passed,Keep
+178.53099_8.803,MAR,0.0092,Passed,0.0222,Passed,Keep
+C7 H14 N2 O3_8.855,MAR,0.025,Passed,0.0275,Passed,Keep
+C4 H13 N10 O P_8.896,MAR,0.0814,Passed,0.0448,Passed,Keep
+THREONINE,MAR,0.0015,Passed,0.0287,Passed,Keep
+C3 H7 N O_8.903,MAR,0.1632,Passed,0.0307,Passed,Keep
+C3 H5 N6 O16 P3_8.98,MAR,0.0341,Passed,0.0432,Passed,Keep
+C10 H20 O8_8.989,MAR,0.0302,Passed,0.0389,Passed,Keep
+C8 H Cl N3 O2 P_8.99,MAR,0.0331,Passed,0.0474,Passed,Keep
+483.99778_8.996,MAR,0.0253,Passed,0.0378,Passed,Keep
+130.04585_8.999,MAR,0.0297,Passed,0.0893,Passed,Keep
+Tetrahydro-5-oxo-2- furancarboxyli_9.002,MAR,0.0015,Passed,0.1128,Passed,Keep
+C11 H12 N2 O9 S_9.002,MAR,0.0457,Passed,0.04,Passed,Keep
+C4 H5 N O_9.002,MAR,0.0045,Passed,0.0357,Passed,Keep
+GLUTAMATE,MAR,0.0015,Passed,0.1075,Passed,Keep
+C4 H4 N8 O P2_9.003,MAR,0.0342,Passed,0.077,Passed,Keep
+L-ALANINE,MAR,0.0009,Passed,0.1848,Passed,Keep
+C4 H9 N O3 S_9.019,MAR,0.0417,Passed,0.0367,Passed,Keep
+1-AMINOCYCLOPROPANECARBOXYLATE,MAR,0.0035,Passed,0.0368,Passed,Keep
+HOMOSERINE,MAR,0.0004,Passed,0.0248,Passed,Keep
+C3 H7 N O_9.102,MAR,0.0638,Passed,0.1403,Passed,Keep
+C7 H14 N2 O4_9.105,MAR,0.0645,Passed,0.0445,Passed,Keep
+C3 H4 N8 P2_9.108,MAR,0.0602,Passed,0.0378,Passed,Keep
+C10 H16 N2 O4_9.112,MAR,0.0047,Passed,0.1077,Passed,Keep
+C5 H11 N O3_9.163,MAR,0.0262,Passed,0.0279,Passed,Keep
+C7 H12 N2 O5_9.166,MAR,0.0151,Passed,0.0282,Passed,Keep
+C6 H10 N2 O5_9.307,MAR,0.0605,Passed,0.0245,Passed,Keep
+C9 H15 N3 O2 S_9.318,MAR,0.0206,Passed,0.1309,Passed,Keep
+C9 H15 N3 O3 S_9.325,MAR,0.137,Passed,0.0905,Passed,Keep
+122.5416_9.33,MAR,0.1439,Passed,0.095,Passed,Keep
+C5 H14 N O6 P_9.346,MAR,0.0689,Passed,0.0248,Passed,Keep
+METHIONINE SULFOXIDE,MAR,0.0078,Passed,0.0338,Passed,Keep
+C6 H5 Cl N2 O4 S_9.393,MAR,0.0455,Passed,0.0552,Passed,Keep
+C8 H19 N O5_9.393,MAR,0.0081,Passed,0.1704,Passed,Keep
+C31 H11 N6 O P S_9.451,MAR,0.0477,Passed,0.0414,Passed,Keep
+1092.09114_9.458,MAR,0.0144,Passed,0.0537,Passed,Keep
+C3 H4 N5 P_9.458,MAR,0.0275,Passed,0.0838,Passed,Keep
+C5 H15 N8 O6 P S_9.46,MAR,0.0095,Passed,0.0328,Passed,Keep
+C8 H7 N3 O4 S_9.46,MAR,0.01,Passed,0.0248,Passed,Keep
+120.50738_9.46,MAR,0.014,Passed,0.0214,Passed,Keep
+C4 H5 N O_9.46,MAR,0.0031,Passed,0.0183,Passed,Keep
+GLUTAMINE,MAR,0.0002,Passed,0.0226,Passed,Keep
+C18 H25 Cl N4 O10_9.462,MAR,0.0159,Passed,0.0392,Passed,Keep
+C20 H21 P_9.464,MAR,0.0313,Passed,0.0388,Passed,Keep
+Nitrosoguvacoline (2)_9.465,MAR,0.0059,Passed,0.0874,Passed,Keep
+�-L-Glutamyl-L-glutamine_9.482,MAR,0.0075,Passed,0.0478,Passed,Keep
+C7 H15 N3 O3_9.52,MAR,0.0535,Passed,0.0278,Passed,Keep
+C8 H14 N2 O6_9.592,MAR,0.058,Passed,0.0365,Passed,Keep
+GUANIDINOSUCCINATE,MAR,0.0333,Passed,0.018,Passed,Keep
+C5 H11 N O4_9.634,MAR,0.1404,Passed,0.0728,Passed,Keep
+GUANIDINOACETATE,MAR,0.0029,Passed,0.0223,Passed,Keep
+C8 H17 N O8 S_9.645,MAR,0.0752,Passed,0.023,Passed,Keep
+GLYCINE,MAR,0.0032,Passed,0.0171,Passed,Keep
+C3 H3 N9 P2_9.699,MAR,0.0393,Passed,0.0481,Passed,Keep
+C5 H8 N10 O3 P2_9.709,MAR,0.0879,Passed,0.0374,Passed,Keep
+C3 H6 N2 O_9.71,MAR,0.0138,Passed,0.0309,Passed,Keep
+ASPARAGINE,MAR,0.0015,Passed,0.019,Passed,Keep
+C4 H5 N O3_9.712,MAR,0.0011,Passed,0.0189,Passed,Keep
+C2 H2 N8 O_9.744,MAR,0.0418,Passed,0.0298,Passed,Keep
+C7 H12 N2 O4_9.752,MAR,0.0956,Passed,0.0313,Passed,Keep
+SERINE,MAR,0.0011,Passed,0.0197,Passed,Keep
+dehydroalanine_9.763,MAR,0.0037,Passed,0.0181,Passed,Keep
+C6 H13 N O4_9.794,MAR,0.0602,Passed,0.0316,Passed,Keep
+CITRULLINE,MAR,0.001,Passed,0.0164,Passed,Keep
+4-Methylene-L-glutamine_9.96,MAR,0.0006,Passed,0.0164,Passed,Keep
+C5 H8 N2 O_9.962,MAR,0.0232,Passed,0.0278,Passed,Keep
+C12 H23 P3_9.97,MAR,0.0461,Passed,0.08,Passed,Keep
+C7 H12 N2 O3_9.989,MAR,0.1693,Passed,0.0346,Passed,Keep
+C6 H10 N2 O4_10.002,MAR,0.0643,Passed,0.031,Passed,Keep
+C6 H12 N2 O4_10.009,MAR,0.0331,Passed,0.033,Passed,Keep
+C12 H17 N P2_10.019,MAR,0.0485,Passed,0.0278,Passed,Keep
+C7 H12 N2 O5_10.025,MAR,0.1622,Passed,0.0482,Passed,Keep
+C13 H23 N3 O S2_10.086,MAR,0.0591,Passed,0.0412,Passed,Keep
+C6 H9 O4 P_10.141,MAR,0.0325,Passed,0.1499,Passed,Keep
+L-alpha-Glycerylphosphorylcholine_10.144,MAR,0.0048,Passed,0.1322,Passed,Keep
+C5 H18 N6 O6 P2 S_10.145,MAR,0.0388,Passed,0.1494,Passed,Keep
+C5 H7 N O3_10.147,MAR,0.0178,Passed,0.1538,Passed,Keep
+1939.42893_10.159,MAR,0.0325,Passed,0.0167,Passed,Keep
+1531.5033_10.198,MAR,0.0206,Passed,0.0188,Passed,Keep
+C3 H2 Cl O10 P3 S_10.199,MAR,0.041,Passed,0.0194,Passed,Keep
+1687.54354_10.201,MAR,0.0252,Passed,0.225,Passed,Keep
+C50 H110 N5 P3 S3_10.212,MAR,0.0193,Passed,0.0193,Passed,Keep
+319.86088_10.212,MAR,0.0276,Passed,0.0299,Passed,Keep
+C3 H2 Cl N6 O5 P3 S3_10.213,MAR,0.0245,Passed,0.0182,Passed,Keep
+1803.45332_10.216,MAR,0.0208,Passed,0.0165,Passed,Keep
+C52 H96 Cl N7 O3_10.217,MAR,0.0173,Passed,0.0157,Passed,Keep
+1619.55714_10.217,MAR,0.0167,Passed,0.0159,Passed,Keep
+205.87851_10.217,MAR,0.0194,Passed,0.0163,Passed,Keep
+C7 H Cl N4 O10 P2 S3_10.217,MAR,0.0198,Passed,0.0191,Passed,Keep
+387.84817_10.217,MAR,0.1121,Passed,0.194,Passed,Keep
+1667.47846_10.217,MAR,0.018,Passed,0.016,Passed,Keep
+C11 H4 N2 O11 P2 S5_10.218,MAR,0.022,Passed,0.1587,Passed,Keep
+1551.56897_10.218,MAR,0.0255,Passed,0.1511,Passed,Keep
+C7 H9 N2 O16 P3 S5_10.218,MAR,0.0187,Passed,0.0153,Passed,Keep
+C4 H Cl O6 P2 S_10.219,MAR,0.0036,Passed,0.0111,Passed,Keep
+C7 H3 Cl2 N8 O17 P3 S2_10.219,MAR,0.0174,Passed,0.0149,Passed,Keep
+335.83452_10.219,MAR,0.0515,Passed,0.2738,Passed,Keep
+C2 H N3 O5 P2_10.219,MAR,0.0257,Passed,0.2818,Passed,Keep
+341.8532_10.219,MAR,0.0061,Passed,0.0114,Passed,Keep
+833.73915_10.22,MAR,0.0154,Passed,0.0184,Passed,Keep
+C5 H Cl N2 O12 P2 S_10.22,MAR,0.005,Passed,0.0115,Passed,Keep
+765.75162_10.22,MAR,0.0168,Passed,0.0213,Passed,Keep
+C6 H2 Cl N6 O8 P3 S2_10.221,MAR,0.005,Passed,0.014,Passed,Keep
+121.91715_10.221,MAR,0.0009,Passed,0.011,Passed,Keep
+189.90453_10.221,MAR,0.0026,Passed,0.0107,Passed,Keep
+C8 H8 N2 O12 P2 S5_10.222,MAR,0.0059,Passed,0.0133,Passed,Keep
+C10 H4 N6 O3_10.222,MAR,0.0098,Passed,0.016,Passed,Keep
+C14 H2 Cl N2 O16 P3 S_10.223,MAR,0.0067,Passed,0.0141,Passed,Keep
+257.89206_10.223,MAR,0.0008,Passed,0.0082,Passed,Keep
+C17 H2 N2 O18 S5_10.223,MAR,0.0075,Passed,0.0134,Passed,Keep
+78.98236_10.224,MAR,0.0079,Passed,0.0167,Passed,Keep
+C6 H O10 P3_10.224,MAR,0.0018,Passed,0.009,Passed,Keep
+C25 H5 O14 P3 S4_10.224,MAR,0.0075,Passed,0.013,Passed,Keep
+C56 H107 N O3 P2_10.225,MAR,0.0157,Passed,0.0223,Passed,Keep
+C5 H5 N2 O9 P3 S2_10.225,MAR,0.0016,Passed,0.008,Passed,Keep
+C22 H4 N4 O17 P2 S5_10.225,MAR,0.0087,Passed,0.0227,Passed,Keep
+885.75266_10.226,MAR,0.0096,Passed,0.0206,Passed,Keep
+C11 H4 N4 O5 P2 S4_10.226,MAR,0.002,Passed,0.0088,Passed,Keep
+1635.53014_10.226,MAR,0.0097,Passed,0.0196,Passed,Keep
+767.79738_10.227,MAR,0.0154,Passed,0.1394,Passed,Keep
+C7 H N8 O11 P3 S2_10.227,MAR,0.0029,Passed,0.0086,Passed,Keep
+1907.48015_10.227,MAR,0.0151,Passed,0.0237,Passed,Keep
+105.94324_10.228,MAR,0.001,Passed,0.009,Passed,Keep
+C33 H5 N2 O17 P3 S5_10.228,MAR,0.0129,Passed,0.0241,Passed,Keep
+1771.50521_10.228,MAR,0.0119,Passed,0.0165,Passed,Keep
+C6 H5 N10 O10 P3 S4_10.229,MAR,0.0035,Passed,0.0097,Passed,Keep
+C15 H9 O18 P3 S3_10.23,MAR,0.0042,Passed,0.0122,Passed,Keep
+C3 H N2 O P3_10.23,MAR,0.0018,Passed,0.0105,Passed,Keep
+835.78487_10.23,MAR,0.0121,Passed,0.0354,Passed,Keep
+1499.55542_10.231,MAR,0.0074,Passed,0.0165,Passed,Keep
+1671.56923_10.231,MAR,0.0227,Passed,0.0216,Passed,Keep
+733.80376_10.232,MAR,0.0049,Passed,0.0192,Passed,Keep
+877.76543_10.232,MAR,0.0187,Passed,0.0264,Passed,Keep
+C18 H3 N6 O14 P3 S2_10.232,MAR,0.0223,Passed,0.1909,Passed,Keep
+1467.60738_10.232,MAR,0.0054,Passed,0.0097,Passed,Keep
+241.91809_10.233,MAR,0.0003,Passed,0.0081,Passed,Keep
+C21 H5 N6 O15 P3 S4_10.234,MAR,0.0057,Passed,0.0183,Passed,Keep
+1603.58236_10.235,MAR,0.006,Passed,0.0134,Passed,Keep
+C3 H5 O11 P3_10.235,MAR,0.0009,Passed,0.0063,Passed,Keep
+869.77868_10.235,MAR,0.0069,Passed,0.0184,Passed,Keep
+1739.55735_10.236,MAR,0.0077,Passed,0.0246,Passed,Keep
+1875.53247_10.237,MAR,0.009,Passed,0.0186,Passed,Keep
+C6 H5 O13 P3_10.237,MAR,0.0015,Passed,0.0871,Passed,Keep
+929.77898_10.238,MAR,0.0219,Passed,0.0301,Passed,Keep
+937.76616_10.238,MAR,0.0086,Passed,0.024,Passed,Keep
+725.81666_10.238,MAR,0.0178,Passed,0.021,Passed,Keep
+1451.63338_10.238,MAR,0.0157,Passed,0.0192,Passed,Keep
+C5 H9 N2 O12 P3 S2_10.238,MAR,0.0012,Passed,0.0987,Passed,Keep
+759.8104_10.239,MAR,0.0213,Passed,0.1386,Passed,Keep
+C11 H5 N2 O14 P3 S_10.239,MAR,0.0015,Passed,0.0133,Passed,Keep
+581.85502_10.24,MAR,0.0021,Passed,0.0111,Passed,Keep
+C16 H3 N6 O17 P3 S_10.241,MAR,0.0126,Passed,0.1736,Passed,Keep
+1519.62078_10.241,MAR,0.0158,Passed,0.0218,Passed,Keep
+1655.59594_10.242,MAR,0.0155,Passed,0.036,Passed,Keep
+1587.60829_10.242,MAR,0.0143,Passed,0.0239,Passed,Keep
+1791.57069_10.242,MAR,0.0288,Passed,0.1241,Passed,Keep
+1723.58319_10.242,MAR,0.0148,Passed,0.0237,Passed,Keep
+C15 H4 N6 O14 P2 S3_10.243,MAR,0.0027,Passed,0.0145,Passed,Keep
+717.82983_10.245,MAR,0.0031,Passed,0.0163,Passed,Keep
+1367.67206_10.245,MAR,0.0217,Passed,0.0285,Passed,Keep
+785.81718_10.247,MAR,0.0035,Passed,0.0177,Passed,Keep
+921.7922_10.247,MAR,0.0053,Passed,0.0191,Passed,Keep
+1435.65971_10.247,MAR,0.003,Passed,0.0166,Passed,Keep
+1571.63445_10.248,MAR,0.0037,Passed,0.0116,Passed,Keep
+1707.60935_10.249,MAR,0.005,Passed,0.0125,Passed,Keep
+861.7922_10.249,MAR,0.0156,Passed,0.0172,Passed,Keep
+1911.57165_10.249,MAR,0.0185,Passed,0.0185,Passed,Keep
+853.80468_10.25,MAR,0.0053,Passed,0.1488,Passed,Keep
+793.80401_10.25,MAR,0.015,Passed,0.0181,Passed,Keep
+1503.64679_10.25,MAR,0.0136,Passed,0.0257,Passed,Keep
+989.77968_10.251,MAR,0.0086,Passed,0.014,Passed,Keep
+1843.58439_10.251,MAR,0.0141,Passed,0.1489,Passed,Keep
+1979.55927_10.251,MAR,0.0096,Passed,0.0233,Passed,Keep
+1639.6217_10.252,MAR,0.012,Passed,0.0232,Passed,Keep
+C62 H114 N3 O16 P S3_10.255,MAR,0.019,Passed,0.0404,Passed,Keep
+1775.59673_10.256,MAR,0.0141,Passed,0.0272,Passed,Keep
+827.79766_10.256,MAR,0.0265,Passed,0.193,Passed,Keep
+895.78526_10.257,MAR,0.0248,Passed,0.2622,Passed,Keep
+641.85542_10.258,MAR,0.0197,Passed,0.0412,Passed,Keep
+1419.68542_10.262,MAR,0.0085,Passed,0.0472,Passed,Keep
+1351.69791_10.263,MAR,0.0124,Passed,0.0382,Passed,Keep
+1487.67295_10.263,MAR,0.0076,Passed,0.0383,Passed,Keep
+1895.59775_10.263,MAR,0.0112,Passed,0.047,Passed,Keep
+1555.66033_10.266,MAR,0.008,Passed,0.0607,Passed,Keep
+1963.58527_10.266,MAR,0.012,Passed,0.0619,Passed,Keep
+1759.62255_10.266,MAR,0.0104,Passed,0.0325,Passed,Keep
+1827.61054_10.266,MAR,0.0078,Passed,0.0507,Passed,Keep
+1623.6478_10.267,MAR,0.0074,Passed,0.0544,Passed,Keep
+1691.63515_10.267,MAR,0.0084,Passed,0.0564,Passed,Keep
+C7 H8 N6 O4_10.373,MAR,0.0166,Passed,0.1371,Passed,Keep
+C6 H6 O14 P2_10.379,MAR,0.0309,Passed,0.0521,Passed,Keep
+C4 H4 O7 P2_10.492,MAR,0.0001,Passed,0.0755,Passed,Keep
+89.96928_10.546,MAR,0.0002,Passed,0.2638,Passed,Keep
+104.03499_10.663,MAR,0.0088,Passed,0.1805,Passed,Keep
+C7 H8 N6 O4_10.729,MAR,0.0378,Passed,0.1885,Passed,Keep
+104.03498_10.96,MAR,0.0221,Passed,0.2527,Passed,Keep
+C8 H14 N4 O5_11.603,MAR,0.1001,Passed,0.0257,Passed,Keep
+C41 H70 N5 O15 P_11.619,MAR,0.0534,Passed,0.0358,Passed,Keep
+C44 H74 N5 O11 P3_11.775,MAR,0.0036,Passed,0.0326,Passed,Keep
+CYSTINE,MAR,0.0146,Passed,0.0688,Passed,Keep
+C43 H75 N3 O12 P2 S_12.09,MAR,0.0603,Passed,0.039,Passed,Keep
+120.01189_12.097,MAR,0.0303,Passed,0.0592,Passed,Keep
+C10 H20 O9_12.872,MAR,0.0298,Passed,0.0437,Passed,Keep
+SYMMETRIC DIMETHYLARGININE (SDMA),MAR,0.006,Passed,0.0281,Passed,Keep
+78.06864_13.119,MAR,0.0343,Passed,0.0483,Passed,Keep
+C27 H40 N8 O6_13.186,MAR,0.0529,Passed,0.0455,Passed,Keep
+C9 H16 N4 O3_13.199,MAR,0.0265,Passed,0.0267,Passed,Keep
+"ASYMMETRIC N,N-DIMETHYLARGININE (ADMA)",MAR,0.004,Passed,0.0196,Passed,Keep
+151.57707_13.273,MAR,0.0098,Passed,0.0269,Passed,Keep
+C11 H21 N5 O5_13.277,MAR,0.0108,Passed,0.0286,Passed,Keep
+C8 H11 N3 O2_13.285,MAR,0.0646,Passed,0.0389,Passed,Keep
+137.57403_13.287,MAR,0.0089,Passed,0.0344,Passed,Keep
+C11 H21 N3 O5_13.287,MAR,0.0098,Passed,0.0349,Passed,Keep
+C8 H15 N3 O5 S2_13.379,MAR,0.0129,Passed,0.0484,Passed,Keep
+C19 H46 N10 O7 P2_13.754,MAR,0.0646,Passed,0.0463,Passed,Keep
+1-METHYL-L-HISTIDINE,MAR,0.0013,Passed,0.0308,Passed,Keep
+HISTIDINE,MAR,0.0013,Passed,0.0307,Passed,Keep
+C4 H3 N9_13.814,MAR,0.0061,Passed,0.0445,Passed,Keep
+3-METHYL-L-HISTIDINE,MAR,0.0009,Passed,0.0329,Passed,Keep
+71.06091_14.211,MAR,0.0497,Passed,0.0538,Passed,Keep
+C6 H14 N4_14.211,MAR,0.0344,Passed,0.0244,Passed,Keep
+C7 H16 N4 O2_14.213,MAR,0.0109,Passed,0.0312,Passed,Keep
+80.06054_14.241,MAR,0.0053,Passed,0.0275,Passed,Keep
+N6-METHYLLYSINE_14.242,MAR,0.0029,Passed,0.0275,Passed,Keep
+"N~6~,N~6~-Dimethyllysine_14.257",MAR,0.0116,Passed,0.0271,Passed,Keep
+84.56629_14.482,MAR,0.0185,Passed,0.0322,Passed,Keep
+Glutaronitrile (1)_14.486,MAR,0.0068,Passed,0.0378,Passed,Keep
+Betazole_14.489,MAR,0.0034,Passed,0.0379,Passed,Keep
+C4 H7 N_14.489,MAR,0.1078,Passed,0.0443,Passed,Keep
+107.56906_14.491,MAR,0.0218,Passed,0.0279,Passed,Keep
+ARGININE,MAR,0.0009,Passed,0.0382,Passed,Keep
+C12 H28 N8 O4_14.494,MAR,0.0144,Passed,0.0534,Passed,Keep
+C15 H23 N5 O3_14.514,MAR,0.0964,Passed,0.0349,Passed,Keep
+160.58991_14.515,MAR,0.0914,Passed,0.0343,Passed,Keep
+C6 H13 N O2 S_14.559,MAR,0.0997,Passed,0.0382,Passed,Keep
+C5 H7 N_14.58,MAR,0.131,Passed,0.048,Passed,Keep
+YV8195000_14.581,MAR,0.187,Passed,0.0216,Passed,Keep
+C8 H17 N3 O2_14.581,MAR,0.0053,Passed,0.1291,Passed,Keep
+70.56326_14.582,MAR,0.0127,Passed,0.0537,Passed,Keep
+LYSINE,MAR,0.0036,Passed,0.0277,Passed,Keep
+C6 H12 N2 O_14.587,MAR,0.0087,Passed,0.0351,Passed,Keep
+C9 H20 N2 O3_14.588,MAR,0.0139,Passed,0.0299,Passed,Keep
+C5 H12 N2_14.59,MAR,0.0169,Passed,0.0352,Passed,Keep
+C4 H7 N_14.66,MAR,0.1911,Passed,0.0401,Passed,Keep
+L-ORNITHINE,MAR,0.0048,Passed,0.0292,Passed,Keep
+"N,N,N-TRIMETHYLLYSINE",MAR,0.0041,Passed,0.0264,Passed,Keep
+5-HYDROXYLYSINE,MAR,0.0208,Passed,0.0303,Passed,Keep
+170.57428_15.163,MAR,0.0253,Passed,0.0349,Passed,Keep
+C17 H19 N5 O3_15.164,MAR,0.0261,Passed,0.0317,Passed,Keep
+C11 H26 O2 P2 S_15.576,MAR,0.1232,Passed,0.0788,Passed,Keep
+CARNOSINE,MAR,0.0501,Passed,0.0385,Passed,Keep
+C9 H14 N4 O4_15.872,MAR,0.1757,Passed,0.0638,Passed,Keep
+C51 H84 N9 O9 P3_17.118,MAR,0.0834,Passed,0.0495,Passed,Keep
+C9 H21 N3 O_17.132,MAR,0.0512,Passed,0.1167,Passed,Keep
+Glutaronitrile (2)_17.79,MAR,0.1851,Passed,0.0261,Passed,Keep
+HISTAMINE,MAR,0.1009,Passed,0.1188,Passed,Keep

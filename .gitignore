@@ -2,24 +2,19 @@
 # Gitignore for pi-metaboqc-casestudy
 # ==============================================================================
 
-# ------------------------------------------------------------------------------
-# Custom Project Rules
-# ------------------------------------------------------------------------------
-# Ignore all files and scripts starting with '#' 
-# (e.g., discarded data, experimental or temporary scripts)
+# Abandoned or superseded project material
 \#*
+
+# Generated analysis outputs
 results/
 
-# ------------------------------------------------------------------------------
-# Python Runtime & Compiled Files
-# ------------------------------------------------------------------------------
+# Python runtime and build artifacts
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-
-# Distribution / packaging
+build/
 develop-eggs/
 dist/
 downloads/
@@ -37,11 +32,16 @@ share/python-wheels/
 *.egg
 MANIFEST
 
-# ------------------------------------------------------------------------------
-# Virtual Environments & Package Managers
-# ------------------------------------------------------------------------------
+# Test, type-checker, and linter caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and package managers
 .env
-.venv
+.venv/
 env/
 venv/
 ENV/
@@ -50,28 +50,33 @@ venv.bak/
 pip-log.txt
 pip-delete-this-directory.txt
 
-# ------------------------------------------------------------------------------
-# IDEs & Editors
-# ------------------------------------------------------------------------------
-# VS Code specific
+# IDEs and editors
 .vscode/
 *.code-workspace
 .history/
-
-# PyCharm / IntelliJ
 .idea/
-
-# General editor artifacts
 *.swp
 *~
 .DS_Store
 Thumbs.db
 
-# ------------------------------------------------------------------------------
-# Jupyter Notebooks & Data Science Tools
-# ------------------------------------------------------------------------------
-.ipynb_checkpoints
+# Jupyter
+.ipynb_checkpoints/
 */.ipynb_checkpoints/
+
+# R session and project artifacts
 .Rhistory
 .RData
 .Ruserdata
+.Rproj.user/
+*.Rproj
+*.Rout
+*.Rout.save
+
+# General temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.log
