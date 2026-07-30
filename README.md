@@ -34,26 +34,26 @@ from Git.
 
 ```text
 pi-metaboqc-casestudy/
-|-- README.md
-|-- requirements.txt
-|-- data/
-|   |-- raw/                       # Source matrices and metadata
-|   `-- processed/                 # pi-metaboqc-ready inputs
-|       |-- pi-metaboqc/
-|       |-- MetNormalizer/
-|       |-- SERRF/
-|       |-- notame/
-|       |-- WaveICA/
-|       |-- hRUV_BioHeart/
-|       |-- ST002251_Pos/
-|       `-- ST002251_Neg/
-|-- scripts/
-|   |-- data_preparation/          # Raw-to-standardized input notebooks
-|   |-- evaluation/                # Dataset-specific pi-metaboqc runs
-|   `-- case_study/
-|       |-- ST002251_case_study_feature_pathway_summary.ipynb
-|       `-- supporting_tables/     # Evidence annotations and QC trace inputs
-`-- results/                       # Generated locally; ignored by Git
+|── README.md
+|── requirements.txt
+|── data/
+|   |── raw/                       # Source matrices and metadata
+|   └── processed/                 # pi-metaboqc-ready inputs
+|       |── pi-metaboqc/
+|       |── MetNormalizer/
+|       |── SERRF/
+|       |── notame/
+|       |── WaveICA/
+|       |── hRUV_BioHeart/
+|       |── ST002251_Pos/
+|       └── ST002251_Neg/
+|── scripts/
+|   |── data_preparation/          # Raw-to-standardized input notebooks
+|   |── evaluation/                # Dataset-specific pi-metaboqc runs
+|   └── case_study/
+|       |── ST002251_case_study_feature_pathway_summary.ipynb
+|       └── supporting_tables/     # Evidence annotations and QC trace inputs
+└── results/                       # Generated locally; ignored by Git
 ```
 
 Each processed dataset directory contains an intensity matrix, sample
