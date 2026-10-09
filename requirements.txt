@@ -1,11 +1,12 @@
-# Python dependencies for pi-metaboqc-casestudy.
+# Python dependencies for pi-metaboqc-supplementary.
 # Install with: python -m pip install -r requirements.txt
 
-# Released workflow under evaluation
-pi-metaboqc==1.1.5
+# Workflow under evaluation. A local editable 1.5.0 install also satisfies this.
+pi-metaboqc==1.5.0
 
 # Notebook runtime
 jupyterlab>=4.0
+ipykernel>=6.29
 
 # Data handling and scientific computing
 numpy>=1.26,<3
@@ -19,13 +20,9 @@ openpyxl>=3.1.2
 matplotlib>=3.8
 patchworklib>=0.6.5
 
-# Utilities and data bridges
+# Utilities
 loguru>=0.7
 rapidfuzz>=3.0
-pyreadr>=0.5.0
-rpy2>=3.6,<3.7
 
-# R dependencies are installed in the external R library used by rpy2,
-# not as Conda r-* packages:
-#   notame bridge: Biobase, SummarizedExperiment, tibble
-#   ST002251 pathway analysis: MetaboAnalystR
+# Optional R bridge and R packages: see README.md, "Optional R dependencies".
+# Only Python/R comparisons and fresh ST002251 enrichment require them.

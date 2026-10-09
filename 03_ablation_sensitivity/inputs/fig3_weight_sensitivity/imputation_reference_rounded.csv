@@ -1,0 +1,7 @@
+stage,candidate_order,method,status,eligible,stored_score,technical_precision_score,d_ratio_preservation_score,sample_structure_score,eval_rsd,reconstruction_score,distribution_preservation_score,nrmse_total,rle_alignment_change_score,variance_stabilization_score,qc_structure_change_score,_conservative_order
+imputation,0,KNN,ok,True,0.9009,,,0.9599,,0.8797,0.9255,0.1061,,,,
+imputation,1,MinProb,ok,True,0.7323,,,0.8164,,0.7371,0.6533,0.2297,,,,
+imputation,2,QRILC,ok,True,0.5548,,,0.6782,,0.566,0.426,0.373,,,,
+imputation,3,Median,ok,True,0.8532,,,0.7297,,0.8706,0.8893,0.1186,,,,
+imputation,4,LLS,ok,True,0.9028,,,0.9707,,0.8828,0.9172,0.103,,,,
+imputation,5,BPCA,ok,True,0.8782,,,0.9365,,0.8582,0.8995,0.1252,,,,

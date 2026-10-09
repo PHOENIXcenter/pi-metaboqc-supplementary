@@ -1,4 +1,7 @@
-﻿# pi-metaboqc Pipeline Global Configuration File
+# pi-metaboqc 1.5.0 native configuration
+# Migrated sections and loess_frac -> loess_span; values retained.
+# New optional settings resolve through the installed 1.5.0 schema.
+# pi-metaboqc Pipeline Global Configuration File
 # Format: TOML
 # Description: Fully documented configuration for metabolomics data quality control.
 
@@ -6,7 +9,7 @@
 # ------------------------------------------------------------------------------
 # Core Dataset Construction
 # ------------------------------------------------------------------------------
-[MetaboInt]
+[Dataset]
 # [String] Mass spectrometry polarity mode. Used for titles and file naming ("ESI+" or "ESI-").
 mode = "ESI+"
 
@@ -71,8 +74,8 @@ outlier_ref_feat = [
 resort_inject_order = "Auto"
 
 # [Table] Dictionary mapping your raw metadata string values to the pipeline's internal standards.
-# The keys ("Actual sample", etc.) are your data's strings; the values ("Sample", etc.) must remain fixed.
-[MetaboInt.sample_dict]
+# Keys identify semantic roles; values are the corresponding labels in this dataset metadata.
+[Dataset.sample_dict]
 "Actual sample" = "Sample"
 "Blank sample" = "Blank"
 "QC sample" = "QC"
@@ -80,7 +83,7 @@ resort_inject_order = "Auto"
 # ------------------------------------------------------------------------------
 # Quality Assessment (PCA & Correlations)
 # ------------------------------------------------------------------------------
-[MetaboIntAssessor]
+[QualityAssessor]
 # [String] Method for calculating sample-to-sample correlations. Options: "spearman", "pearson".
 corr_method = "Spearman"
 
@@ -96,7 +99,7 @@ orf_outlier_threshold = 0.5
 # ------------------------------------------------------------------------------
 # Filtering Thresholds (Missing Values & RSD)
 # ------------------------------------------------------------------------------
-[MetaboIntFilter]
+[FeatureFilter]
 
 # 1. Sample-Level Filtering (Filtering bad injections/patients - Columns)
 # [Float] Maximum allowed missing value ratio for a single SAMPLE. 
@@ -133,7 +136,11 @@ qc_rsd_tol = 0.3
 # ------------------------------------------------------------------------------
 # Signal Drift Correction
 # ------------------------------------------------------------------------------
-[MetaboIntCorrector]
+[SignalCorrector]
+# 1.5.0 robust QC-RLSC uses independent rloess settings:
+# rloess_span_selection="gcv", rloess_span=0.75, rloess_iterations=4.
+# GCV is continuous; loess_span below belongs to ordinary QC-RLSC.
+# AUTO candidate scores and failures remain in the typed audit.
 # [String] Primary algorithm for intra/inter-batch signal drift correction.
 # Options: "QC-SVR", "QC-RFSC", "QC-RLSC", "SERRF", "RUV-III", "WaveICA 2.0", "Auto".
 # "RUV", "WaveICA2", "WaveICA2.0", and "WaveICA-2.0" are accepted aliases.
@@ -143,7 +150,7 @@ qc_rsd_tol = 0.3
 base_est = "Auto"
 
 # [Float] Smoothing frac parameter, used strictly if base_est is "QC-RLSC".
-loess_frac = 0.5
+loess_span = 0.5
 
 # [Integer] Number of decision trees, used strictly if base_est is "QC-RFSC".
 # High density required to smooth 1D temporal signals.
@@ -207,7 +214,7 @@ cv_folds = 3
 # ------------------------------------------------------------------------------
 # Missing Value Imputation
 # ------------------------------------------------------------------------------
-[MetaboIntImputer]
+[MissingValueImputer]
 # [String] Imputation algorithm specifically for MNAR (LOD/Detection failure) values. Options: "Row-wise", "Column-wise", "Global", "QRILC".
 mnar_method = "QRILC"
 
@@ -238,10 +245,11 @@ sim_mask_ratio = 0.05
 # ------------------------------------------------------------------------------
 # Normalization
 # ------------------------------------------------------------------------------
-[MetaboIntNormalizer]
+[DataNormalizer]
 
 # [String] Normalization strategy.
-# Options: "Auto", "ROBUST_LOG_ONLY", "PQN", "MDFC", "TIC", "Median", "VSN", "Quantile", "None".
+# Options: "Auto", "ROBUST_LOG_ONLY", "PQN", "MDFC", "TIC",
+# "Median", "VSN", "Quantile".
 # Auto evaluates fixed method/log strategies with a QC-centered lightweight score:
 # + None: no normalization and no log transform; retained as the raw baseline.
 # + ROBUST_LOG_ONLY: robust Log2 without sample-wise normalization.
