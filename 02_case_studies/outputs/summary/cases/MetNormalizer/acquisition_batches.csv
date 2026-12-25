@@ -1,0 +1,2 @@
+case,batch,injections,qc,samples,blanks,qc_fraction,first_qc_order,last_qc_order,largest_inter_qc_rank_gap,samples_outside_qc_range,batch_qc_count_allows_full,batch_qc_count_allows_oof
+MetNormalizer,Batch-1,177,23,154,0,0.12994350282485875,1,177,8.0,0,True,True

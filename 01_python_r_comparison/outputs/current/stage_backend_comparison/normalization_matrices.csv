@@ -1,0 +1,11 @@
+protocol,method,seed,backend,phase,sample_scope,path,features,samples
+paired_public_full,VSN,123,python,full,QC_and_study,outputs/current/normalization-VSN-123-full/python/output.csv.gz,250,442
+paired_public_full,VSN,123,r,full,QC_and_study,outputs/current/normalization-VSN-123-full/r/output.csv.gz,250,442
+paired_public_full,VSN,37,python,full,QC_and_study,outputs/current/normalization-VSN-37-full/python/output.csv.gz,250,442
+paired_public_full,VSN,37,r,full,QC_and_study,outputs/current/normalization-VSN-37-full/r/output.csv.gz,250,442
+paired_public_full,VSN,307,python,full,QC_and_study,outputs/current/normalization-VSN-307-full/python/output.csv.gz,250,442
+paired_public_full,VSN,307,r,full,QC_and_study,outputs/current/normalization-VSN-307-full/r/output.csv.gz,250,442
+paired_public_full,VSN,601,python,full,QC_and_study,outputs/current/normalization-VSN-601-full/python/output.csv.gz,250,442
+paired_public_full,VSN,601,r,full,QC_and_study,outputs/current/normalization-VSN-601-full/r/output.csv.gz,250,442
+paired_public_full,VSN,911,python,full,QC_and_study,outputs/current/normalization-VSN-911-full/python/output.csv.gz,250,442
+paired_public_full,VSN,911,r,full,QC_and_study,outputs/current/normalization-VSN-911-full/r/output.csv.gz,250,442

@@ -1,0 +1,8 @@
+﻿method,rank,selected,eligible,implementation,status,role,auto_score,Held-out QC alignment (0.3),QC repeatability (0.3),QC compactness (0.2),Study-sample structure (0.2)
+PQN,1,True,True,python,ok,production,0.6758,0.7641,0.5,0.5042,0.9783
+MDFC,2,False,True,python,ok,production,0.6611,0.7103,0.5,0.5045,0.9857
+ROBUST_LOG_ONLY,3,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0
+VSN,4,False,True,python,ok,production,0.5805,0.5276,0.4674,0.4691,0.9408
+TIC,5,False,True,python,ok,production,0.577,0.5,0.4655,0.5,0.9367
+QUANTILE,6,False,True,python,ok,production,0.5647,0.7338,0.3443,0.2605,0.9461
+MEDIAN,7,False,True,python,ok,production,0.5242,0.3233,0.4812,0.5,0.9142

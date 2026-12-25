@@ -1,0 +1,37 @@
+dataset,batch,fit_scope,blocks,eligible_blocks,fitted_blocks_with_native_evidence,applied_blocks,partial_output_blocks,unsupported_passthrough_blocks,no_model_blocks,failed_output_blocks,no_observed_input_blocks,eligible_observed_cells,applied_observed_cells,case
+Three-batch plasma dataset,B1,feature_global,346,343,,343,0,3,0,0,0,48846,48846,pi-metaboqc
+Three-batch plasma dataset,B2,feature_global,346,343,,343,0,3,0,0,0,49420,49420,pi-metaboqc
+Three-batch plasma dataset,B3,feature_global,346,345,,345,0,1,0,0,0,50630,50630,pi-metaboqc
+MetNormalizer dataset,Batch-1,feature_batch,1351,1351,1351.0,1351,0,0,0,0,0,239127,239127,MetNormalizer
+SERRF dataset,Batch-A,feature_global,259,259,,259,0,0,0,0,0,85988,85988,SERRF
+SERRF dataset,Batch-B,feature_global,259,259,,259,0,0,0,0,0,86247,86247,SERRF
+SERRF dataset,Batch-C,feature_global,259,259,,259,0,0,0,0,0,85988,85988,SERRF
+SERRF dataset,Batch-D,feature_global,259,259,,259,0,0,0,0,0,75110,75110,SERRF
+notame dataset,Batch-1,feature_global,80,75,,75,0,5,0,0,0,1750,1750,notame
+notame dataset,Batch-2,feature_global,80,75,,75,0,5,0,0,0,1747,1747,notame
+ST002251 dataset (ESI+),Batch01,feature_batch,2500,2500,2500.0,2500,4,0,0,0,0,65000,64985,ST002251_Pos
+ST002251 dataset (ESI+),Batch02,feature_batch,2500,2500,2500.0,2500,0,0,0,0,0,55000,55000,ST002251_Pos
+ST002251 dataset (ESI+),Batch03,feature_batch,2500,2500,2500.0,2500,0,0,0,0,0,57500,57500,ST002251_Pos
+ST002251 dataset (ESI+),Batch04,feature_batch,2500,2500,2500.0,2500,2,0,0,0,0,57500,57486,ST002251_Pos
+ST002251 dataset (ESI+),Batch05,feature_batch,2500,2500,2500.0,2500,0,0,0,0,0,57500,57500,ST002251_Pos
+ST002251 dataset (ESI+),Batch06,feature_batch,2500,2500,2500.0,2500,0,0,0,0,0,57500,57500,ST002251_Pos
+ST002251 dataset (ESI+),Batch07,feature_batch,2500,2500,2500.0,2500,1,0,0,0,0,57500,57494,ST002251_Pos
+ST002251 dataset (ESI+),Batch08,feature_batch,2500,2500,2500.0,2500,2,0,0,0,0,57500,57489,ST002251_Pos
+ST002251 dataset (ESI+),Batch09,feature_batch,2500,2500,2500.0,2500,0,0,0,0,0,57500,57500,ST002251_Pos
+ST002251 dataset (ESI+),Batch10,feature_batch,2500,2500,2500.0,2500,3,0,0,0,0,52500,52486,ST002251_Pos
+ST002251 dataset (ESI+),Batch11,feature_batch,2500,2500,2500.0,2500,1,0,0,0,0,50000,49995,ST002251_Pos
+ST002251 dataset (ESI−),Batch01,feature_batch,2184,2184,2184.0,2184,11,0,0,0,0,56784,56738,ST002251_Neg
+ST002251 dataset (ESI−),Batch02,feature_batch,2184,2184,2184.0,2184,3,0,0,0,0,48048,48041,ST002251_Neg
+ST002251 dataset (ESI−),Batch03,feature_batch,2184,2184,2184.0,2184,0,0,0,0,0,50232,50232,ST002251_Neg
+ST002251 dataset (ESI−),Batch04,feature_batch,2184,2184,2184.0,2184,2,0,0,0,0,50232,50219,ST002251_Neg
+ST002251 dataset (ESI−),Batch05,feature_batch,2184,2184,2184.0,2184,3,0,0,0,0,50232,50217,ST002251_Neg
+ST002251 dataset (ESI−),Batch06,feature_batch,2184,2184,2184.0,2184,0,0,0,0,0,50232,50232,ST002251_Neg
+ST002251 dataset (ESI−),Batch07,feature_batch,2184,2184,2184.0,2184,1,0,0,0,0,50232,50226,ST002251_Neg
+ST002251 dataset (ESI−),Batch08,feature_batch,2184,2184,2184.0,2184,0,0,0,0,0,50232,50232,ST002251_Neg
+ST002251 dataset (ESI−),Batch09,feature_batch,2184,2184,2184.0,2184,1,0,0,0,0,50232,50227,ST002251_Neg
+ST002251 dataset (ESI−),Batch10,feature_batch,2184,2184,2184.0,2184,2,0,0,0,0,45864,45854,ST002251_Neg
+ST002251 dataset (ESI−),Batch11,feature_batch,2184,2184,2184.0,2184,1,0,0,0,0,43680,43678,ST002251_Neg
+WaveICA dataset,Batch-1,feature_global,6314,6314,,6314,2,0,0,0,0,1360163,1360160,WaveICA
+WaveICA dataset,Batch-2,feature_global,6314,6314,,6314,6,0,0,0,0,1353096,1353088,WaveICA
+WaveICA dataset,Batch-3,feature_global,6314,6314,,6314,6,0,0,0,0,1297420,1297410,WaveICA
+WaveICA dataset,Batch-4,feature_global,6314,6098,,6098,0,216,0,0,0,508509,508509,WaveICA

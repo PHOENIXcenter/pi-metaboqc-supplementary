@@ -1,0 +1,3 @@
+# Preserve the published downloads used for SHA-256 verification.
+**/*.csv -text
+**/source.json text eol=lf

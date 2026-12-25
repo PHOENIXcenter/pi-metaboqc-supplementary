@@ -1,0 +1,85 @@
+dataset,method,rank,selected,eligible,implementation,status,auto_score,qc_performance,heldout_qc_gain,oof_consistency,sample_structure,reason,case
+Three-batch plasma dataset,TIGER,1.0,True,True,python,ok,0.6456,0.7149,0.2107,0.6695,0.9179,,pi-metaboqc
+Three-batch plasma dataset,SERRF,2.0,False,True,python,ok,0.632,0.7308,0.205,0.6142,0.8791,,pi-metaboqc
+Three-batch plasma dataset,QC-RFSC,3.0,False,True,python,ok,0.6013,0.6357,0.0401,0.7645,0.9302,,pi-metaboqc
+Three-batch plasma dataset,QC-RSC,4.0,False,True,python,ok,0.5942,0.6921,0.1278,0.5678,0.8913,,pi-metaboqc
+Three-batch plasma dataset,MetaNorm-rGAM,5.0,False,True,python,ok,0.5888,0.5378,0.1238,0.8147,0.9298,,pi-metaboqc
+Three-batch plasma dataset,MetaNorm-tGAM,6.0,False,True,python,ok,0.5877,0.5309,0.127,0.8258,0.924,,pi-metaboqc
+Three-batch plasma dataset,QC-SVR,7.0,False,True,python,ok,0.585,0.5335,0.0505,0.8785,0.9289,,pi-metaboqc
+Three-batch plasma dataset,QC-RLSC,8.0,False,True,python,ok,0.5796,0.6856,0.1316,0.4732,0.9219,,pi-metaboqc
+Three-batch plasma dataset,MetaNorm-rLOESS,9.0,False,True,python,ok,0.5736,0.5987,0.0469,0.7039,0.9194,,pi-metaboqc
+Three-batch plasma dataset,RUV-III,10.0,False,True,python,ok,0.5716,0.505,0.1126,0.8702,0.8653,,pi-metaboqc
+Three-batch plasma dataset,Cubic spline correction,11.0,False,True,python,ok,0.5489,0.4721,0.0948,0.824,0.8814,,pi-metaboqc
+Three-batch plasma dataset,WaveICA 2.0,12.0,False,True,python,ok,0.3724,0.1199,0.0464,0.881,0.6947,,pi-metaboqc
+MetNormalizer dataset,SERRF,1.0,True,True,python,ok,0.5708,0.4897,0.3437,0.7166,0.8145,,MetNormalizer
+MetNormalizer dataset,TIGER,2.0,False,True,python,ok,0.5534,0.4376,0.3314,0.7669,0.7935,,MetNormalizer
+MetNormalizer dataset,RUV-III,3.0,False,True,python,ok,0.5238,0.334,0.25,0.8508,0.8503,,MetNormalizer
+MetNormalizer dataset,QC-RSC,4.0,False,True,python,ok,0.4973,0.3162,0.2172,0.7982,0.8384,,MetNormalizer
+MetNormalizer dataset,QC-RLSC,5.0,False,True,python,ok,0.4937,0.3074,0.2074,0.8157,0.8305,,MetNormalizer
+MetNormalizer dataset,Cubic spline correction,6.0,False,True,python,ok,0.4918,0.2285,0.2364,0.9133,0.8522,,MetNormalizer
+MetNormalizer dataset,QC-RFSC,7.0,False,True,python,ok,0.4889,0.3562,0.1419,0.8079,0.7822,,MetNormalizer
+MetNormalizer dataset,MetaNorm-rGAM,8.0,False,True,python,ok,0.4782,0.2158,0.2444,0.9159,0.7991,,MetNormalizer
+MetNormalizer dataset,WaveICA 2.0,9.0,False,True,python,ok,0.4754,0.2696,0.322,0.7678,0.7482,,MetNormalizer
+MetNormalizer dataset,MetaNorm-tGAM,10.0,False,True,python,ok,0.4747,0.2151,0.2478,0.9174,0.7779,,MetNormalizer
+MetNormalizer dataset,MetaNorm-rLOESS,11.0,False,True,python,ok,0.4676,0.2543,0.1557,0.8917,0.7821,,MetNormalizer
+MetNormalizer dataset,QC-SVR,12.0,False,True,python,ok,0.4523,0.1854,0.17,0.9412,0.7793,,MetNormalizer
+SERRF dataset,TIGER,1.0,True,True,python,ok,0.6698,0.7082,0.3885,0.7999,0.7444,,SERRF
+SERRF dataset,SERRF,2.0,False,True,python,ok,0.6507,0.7767,0.4056,0.638,0.6568,,SERRF
+SERRF dataset,RUV-III,3.0,False,True,python,ok,0.6357,0.5648,0.4023,0.9731,0.6734,,SERRF
+SERRF dataset,QC-RSC,4.0,False,True,python,ok,0.6152,0.6542,0.2724,0.7987,0.6966,,SERRF
+SERRF dataset,MetaNorm-tGAM,5.0,False,True,python,ok,0.6123,0.5862,0.2742,0.9199,0.6952,,SERRF
+SERRF dataset,MetaNorm-rGAM,6.0,False,True,python,ok,0.6117,0.5846,0.2732,0.9217,0.6946,,SERRF
+SERRF dataset,QC-RLSC,7.0,False,True,python,ok,0.6072,0.6542,0.2667,0.764,0.6967,,SERRF
+SERRF dataset,QC-RFSC,8.0,False,True,python,ok,0.5995,0.7189,0.123,0.738,0.6989,,SERRF
+SERRF dataset,QC-SVR,9.0,False,True,python,ok,0.5879,0.5864,0.1233,0.942,0.7016,,SERRF
+SERRF dataset,MetaNorm-rLOESS,10.0,False,True,python,ok,0.5861,0.6111,0.1148,0.9,0.6935,,SERRF
+SERRF dataset,Cubic spline correction,11.0,False,True,python,ok,0.5516,0.5058,0.1692,0.8753,0.702,,SERRF
+SERRF dataset,WaveICA 2.0,12.0,False,True,python,ok,0.4351,0.2679,0.0855,0.9636,0.5909,,SERRF
+notame dataset,TIGER,1.0,True,True,python,ok,0.7111,0.6658,,,0.8017,,notame
+notame dataset,RUV-III,2.0,False,True,python,ok,0.6819,0.6338,,,0.7781,,notame
+notame dataset,MetaNorm-tGAM,3.0,False,True,python,ok,0.6679,0.6186,,,0.7664,,notame
+notame dataset,MetaNorm-rGAM,4.0,False,True,python,ok,0.6632,0.6108,,,0.7682,,notame
+notame dataset,QC-SVR,5.0,False,True,python,ok,0.6279,0.5588,,,0.7661,,notame
+notame dataset,QC-RSC,6.0,False,True,python,ok,0.4989,0.3966,,,0.7036,,notame
+notame dataset,SERRF,7.0,False,True,python,ok,0.4818,0.3566,,,0.7321,,notame
+notame dataset,QC-RFSC,8.0,False,True,python,ok,0.4775,0.3301,,,0.7725,,notame
+notame dataset,WaveICA 2.0,9.0,False,True,python,ok,0.4301,0.3055,,,0.6794,,notame
+notame dataset,Cubic spline correction,10.0,False,True,python,ok,0.4131,0.2172,,,0.8048,,notame
+notame dataset,QC-RLSC,,False,False,python,ineligible,0.0,0.0,,,,No valid Full-corrected observations for AUTO scoring.,notame
+notame dataset,MetaNorm-rLOESS,,False,False,,skipped,,,,,,"requires at least 6 QC samples in every Batch, the least-supported Batch has 5",notame
+ST002251 dataset (ESI+),QC-SVR,1.0,True,True,python,ok,0.7448,0.6654,,,0.9034,,ST002251_Pos
+ST002251 dataset (ESI+),SERRF,2.0,False,True,python,ok,0.7424,0.6385,,,0.95,,ST002251_Pos
+ST002251 dataset (ESI+),TIGER,3.0,False,True,python,ok,0.6995,0.5755,,,0.9474,,ST002251_Pos
+ST002251 dataset (ESI+),QC-RFSC,4.0,False,True,python,ok,0.6761,0.5596,,,0.9091,,ST002251_Pos
+ST002251 dataset (ESI+),RUV-III,5.0,False,True,python,ok,0.409,0.1412,,,0.9448,,ST002251_Pos
+ST002251 dataset (ESI+),Cubic spline correction,6.0,False,True,python,ok,0.3311,0.0013,,,0.9907,,ST002251_Pos
+ST002251 dataset (ESI+),WaveICA 2.0,7.0,False,True,python,ok,0.3019,0.0847,,,0.7362,,ST002251_Pos
+ST002251 dataset (ESI+),QC-RLSC,,False,False,,skipped,,,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3",ST002251_Pos
+ST002251 dataset (ESI+),MetaNorm-rLOESS,,False,False,,skipped,,,,,,"requires at least 6 QC samples in every Batch, the least-supported Batch has 3",ST002251_Pos
+ST002251 dataset (ESI+),MetaNorm-rGAM,,False,False,,skipped,,,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3",ST002251_Pos
+ST002251 dataset (ESI+),MetaNorm-tGAM,,False,False,,skipped,,,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3",ST002251_Pos
+ST002251 dataset (ESI+),QC-RSC,,False,False,,skipped,,,,,,"requires at least 8 QC samples in every Batch, the least-supported Batch has 3",ST002251_Pos
+ST002251 dataset (ESI−),QC-SVR,1.0,True,True,python,ok,0.6342,0.5083,,,0.8862,,ST002251_Neg
+ST002251 dataset (ESI−),RUV-III,2.0,False,True,python,ok,0.5401,0.3339,,,0.9526,,ST002251_Neg
+ST002251 dataset (ESI−),Cubic spline correction,3.0,False,True,python,ok,0.5313,0.357,,,0.8799,,ST002251_Neg
+ST002251 dataset (ESI−),SERRF,4.0,False,True,python,ok,0.5113,0.3062,,,0.9214,,ST002251_Neg
+ST002251 dataset (ESI−),TIGER,5.0,False,True,python,ok,0.5099,0.2871,,,0.9556,,ST002251_Neg
+ST002251 dataset (ESI−),QC-RFSC,6.0,False,True,python,ok,0.4707,0.2622,,,0.8877,,ST002251_Neg
+ST002251 dataset (ESI−),WaveICA 2.0,7.0,False,True,python,ok,0.3836,0.1656,,,0.8194,,ST002251_Neg
+ST002251 dataset (ESI−),QC-RLSC,,False,False,,skipped,,,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3",ST002251_Neg
+ST002251 dataset (ESI−),MetaNorm-rLOESS,,False,False,,skipped,,,,,,"requires at least 6 QC samples in every Batch, the least-supported Batch has 3",ST002251_Neg
+ST002251 dataset (ESI−),MetaNorm-rGAM,,False,False,,skipped,,,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3",ST002251_Neg
+ST002251 dataset (ESI−),MetaNorm-tGAM,,False,False,,skipped,,,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3",ST002251_Neg
+ST002251 dataset (ESI−),QC-RSC,,False,False,,skipped,,,,,,"requires at least 8 QC samples in every Batch, the least-supported Batch has 3",ST002251_Neg
+WaveICA dataset,TIGER,1.0,True,True,python,ok,0.6144,0.6298,0.2427,0.7397,0.8302,,WaveICA
+WaveICA dataset,QC-RSC,2.0,False,True,python,ok,0.5881,0.5644,0.2408,0.7526,0.8184,,WaveICA
+WaveICA dataset,MetaNorm-rGAM,3.0,False,True,python,ok,0.5881,0.4916,0.2552,0.8962,0.8061,,WaveICA
+WaveICA dataset,SERRF,4.0,False,True,python,ok,0.587,0.6815,0.2458,0.6311,0.695,,WaveICA
+WaveICA dataset,MetaNorm-tGAM,5.0,False,True,python,ok,0.5858,0.4873,0.2569,0.9013,0.7961,,WaveICA
+WaveICA dataset,QC-RFSC,6.0,False,True,python,ok,0.5782,0.6036,0.1104,0.7523,0.8211,,WaveICA
+WaveICA dataset,QC-RLSC,7.0,False,True,python,ok,0.5756,0.5573,0.2286,0.714,0.8211,,WaveICA
+WaveICA dataset,QC-SVR,8.0,False,True,python,ok,0.5622,0.4815,0.1293,0.9084,0.8101,,WaveICA
+WaveICA dataset,RUV-III,9.0,False,True,python,ok,0.5606,0.3935,0.1742,0.9675,0.8743,,WaveICA
+WaveICA dataset,MetaNorm-rLOESS,10.0,False,True,python,ok,0.5573,0.4971,0.1278,0.8696,0.7947,,WaveICA
+WaveICA dataset,Cubic spline correction,11.0,False,True,python,ok,0.5301,0.3868,0.1548,0.8839,0.8379,,WaveICA
+WaveICA dataset,WaveICA 2.0,12.0,False,True,python,ok,0.4656,0.2985,0.1914,0.9127,0.6271,,WaveICA

@@ -1,0 +1,16 @@
+feature,batch,decision,qc_rescue,group_rescue,acquired_qc,measured_raw_qc,ratio_check,rsd_check,paired_rsd_status,measured_paired_qc,primary,fallback,other_actions,rsd_pre_measured_pct,rsd_post_measured_pct,rsd_pre_completed_pct,rsd_post_completed_pct,delta_rsd_pp
+Feat-334,B1,removed_qc_rsd,True,True,14,14,Blank undetected (treated as zero),Failed,excluded_before_imputation,,,,,,,,,
+Feat-334,B2,removed_qc_rsd,True,True,14,1,Blank undetected (treated as zero),Failed,excluded_before_imputation,,,,,,,,,
+Feat-334,B3,removed_qc_rsd,True,True,16,6,Blank undetected (treated as zero),Failed,excluded_before_imputation,,,,,,,,,
+Feat-090,B1,removed_blank_qc,True,False,14,14,Failed,Skipped,excluded_before_imputation,,,,,,,,,
+Feat-090,B2,removed_blank_qc,True,False,14,10,Failed,Skipped,excluded_before_imputation,,,,,,,,,
+Feat-090,B3,removed_blank_qc,True,False,16,11,Failed,Skipped,excluded_before_imputation,,,,,,,,,
+Feat-369,B1,retained,True,False,14,11,Blank undetected (treated as zero),Passed,evaluable,11.0,3.0,0.0,0.0,22.753972902288936,21.685586262273013,20.071334715547536,19.167034475985137,-1.0683866400159232
+Feat-369,B2,retained,True,False,14,7,Blank undetected (treated as zero),Passed,evaluable,7.0,7.0,0.0,0.0,15.581451851165106,16.309247376992662,16.970055032487853,17.28890044264027,0.7277955258275561
+Feat-369,B3,retained,True,False,16,13,Blank undetected (treated as zero),Passed,evaluable,13.0,3.0,0.0,0.0,17.05689022810234,17.824359874212576,15.432037962517068,16.052843826505153,0.7674696461102357
+Feat-217,B1,removed_blank_qc,True,False,14,3,Failed,Skipped,excluded_before_imputation,,,,,,,,,
+Feat-217,B2,removed_blank_qc,True,False,14,1,Failed,Skipped,excluded_before_imputation,,,,,,,,,
+Feat-217,B3,removed_blank_qc,True,False,16,2,Failed,Skipped,excluded_before_imputation,,,,,,,,,
+Feat-345,B1,removed_qc_rsd,True,False,14,14,Blank undetected (treated as zero),Failed,excluded_before_imputation,,,,,,,,,
+Feat-345,B2,removed_qc_rsd,True,False,14,3,Blank undetected (treated as zero),Failed,excluded_before_imputation,,,,,,,,,
+Feat-345,B3,removed_qc_rsd,True,False,16,16,Blank undetected (treated as zero),Failed,excluded_before_imputation,,,,,,,,,

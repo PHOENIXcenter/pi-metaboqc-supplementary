@@ -1,0 +1,5 @@
+batch,fit_scope,blocks,eligible_blocks,fitted_blocks_with_native_evidence,applied_blocks,partial_output_blocks,unsupported_passthrough_blocks,no_model_blocks,failed_output_blocks,no_observed_input_blocks,eligible_observed_cells,applied_observed_cells
+Batch-1,feature_global,6314,6314,,6314,2,0,0,0,0,1360163,1360160
+Batch-2,feature_global,6314,6314,,6314,6,0,0,0,0,1353096,1353088
+Batch-3,feature_global,6314,6314,,6314,6,0,0,0,0,1297420,1297410
+Batch-4,feature_global,6314,6098,,6098,0,216,0,0,0,508509,508509

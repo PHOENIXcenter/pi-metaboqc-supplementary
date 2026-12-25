@@ -1,0 +1,9 @@
+method,endpoint,standards,lower_after,unchanged,higher_after,median_paired_change
+RUV-III (leave one out),Conventional CV (%),5,5,0,0,-0.7110660319378646
+RUV-III (leave one out),Robust CV (%),5,5,0,0,-3.5338508253655743
+RUV-III (leave one out),Maximum absolute batch median deviation (%),5,5,0,0,-2.2505953009355792
+RUV-III (leave one out),Maximum within-batch |order correlation|,5,5,0,0,-0.034900684547188865
+Cubic spline correction,Conventional CV (%),5,5,0,0,-7.704193857679833
+Cubic spline correction,Robust CV (%),5,5,0,0,-10.838203262779015
+Cubic spline correction,Maximum absolute batch median deviation (%),5,5,0,0,-13.144106784684563
+Cubic spline correction,Maximum within-batch |order correlation|,5,5,0,0,-0.02262780424602895

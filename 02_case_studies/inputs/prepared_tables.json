@@ -1,0 +1,30 @@
+{
+  "MetNormalizer": {
+    "project_meta.csv": "176647cf8b73338e3af814f347c87f77c10dceba6beb202c6c6bc83cb1ee264d",
+    "project_intensity.csv": "b7b589f72eff9a11692489685bbfd438fa5a10269df4b1dde3b8ddb05f019cd8"
+  },
+  "notame": {
+    "project_meta.csv": "3582203e6483cf83071a66399cd6195d06f81f583241fd9fff42bf7da6d4db99",
+    "project_intensity.csv": "c29f36e90778e16ddbde5307a2f2a45773315056a0b12320311327a8edcb518a"
+  },
+  "pi-metaboqc": {
+    "project_meta.csv": "d59787a13fee0f4a551a3139d612e2f618103483883fe6e9ebefcd317c53cb09",
+    "project_intensity.csv": "b0d324098b73987fbe3a36509793d2a0360e09357ae9a27bf7fe3c6ad561c4f4"
+  },
+  "SERRF": {
+    "project_meta.csv": "254025f44055ac31254aa355a37ece9bc2718f0a524e5b671bc74f61b85629b7",
+    "project_intensity.csv": "16b62337eda35c62e0c3926078f95a9baa56bb9543a1eed998d202909af740e5"
+  },
+  "ST002251_Neg": {
+    "project_meta.csv": "9e0a93cf6d9a26e005c0f95debd29c14abe569f7af6314f18ecddbddaeb77e9d",
+    "project_intensity.csv": "fe1589b89a28c3cccbd9d7a8982cf9927049b52c5b67ce4e351f6d305f3c774d"
+  },
+  "ST002251_Pos": {
+    "project_meta.csv": "dd509977cc5eb9864d20ef1b04a2aca502f1be7bf19749f81fb650f4e4cbce4e",
+    "project_intensity.csv": "47e59c60f622a3e7b883070cf6f3d72b8d448e1ab2b0f1f5f6c5140057501f59"
+  },
+  "WaveICA": {
+    "project_meta.csv": "cfe15104476a7f652c5e2cd6a93024c7d2aad8875f5de998e12b663e1afbcb22",
+    "project_intensity.csv": "8518b723a592eeaa02676351a1411587d6b2d41a61fe3ecfc262f6cfdcf0e3e1"
+  }
+}

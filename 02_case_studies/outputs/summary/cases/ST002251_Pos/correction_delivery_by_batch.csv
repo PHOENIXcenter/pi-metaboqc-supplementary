@@ -1,0 +1,12 @@
+batch,fit_scope,blocks,eligible_blocks,fitted_blocks_with_native_evidence,applied_blocks,partial_output_blocks,unsupported_passthrough_blocks,no_model_blocks,failed_output_blocks,no_observed_input_blocks,eligible_observed_cells,applied_observed_cells
+Batch01,feature_batch,2500,2500,2500,2500,4,0,0,0,0,65000,64985
+Batch02,feature_batch,2500,2500,2500,2500,0,0,0,0,0,55000,55000
+Batch03,feature_batch,2500,2500,2500,2500,0,0,0,0,0,57500,57500
+Batch04,feature_batch,2500,2500,2500,2500,2,0,0,0,0,57500,57486
+Batch05,feature_batch,2500,2500,2500,2500,0,0,0,0,0,57500,57500
+Batch06,feature_batch,2500,2500,2500,2500,0,0,0,0,0,57500,57500
+Batch07,feature_batch,2500,2500,2500,2500,1,0,0,0,0,57500,57494
+Batch08,feature_batch,2500,2500,2500,2500,2,0,0,0,0,57500,57489
+Batch09,feature_batch,2500,2500,2500,2500,0,0,0,0,0,57500,57500
+Batch10,feature_batch,2500,2500,2500,2500,3,0,0,0,0,52500,52486
+Batch11,feature_batch,2500,2500,2500,2500,1,0,0,0,0,50000,49995

@@ -1,0 +1,9 @@
+﻿mode,family,analysis,tested,input,final,both,input_only,final_only
+Pos,named,main,310,59,61,54,5,7
+Pos,named,ics,310,20,28,17,3,11
+Pos,all,main,2230,531,564,492,39,72
+Pos,all,ics,2230,181,200,156,25,44
+Neg,named,main,195,50,52,43,7,9
+Neg,named,ics,195,33,31,26,7,5
+Neg,all,main,2101,538,438,404,134,34
+Neg,all,ics,2101,310,215,171,139,44

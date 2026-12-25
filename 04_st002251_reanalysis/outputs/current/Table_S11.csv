@@ -1,0 +1,271 @@
+﻿Group,Annotation,Feature record,Input / π-MetaboQC hit,Route / Blank:QC ratio,Corrected QC-RSD (%),Sample-RSD (%) [n]
+A,2-Deoxy-D-glucose,"ESI+
+2-DEOXY-D-GLUCOSE",Yes / Yes,R-route / 0.0020,14.80,180.25 [214]
+A,2-Methylbutanal,"ESI+
+2-METHYLBUTANAL",Yes / Yes,R-route / 0.0009,3.58,25.76 [214]
+A,4-(2-Aminoethyl) benzenesulfonyl fluoride,"ESI+
+4-(2-Aminoethyl)benzenesulfonylfluoride (MS2 match, not predicted comp because of fluorine)_5.5",Yes / Yes,R-route / 0.0188,5.95,366.87 [214]
+A,4-Acetamidobutanoate,"ESI+
+4-ACETAMIDOBUTANOATE (Peak 2)",No / No,R-route / 0.0865,4.97,66.34 [214]
+A,"5-Acetyl-2,4-dimethylthiazole","ESI+
+5-Acetyl-2,4-dimethylthiazole_1.892",Yes / Yes,R-route / 0.0082,7.46,58.60 [214]
+A,Acetyl-b-methylcholine,"ESI+
+Acetyl-_-methylcholine_7.004",Yes / Yes,R-route / 0.0015,11.62,63.64 [214]
+A,Asparagine,"ESI+
+ASPARAGINE",Yes / Yes,R-route / 0.0012,5.49,31.08 [214]
+A,Citrulline,"ESI+
+CITRULLINE",No / Yes,R-route / 0.0008,4.59,32.67 [214]
+A,D-Glucose,"ESI+
+D-(+)-Glucose (M+NH4)_7.08",Yes / Yes,R-route / 0.0465,3.77,69.67 [214]
+A,Deoxycarnitine,"ESI+
+DEOXYCARNITINE",Yes / Yes,R-route / 0.0021,6.33,31.85 [214]
+A,Guanidinoacetate,"ESI+
+GUANIDINOACETATE",No / No,R-route / 0.0024,4.96,47.74 [214]
+A,Hexitol,"ESI+
+HEXITOL",Yes / Yes,R-route / 0.0013,1.73,170.92 [214]
+A,Hippurate,"ESI+
+HIPPURATE",Yes / Yes,R-route / 0.0057,2.81,133.91 [214]
+A,Histidine,"ESI+
+HISTIDINE",Yes / Yes,R-route / 0.0009,1.25,29.35 [214]
+A,Homoserine,"ESI+
+HOMOSERINE",Yes / Yes,R-route / 0.0003,6.24,26.48 [214]
+A,Kynurenate,"ESI+
+KYNURENATE",Yes / Yes,R-route / 0.1160,4.70,49.75 [214]
+A,L-Carnitine,"ESI+
+L-CARNITINE",Yes / Yes,R-route / 0.0004,1.63,36.32 [214]
+A,Lysine,"ESI+
+LYSINE",Yes / Yes,R-route / 0.0025,1.47,30.68 [214]
+A,Methionine,"ESI+
+METHIONINE",No / No,R-route / 0.0007,2.13,36.75 [214]
+A,Methionine sulfoxide,"ESI+
+METHIONINE SULFOXIDE",Yes / Yes,R-route / 0.0060,6.47,68.39 [214]
+A,N-Acetyl-N-formyl-5-methoxykynurenamine (AFMK),"ESI+
+N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK)",No / No,R-route / 0.0063,3.13,70.63 [214]
+A,N-Methylcaprolactam,"ESI+
+N-Methylcaprolactam_1.945",Yes / Yes,R-route / 0.0087,3.98,41.97 [214]
+A,O-Propanoylcarnitine,"ESI+
+O-Propanoylcarnitine_5.791",Yes / Yes,R-route / 0.0055,3.61,49.79 [214]
+A,Ornithine,"ESI+
+L-ORNITHINE",Yes / Yes,R-route / 0.0032,1.57,34.61 [214]
+A,SDMA,"ESI+
+SYMMETRIC DIMETHYLARGININE (SDMA)",Yes / Yes,R-route / 0.0054,1.31,31.09 [214]
+A,Serine,"ESI+
+SERINE",Yes / Yes,R-route / 0.0009,4.85,25.64 [214]
+A,Tryptophan,"ESI+
+TRYPTOPHAN",No / Yes,R-route / 0.0007,1.65,32.31 [214]
+A,Valine,"ESI+
+VALINE",No / No,R-route / 0.0003,1.30,30.39 [214]
+A,3-Carboxy-4-methyl-5-propyl-2-furanpropionic acid (CMPF),"ESI−
+CMPF_1.802",Yes / Yes,R-route / 0.0048,15.62,142.72 [214]
+A,3-Hydroxybenzaldehyde,"ESI−
+3-HYDROXYBENZALDEHYDE (Peak 2)",Yes / Yes,R-route / 0.0128,16.66,88.75 [214]
+A,4-Acetamidobutanoate,"ESI−
+4-ACETAMIDOBUTANOATE (Peak 1)",Yes / Yes,R-route / 0.0099,12.12,67.04 [214]
+A,6-Carboxyhexanoate,"ESI−
+6-CARBOXYHEXANOATE",Yes / Yes,R-route / 0.0025,17.70,81.45 [214]
+A,Allose/galactose/gulose,"ESI−
+ALLOSE (or GALACTOSE or GULOSE)",Yes / Yes,R-route / 0.0000,21.40,138.91 [214]
+A,Asparagine,"ESI−
+ASPARAGINE",Yes / Yes,R-route / 0.0005,20.21,123.89 [214]
+A,Citrulline,"ESI−
+CITRULLINE",Yes / Yes,R-route / 0.0004,20.72,120.71 [214]
+A,Diacetyl,"ESI−
+DIACETYL",Yes / Yes,R-route / 0.0927,9.52,111.63 [214]
+A,Galactose/gulose,"ESI−
+GALACTOSE (Peak 1) (or GULOSE)",Yes / Yes,R-route / 0.0004,5.24,60.95 [214]
+A,Galactose/gulose,"ESI−
+GALACTOSE (Peak 2) (or GULOSE)_7.479",No / No,R-route / 0.0002,7.03,26.49 [214]
+A,Guanidinoacetate,"ESI−
+GUANIDINOACETATE",Yes / Yes,R-route / 0.0239,2.51,59.80 [214]
+A,Hexitol,"ESI−
+MANNITOL (or SORBITOL or GALACTITOL)",Yes / Yes,R-route / 0.0001,21.37,203.78 [214]
+A,Hippurate,"ESI−
+HIPPURATE",Yes / Yes,R-route / 0.0002,20.48,181.96 [214]
+A,Histidine,"ESI−
+HISTIDINE",Yes / Yes,R-route / 0.0004,20.72,112.26 [214]
+A,Homoserine,"ESI−
+HOMOSERINE",Yes / Yes,R-route / 0.0001,21.23,100.14 [214]
+A,Indoxyl sulfate,"ESI−
+INDOXYL SULFATE",Yes / Yes,R-route / 0.0002,19.85,154.25 [214]
+A,Lysine,"ESI−
+LYSINE",Yes / Yes,R-route / 0.0021,20.08,101.64 [214]
+A,Methionine,"ESI−
+METHIONINE",Yes / Yes,R-route / 0.0202,7.87,94.12 [214]
+A,Methionine sulfoxide,"ESI−
+METHIONINE SULFOXIDE",Yes / Yes,R-route / 0.0034,18.61,139.01 [214]
+A,N-Acetyl-N-formyl-5-methoxykynurenamine (AFMK),"ESI−
+N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK)",Yes / Yes,R-route / 0.0026,19.16,126.97 [214]
+A,N-Acetylasparagine,"ESI−
+N-ACETYLASPARAGINE",Yes / Yes,R-route / 0.0179,6.29,217.33 [214]
+A,N-Formyl-L-methionine,"ESI−
+N-FORMYL-L-METHIONINE",Yes / Yes,R-route / 0.0035,17.55,73.18 [214]
+A,Ornithine,"ESI−
+L-ORNITHINE",Yes / Yes,R-route / 0.0098,17.61,77.83 [214]
+A,Ornithine,"ESI−
+Ornithine_9.939",Yes / Yes,R-route / 0.0006,20.68,119.47 [214]
+A,Serine,"ESI−
+SERINE",Yes / Yes,R-route / 0.0001,20.72,84.01 [214]
+A,Tryptophan,"ESI−
+TRYPTOPHAN",Yes / No,R-route / 0.0024,19.88,129.88 [214]
+A,Valine,"ESI−
+NORVALINE (or VALINE)",Yes / Yes,R-route / 0.0123,11.61,77.34 [214]
+B,"(2E)-Penta-2,4-dienoic acid","ESI+
+(2E)-Penta-2,4-dienoic acid_7.035",Yes / Yes,R-route / 0.0327,11.31,176.33 [214]
+B,"(2E,6E)-2,6-Nonadienal","ESI+
+(2E,6E)-2,6-Nonadienal_1.741",Yes / Yes,R-route / 0.1605,11.70,205.87 [209]
+B,"(2S)-3-Hydroxy-1,2-propanediyl dibutanoate","ESI+
+(2S)-3-Hydroxy-1,2-propanediyl dibutanoate_1.742",Yes / Yes,R-route / 0.0002,2.10,26.57 [214]
+B,(3E)-3-Methyl-3-pentenoic acid,"ESI+
+(3E)-3-Methyl-3-pentenoic acid_1.89",Yes / Yes,R-route / 0.0600,5.44,59.84 [214]
+B,1-linoleoyl-sn-glycero-3-phosphoethanolamine,"ESI+
+1-linoleoyl-sn-glycero-3-phosphoethanolamine (1)_4.435",Yes / Yes,R-route / 0.0049,1.48,57.30 [214]
+B,1-linoleoyl-sn-glycero-3-phosphoethanolamine,"ESI+
+1-linoleoyl-sn-glycero-3-phosphoethanolamine (2)_4.346",No / No,R-route / 0.0193,6.62,63.82 [214]
+B,2-(1-Pyrrolidinyl)-3-pentanone,"ESI+
+2-(1-Pyrrolidinyl)-3-pentanone_1.821",Yes / Yes,R-route / 0.0328,5.37,257.52 [214]
+B,2-Oxo-6-pentyltetrahydro-2H-pyran-3-carboxylic acid,"ESI+
+2-Oxo-6-pentyltetrahydro-2H-pyran-3-carboxylic acid_1.738",Yes / Yes,R-route / 0.0004,2.17,28.28 [214]
+B,2-oxohex-4-enoic acid,"ESI+
+2-oxohex-4-enoic acid_1.795",No / Yes,R-route / 0.0121,5.88,84.86 [214]
+B,"3,4-Methyleneazelaic acid","ESI+
+3,4-Methyleneazelaic acid_1.883",Yes / Yes,R-route / 0.0100,12.87,125.41 [214]
+B,"3,6,9,12-tetraoxatridecan-1-ol","ESI+
+3,6,9,12-tetraoxatridecan-1-ol_1.964",Yes / Yes,R-route / 0.0336,7.73,41.24 [214]
+B,"5,8,12-Trihydroxy-2-oxododecanoic acid","ESI+
+5,8,12-Trihydroxy-2-oxododecanoic acid_1.747",Yes / Yes,R-route / 0.0133,1.53,85.98 [214]
+B,5-Ethyl-4-hydroxy-3(2H)-furanone,"ESI+
+5-Ethyl-4-hydroxy-3(2H)-furanone_7.035",Yes / Yes,R-route / 0.0071,2.68,173.01 [214]
+B,"6-Deoxy-2,3-di-O-methyl-D-allopyranose","ESI+
+6-Deoxy-2,3-di-O-methyl-D-allopyranose_1.908",Yes / Yes,R-route / 0.1129,5.07,87.04 [214]
+B,6-Hydroxycaproic acid,"ESI+
+6-Hydroxycaproic acid_1.89",Yes / Yes,R-route / 0.0537,4.49,57.27 [214]
+B,9-Aminononanoic acid,"ESI+
+9-Aminononanoic acid_1.82",Yes / Yes,R-route / 0.0446,5.10,268.23 [214]
+B,Cyanohydroxy butene,"ESI+
+Cyanohydroxy butene_1.877",Yes / Yes,R-route / 0.0129,4.31,51.60 [214]
+B,Dambonitol,"ESI+
+Dambonitol_1.964",Yes / Yes,R-route / 0.0819,6.90,90.95 [214]
+B,Diethyl(2R_3R)-2-methyl-3-hydroxysuccinate,"ESI+
+Diethyl(2R_3R)-2-methyl-3-hydroxysuccinate_1.804",Yes / Yes,R-route / 0.0003,5.92,40.29 [214]
+B,"Hexa-2,4-dienedial","ESI+
+Hexa-2,4-dienedial (1)_1.743",Yes / Yes,R-route / 0.0064,2.45,40.44 [214]
+B,"Hexa-2,4-dienedial","ESI+
+Hexa-2,4-dienedial (2)_7.036",Yes / Yes,R-route / 0.0104,14.12,178.25 [214]
+B,Hexyl 2-furoate,"ESI+
+Hexyl 2-furoate_1.741",Yes / Yes,R-route / 0.0087,2.52,29.83 [214]
+B,Isoprene,"ESI+
+Isoprene (1)_1.945",Yes / Yes,R-route / 0.0017,7.12,56.63 [214]
+B,Isoprene,"ESI+
+Isoprene (2)_6.636",No / No,R-route / 0.0024,3.57,37.41 [214]
+B,Isoscoparin,"ESI+
+Isoscoparin_1.813",Yes / Yes,R-route / 0.0016,9.83,36.19 [214]
+B,Levulinic acid,"ESI+
+Levulinic acid_7.036",Yes / Yes,R-route / 0.0344,10.39,171.73 [214]
+B,"LysoPC(18:3(6Z,9Z,12Z))","ESI+
+LysoPC(18:3(6Z,9Z,12Z))_5.409",Yes / Yes,R-route / 0.0200,8.94,46.76 [214]
+B,Massoia lactone,"ESI+
+Massoia lactone_1.79",Yes / Yes,R-route / 0.1573,3.26,84.51 [214]
+B,Metrizoic acid,"ESI+
+Metrizoic acid (peak 1)_2.748",Yes / Yes,R-route / 0.0227,3.05,53.55 [214]
+B,Nitrosoguvacoline,"ESI+
+Nitrosoguvacoline (2)_9.465",Yes / Yes,R-route / 0.0045,12.83,34.21 [214]
+B,Piperidine,"ESI+
+Piperidine (1)_6.455",No / No,R-route / 0.0017,9.61,56.68 [214]
+B,Piperidine,"ESI+
+Piperidine (2)_7.18",Yes / Yes,R-route / 0.0021,9.42,63.47 [214]
+B,Pyridine,"ESI+
+Pyridine_1.948",Yes / Yes,R-route / 0.0655,18.49,27.34 [214]
+B,Voglibose,"ESI+
+Voglibose_1.837",Yes / Yes,R-route / 0.0224,4.46,38.50 [214]
+B,carbazeran,"ESI+
+carbazeran_1.742",Yes / Yes,R-route / 0.0047,2.88,52.91 [214]
+B,cis-2-Carboxycyclohexyl-acetic acid,"ESI+
+cis-2-Carboxycyclohexyl-acetic acid_1.799",Yes / Yes,R-route / 0.0004,7.78,77.58 [214]
+B,dehydroalanine,"ESI+
+dehydroalanine_9.763",Yes / Yes,R-route / 0.0033,2.99,26.92 [214]
+B,"(2S)-3-Hydroxy-1,2-propanediyl dibutanoate","ESI−
+(2S)-3-Hydroxy-1,2-propanediyl dibutanoate_1.767",Yes / Yes,R-route / 0.0000,20.75,49.06 [214]
+B,"(4R,5R)-3,4,5-Trihydroxy-5-(hydroxymethyl)-2-methoxy-2-cyclohexen-1-one","ESI−
+(4R,5R)-3,4,5-Trihydroxy-5-(hydroxymethyl)-2-methoxy-2-cyclohexen-1-one_1.928",Yes / Yes,R-route / 0.0092,13.15,60.82 [214]
+B,"1-Pentofuranosyl-2,4(1H,3H)-pyrimidinedione","ESI−
+1-Pentofuranosyl-2,4(1H,3H)-pyrimidinedione_5.81",Yes / Yes,R-route / 0.0006,20.42,111.67 [214]
+B,2-Methylfuran,"ESI−
+2-Methylfuran_1.82",Yes / Yes,R-route / 0.0036,16.87,67.84 [214]
+B,2-oxohex-4-enoic acid,"ESI−
+2-oxohex-4-enoic acid_1.816",Yes / Yes,R-route / 0.0022,18.15,79.91 [214]
+B,"3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid","ESI−
+3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid_1.975",No / No,R-route / 0.0008,20.17,105.99 [214]
+B,"3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid","ESI−
+3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid_2.747",Yes / Yes,R-route / 0.1090,4.58,151.56 [214]
+B,"3,6-Dideoxy-4-C-[(1S)-1-hydroxyethyl]-beta-D-ribo-hexopyranose","ESI−
+3,6-Dideoxy-4-C-[(1S)-1-hydroxyethyl]-beta-D-ribo-hexopyranose_1.946",Yes / Yes,R-route / 0.0301,11.57,93.34 [214]
+B,3-Hydroxysuberic acid,"ESI−
+3-Hydroxysuberic acid_1.882",Yes / Yes,R-route / 0.0155,10.53,116.65 [214]
+B,3-Hydroxysuberic acid,"ESI−
+3-Hydroxysuberic acid_1.991",No / No,R-route / 0.0194,13.04,89.62 [214]
+B,6-Hydroxycaproic acid,"ESI−
+6-Hydroxycaproic acid_1.961",No / No,R-route / 0.0009,19.84,104.50 [214]
+B,9-Oxodecanoic acid,"ESI−
+9-Oxodecanoic acid_1.793",Yes / Yes,R-route / 0.0000,20.89,51.62 [214]
+B,Benzyl hydrogen sulfate,"ESI−
+Benzyl hydrogen sulfate_1.986",Yes / Yes,R-route / 0.0004,21.67,107.82 [214]
+B,D-lysopine,"ESI−
+D-lysopine_7.833",Yes / Yes,R-route / 0.0253,6.51,60.82 [214]
+B,"Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate","ESI−
+Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate_1.824",Yes / Yes,R-route / 0.0000,22.40,66.26 [214]
+B,"Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate","ESI−
+Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate_2.725",No / No,R-route / 0.0032,10.98,317.20 [212]
+B,LPC O-14:2,"ESI−
+LPC O-14:2_1.911",Yes / Yes,R-route / 0.0003,20.39,145.59 [214]
+B,Triacetin,"ESI−
+Triacetin_1.83",Yes / Yes,R-route / 0.0009,19.97,128.74 [214]
+B,diacetyl trimer,"ESI−
+diacetyl trimer_1.8",Yes / Yes,R-route / 0.0018,16.82,96.66 [214]
+B,epothilone C,"ESI−
+epothilone C_4.447",Yes / Yes,R-route / 0.0011,19.43,134.54 [214]
+B,monodechloroaminopyrrolnitrin,"ESI−
+monodechloroaminopyrrolnitrin_2.022",Yes / Yes,R-route / 0.0465,7.98,179.57 [214]
+B,pyroglutamine,"ESI−
+pyroglutamine_9.45",Yes / Yes,R-route / 0.0006,12.28,71.91 [214]
+C,4-Methylene-L-glutamine,"ESI+
+4-Methylene-L-glutamine_9.96",No / Yes,R-route / 0.0005,4.59,32.60 [214]
+C,Arginine,"ESI+
+ARGININE",No / Yes,R-route / 0.0006,1.57,36.67 [214]
+C,Bisphenol S,"ESI+
+Bisphenol S_8.45",No / Yes,R-route / 0.0105,6.73,167.24 [214]
+C,GLUTAMINE,"ESI+
+GLUTAMINE",No / No,R-route / 0.0001,5.31,31.56 [214]
+C,GLYCOCHENODEOXYCHOLATE,"ESI+
+GLYCOCHENODEOXYCHOLATE (Peak 1)",No / Yes,R-route / 0.0047,4.46,85.76 [214]
+C,1-Cyclohexenecarboxylic Acid,"ESI−
+1-Cyclohexenecarboxylic Acid_1.881",No / Yes,R-route / 0.0023,18.93,67.73 [214]
+C,3-Indolehydracrylic acid,"ESI−
+3-Indolehydracrylic acid_1.871",No / Yes,R-route / 0.0168,10.10,77.48 [214]
+C,4-Methyl-2-oxotetrahydro-2H-pyran-4-yl methacrylate,"ESI−
+4-Methyl-2-oxotetrahydro-2H-pyran-4-yl methacrylate_1.791",No / Yes,R-route / 0.0024,15.06,95.95 [214]
+C,AZELATE,"ESI−
+AZELATE",No / Yes,R-route / 0.0006,20.41,169.14 [214]
+C,Arginine,"ESI−
+ARGININE",No / No,R-route / 0.0008,20.49,96.61 [214]
+C,Bisphenol S,"ESI−
+Bisphenol S_8.458",No / No,R-route / 0.0007,21.34,135.34 [214]
+C,CITRATE,"ESI−
+CITRATE",No / Yes,R-route / 0.0005,22.28,238.82 [214]
+C,GLUTAMINE,"ESI−
+GLUTAMINE",No / Yes,R-route / 0.0001,20.89,97.37 [214]
+C,N-Acetylserine,"ESI−
+N-ACETYLSERINE",No / Yes,R-route / 0.0013,12.03,107.60 [214]
+C,SUBERATE,"ESI−
+SUBERATE",No / Yes,R-route / 0.0052,19.71,119.49 [214]
+C,Succinylacetone,"ESI−
+Succinylacetone_1.932",No / Yes,R-route / 0.0183,10.41,63.32 [214]
+D,Allantoin,"ESI+
+ALLANTOIN",Yes / No,R-route / 0.0614,4.82,57.64 [214]
+D,Inosine,"ESI+
+INOSINE",Yes / No,R-route / 0.1565,6.36,139.22 [214]
+D,3-Methyl-2-oxovalerate,"ESI−
+3-METHYL-2-OXOVALERATE",Yes / No,R-route / 0.0001,21.00,113.22 [214]
+D,Allantoin,"ESI−
+ALLANTOIN",Yes / No,R-route / 0.0026,19.46,85.28 [214]
+D,Inosine,"ESI−
+INOSINE",No / No,R-route / 0.0197,8.70,151.90 [214]

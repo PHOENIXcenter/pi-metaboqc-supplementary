@@ -1,0 +1,40 @@
+﻿name,modes,pub_fc,pub32,pubE4,raw_fc,raw_modes,raw_hit,raw_hit_all,final_fc,final_modes,final_hit,final_hit_all,same_direction
+2-Deoxy-D-glucose,Pos,1.19,False,True,1.16234443575592,None,False,False,1.18543942156177,Pos,True,True,True
+2-Methylbutanal,Pos,0.23,False,True,0.240764465687158,Pos,True,True,0.249384699702882,Pos,True,True,True
+4-(2-Aminoethyl) benzenesulfonyl fluoride,Pos,0.53,False,True,0.508998677463093,Pos,True,True,0.116684270367765,None,False,False,True
+6-Carboxyhexanoate,Neg,0.58,True,True,0.592230559872852,Neg,True,True,0.745785407607539,Neg,True,True,True
+Allantoin,Pos/Neg,-0.4,True,True,-0.40226932635581303,Pos/Neg,True,True,-0.259297672688132,None,False,False,True
+Allose/galactose/gulose,Neg,-0.69,False,True,-0.687079927227399,Neg,True,True,-0.752837480973065,Neg,True,True,True
+Aminoadipate,Neg,-0.4,False,True,-0.400553208482773,Neg,True,True,-0.485478892504963,Neg,True,True,True
+Arginine,Pos/Neg,-0.31,False,True,-0.3190657980662195,Pos/Neg,True,True,-0.30216209616664347,Pos/Neg,True,True,True
+Asparagine,Pos/Neg,-0.31,True,True,-0.312620543120269,Pos/Neg,True,True,-0.27513538949884897,Pos/Neg,True,True,True
+Choline,Pos,-0.16,False,True,-0.162021644290138,None,False,False,-0.176788642151329,None,False,False,True
+Citrulline,Pos/Neg,-0.29,True,True,-0.2794271695889815,Neg,True,True,-0.245923354944281,Neg,True,True,True
+Deoxycarnitine,Pos,-0.3,True,True,-0.296419147700098,Pos,True,True,-0.278945163078964,Pos,True,True,True
+Galactose/gulose,Neg,-0.34,False,True,-0.334326418803768,Neg,True,False,-0.218877259013005,None,False,False,True
+Guanidinoacetate,Neg,-0.35,True,True,-0.340840175038183,None,False,False,-0.338181939509725,None,False,False,True
+Hexitol,Pos,1.22,False,True,1.1989178234458,None,False,True,1.19289600529082,Pos,True,True,True
+Hippurate,Pos/Neg,-0.92,True,True,-0.890806807812207,Neg,True,True,-0.8218727544852685,Pos/Neg,True,True,True
+Histidine,Pos/Neg,-0.27,True,True,-0.273155556211071,Pos/Neg,True,True,-0.23039919864265052,Pos/Neg,True,True,True
+Homoserine,Pos/Neg,-0.27,True,True,-0.26443319671348353,Pos/Neg,True,True,-0.22019384481621052,Pos/Neg,True,True,True
+Indoxyl sulfate,Neg,-0.48,True,True,-0.479283863760651,Neg,True,True,-0.47326339635674,Neg,True,False,True
+Kynurenate,Pos,-0.47,True,True,-0.46602807448631,Pos,True,True,-0.461333046264652,Pos,True,True,True
+L-Carnitine,Pos,-0.18,True,True,-0.179324032706965,None,False,False,-0.181661183201371,None,False,False,True
+Leucine,Neg,-0.25,False,True,-0.24148611814199,None,False,False,-0.184601679432132,None,False,False,True
+Lysine,Pos/Neg,-0.43,True,True,-0.42843299331830353,Pos/Neg,True,True,-0.37071537908630503,Pos/Neg,True,True,True
+Methionine,Neg,-0.5,True,True,-0.491335723489236,Neg,True,True,-0.475677858515959,Neg,True,True,True
+Methionine sulfoxide,Pos/Neg,-0.74,True,True,-0.7532248248039466,Pos/Neg,True,True,-0.7046964848537985,Pos/Neg,True,True,True
+N-Acetylasparagine,Neg,-0.48,True,True,-0.492901342695436,Neg,True,True,-0.451654096031356,Neg,True,False,True
+N-Acetylleucine,Pos,-0.4,False,True,-0.408106854068993,None,False,False,-0.206707754855851,None,False,False,True
+N-Acetylserine,Neg,-0.24,False,True,-0.233076672126986,Neg,True,True,-0.178724047740542,None,False,False,True
+N-Alpha-acetyllysine,Pos,-0.21,False,True,-0.209614831747284,None,False,False,-0.186075069902529,None,False,False,True
+N-Methylcaprolactam,Pos,0.29,True,True,0.299879430960423,Pos,True,True,0.456503507260416,Pos,True,True,True
+N-Methylglutamate,Neg,-0.52,False,True,-0.525738560141021,Neg,True,True,-0.492109772943673,Neg,True,True,True
+O-Propanoylcarnitine,Pos,-0.37,True,True,-0.364174201760573,Pos,True,True,-0.298008862571509,None,False,False,True
+Ornithine,Pos/Neg,-0.43,True,True,-0.42110324560479095,Pos/Neg,True,True,-0.38061862812500047,Pos/Neg,True,True,True
+Phenylalanine,Neg,-0.25,False,True,-0.253132711165622,Neg,True,True,-0.130635636750172,None,False,False,True
+SDMA,Pos,-0.2,True,True,-0.210289616022367,None,False,False,-0.163675169661424,None,False,False,True
+Serine,Neg,-0.2,True,True,-0.203570710593222,Neg,True,False,-0.137398477226607,None,False,False,True
+Tryptophan,Neg,-0.33,True,True,-0.323775821820657,None,False,False,-0.210020951037413,None,False,False,True
+Tyrosine,Neg,-0.41,False,True,-0.373870593417778,Neg,True,True,-0.345204519730868,None,False,False,True
+Valine,Neg,-0.34,True,True,-0.33934887953331,Neg,True,True,-0.267153070469038,Neg,True,True,True

@@ -1,0 +1,5 @@
+case,batch,injections,qc,samples,blanks,qc_fraction,first_qc_order,last_qc_order,largest_inter_qc_rank_gap,samples_outside_qc_range,batch_qc_count_allows_full,batch_qc_count_allows_oof
+WaveICA,Batch-1,217,25,192,0,0.1152073732718894,1,217,9.0,0,True,True
+WaveICA,Batch-2,217,25,192,0,0.1152073732718894,218,434,9.0,0,True,True
+WaveICA,Batch-3,208,24,184,0,0.11538461538461539,435,642,16.0,0,True,True
+WaveICA,Batch-4,87,11,76,0,0.12643678160919541,643,733,9.0,0,True,True

@@ -1,0 +1,8 @@
+method,rank,selected,eligible,implementation,status,role,auto_score,rle_alignment_change_score,variance_stabilization_score,qc_structure_change_score,sample_structure_score
+TIC,1,True,True,python,ok,production,0.644,0.632,0.5305,0.5,0.9764
+QUANTILE,2,False,True,python,ok,production,0.6414,0.7644,0.5213,0.3958,0.8826
+PQN,3,False,True,python,ok,production,0.6047,0.5497,0.4838,0.5,0.9732
+ROBUST_LOG_ONLY,4,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0
+VSN,5,False,True,python,ok,production,0.5906,0.3985,0.5808,0.5,0.9842
+MDFC,6,False,True,python,ok,production,0.5748,0.4329,0.5104,0.5,0.9593
+MEDIAN,7,False,True,python,ok,production,0.442,0.0,0.5,0.4834,0.9765

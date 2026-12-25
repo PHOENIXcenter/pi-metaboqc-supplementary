@@ -1,0 +1,17 @@
+{
+  "dataset": "Three-batch plasma data set",
+  "source_path_in_pi_metaboqc": "examples/tutorial_output/02_MV_Filtered/Missingness_Distribution_Diagnostics.csv",
+  "source_sha256": "0885efd7c8d6ef8b1a4563af19fbeddfe0ca8df742f0ba09516385edb7983a33",
+  "source_filter": {
+    "test": "truncated_KS",
+    "sample_type": "Sample",
+    "batch": "all_subjects"
+  },
+  "quantity": "n_missing",
+  "n_subject": 398,
+  "n_feature": 376,
+  "n_complete_features": 276,
+  "n_missing_features": 100,
+  "total_missing_cells": 13655,
+  "extraction": "Select rows with positive n_missing and sort n_missing ascending"
+}

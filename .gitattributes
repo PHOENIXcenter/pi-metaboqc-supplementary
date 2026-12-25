@@ -1,0 +1,5 @@
+# Preserve the original bytes covered by input and published-result SHA256 records.
+/data/** -text
+/*/inputs/** -text
+/*/outputs/** -text
+/*/environment/** -text

@@ -1,0 +1,2 @@
+batch,fit_scope,blocks,eligible_blocks,fitted_blocks_with_native_evidence,applied_blocks,partial_output_blocks,unsupported_passthrough_blocks,no_model_blocks,failed_output_blocks,no_observed_input_blocks,eligible_observed_cells,applied_observed_cells
+Batch-1,feature_batch,1351,1351,1351,1351,0,0,0,0,0,239127,239127

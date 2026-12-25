@@ -1,0 +1,20 @@
+{
+  "available": true,
+  "rpy2_version": "3.6.7",
+  "packages": {
+    "statTarget": {
+      "available": true,
+      "version": "1.40.0",
+      "warnings": [],
+      "path": "<R_USER_LIBRARY>/statTarget"
+    }
+  },
+  "r_version": "R version 4.5.2 (2025-10-31 ucrt)",
+  "r_home": "<R_HOME>",
+  "library_paths": [
+    "<R_PROJECT_LIBRARY>",
+    "<R_USER_LIBRARY>",
+    "<R_ARCHIVED_LIBRARY>",
+    "<R_HOME>/library"
+  ]
+}

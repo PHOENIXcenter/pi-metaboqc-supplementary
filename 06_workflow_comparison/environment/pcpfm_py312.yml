@@ -1,0 +1,8 @@
+name: pcpfm_py312
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - pip=26.3.1
+  - pip:
+      - ipykernel==7.2.0

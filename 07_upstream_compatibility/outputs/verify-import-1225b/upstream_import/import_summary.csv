@@ -1,0 +1,5 @@
+source,features,injections,unmapped_core_role,unregistered_batch,unregistered_order,nonmissing,missing,extra_check
+MS-DIAL,8689,22,0,22,0,191158,0,GNPS injection IDs matched
+MZmine 2,3443,22,0,22,22,75746,0,Missing row ID rejected
+XCMS,20733,213,100,0,0,4416129,0,Routine subset verified
+TidyMass,1000,8,0,8,0,4171,3829,R object matched

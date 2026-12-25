@@ -1,0 +1,121 @@
+protocol,method,seed,backend,phase,seconds,workers,estimator_n_jobs,rf_n_jobs,timing_scope,measurement_origin
+paired_public_full,SERRF,123,python,full,7.324687799962703,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,123,r,full,78.59104379999917,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,37,python,full,4.616389400034677,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,37,r,full,76.6621086000232,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,307,python,full,5.03681720001623,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,307,r,full,76.50010389997624,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,601,python,full,4.495671899989247,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,601,r,full,64.3019185999874,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,911,python,full,4.6029751999885775,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,SERRF,911,r,full,62.28507199999876,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,123,python,full,0.3228289000107907,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,123,r,full,0.5019539000350051,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,37,python,full,0.3083920000353828,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,37,r,full,0.4933623999822885,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,307,python,full,0.31356600002618507,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,307,r,full,0.48620929999742657,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,601,python,full,0.3062525000423193,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,601,r,full,0.4827646999619901,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,911,python,full,0.32487099996069446,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,RUV-III,911,r,full,0.52506940002786,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,123,python,full,0.4607293999288231,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,123,r,full,2.08619489998091,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,37,python,full,0.45851250004488975,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,37,r,full,1.971097300061956,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,307,python,full,0.45649480004794896,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,307,r,full,1.926810499979183,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,601,python,full,0.4540029000490904,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,601,r,full,1.9109820999437943,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,911,python,full,0.47322720009833574,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,WaveICA 2.0,911,r,full,1.5603667999384925,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,123,python,full,13.473937200033106,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,123,r,full,6.315589300007559,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,37,python,full,13.508265700016636,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,37,r,full,5.963049899961334,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,307,python,full,13.657175400003325,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,307,r,full,5.641535300004762,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,601,python,full,12.950923299998976,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,601,r,full,5.5553481000242755,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,911,python,full,12.84729469998274,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RLSC,911,r,full,6.219396799977403,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,123,python,full,0.7159077000105754,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,123,r,full,0.4016972999670543,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,37,python,full,0.684486799989827,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,37,r,full,0.3350936999777332,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,307,python,full,0.7338156999903731,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,307,r,full,0.3458075000089593,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,601,python,full,0.8792202000040561,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,601,r,full,0.3490192000172101,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,911,python,full,0.7155596999800764,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RSC,911,r,full,0.3545731999911368,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,123,python,full,3.69645190006122,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,123,r,full,7.894965199986473,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,37,python,full,3.6015501000219956,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,37,r,full,7.829892299952917,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,307,python,full,3.698031899984926,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,307,r,full,8.014325199997984,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,601,python,full,3.5893973000347614,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,601,r,full,7.5986665999516845,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,911,python,full,3.63357119995635,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rLOESS,911,r,full,7.692320599919185,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,123,python,full,8.902371699979994,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,123,r,full,4.428407799976412,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,37,python,full,8.917667600035202,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,37,r,full,4.460886400018353,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,307,python,full,8.513438099995255,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,307,r,full,4.578562999959104,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,601,python,full,8.469690800004173,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,601,r,full,4.457522400014568,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,911,python,full,8.613966300035827,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-rGAM,911,r,full,4.470895700040273,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,123,python,full,19.846519399958197,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,123,r,full,8.560265699983574,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,37,python,full,16.74306459998479,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,37,r,full,7.599482199992053,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,307,python,full,15.855647999967914,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,307,r,full,7.463781900005415,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,601,python,full,18.117463400005363,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,601,r,full,7.9579454000340775,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,911,python,full,20.020900400006212,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,MetaNorm-tGAM,911,r,full,8.652074600046035,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,123,python,full,2.199042099993676,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,123,r,full,17.32664049998857,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,37,python,full,0.40683970000827685,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,37,r,full,17.01759609999135,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,307,python,full,0.4222626999835484,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,307,r,full,17.446094900020398,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,601,python,full,0.40578450000612065,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,601,r,full,17.137446800014004,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,911,python,full,0.41894000000320375,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-SVR,911,r,full,17.732920100039337,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,123,python,full,45.601028300006874,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,123,r,full,58.715028500009794,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,37,python,full,45.68000870000105,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,37,r,full,58.51269759994466,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,307,python,full,49.35266099998262,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,307,r,full,66.39461260003736,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,601,python,full,50.99717220000457,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,601,r,full,66.53945049998583,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,911,python,full,49.57795090001309,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,TIGER,911,r,full,65.96474540000781,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,123,python,full,3.5634994999854825,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,123,r,full,5.327489999996033,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,37,python,full,2.4160474999807775,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,37,r,full,4.622035699954722,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,307,python,full,2.441362700017635,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,307,r,full,4.647495699988212,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,601,python,full,2.385929899988696,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,601,r,full,4.567120899970178,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,911,python,full,2.409049900015816,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,QC-RFSC,911,r,full,4.889886300021317,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,123,python,full,0.3547811000025831,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,123,r,full,0.14778100000694394,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,37,python,full,0.36338970001088455,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,37,r,full,0.14413919998332858,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,307,python,full,0.35421710001537576,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,307,r,full,0.15441429999191314,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,601,python,full,0.3811828999896534,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,601,r,full,0.15675680001731962,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,911,python,full,0.37903300003381446,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current
+paired_public_full,Cubic spline correction,911,r,full,0.15294859994901344,8,8,,"required preparation, Full fit, prediction and restoration; no OOF/scoring",current

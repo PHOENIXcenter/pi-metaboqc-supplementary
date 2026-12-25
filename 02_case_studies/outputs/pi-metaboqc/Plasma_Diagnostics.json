@@ -1,0 +1,274 @@
+{
+  "source_sha256": "3ca0eda8b85e3bfbc926c59e65a8163d5b42101c367854f8f2071f212e1e8141",
+  "resolved_config": {
+    "FeatureFilter": {
+      "mv_group_tol": 0.5,
+      "mnar_group_mv_tol": 0.8,
+      "mnar_qc_mv_tol": 0.2,
+      "blank_qc_ratio_tol": 0.2,
+      "qc_rsd_tol": 0.3,
+      "mnar_intensity_pct": 0.1
+    },
+    "QualityAssessor": {
+      "corr_method": "Spearman",
+      "scaling_method": "Auto-scaling"
+    }
+  },
+  "qa_metrics": {
+    "raw_dataset": {
+      "rsd_distribution": {
+        "qc": {
+          "0-10%": 0,
+          "10-20%": 144,
+          "20-30%": 92,
+          ">30%": 139
+        },
+        "actual": {
+          "0-10%": 0,
+          "10-20%": 6,
+          "20-30%": 32,
+          ">30%": 338
+        }
+      },
+      "rsd_evaluation": {
+        "qc": {
+          "valid_feature_count": 375
+        },
+        "actual": {
+          "valid_feature_count": 376
+        }
+      },
+      "correlation": {
+        "sample_level": {
+          "inner_batch_median": 0.9707447127466466,
+          "cross_batch_median": 0.9318417041556805
+        }
+      }
+    },
+    "high_mv_feature_filtering": {
+      "rsd_distribution": {
+        "qc": {
+          "0-10%": 0,
+          "10-20%": 132,
+          "20-30%": 80,
+          ">30%": 134
+        },
+        "actual": {
+          "0-10%": 0,
+          "10-20%": 6,
+          "20-30%": 32,
+          ">30%": 308
+        }
+      },
+      "rsd_evaluation": {
+        "qc": {
+          "valid_feature_count": 346
+        },
+        "actual": {
+          "valid_feature_count": 346
+        }
+      },
+      "correlation": {
+        "sample_level": {
+          "inner_batch_median": 0.9707827753641313,
+          "cross_batch_median": 0.9314649640439145
+        }
+      }
+    },
+    "global_correction": {
+      "rsd_distribution": {
+        "qc": {
+          "0-10%": 239,
+          "10-20%": 52,
+          "20-30%": 25,
+          ">30%": 30
+        },
+        "actual": {
+          "0-10%": 2,
+          "10-20%": 29,
+          "20-30%": 31,
+          ">30%": 284
+        }
+      },
+      "rsd_evaluation": {
+        "qc": {
+          "valid_feature_count": 346
+        },
+        "actual": {
+          "valid_feature_count": 346
+        }
+      },
+      "correlation": {
+        "sample_level": {
+          "inner_batch_median": 0.9817395741047914,
+          "cross_batch_median": 0.9792714728996577
+        }
+      }
+    },
+    "low_quality_feature_filtering": {
+      "rsd_distribution": {
+        "qc": {
+          "0-10%": 198,
+          "10-20%": 33,
+          "20-30%": 19,
+          ">30%": 0
+        },
+        "actual": {
+          "0-10%": 0,
+          "10-20%": 15,
+          "20-30%": 25,
+          ">30%": 210
+        }
+      },
+      "rsd_evaluation": {
+        "qc": {
+          "valid_feature_count": 250
+        },
+        "actual": {
+          "valid_feature_count": 250
+        }
+      },
+      "correlation": {
+        "sample_level": {
+          "inner_batch_median": 0.9978808150634777,
+          "cross_batch_median": 0.9979128262271715
+        }
+      }
+    },
+    "missing_value_imputation": {
+      "rsd_distribution": {
+        "qc": {
+          "0-10%": 198,
+          "10-20%": 36,
+          "20-30%": 16,
+          ">30%": 0
+        },
+        "actual": {
+          "0-10%": 0,
+          "10-20%": 15,
+          "20-30%": 26,
+          ">30%": 209
+        }
+      },
+      "rsd_evaluation": {
+        "qc": {
+          "valid_feature_count": 250
+        },
+        "actual": {
+          "valid_feature_count": 250
+        }
+      },
+      "correlation": {
+        "sample_level": {
+          "inner_batch_median": 0.9978441895070321,
+          "cross_batch_median": 0.9978883502136034
+        }
+      }
+    },
+    "normalization": {
+      "rsd_distribution": {
+        "qc": {
+          "0-10%": 198,
+          "10-20%": 36,
+          "20-30%": 16,
+          ">30%": 0
+        },
+        "actual": {
+          "0-10%": 0,
+          "10-20%": 15,
+          "20-30%": 30,
+          ">30%": 205
+        }
+      },
+      "rsd_evaluation": {
+        "qc": {
+          "valid_feature_count": 250,
+          "evaluation_scale": "inverse log2 intensity"
+        },
+        "actual": {
+          "valid_feature_count": 250
+        }
+      },
+      "correlation": {
+        "sample_level": {
+          "inner_batch_median": 0.9978441895070321,
+          "cross_batch_median": 0.9978883502136034
+        }
+      },
+      "pca": {
+        "relative_dispersion": 0.005108129400449154,
+        "batch_silhouette": -0.08648331497752973,
+        "pc1_variance": 0.13442427341229973,
+        "pc2_variance": 0.09024490984310753
+      }
+    }
+  },
+  "correction": {
+    "method": "TIGER",
+    "median_qc_rsd_improvement_score": 0.7717135602294164,
+    "featurewise_qc_rsd_improvement_score": 0.7364623991462068,
+    "technical_precision_score": 0.7540879796878116,
+    "d_ratio_baseline_median": 44.77575965304645,
+    "d_ratio_current_full_median": 11.004292293298068,
+    "final_rsd_full": 0.05489639418536975,
+    "d_ratio_preservation_score": 0.675775474547376,
+    "qc_performance_score": 0.7149317271175938,
+    "heldout_qc_gain_score": 0.21074018475732703,
+    "oof_consistency_score": 0.669542268917106,
+    "validation": {
+      "effective_folds_by_batch": [
+        3,
+        3,
+        3
+      ],
+      "qc_support_policy": {
+        "min_qc_for_correction": 4,
+        "min_qc_for_oof": 5,
+        "min_distinct_orders": 4,
+        "min_qc_for_metric": 3,
+        "min_subject_for_d_ratio": 3
+      },
+      "score_feature_support_count": 345,
+      "d_ratio_support_count": 345,
+      "support_sha256": "ac121364fa281139185106e29a808cebfd8ca524d1bd5ffc09aaaa7ca2a7a1f9",
+      "excluded_pairs": [
+        [
+          "Feat-176",
+          "B1"
+        ],
+        [
+          "Feat-217",
+          "B1"
+        ],
+        [
+          "Feat-282",
+          "B1"
+        ],
+        [
+          "Feat-217",
+          "B2"
+        ],
+        [
+          "Feat-334",
+          "B2"
+        ],
+        [
+          "Feat-345",
+          "B2"
+        ],
+        [
+          "Feat-217",
+          "B3"
+        ]
+      ]
+    },
+    "heldout_qc_gain": {
+      "expected_unit_count": 3079,
+      "records_sha256": "09bb549fcd48ec5eed80176aa8c20822a5863a4dd1a54e0c76a49c31e644f11a"
+    },
+    "oof_constraint": {
+      "expected_feature_count": 345,
+      "records_sha256": "47d537a7eeb9885e874139375fc019129d1ec90498fa83955ff11aa62827085a"
+    }
+  }
+}

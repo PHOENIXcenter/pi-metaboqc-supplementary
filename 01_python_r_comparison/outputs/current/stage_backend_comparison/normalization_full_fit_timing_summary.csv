@@ -1,0 +1,2 @@
+protocol,method,timing_scope,workers,paired_seeds,python_mean_seconds,r_mean_seconds,geometric_python_over_r,python_over_r_ci95_lower,python_over_r_ci95_upper
+paired_public_full,VSN,"required preparation, normalization fit and transform; no scoring/plots",8,5,0.22449157999362795,0.5304511399939656,0.41755828914750603,0.31802655890660225,0.5482401389218459

@@ -1,0 +1,9 @@
+﻿stage,group,records,hits,names,names_hit
+raw,Table II,50,50,40,40
+raw,All retained names,505,109,431,96
+corr,Table II,50,34,40,29
+corr,All retained names,505,81,431,74
+imp,Table II,50,33,40,28
+imp,All retained names,505,78,431,71
+final,Table II,50,45,40,36
+final,All retained names,505,113,431,99

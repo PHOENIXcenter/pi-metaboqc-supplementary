@@ -1,0 +1,46 @@
+{
+  "version": "1.6.0",
+  "core_source_sha256": "a32a8b8d51628f3f77f8202ee5d22fb70f6b11de9944d8455521336234b138d4",
+  "core_python_files": 160,
+  "core_source": "pimqc",
+  "python_version": "3.13.13",
+  "pandas": "2.3.3",
+  "numpy": "2.4.4",
+  "input_sha256": {
+    "project_intensity.csv": "b0d324098b73987fbe3a36509793d2a0360e09357ae9a27bf7fe3c6ad561c4f4",
+    "project_meta.csv": "d59787a13fee0f4a551a3139d612e2f618103483883fe6e9ebefcd317c53cb09",
+    "pipeline_parameters.toml": "e223a1f5fb0efe4d0a29852afc35825f68773abd629a17a9a098731dbcdcf038",
+    "pipeline_parameters.advanced.toml": "27721f1cdb0f967a9c68cba4e0b94c02f9865d6ac261991e0ce11f8e7544a924"
+  },
+  "case_directory": "..\\data\\processed\\pi-metaboqc",
+  "declared_controls_present": [
+    "CA-d4",
+    "CDCA-d4",
+    "Choline-d4",
+    "Phenylalanine-d5",
+    "Carnitine C10:0-d3"
+  ],
+  "methods": [
+    "Raw",
+    "Cubic spline correction",
+    "RUV-III (leave one out)"
+  ],
+  "settings": {
+    "spline_scope": "global",
+    "spline_spar_range": [
+      0.5,
+      1.5
+    ],
+    "ruv_k": 1,
+    "implementation": "python",
+    "n_jobs": 8,
+    "global_seed": 123
+  },
+  "sample_role_counts": {
+    "Sample": 398,
+    "QC": 44,
+    "Blank": 24
+  },
+  "sample_spline_factor_mutation_test": "allclose, rtol=1e-9",
+  "total_batches": 3
+}

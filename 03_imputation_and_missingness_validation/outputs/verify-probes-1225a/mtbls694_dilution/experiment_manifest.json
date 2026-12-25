@@ -1,0 +1,28 @@
+{
+  "section": "03_imputation_and_missingness_validation",
+  "task": "mtbls694_dilution",
+  "run_id": "verify-probes-1225a",
+  "requested_id": "verify-probes-1225a",
+  "identity": {
+    "files": {
+      "03_imputation_and_missingness_validation/scripts/imputation_experiments.py": "c8291da7003da3c55e1f3329088c3da734db4cd35d05e8ea4344d02a3f7c5d2f",
+      "07_upstream_compatibility/inputs/xcms/mtbls694/DEVSET U RPOS Basic CSV.csv": "3fd796d2feaaa3ebd0120fe49ea6a4bba5aee2d621580a8a8e6e48aaaaf1a4bd",
+      "07_upstream_compatibility/inputs/xcms/mtbls694/DEVSET U RPOS xcms.csv": "8b3ac2f23644b5f54b194339ed8e132fd1202cffe5628af8359e070c53b05cc0",
+      "07_upstream_compatibility/inputs/xcms/mtbls694/source.json": "e966b6e272eb6d6dd51aa711b099b3f3ef39e58baf5098396d09f34fdea1841d"
+    },
+    "settings": {}
+  },
+  "files": {
+    "dilution_summary.csv": "0fbd1fbecb15d739f9d98070c74cfc9fa644358954d0f129f1004c02e1a71ad9",
+    "feature_dilution_detection.csv.gz": "6cc82222aef6f328bf2903ce76258f1f6b18c16e1892c4f8cba3be66f189f8fd",
+    "injections.csv": "80e2ad6027f60f5bfe50053d6fa3240bfabf72fa71a3ea276c164867adf0e53d",
+    "source_and_counts.json": "438a993612358abf43b47790c06d8bbaa1d4c1530c68af9d9f6a44d23f164dd3"
+  },
+  "created_utc": "2026-12-25T05:11:43.978914+00:00",
+  "required": [
+    "dilution_summary.csv",
+    "source_and_counts.json",
+    "feature_dilution_detection.csv.gz",
+    "injections.csv"
+  ]
+}

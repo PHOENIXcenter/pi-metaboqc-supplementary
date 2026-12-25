@@ -1,0 +1,235 @@
+% π-MetaboQC workflow and AUTO scoring. Numerical engines are documented separately.
+\documentclass[11pt]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,array,booktabs}
+\usepackage{float,algorithm,algpseudocode}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\algrenewcommand\algorithmicrequire{\textbf{Input}}
+\algrenewcommand\algorithmicensure{\textbf{Output}}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\med}{\operatorname{median}}
+\newcommand{\mean}{\operatorname{mean}}
+\newcommand{\sd}{\operatorname{SD}}
+\newcommand{\Auto}[1]{S_m^{\mathrm{#1}}}
+\begin{document}
+\section*{Supplementary algorithms for $\pi$-MetaboQC}
+The algorithms specify the workflow, missing-value decisions and the default
+automated method selection profiles. Candidate methods and numerical settings
+are supplied by the configuration. The Supporting Information gives the full
+scoring terms and the study-specific settings. A fixed-method request bypasses candidate ranking.
+
+\subsection*{Notation and aggregation}
+\begin{tabular}{@{}p{0.22\linewidth}p{0.74\linewidth}@{}}
+\toprule
+Symbol & Meaning\\
+\midrule
+$i,j,b,f,m,k$ & Feature, injection, batch, validation fold, candidate method and score component, respectively.\\
+$X=(x_{ij})$ & Feature-by-injection matrix. Subscripts specify indices. Upright superscripts identify a stage, reference, or fit/evaluation mode. A numeric exponent denotes a power.\\
+$\mathcal Q_b,\mathcal S_b$ & QC and study-sample injection sets for batch $b$. Blanks have a separate role.\\
+$\mathcal Q_{bf}^{\mathrm{eval}},\ \mathcal Q_{bf}^{\mathrm{fit}}$
+ & QC evaluation and training injections in fold $f$ of batch $b$. A QC reserved for training belongs only to the latter set.\\
+$\mathcal M^{\mathrm{orig}},\ \mathcal M^{\mathrm{corr}},\ \mathcal M^{\mathrm{mask}}$
+ & Original gaps, gaps introduced by correction, and observed entries deliberately hidden for benchmarking, respectively.\\
+$X_m^{\mathrm{Full}},\ X_m^{\mathrm{OOF}}$
+ & Output from the complete eligible fit and QC output from held-out fold predictions, respectively.\\
+$m=0$ & Stage-specific reference where used in scoring.\\
+\bottomrule
+\end{tabular}
+
+Let $\mathcal K$ be the set of positively weighted components supported by the
+input or reference. For candidate $m$, an unavailable value in a supported
+component contributes zero. The applicable weights are shared across candidates.
+\[
+ W_m(\mathcal K)=
+ \frac{\sum_{k\in\mathcal K}w_k\widetilde{s}_{m,k}}
+      {\sum_{k\in\mathcal K}w_k},\qquad
+ \widetilde{s}_{m,k}=
+ \begin{cases}s_{m,k},&s_{m,k}\text{ is finite},\\0,&\text{otherwise}.\end{cases}
+\]
+If there is no positively weighted supported component, the score is unavailable. Eligibility also
+requires a usable output and the stage-specific evidence described below. The
+displayed weighted sums assume all listed components are supported.
+For a positive reference $a$ and a lower-is-better endpoint $y$,
+$I(a,y)=\clip((a-y)/a,0,1)$, where $\clip(z,l,u)=\min(u,\max(l,z))$.
+Zero-reference and unavailable values are handled by the endpoint's support rules.
+Signed change used in normalization is defined separately.
+
+\clearpage
+\subsection*{Workflow and feature screening}
+\begin{algorithm}[H]
+\begin{algorithmic}[1]
+\Require Matrix $X^{\mathrm{raw}}$, aligned feature and injection metadata, and configuration.
+\Ensure Final matrix with scale metadata, decision records, and a quality report.
+\State Validate identities and the sample roles, batches and injection order required by the configured steps.
+\State Screen QC and study injections for excessive missingness. Retain blanks for applicable checks.
+\State Apply the missingness screen and record feature routes.
+\State Run signal correction. Preserve original gaps and record any new gaps separately.
+\State Apply the Blank/QC ratio check on the corrected matrix where blank data are available.
+\State Apply the QC-RSD check to both routes under the evaluation policy. If the metric is undefined for a rescued feature, flag its precision as unverified. Apply the quality-only check when route labels are absent.
+\State Run imputation and normalization.
+\State Export the retained matrices, stage comparisons, selection results and reason-specific audit records.
+\end{algorithmic}
+\end{algorithm}
+
+\clearpage
+\subsection*{Missingness screen and imputation actions}
+\begin{algorithm}[H]
+\begin{algorithmic}[1]
+\Require Sample-screened matrix, study-group and QC metadata, and configured screening thresholds.
+\Ensure Feature-screening labels and a separate action for each eligible nonblank gap.
+\If{feature missingness screening applies}
+  \For{each feature $i$}
+    \State Compute global and QC missing fractions, QC median intensity, and group-specific missing fractions where groups are available.
+    \State Check global eligibility. Evaluate group-pattern rescue and low-QC-intensity rescue under the applicable thresholds.
+    \State Apply the configured batch detection gate. Assign S-route to eligible rescued features and R-route to other features passing the base screen. Exclude the remainder.
+    \State Record evaluable KS and Cucconi results as annotations under the role-aware policy.
+  \EndFor
+\EndIf
+\For{each gap $(i,j)$ remaining after quality screening}
+  \State Record whether $(i,j)\in\mathcal M^{\mathrm{orig}}$ or $\mathcal M^{\mathrm{corr}}$.
+  \State Under the role-aware policy, retain missing entries without donor support in the relevant role or without support in the target study group.
+  \State Route supported correction-induced gaps to reconstruction.
+  \State For original gaps with documented censoring, apply the configured censoring method (e.g., QRILC) if the local data support it. Otherwise retain the gap.
+  \State Route other supported gaps to reconstruction. Record the action and reason.
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+Feature routes are operational screening labels. Cell actions use separate
+evidence and can differ within a feature. The configured screening policy can also exempt rescued features from the QC-RSD check. The three-batch plasma example used the evaluation policy and did
+not supply independent censoring evidence to the role-aware imputation policy.
+
+\clearpage
+\subsection*{Automated signal correction}
+\begin{algorithm}[H]
+\begin{algorithmic}[1]
+\Require Retained intensities, roles, batches, injection order, and configured candidates.
+\Ensure Selected Full matrix and the correction scorecard.
+\State Fix the evaluation domain from positive finite input cells and the declared support rules.
+\State Construct one shared QC fold plan. In batch $b$ and fold $f$, use
+  $\mathcal Q_{bf}^{\mathrm{fit}}=\mathcal Q_b\setminus\mathcal Q_{bf}^{\mathrm{eval}}$.
+  If configured, keep the boundary QCs in training only.
+\State Use the Full-only profile for the candidate pool if the input and shared plan cannot support held-out evaluation.
+\For{each candidate $m$}
+  \State Fit $X_m^{\mathrm{Full}}$ on its complete eligible input.
+  \If{the shared held-out profile applies}
+    \State For each fold $f$, exclude $\bigcup_b\mathcal Q_{bf}^{\mathrm{eval}}$ from fitting and method-specific reference estimation. Apply the fitted correction to the withheld intensities and assemble $X_m^{\mathrm{OOF}}$.
+  \EndIf
+  \State Calculate Full-fit QC performance $F_m$ and study-sample structure preservation $H_m^{\mathrm{corr}}$ on their defined supports.
+  \State Under the held-out profile, calculate held-out QC gain $L_m$ and paired Full/OOF agreement $A_m$. Audit missing or unsupported outputs.
+  \State For eligible candidates, combine the applicable components using
+  \[
+   \Auto{corr}=0.40F_m+0.20L_m+0.20A_m+0.20H_m^{\mathrm{corr}},
+   \qquad
+   \Auto{Full}=(4F_m+2H_m^{\mathrm{corr}})/6.
+  \]
+\EndFor
+\State Rank eligible methods within the active profile by the unrounded score and the documented tie rules. Deliver $X_m^{\mathrm{Full}}$ for the selected method. Record the selection basis, prediction coverage and fit provenance.
+\end{algorithmic}
+\end{algorithm}
+
+\textbf{Full-fit QC performance.}
+For an eligible QC set, $\mathrm{RSD}_{i,\mathrm{QC}}=\sd(x_{ij})/\mean(x_{ij})$
+over its injections $j$. The D-ratio is $D_i=100s_{i,\mathrm{QC}}/
+\sqrt{s_{i,\mathrm{QC}}^2+s_{i,\mathrm{Study}}^2}$, with sample standard deviations.
+$F_m$ averages the QC-RSD and D-ratio improvement scores with equal weight.
+The QC-RSD term averages the improvement in the median QC-RSD and the
+5th--95th percentile winsorized feature-wise improvement. For the median term,
+an incomplete feature retains its baseline metric for scoring purposes.
+
+\textbf{Held-out QC gain and agreement.}
+Within each eligible $(i,b,f)$ unit, calculate $I$ from the raw and corrected
+RSDs of the same held-out QCs. Use zero gain for incomplete required predictions.
+Average the unit gains first over folds, then over batches and finally over
+features. For $A_m$, pool the paired Full and OOF QC positions across eligible batches and folds. Use the same Full study-sample intensities for both D-ratios. For the informative
+metric pair $(a,y)$, agreement is $1-|a-y|/(a+y)$. Average the two agreements
+per feature and divide their sum by the number of features expected from the
+input support. A candidate-specific OOF failure does not change the shared profile.
+For TIGER, each fit estimates the common intensity target across the training QCs and fits a forest ensemble within each batch. The pooled target is estimated again for every fold.
+
+\clearpage
+\subsection*{Automated selection of a reconstruction method}
+\begin{algorithm}[H]
+\begin{algorithmic}[1]
+\Require Quality-screened intensities and cell actions from the missingness screen.
+\Ensure Imputed matrix and the benchmarking and delivery audit.
+\State Use $\log_2(1+x_{ij})$ in the imputation fit and benchmark. Use supported, observed cells to construct one shared artificial mask $\mathcal M^{\mathrm{mask}}$.
+\State Build the masked training matrix. Define reference $m=0$ by half its minimum positive linear intensity, converted to the benchmark scale.
+\For{each reconstruction candidate $m$}
+  \State Fit using the masked training values. Evaluate predictions on the shared masked cells, using the configured delivery policy. In complete-output benchmarking, require a valid prediction at every masked position.
+  \State Calculate total NRMSE, Jensen--Shannon distance and normalized Wasserstein-1 distance on the shared cells. Compute $H_m^{\mathrm{imp}}$ using study-sample columns.
+  \State Set $R_m=I(E_0,E_m)$, where $E_m$ is total NRMSE. Set $Q_m$ to the equally weighted improvements of the two distribution distances.
+  \State For eligible outputs calculate
+  $\Auto{imp}=0.40R_m+0.40Q_m+0.20H_m^{\mathrm{imp}}$.
+\EndFor
+\State Rank by AUTO score, then lower total NRMSE and method name on exact ties. Refit the top-ranked method on the original observed data for complete delivery, then apply its completion rules. The retain-missing policy can try lower-ranked candidates if a fit fails. Log any fallback.
+\State Fit the configured censoring method to observed target-role data for the corresponding gaps. Preserve observed values and retain unsupported gaps or apply the configured exclusion policy. Report original and generated gaps separately.
+\end{algorithmic}
+\end{algorithm}
+
+The imputation benchmark can mask QC and study-sample entries. The default mask samples within batch and role subject to training support. If $z_{ij}$ is
+the transformed truth and $\widehat z_{ij,m}$ is the delivered prediction,
+\[
+ E_m =
+ \frac{\sqrt{|\mathcal M^{\mathrm{mask}}|^{-1}
+       \sum_{(i,j)\in\mathcal M^{\mathrm{mask}}}
+       (\widehat z_{ij,m}-z_{ij})^2}}
+      {\max_{(i,j)\in\mathcal M^{\mathrm{mask}}}z_{ij}
+        -\min_{(i,j)\in\mathcal M^{\mathrm{mask}}}z_{ij}} .
+\]
+The measure requires at least two paired cells and a non-negligible truth
+range. For normalized Wasserstein-1, the truth IQR sets the scale, with the
+truth range used if the IQR is too small. Low-abundance NRMSE and prediction
+coverage are reported as diagnostics. A separate mask-sensitivity comparison
+can use within-feature median imputation as its comparator.
+
+\clearpage
+\subsection*{Automated normalization}
+\begin{algorithm}[H]
+\begin{algorithmic}[1]
+\Require Imputed input, QC pools and study-sample roles, and configured candidates.
+\Ensure Selected normalized matrix, scale metadata and normalization scorecard.
+\State Establish the robust-log-only reference ($m=0$) and the common log-like evaluation view.
+\For{each candidate $m$}
+  \State Apply the candidate and check the output domain, sample and feature identities, and reported scale.
+  \State Calculate $u_{m,P}$ from QC RLE center offset and spread relative to training QC references. Weight the two changes $3{:}2$.
+  \State Calculate $u_{m,V}$ from median QC dispersion and absolute mean--dispersion Spearman correlation. Weight their changes $3{:}1$.
+  \State Calculate $u_{m,C}$ from median QC-to-centroid and pairwise QC distances. Weight their changes $2{:}1$.
+  \State For $k\in\{P,V,C\}$, set $s_{m,k}=0.5+0.5\clip(u_{m,k}-u_{0,k},-1,1)$ on reference-supported components.
+  \State Calculate study-sample structure preservation $H_m^{\mathrm{norm}}$ on its absolute $[0,1]$ scale.
+  \State For eligible candidates use
+  $\Auto{norm}=0.30s_{m,P}+0.30s_{m,V}+0.20s_{m,C}+0.20H_m^{\mathrm{norm}}$.
+\EndFor
+\State Rank eligible candidates using the score and the configured implementation's tie order. Return the selected output and its evaluation and scale records.
+\end{algorithmic}
+\end{algorithm}
+
+The $u_{m,k}$ are composite signed changes of lower-is-better metrics, with
+configured small-change thresholds applied before aggregation. The reference
+has a score of $0.5$ in each supported QC change component. The total also
+includes the absolute structure-preservation term.
+
+\subsection*{Shared study-sample structure term}
+For each paired study-sample geometry before and after a stage, center and
+scale each retained feature separately by its median and $1.4826$ times its
+median absolute deviation in each matrix. Use the same feature and sample
+identities. Set remaining missing standardized entries to zero for the
+geometry calculation only. Compute pairwise Euclidean distances divided by
+the square root of the number of features used. The score is
+\[
+ H=0.50T+0.25B+0.25G,\qquad
+ B=\clip\!\bigl(\rho_{\mathrm{Spearman}}(d^{\mathrm{in}},d^{\mathrm{out}}),0,1\bigr),
+ \qquad
+ G=\tfrac12\bigl(e^{-|\ell|/\tau_\ell}+e^{-\delta/\tau_\delta}\bigr).
+\]
+Here $T$ measures neighborhood trustworthiness using the input ranks of new
+neighbors, $B$ measures pairwise distance rank preservation, $\ell$ is the median
+of the sample-wise median log distance ratios, and $\delta$ is the median
+absolute relative distance change. Correction compares input and Full study
+samples, imputation uses the masked benchmark's study-sample geometry and
+normalization uses the study samples in the declared log-like views.
+\end{document}

@@ -1,0 +1,238 @@
+{
+  "dataset": "demo",
+  "arm": "notame",
+  "scenario": "base",
+  "source_commit": "d4e59e4937a1bac857e58ff2216b8186bc36d54b",
+  "final_scale": "linear",
+  "corrected_scale": "linear",
+  "manifest": {
+    "dataset": "demo",
+    "scenario": "base",
+    "analysis": "native full-data workflow comparison",
+    "blank_samples_preserved_for_native_workflow_filtering": 24,
+    "sample_type_counts": {
+      "Sample": 398,
+      "QC": 44,
+      "Blank": 24
+    },
+    "blank_handling": "Preserve Blank in shared input; each workflow applies its native blank feature filter.",
+    "nonpositive_values_as_missing": true,
+    "shape": [
+      376,
+      466
+    ],
+    "features": 376,
+    "samples": 466,
+    "qc_samples": 44,
+    "study_samples": 398,
+    "blank_samples": 24,
+    "matrix_sha256": "4fd9cd6fb91bc45c00218edb1c485ec6b08c25281a5c973c6a10a887b6ff94a4",
+    "folds_sha256": "2ddce7191e14e965db1d6059279f16904129da0f05cc7e856466b2cc117c9e33",
+    "qc_fold_options": {
+      "cv_folds": 3,
+      "random_state": 123,
+      "strategy": "random",
+      "reserve_boundary_anchors": false,
+      "min_heldout_qc": 3
+    },
+    "qc_support_policy": {
+      "min_qc_for_correction": 4,
+      "min_qc_for_oof": 5,
+      "min_distinct_orders": 4,
+      "min_qc_for_metric": 3,
+      "min_subject_for_d_ratio": 3
+    },
+    "metadata_sha256": "ce274688677200d900b144a2061c3deadcdcbbb6842ba2398c8ec5b2badccf33",
+    "source_matrix_sha256": "b0d324098b73987fbe3a36509793d2a0360e09357ae9a27bf7fe3c6ad561c4f4",
+    "source_metadata_sha256": "d59787a13fee0f4a551a3139d612e2f618103483883fe6e9ebefcd317c53cb09",
+    "original_missing": 17899,
+    "batch_role_counts": [
+      {
+        "Batch": "B1",
+        "Sample Type": "Blank",
+        "n": 8
+      },
+      {
+        "Batch": "B1",
+        "Sample Type": "QC",
+        "n": 14
+      },
+      {
+        "Batch": "B1",
+        "Sample Type": "Sample",
+        "n": 132
+      },
+      {
+        "Batch": "B2",
+        "Sample Type": "Blank",
+        "n": 8
+      },
+      {
+        "Batch": "B2",
+        "Sample Type": "QC",
+        "n": 14
+      },
+      {
+        "Batch": "B2",
+        "Sample Type": "Sample",
+        "n": 133
+      },
+      {
+        "Batch": "B3",
+        "Sample Type": "Blank",
+        "n": 8
+      },
+      {
+        "Batch": "B3",
+        "Sample Type": "QC",
+        "n": 16
+      },
+      {
+        "Batch": "B3",
+        "Sample Type": "Sample",
+        "n": 133
+      }
+    ]
+  },
+  "fit_identity": {
+    "worker_sha256": "0bdebc719fac41377d6c8aab37330e3f86b66c36ea624989156d15b30a41388b",
+    "runtime_helper_sha256": "70dbb274f267d0e6da2e6b04812df166dcdc426027770f6198ec23e82b952fcd",
+    "runtime": {
+      "R": "R version 4.5.2 (2025-10-31 ucrt)",
+      "platform": "x86_64-w64-mingw32",
+      "declared_packages": [
+        "notame",
+        "missForest",
+        "ranger",
+        "BiocParallel",
+        "jsonlite",
+        "digest",
+        "data.table",
+        "S4Vectors",
+        "SummarizedExperiment"
+      ],
+      "packages": {
+        "Biobase": "2.70.0",
+        "BiocGenerics": "0.56.0",
+        "BiocParallel": "1.44.0",
+        "DelayedArray": "0.36.0",
+        "GenomicRanges": "1.62.1",
+        "IRanges": "2.44.0",
+        "Matrix": "1.7.5",
+        "MatrixGenerics": "1.22.0",
+        "R6": "2.6.1",
+        "RColorBrewer": "1.1.3",
+        "Rcpp": "1.1.2",
+        "Rdpack": "2.6.6",
+        "S4Arrays": "1.10.1",
+        "S4Vectors": "0.48.0",
+        "S7": "0.2.2",
+        "Seqinfo": "1.0.0",
+        "SparseArray": "1.10.9",
+        "SummarizedExperiment": "1.40.0",
+        "XVector": "0.50.0",
+        "abind": "1.4.8",
+        "base": "4.5.2",
+        "cli": "3.6.6",
+        "codetools": "0.2.20",
+        "compiler": "4.5.2",
+        "data.table": "1.18.6.1",
+        "datasets": "4.5.2",
+        "digest": "0.6.39",
+        "doRNG": "1.8.6.3",
+        "dplyr": "1.2.1",
+        "farver": "2.1.2",
+        "foreach": "1.5.2",
+        "generics": "0.1.4",
+        "ggplot2": "4.0.3",
+        "glue": "1.8.1",
+        "grDevices": "4.5.2",
+        "graphics": "4.5.2",
+        "grid": "4.5.2",
+        "gtable": "0.3.6",
+        "iterators": "1.0.14",
+        "itertools": "0.1.3",
+        "jsonlite": "2.0.0",
+        "lattice": "0.22.9",
+        "lifecycle": "1.0.5",
+        "magrittr": "2.0.5",
+        "matrixStats": "1.5.0",
+        "methods": "4.5.2",
+        "missForest": "1.6.1",
+        "notame": "1.4.0",
+        "parallel": "4.5.2",
+        "pillar": "1.11.1",
+        "pkgconfig": "2.0.3",
+        "randomForest": "4.7.1.2",
+        "ranger": "0.18.0",
+        "rbibutils": "2.4.1",
+        "rlang": "1.3.0",
+        "rngtools": "1.5.2",
+        "scales": "1.4.0",
+        "stats": "4.5.2",
+        "stats4": "4.5.2",
+        "tibble": "3.3.1",
+        "tidyselect": "1.2.1",
+        "tools": "4.5.2",
+        "utils": "4.5.2",
+        "vctrs": "0.7.3",
+        "viridisLite": "0.4.3"
+      }
+    },
+    "manifest_sha256": "fef5163832e2b1c0923c5c9ca4e78cce8fd91921d6090ba7cce1e1294bbad86a",
+    "seed": 2024,
+    "jobs": 8,
+    "R": "R version 4.5.2 (2025-10-31 ucrt)",
+    "packages": {
+      "notame": {
+        "version": "1.4.0",
+        "files": {
+          "R/notame.rdb": "a9bd8592273c69ec281806bb78a69daf1f7d48935f226049f3468267a6edea82",
+          "R/notame.rdx": "19492db9efa09c97b06864150d4d5f0b94bb389f3d52dd2b06bc9c5e8054fdaa"
+        }
+      },
+      "missForest": {
+        "version": "1.6.1",
+        "files": {
+          "R/missForest.rdb": "bb7553646de91503aa5c2557d8c9e8a85b7ebe5d509da0b43aee1f9efa2ad0c0",
+          "R/missForest.rdx": "b772b308d6c34b293265278ba0e5b44351ea16196efff5fb1ce643af1374a578"
+        }
+      },
+      "ranger": {
+        "version": "0.18.0",
+        "files": {
+          "R/ranger.rdb": "453c9cc3abe9a66298ace3f1befb86c55eba8a29fc73fad3abf75bac5d794108",
+          "R/ranger.rdx": "03144a8600acaf4a639c4c156ff2fce8efcf8bdc09a71938a2429e13ec368a0d",
+          "libs/x64/ranger.dll": "6ec226a609e49f9f0f0ca7cb94e9b7911f7d4773ced5fdc5eedf852f0192e5c9"
+        }
+      }
+    }
+  },
+  "seed": 2024,
+  "notame_version": "1.4.0",
+  "missForest_version": "1.6.1",
+  "rf_backend": "ranger",
+  "preprocessing": "published single-mode project example",
+  "qc_fit": "global injection order; original correct_drift has no batch argument",
+  "status": "ok",
+  "step": "complete",
+  "elapsed_seconds": 24.93,
+  "n_input_features": 376,
+  "n_input_blank_samples": 24,
+  "n_blank_samples_removed_after_native_filter": 24,
+  "n_blank_contaminants_flagged": 43,
+  "blank_handling": "notame::flag_contaminants, maximum Study / mean Blank >= 5, then remove Blank injections before drift fitting",
+  "n_qualified": 206,
+  "n_actual": 398,
+  "final_missing": 0,
+  "final_linear_scale": "linear",
+  "final_linear_method": "native notame final matrix is already on the linear intensity scale",
+  "optional_unqualified_rf": "not requested: primary endpoint is the qualified matrix; flagged rows and original flags are preserved at correction stage",
+  "output_sha256": {
+    "final.csv.gz": "a8c05e31292409e477ffda16d0f651681c345374c307689a409230a3d3e8cfa3",
+    "final_linear.csv.gz": "a8c05e31292409e477ffda16d0f651681c345374c307689a409230a3d3e8cfa3",
+    "corrected.csv.gz": "79c00734e26028a3beae4c5ffc5fc9e2476fdf7acbde09685e5b32b962d933e4",
+    "feature_flags.csv": "d3a0d8c058140735ea35cd4cd95207639ee765bd14feb18a18756ee60d6d37cf",
+    "R_session.txt": "cdf246360c6e1ecc4c06991ee8bca0b09349eb8907a208628d6d0febaf3166d6"
+  }
+}

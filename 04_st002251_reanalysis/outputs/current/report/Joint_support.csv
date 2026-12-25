@@ -1,0 +1,41 @@
+﻿name,modes,pub32,pubE4,raw_hit,final_hit,raw_named_pass,final_named_pass,raw_named_cat_pass,final_named_cat_pass,any_mode_hit,any_mode_pass,modes_e4,raw_hit_e4,final_hit_e4,raw_both_screens_in_32,raw_main_and_e4,raw_numeric_in_32_and_e4,raw_categorical_in_32_and_e4,raw_both_in_32_and_e4,final_both_screens_in_32,final_main_and_e4,final_numeric_in_32_and_e4,final_categorical_in_32_and_e4,final_both_in_32_and_e4
+2-Deoxy-D-glucose,Pos,False,True,True,True,False,False,False,False,True,False,Pos,False,True,False,False,False,False,False,False,True,False,False,False
+2-Methylbutanal,Pos,False,True,True,True,False,False,False,False,True,False,Pos,True,True,False,True,False,False,False,False,True,False,False,False
+3-Carboxy-4-methyl-5-propyl-2-furanpropionic acid (CMPF),Neg,True,False,True,True,False,False,False,False,True,False,Not listed,Not listed,Not listed,False,False,False,False,False,False,False,False,False,False
+3-Hydroxybenzaldehyde,Neg,True,False,True,True,True,False,True,True,True,False,Not listed,Not listed,Not listed,True,False,False,False,False,False,False,False,False,False
+3-Methyl-2-oxovalerate,Neg,True,False,True,False,True,False,True,False,False,False,Not listed,Not listed,Not listed,True,False,False,False,False,False,False,False,False,False
+4-(2-Aminoethyl) benzenesulfonyl fluoride,Pos,False,True,True,True,False,False,False,True,True,False,Pos,True,False,False,True,False,False,False,False,False,False,False,False
+4-Acetamidobutanoate,Neg,True,False,True,True,True,True,False,False,True,True,Not listed,Not listed,Not listed,False,False,False,False,False,False,False,False,False,False
+"5-Acetyl-2,4-dimethylthiazole",Pos,True,False,True,True,True,True,True,True,True,True,Not listed,Not listed,Not listed,True,False,False,False,False,True,False,False,False,False
+6-Carboxyhexanoate,Neg,True,True,True,True,True,True,False,False,True,True,Neg,True,True,False,True,True,False,False,False,True,True,False,False
+Acetyl-b-methylcholine,Pos,True,False,True,True,True,True,True,True,True,True,Not listed,Not listed,Not listed,True,False,False,False,False,True,False,False,False,False
+Allantoin,Pos/Neg,True,True,True,False,True,False,True,False,False,False,Pos/Neg,True,False,True,True,True,True,True,False,False,False,False,False
+Allose/galactose/gulose,Neg,False,True,True,True,False,False,False,True,True,False,Neg,True,True,False,True,False,False,False,False,True,False,False,False
+Asparagine,Pos/Neg,True,True,True,True,True,True,True,True,True,True,Pos/Neg,True,True,True,True,True,True,True,True,True,True,True,True
+Citrulline,Neg,True,True,True,True,True,True,True,True,True,True,Pos/Neg,True,True,True,True,True,True,True,True,True,True,True,True
+D-Glucose,Pos,False,False,True,True,False,False,False,False,True,False,Not listed,Not listed,Not listed,False,False,False,False,False,False,False,False,False,False
+Deoxycarnitine,Pos,True,True,True,True,True,True,True,True,True,True,Pos,True,True,True,True,True,True,True,True,True,True,True,True
+Diacetyl,Neg,True,False,True,True,True,True,True,True,True,True,Not listed,Not listed,Not listed,True,False,False,False,False,True,False,False,False,False
+Galactose/gulose,Neg,False,True,True,True,False,False,False,False,True,False,Neg,True,False,False,True,False,False,False,False,False,False,False,False
+Guanidinoacetate,Neg,True,True,True,True,True,True,True,True,True,True,Neg,False,False,True,False,False,False,False,True,False,False,False,False
+Hexitol,Pos/Neg,False,True,True,True,False,False,False,False,True,False,Pos,False,True,False,False,False,False,False,False,True,False,False,False
+Hippurate,Pos/Neg,True,True,True,True,True,True,True,True,True,True,Pos/Neg,True,True,True,True,True,True,True,True,True,True,True,True
+Histidine,Pos/Neg,True,True,True,True,True,True,True,True,True,True,Pos/Neg,True,True,True,True,True,True,True,True,True,True,True,True
+Homoserine,Pos/Neg,True,True,True,True,True,True,True,True,True,True,Pos/Neg,True,True,True,True,True,True,True,True,True,True,True,True
+Indoxyl sulfate,Neg,True,True,True,True,True,True,True,True,True,True,Neg,True,True,True,True,True,True,True,True,True,True,True,True
+Inosine,Pos,True,False,True,False,True,False,True,False,False,False,Not listed,Not listed,Not listed,True,False,False,False,False,False,False,False,False,False
+Kynurenate,Pos,True,True,True,True,True,True,True,True,True,True,Pos,True,True,True,True,True,True,True,True,True,True,True,True
+L-Carnitine,Pos,True,True,True,True,True,True,True,True,True,True,Pos,False,False,True,False,False,False,False,True,False,False,False,False
+Lysine,Pos/Neg,True,True,True,True,True,True,True,True,True,True,Pos/Neg,True,True,True,True,True,True,True,True,True,True,True,True
+Methionine,Neg,True,True,True,True,True,False,True,True,True,False,Neg,True,True,True,True,True,True,True,False,True,False,True,False
+Methionine sulfoxide,Pos/Neg,True,True,True,True,True,True,True,False,True,True,Pos/Neg,True,True,True,True,True,True,True,False,True,True,False,False
+N-Acetyl-N-formyl-5-methoxykynurenamine (AFMK),Neg,True,False,True,True,True,True,True,True,True,True,Not listed,Not listed,Not listed,True,False,False,False,False,True,False,False,False,False
+N-Acetylasparagine,Neg,True,True,True,True,True,True,True,True,True,True,Neg,True,True,True,True,True,True,True,True,True,True,True,True
+N-Formyl-L-methionine,Neg,False,False,True,True,False,False,False,False,True,False,Not listed,Not listed,Not listed,False,False,False,False,False,False,False,False,False,False
+N-Methylcaprolactam,Pos,True,True,True,True,False,True,False,True,True,True,Pos,True,True,False,True,False,False,False,True,True,True,True,True
+O-Propanoylcarnitine,Pos,True,True,True,True,True,True,True,True,True,True,Pos,True,False,True,True,True,True,True,True,False,False,False,False
+Ornithine,Pos/Neg,True,True,True,True,True,True,True,True,True,True,Pos/Neg,True,True,True,True,True,True,True,True,True,True,True,True
+SDMA,Pos,True,True,True,True,True,True,True,True,True,True,Pos,False,False,True,False,False,False,False,True,False,False,False,False
+Serine,Pos/Neg,True,True,True,True,True,True,True,True,True,True,Neg,True,False,True,True,True,True,True,True,False,False,False,False
+Tryptophan,Neg,True,True,True,False,False,False,True,False,True,True,Neg,False,False,False,False,False,False,False,False,False,False,False,False
+Valine,Neg,True,True,True,True,True,True,True,True,True,True,Neg,True,True,True,True,True,True,True,True,True,True,True,True

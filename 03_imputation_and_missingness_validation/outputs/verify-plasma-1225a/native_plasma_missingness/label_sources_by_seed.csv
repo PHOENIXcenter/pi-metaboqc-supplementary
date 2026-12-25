@@ -1,0 +1,463 @@
+n_complete,seed,method,true_label,test_status,report_label,features
+75,1107,Cucconi,MAR,excluded,Excluded,9
+75,1107,Cucconi,MAR,gof_complete,MAR,15
+75,1107,Cucconi,MAR,gof_complete,MNAR,5
+75,1107,Cucconi,MAR,high_missing_rule,MNAR,1
+75,1107,Cucconi,MAR,not_prescreened,MCAR,1
+75,1107,Cucconi,MAR,rounded_complete,Rounded complete,3
+75,1107,Cucconi,MCAR,excluded,Excluded,7
+75,1107,Cucconi,MCAR,gof_complete,MAR,15
+75,1107,Cucconi,MCAR,gof_complete,MNAR,3
+75,1107,Cucconi,MCAR,high_missing_rule,MNAR,3
+75,1107,Cucconi,MCAR,not_prescreened,MCAR,2
+75,1107,Cucconi,MCAR,rounded_complete,Rounded complete,3
+75,1107,Cucconi,MNAR,excluded,Excluded,8
+75,1107,Cucconi,MNAR,gof_complete,MAR,16
+75,1107,Cucconi,MNAR,gof_complete,MNAR,4
+75,1107,Cucconi,MNAR,high_missing_rule,MNAR,2
+75,1107,Cucconi,MNAR,rounded_complete,Rounded complete,3
+75,1107,KS,MAR,excluded,Excluded,9
+75,1107,KS,MAR,gof_complete,MAR,20
+75,1107,KS,MAR,high_missing_rule,MNAR,1
+75,1107,KS,MAR,not_prescreened,MCAR,1
+75,1107,KS,MAR,rounded_complete,Rounded complete,3
+75,1107,KS,MCAR,excluded,Excluded,7
+75,1107,KS,MCAR,gof_complete,MAR,18
+75,1107,KS,MCAR,high_missing_rule,MNAR,3
+75,1107,KS,MCAR,not_prescreened,MCAR,2
+75,1107,KS,MCAR,rounded_complete,Rounded complete,3
+75,1107,KS,MNAR,excluded,Excluded,8
+75,1107,KS,MNAR,gof_complete,MAR,20
+75,1107,KS,MNAR,high_missing_rule,MNAR,2
+75,1107,KS,MNAR,rounded_complete,Rounded complete,3
+75,2441,Cucconi,MAR,excluded,Excluded,9
+75,2441,Cucconi,MAR,gof_complete,MAR,16
+75,2441,Cucconi,MAR,gof_complete,MNAR,4
+75,2441,Cucconi,MAR,high_missing_rule,MNAR,2
+75,2441,Cucconi,MAR,rounded_complete,Rounded complete,3
+75,2441,Cucconi,MCAR,excluded,Excluded,7
+75,2441,Cucconi,MCAR,gof_complete,MAR,16
+75,2441,Cucconi,MCAR,gof_complete,MNAR,4
+75,2441,Cucconi,MCAR,high_missing_rule,MNAR,3
+75,2441,Cucconi,MCAR,rounded_complete,Rounded complete,3
+75,2441,Cucconi,MNAR,excluded,Excluded,8
+75,2441,Cucconi,MNAR,gof_complete,MAR,18
+75,2441,Cucconi,MNAR,gof_complete,MNAR,3
+75,2441,Cucconi,MNAR,high_missing_rule,MNAR,1
+75,2441,Cucconi,MNAR,rounded_complete,Rounded complete,3
+75,2441,KS,MAR,excluded,Excluded,9
+75,2441,KS,MAR,gof_complete,MAR,19
+75,2441,KS,MAR,gof_complete,MNAR,1
+75,2441,KS,MAR,high_missing_rule,MNAR,2
+75,2441,KS,MAR,rounded_complete,Rounded complete,3
+75,2441,KS,MCAR,excluded,Excluded,7
+75,2441,KS,MCAR,gof_complete,MAR,20
+75,2441,KS,MCAR,high_missing_rule,MNAR,3
+75,2441,KS,MCAR,rounded_complete,Rounded complete,3
+75,2441,KS,MNAR,excluded,Excluded,8
+75,2441,KS,MNAR,gof_complete,MAR,21
+75,2441,KS,MNAR,high_missing_rule,MNAR,1
+75,2441,KS,MNAR,rounded_complete,Rounded complete,3
+75,3719,Cucconi,MAR,excluded,Excluded,9
+75,3719,Cucconi,MAR,gof_complete,MAR,16
+75,3719,Cucconi,MAR,gof_complete,MNAR,5
+75,3719,Cucconi,MAR,high_missing_rule,MNAR,1
+75,3719,Cucconi,MAR,rounded_complete,Rounded complete,3
+75,3719,Cucconi,MCAR,excluded,Excluded,8
+75,3719,Cucconi,MCAR,gof_complete,MAR,15
+75,3719,Cucconi,MCAR,gof_complete,MNAR,3
+75,3719,Cucconi,MCAR,high_missing_rule,MNAR,2
+75,3719,Cucconi,MCAR,not_prescreened,MCAR,2
+75,3719,Cucconi,MCAR,rounded_complete,Rounded complete,3
+75,3719,Cucconi,MNAR,excluded,Excluded,7
+75,3719,Cucconi,MNAR,gof_complete,MAR,16
+75,3719,Cucconi,MNAR,gof_complete,MNAR,4
+75,3719,Cucconi,MNAR,high_missing_rule,MNAR,3
+75,3719,Cucconi,MNAR,rounded_complete,Rounded complete,3
+75,3719,KS,MAR,excluded,Excluded,9
+75,3719,KS,MAR,gof_complete,MAR,21
+75,3719,KS,MAR,high_missing_rule,MNAR,1
+75,3719,KS,MAR,rounded_complete,Rounded complete,3
+75,3719,KS,MCAR,excluded,Excluded,8
+75,3719,KS,MCAR,gof_complete,MAR,18
+75,3719,KS,MCAR,high_missing_rule,MNAR,2
+75,3719,KS,MCAR,not_prescreened,MCAR,2
+75,3719,KS,MCAR,rounded_complete,Rounded complete,3
+75,3719,KS,MNAR,excluded,Excluded,7
+75,3719,KS,MNAR,gof_complete,MAR,20
+75,3719,KS,MNAR,high_missing_rule,MNAR,3
+75,3719,KS,MNAR,rounded_complete,Rounded complete,3
+75,5023,Cucconi,MAR,excluded,Excluded,8
+75,5023,Cucconi,MAR,gof_complete,MAR,16
+75,5023,Cucconi,MAR,gof_complete,MNAR,4
+75,5023,Cucconi,MAR,high_missing_rule,MNAR,2
+75,5023,Cucconi,MAR,rounded_complete,Rounded complete,3
+75,5023,Cucconi,MCAR,excluded,Excluded,9
+75,5023,Cucconi,MCAR,gof_complete,MAR,16
+75,5023,Cucconi,MCAR,gof_complete,MNAR,5
+75,5023,Cucconi,MCAR,high_missing_rule,MNAR,1
+75,5023,Cucconi,MCAR,rounded_complete,Rounded complete,3
+75,5023,Cucconi,MNAR,excluded,Excluded,7
+75,5023,Cucconi,MNAR,gof_complete,MAR,15
+75,5023,Cucconi,MNAR,gof_complete,MNAR,4
+75,5023,Cucconi,MNAR,high_missing_rule,MNAR,3
+75,5023,Cucconi,MNAR,not_prescreened,MCAR,1
+75,5023,Cucconi,MNAR,rounded_complete,Rounded complete,3
+75,5023,KS,MAR,excluded,Excluded,8
+75,5023,KS,MAR,gof_complete,MAR,20
+75,5023,KS,MAR,high_missing_rule,MNAR,2
+75,5023,KS,MAR,rounded_complete,Rounded complete,3
+75,5023,KS,MCAR,excluded,Excluded,9
+75,5023,KS,MCAR,gof_complete,MAR,21
+75,5023,KS,MCAR,high_missing_rule,MNAR,1
+75,5023,KS,MCAR,rounded_complete,Rounded complete,3
+75,5023,KS,MNAR,excluded,Excluded,7
+75,5023,KS,MNAR,gof_complete,MAR,19
+75,5023,KS,MNAR,high_missing_rule,MNAR,3
+75,5023,KS,MNAR,not_prescreened,MCAR,1
+75,5023,KS,MNAR,rounded_complete,Rounded complete,3
+75,6481,Cucconi,MAR,excluded,Excluded,8
+75,6481,Cucconi,MAR,gof_complete,MAR,17
+75,6481,Cucconi,MAR,gof_complete,MNAR,3
+75,6481,Cucconi,MAR,high_missing_rule,MNAR,2
+75,6481,Cucconi,MAR,rounded_complete,Rounded complete,3
+75,6481,Cucconi,MCAR,excluded,Excluded,8
+75,6481,Cucconi,MCAR,gof_complete,MAR,15
+75,6481,Cucconi,MCAR,gof_complete,MNAR,5
+75,6481,Cucconi,MCAR,high_missing_rule,MNAR,3
+75,6481,Cucconi,MCAR,rounded_complete,Rounded complete,3
+75,6481,Cucconi,MNAR,excluded,Excluded,8
+75,6481,Cucconi,MNAR,gof_complete,MAR,16
+75,6481,Cucconi,MNAR,gof_complete,MNAR,4
+75,6481,Cucconi,MNAR,high_missing_rule,MNAR,1
+75,6481,Cucconi,MNAR,not_prescreened,MCAR,1
+75,6481,Cucconi,MNAR,rounded_complete,Rounded complete,3
+75,6481,KS,MAR,excluded,Excluded,8
+75,6481,KS,MAR,gof_complete,MAR,19
+75,6481,KS,MAR,gof_complete,MNAR,1
+75,6481,KS,MAR,high_missing_rule,MNAR,2
+75,6481,KS,MAR,rounded_complete,Rounded complete,3
+75,6481,KS,MCAR,excluded,Excluded,8
+75,6481,KS,MCAR,gof_complete,MAR,19
+75,6481,KS,MCAR,gof_complete,MNAR,1
+75,6481,KS,MCAR,high_missing_rule,MNAR,3
+75,6481,KS,MCAR,rounded_complete,Rounded complete,3
+75,6481,KS,MNAR,excluded,Excluded,8
+75,6481,KS,MNAR,gof_complete,MAR,20
+75,6481,KS,MNAR,high_missing_rule,MNAR,1
+75,6481,KS,MNAR,not_prescreened,MCAR,1
+75,6481,KS,MNAR,rounded_complete,Rounded complete,3
+188,1107,Cucconi,MAR,excluded,Excluded,9
+188,1107,Cucconi,MAR,gof_complete,MAR,15
+188,1107,Cucconi,MAR,gof_complete,MNAR,5
+188,1107,Cucconi,MAR,high_missing_rule,MNAR,1
+188,1107,Cucconi,MAR,not_prescreened,MCAR,1
+188,1107,Cucconi,MAR,rounded_complete,Rounded complete,3
+188,1107,Cucconi,MCAR,excluded,Excluded,7
+188,1107,Cucconi,MCAR,gof_complete,MAR,14
+188,1107,Cucconi,MCAR,gof_complete,MNAR,2
+188,1107,Cucconi,MCAR,high_missing_rule,MNAR,3
+188,1107,Cucconi,MCAR,not_prescreened,MCAR,4
+188,1107,Cucconi,MCAR,rounded_complete,Rounded complete,3
+188,1107,Cucconi,MNAR,excluded,Excluded,8
+188,1107,Cucconi,MNAR,gof_complete,MAR,14
+188,1107,Cucconi,MNAR,gof_complete,MNAR,3
+188,1107,Cucconi,MNAR,high_missing_rule,MNAR,2
+188,1107,Cucconi,MNAR,not_prescreened,MCAR,3
+188,1107,Cucconi,MNAR,rounded_complete,Rounded complete,3
+188,1107,KS,MAR,excluded,Excluded,9
+188,1107,KS,MAR,gof_complete,MAR,20
+188,1107,KS,MAR,high_missing_rule,MNAR,1
+188,1107,KS,MAR,not_prescreened,MCAR,1
+188,1107,KS,MAR,rounded_complete,Rounded complete,3
+188,1107,KS,MCAR,excluded,Excluded,7
+188,1107,KS,MCAR,gof_complete,MAR,16
+188,1107,KS,MCAR,high_missing_rule,MNAR,3
+188,1107,KS,MCAR,not_prescreened,MCAR,4
+188,1107,KS,MCAR,rounded_complete,Rounded complete,3
+188,1107,KS,MNAR,excluded,Excluded,8
+188,1107,KS,MNAR,gof_complete,MAR,17
+188,1107,KS,MNAR,high_missing_rule,MNAR,2
+188,1107,KS,MNAR,not_prescreened,MCAR,3
+188,1107,KS,MNAR,rounded_complete,Rounded complete,3
+188,2441,Cucconi,MAR,excluded,Excluded,9
+188,2441,Cucconi,MAR,gof_complete,MAR,15
+188,2441,Cucconi,MAR,gof_complete,MNAR,4
+188,2441,Cucconi,MAR,high_missing_rule,MNAR,2
+188,2441,Cucconi,MAR,not_prescreened,MCAR,1
+188,2441,Cucconi,MAR,rounded_complete,Rounded complete,3
+188,2441,Cucconi,MCAR,excluded,Excluded,7
+188,2441,Cucconi,MCAR,gof_complete,MAR,14
+188,2441,Cucconi,MCAR,gof_complete,MNAR,3
+188,2441,Cucconi,MCAR,high_missing_rule,MNAR,3
+188,2441,Cucconi,MCAR,not_prescreened,MCAR,3
+188,2441,Cucconi,MCAR,rounded_complete,Rounded complete,3
+188,2441,Cucconi,MNAR,excluded,Excluded,8
+188,2441,Cucconi,MNAR,gof_complete,MAR,17
+188,2441,Cucconi,MNAR,gof_complete,MNAR,4
+188,2441,Cucconi,MNAR,high_missing_rule,MNAR,1
+188,2441,Cucconi,MNAR,rounded_complete,Rounded complete,3
+188,2441,KS,MAR,excluded,Excluded,9
+188,2441,KS,MAR,gof_complete,MAR,18
+188,2441,KS,MAR,gof_complete,MNAR,1
+188,2441,KS,MAR,high_missing_rule,MNAR,2
+188,2441,KS,MAR,not_prescreened,MCAR,1
+188,2441,KS,MAR,rounded_complete,Rounded complete,3
+188,2441,KS,MCAR,excluded,Excluded,7
+188,2441,KS,MCAR,gof_complete,MAR,17
+188,2441,KS,MCAR,high_missing_rule,MNAR,3
+188,2441,KS,MCAR,not_prescreened,MCAR,3
+188,2441,KS,MCAR,rounded_complete,Rounded complete,3
+188,2441,KS,MNAR,excluded,Excluded,8
+188,2441,KS,MNAR,gof_complete,MAR,21
+188,2441,KS,MNAR,high_missing_rule,MNAR,1
+188,2441,KS,MNAR,rounded_complete,Rounded complete,3
+188,3719,Cucconi,MAR,excluded,Excluded,9
+188,3719,Cucconi,MAR,gof_complete,MAR,16
+188,3719,Cucconi,MAR,gof_complete,MNAR,5
+188,3719,Cucconi,MAR,high_missing_rule,MNAR,1
+188,3719,Cucconi,MAR,rounded_complete,Rounded complete,3
+188,3719,Cucconi,MCAR,excluded,Excluded,8
+188,3719,Cucconi,MCAR,gof_complete,MAR,13
+188,3719,Cucconi,MCAR,gof_complete,MNAR,3
+188,3719,Cucconi,MCAR,high_missing_rule,MNAR,2
+188,3719,Cucconi,MCAR,not_prescreened,MCAR,4
+188,3719,Cucconi,MCAR,rounded_complete,Rounded complete,3
+188,3719,Cucconi,MNAR,excluded,Excluded,7
+188,3719,Cucconi,MNAR,gof_complete,MAR,16
+188,3719,Cucconi,MNAR,gof_complete,MNAR,4
+188,3719,Cucconi,MNAR,high_missing_rule,MNAR,3
+188,3719,Cucconi,MNAR,rounded_complete,Rounded complete,3
+188,3719,KS,MAR,excluded,Excluded,9
+188,3719,KS,MAR,gof_complete,MAR,21
+188,3719,KS,MAR,high_missing_rule,MNAR,1
+188,3719,KS,MAR,rounded_complete,Rounded complete,3
+188,3719,KS,MCAR,excluded,Excluded,8
+188,3719,KS,MCAR,gof_complete,MAR,16
+188,3719,KS,MCAR,high_missing_rule,MNAR,2
+188,3719,KS,MCAR,not_prescreened,MCAR,4
+188,3719,KS,MCAR,rounded_complete,Rounded complete,3
+188,3719,KS,MNAR,excluded,Excluded,7
+188,3719,KS,MNAR,gof_complete,MAR,20
+188,3719,KS,MNAR,high_missing_rule,MNAR,3
+188,3719,KS,MNAR,rounded_complete,Rounded complete,3
+188,5023,Cucconi,MAR,excluded,Excluded,8
+188,5023,Cucconi,MAR,gof_complete,MAR,16
+188,5023,Cucconi,MAR,gof_complete,MNAR,4
+188,5023,Cucconi,MAR,high_missing_rule,MNAR,2
+188,5023,Cucconi,MAR,rounded_complete,Rounded complete,3
+188,5023,Cucconi,MCAR,excluded,Excluded,9
+188,5023,Cucconi,MCAR,gof_complete,MAR,16
+188,5023,Cucconi,MCAR,gof_complete,MNAR,5
+188,5023,Cucconi,MCAR,high_missing_rule,MNAR,1
+188,5023,Cucconi,MCAR,rounded_complete,Rounded complete,3
+188,5023,Cucconi,MNAR,excluded,Excluded,7
+188,5023,Cucconi,MNAR,gof_complete,MAR,15
+188,5023,Cucconi,MNAR,gof_complete,MNAR,4
+188,5023,Cucconi,MNAR,high_missing_rule,MNAR,3
+188,5023,Cucconi,MNAR,not_prescreened,MCAR,1
+188,5023,Cucconi,MNAR,rounded_complete,Rounded complete,3
+188,5023,KS,MAR,excluded,Excluded,8
+188,5023,KS,MAR,gof_complete,MAR,20
+188,5023,KS,MAR,high_missing_rule,MNAR,2
+188,5023,KS,MAR,rounded_complete,Rounded complete,3
+188,5023,KS,MCAR,excluded,Excluded,9
+188,5023,KS,MCAR,gof_complete,MAR,21
+188,5023,KS,MCAR,high_missing_rule,MNAR,1
+188,5023,KS,MCAR,rounded_complete,Rounded complete,3
+188,5023,KS,MNAR,excluded,Excluded,7
+188,5023,KS,MNAR,gof_complete,MAR,19
+188,5023,KS,MNAR,high_missing_rule,MNAR,3
+188,5023,KS,MNAR,not_prescreened,MCAR,1
+188,5023,KS,MNAR,rounded_complete,Rounded complete,3
+188,6481,Cucconi,MAR,excluded,Excluded,8
+188,6481,Cucconi,MAR,gof_complete,MAR,17
+188,6481,Cucconi,MAR,gof_complete,MNAR,3
+188,6481,Cucconi,MAR,high_missing_rule,MNAR,2
+188,6481,Cucconi,MAR,rounded_complete,Rounded complete,3
+188,6481,Cucconi,MCAR,excluded,Excluded,8
+188,6481,Cucconi,MCAR,gof_complete,MAR,13
+188,6481,Cucconi,MCAR,gof_complete,MNAR,4
+188,6481,Cucconi,MCAR,high_missing_rule,MNAR,3
+188,6481,Cucconi,MCAR,not_prescreened,MCAR,3
+188,6481,Cucconi,MCAR,rounded_complete,Rounded complete,3
+188,6481,Cucconi,MNAR,excluded,Excluded,8
+188,6481,Cucconi,MNAR,gof_complete,MAR,16
+188,6481,Cucconi,MNAR,gof_complete,MNAR,3
+188,6481,Cucconi,MNAR,high_missing_rule,MNAR,1
+188,6481,Cucconi,MNAR,not_prescreened,MCAR,2
+188,6481,Cucconi,MNAR,rounded_complete,Rounded complete,3
+188,6481,KS,MAR,excluded,Excluded,8
+188,6481,KS,MAR,gof_complete,MAR,19
+188,6481,KS,MAR,gof_complete,MNAR,1
+188,6481,KS,MAR,high_missing_rule,MNAR,2
+188,6481,KS,MAR,rounded_complete,Rounded complete,3
+188,6481,KS,MCAR,excluded,Excluded,8
+188,6481,KS,MCAR,gof_complete,MAR,16
+188,6481,KS,MCAR,gof_complete,MNAR,1
+188,6481,KS,MCAR,high_missing_rule,MNAR,3
+188,6481,KS,MCAR,not_prescreened,MCAR,3
+188,6481,KS,MCAR,rounded_complete,Rounded complete,3
+188,6481,KS,MNAR,excluded,Excluded,8
+188,6481,KS,MNAR,gof_complete,MAR,19
+188,6481,KS,MNAR,high_missing_rule,MNAR,1
+188,6481,KS,MNAR,not_prescreened,MCAR,2
+188,6481,KS,MNAR,rounded_complete,Rounded complete,3
+276,1107,Cucconi,MAR,excluded,Excluded,9
+276,1107,Cucconi,MAR,gof_complete,MAR,15
+276,1107,Cucconi,MAR,gof_complete,MNAR,5
+276,1107,Cucconi,MAR,high_missing_rule,MNAR,1
+276,1107,Cucconi,MAR,not_prescreened,MCAR,1
+276,1107,Cucconi,MAR,rounded_complete,Rounded complete,3
+276,1107,Cucconi,MCAR,excluded,Excluded,7
+276,1107,Cucconi,MCAR,gof_complete,MAR,11
+276,1107,Cucconi,MCAR,gof_complete,MNAR,3
+276,1107,Cucconi,MCAR,high_missing_rule,MNAR,3
+276,1107,Cucconi,MCAR,not_prescreened,MCAR,6
+276,1107,Cucconi,MCAR,rounded_complete,Rounded complete,3
+276,1107,Cucconi,MNAR,excluded,Excluded,8
+276,1107,Cucconi,MNAR,gof_complete,MAR,13
+276,1107,Cucconi,MNAR,gof_complete,MNAR,4
+276,1107,Cucconi,MNAR,high_missing_rule,MNAR,2
+276,1107,Cucconi,MNAR,not_prescreened,MCAR,3
+276,1107,Cucconi,MNAR,rounded_complete,Rounded complete,3
+276,1107,KS,MAR,excluded,Excluded,9
+276,1107,KS,MAR,gof_complete,MAR,20
+276,1107,KS,MAR,high_missing_rule,MNAR,1
+276,1107,KS,MAR,not_prescreened,MCAR,1
+276,1107,KS,MAR,rounded_complete,Rounded complete,3
+276,1107,KS,MCAR,excluded,Excluded,7
+276,1107,KS,MCAR,gof_complete,MAR,14
+276,1107,KS,MCAR,high_missing_rule,MNAR,3
+276,1107,KS,MCAR,not_prescreened,MCAR,6
+276,1107,KS,MCAR,rounded_complete,Rounded complete,3
+276,1107,KS,MNAR,excluded,Excluded,8
+276,1107,KS,MNAR,gof_complete,MAR,17
+276,1107,KS,MNAR,high_missing_rule,MNAR,2
+276,1107,KS,MNAR,not_prescreened,MCAR,3
+276,1107,KS,MNAR,rounded_complete,Rounded complete,3
+276,2441,Cucconi,MAR,excluded,Excluded,9
+276,2441,Cucconi,MAR,gof_complete,MAR,14
+276,2441,Cucconi,MAR,gof_complete,MNAR,4
+276,2441,Cucconi,MAR,high_missing_rule,MNAR,2
+276,2441,Cucconi,MAR,not_prescreened,MCAR,2
+276,2441,Cucconi,MAR,rounded_complete,Rounded complete,3
+276,2441,Cucconi,MCAR,excluded,Excluded,7
+276,2441,Cucconi,MCAR,gof_complete,MAR,12
+276,2441,Cucconi,MCAR,gof_complete,MNAR,3
+276,2441,Cucconi,MCAR,high_missing_rule,MNAR,3
+276,2441,Cucconi,MCAR,not_prescreened,MCAR,5
+276,2441,Cucconi,MCAR,rounded_complete,Rounded complete,3
+276,2441,Cucconi,MNAR,excluded,Excluded,8
+276,2441,Cucconi,MNAR,gof_complete,MAR,17
+276,2441,Cucconi,MNAR,gof_complete,MNAR,3
+276,2441,Cucconi,MNAR,high_missing_rule,MNAR,1
+276,2441,Cucconi,MNAR,not_prescreened,MCAR,1
+276,2441,Cucconi,MNAR,rounded_complete,Rounded complete,3
+276,2441,KS,MAR,excluded,Excluded,9
+276,2441,KS,MAR,gof_complete,MAR,17
+276,2441,KS,MAR,gof_complete,MNAR,1
+276,2441,KS,MAR,high_missing_rule,MNAR,2
+276,2441,KS,MAR,not_prescreened,MCAR,2
+276,2441,KS,MAR,rounded_complete,Rounded complete,3
+276,2441,KS,MCAR,excluded,Excluded,7
+276,2441,KS,MCAR,gof_complete,MAR,15
+276,2441,KS,MCAR,high_missing_rule,MNAR,3
+276,2441,KS,MCAR,not_prescreened,MCAR,5
+276,2441,KS,MCAR,rounded_complete,Rounded complete,3
+276,2441,KS,MNAR,excluded,Excluded,8
+276,2441,KS,MNAR,gof_complete,MAR,20
+276,2441,KS,MNAR,high_missing_rule,MNAR,1
+276,2441,KS,MNAR,not_prescreened,MCAR,1
+276,2441,KS,MNAR,rounded_complete,Rounded complete,3
+276,3719,Cucconi,MAR,excluded,Excluded,9
+276,3719,Cucconi,MAR,gof_complete,MAR,16
+276,3719,Cucconi,MAR,gof_complete,MNAR,5
+276,3719,Cucconi,MAR,high_missing_rule,MNAR,1
+276,3719,Cucconi,MAR,rounded_complete,Rounded complete,3
+276,3719,Cucconi,MCAR,excluded,Excluded,8
+276,3719,Cucconi,MCAR,gof_complete,MAR,12
+276,3719,Cucconi,MCAR,gof_complete,MNAR,3
+276,3719,Cucconi,MCAR,high_missing_rule,MNAR,2
+276,3719,Cucconi,MCAR,not_prescreened,MCAR,5
+276,3719,Cucconi,MCAR,rounded_complete,Rounded complete,3
+276,3719,Cucconi,MNAR,excluded,Excluded,7
+276,3719,Cucconi,MNAR,gof_complete,MAR,16
+276,3719,Cucconi,MNAR,gof_complete,MNAR,4
+276,3719,Cucconi,MNAR,high_missing_rule,MNAR,3
+276,3719,Cucconi,MNAR,rounded_complete,Rounded complete,3
+276,3719,KS,MAR,excluded,Excluded,9
+276,3719,KS,MAR,gof_complete,MAR,21
+276,3719,KS,MAR,high_missing_rule,MNAR,1
+276,3719,KS,MAR,rounded_complete,Rounded complete,3
+276,3719,KS,MCAR,excluded,Excluded,8
+276,3719,KS,MCAR,gof_complete,MAR,15
+276,3719,KS,MCAR,high_missing_rule,MNAR,2
+276,3719,KS,MCAR,not_prescreened,MCAR,5
+276,3719,KS,MCAR,rounded_complete,Rounded complete,3
+276,3719,KS,MNAR,excluded,Excluded,7
+276,3719,KS,MNAR,gof_complete,MAR,20
+276,3719,KS,MNAR,high_missing_rule,MNAR,3
+276,3719,KS,MNAR,rounded_complete,Rounded complete,3
+276,5023,Cucconi,MAR,excluded,Excluded,8
+276,5023,Cucconi,MAR,gof_complete,MAR,16
+276,5023,Cucconi,MAR,gof_complete,MNAR,4
+276,5023,Cucconi,MAR,high_missing_rule,MNAR,2
+276,5023,Cucconi,MAR,rounded_complete,Rounded complete,3
+276,5023,Cucconi,MCAR,excluded,Excluded,9
+276,5023,Cucconi,MCAR,gof_complete,MAR,14
+276,5023,Cucconi,MCAR,gof_complete,MNAR,3
+276,5023,Cucconi,MCAR,not_prescreened,MCAR,5
+276,5023,Cucconi,MCAR,rounded_complete,Rounded complete,3
+276,5023,Cucconi,MNAR,excluded,Excluded,7
+276,5023,Cucconi,MNAR,gof_complete,MAR,14
+276,5023,Cucconi,MNAR,gof_complete,MNAR,4
+276,5023,Cucconi,MNAR,high_missing_rule,MNAR,3
+276,5023,Cucconi,MNAR,not_prescreened,MCAR,2
+276,5023,Cucconi,MNAR,rounded_complete,Rounded complete,3
+276,5023,KS,MAR,excluded,Excluded,8
+276,5023,KS,MAR,gof_complete,MAR,20
+276,5023,KS,MAR,high_missing_rule,MNAR,2
+276,5023,KS,MAR,rounded_complete,Rounded complete,3
+276,5023,KS,MCAR,excluded,Excluded,9
+276,5023,KS,MCAR,gof_complete,MAR,17
+276,5023,KS,MCAR,not_prescreened,MCAR,5
+276,5023,KS,MCAR,rounded_complete,Rounded complete,3
+276,5023,KS,MNAR,excluded,Excluded,7
+276,5023,KS,MNAR,gof_complete,MAR,18
+276,5023,KS,MNAR,high_missing_rule,MNAR,3
+276,5023,KS,MNAR,not_prescreened,MCAR,2
+276,5023,KS,MNAR,rounded_complete,Rounded complete,3
+276,6481,Cucconi,MAR,excluded,Excluded,8
+276,6481,Cucconi,MAR,gof_complete,MAR,17
+276,6481,Cucconi,MAR,gof_complete,MNAR,3
+276,6481,Cucconi,MAR,high_missing_rule,MNAR,2
+276,6481,Cucconi,MAR,rounded_complete,Rounded complete,3
+276,6481,Cucconi,MCAR,excluded,Excluded,8
+276,6481,Cucconi,MCAR,gof_complete,MAR,12
+276,6481,Cucconi,MCAR,gof_complete,MNAR,4
+276,6481,Cucconi,MCAR,high_missing_rule,MNAR,3
+276,6481,Cucconi,MCAR,not_prescreened,MCAR,4
+276,6481,Cucconi,MCAR,rounded_complete,Rounded complete,3
+276,6481,Cucconi,MNAR,excluded,Excluded,8
+276,6481,Cucconi,MNAR,gof_complete,MAR,15
+276,6481,Cucconi,MNAR,gof_complete,MNAR,3
+276,6481,Cucconi,MNAR,high_missing_rule,MNAR,1
+276,6481,Cucconi,MNAR,not_prescreened,MCAR,3
+276,6481,Cucconi,MNAR,rounded_complete,Rounded complete,3
+276,6481,KS,MAR,excluded,Excluded,8
+276,6481,KS,MAR,gof_complete,MAR,19
+276,6481,KS,MAR,gof_complete,MNAR,1
+276,6481,KS,MAR,high_missing_rule,MNAR,2
+276,6481,KS,MAR,rounded_complete,Rounded complete,3
+276,6481,KS,MCAR,excluded,Excluded,8
+276,6481,KS,MCAR,gof_complete,MAR,15
+276,6481,KS,MCAR,gof_complete,MNAR,1
+276,6481,KS,MCAR,high_missing_rule,MNAR,3
+276,6481,KS,MCAR,not_prescreened,MCAR,4
+276,6481,KS,MCAR,rounded_complete,Rounded complete,3
+276,6481,KS,MNAR,excluded,Excluded,8
+276,6481,KS,MNAR,gof_complete,MAR,18
+276,6481,KS,MNAR,high_missing_rule,MNAR,1
+276,6481,KS,MNAR,not_prescreened,MCAR,3
+276,6481,KS,MNAR,rounded_complete,Rounded complete,3

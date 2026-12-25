@@ -1,0 +1,12 @@
+case,batch,injections,qc,samples,blanks,qc_fraction,first_qc_order,last_qc_order,largest_inter_qc_rank_gap,samples_outside_qc_range,batch_qc_count_allows_full,batch_qc_count_allows_oof
+ST002251_Neg,Batch01,27,6,20,1,0.2222222222222222,2,27,11.0,0,True,True
+ST002251_Neg,Batch02,23,3,19,1,0.13043478260869565,29,50,11.0,0,True,False
+ST002251_Neg,Batch03,24,3,20,1,0.125,52,74,11.0,0,True,False
+ST002251_Neg,Batch04,24,3,20,1,0.125,76,98,11.0,0,True,False
+ST002251_Neg,Batch05,24,3,20,1,0.125,100,122,11.0,0,True,False
+ST002251_Neg,Batch06,24,3,20,1,0.125,124,146,11.0,0,True,False
+ST002251_Neg,Batch07,24,3,20,1,0.125,148,170,11.0,0,True,False
+ST002251_Neg,Batch08,24,3,20,1,0.125,172,194,11.0,0,True,False
+ST002251_Neg,Batch09,24,3,20,1,0.125,196,218,11.0,0,True,False
+ST002251_Neg,Batch10,22,3,18,1,0.13636363636363635,220,240,10.0,0,True,False
+ST002251_Neg,Batch11,21,3,17,1,0.14285714285714285,242,261,11.0,0,True,False

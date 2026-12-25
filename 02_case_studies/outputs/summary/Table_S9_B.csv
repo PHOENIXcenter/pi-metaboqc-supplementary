@@ -1,0 +1,8 @@
+dataset,origin,input_features,effective_features,output_features,retained_features_pct,correction,imputation,normalization,eligible_candidates,correction_selection_mode
+Three-batch plasma dataset,tutorial,376,376,250,66.48936170212765,TIGER,KNN,PQN,12,oof_scored
+MetNormalizer dataset,released,1351,1351,1314,97.26128793486306,SERRF,Not required,MDFC,12,oof_scored
+SERRF dataset,released,268,259,258,99.61389961389962,TIGER,Not required,PQN,12,oof_scored
+notame dataset,released,80,80,79,98.75,TIGER,KNN,TIC,10,full_fallback
+ST002251 dataset (ESI+),archive,2562,2500,2230,89.2,QC-SVR,LLS,PQN,7,full_fallback
+ST002251 dataset (ESI−),archive,2184,2184,2101,96.1996336996337,QC-SVR,LLS,PQN,7,full_fallback
+WaveICA dataset,released,6402,6402,5883,91.89315838800376,TIGER,KNN,PQN,12,oof_scored

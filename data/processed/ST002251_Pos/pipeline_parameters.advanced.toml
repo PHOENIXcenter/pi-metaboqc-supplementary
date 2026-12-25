@@ -1,0 +1,101 @@
+# Candidate-specific fitting parameters for this study. Load through
+# pipeline_parameters.toml, which contains study and AUTO settings.
+
+# ==============================================================================
+# SignalCorrector
+# ==============================================================================
+[SignalCorrector]
+
+# --- SignalCorrector / QC-RLSC ---
+
+# [Float] LOESS span used when rlsc_span_selection is fixed.
+loess_span = 0.5
+
+# --- SignalCorrector / QC-RFSC ---
+
+# [Integer] Number of trees, shared with statTarget::REGfit. Other forest
+# options configure the Python implementation.
+rf_n_tree = 200
+
+# --- SignalCorrector / SERRF ---
+
+# [Integer] Number of trees. Both implementations use tree-level parallelism.
+serrf_n_tree = 100
+
+# [Integer] Number of correlated predictor features in native SERRF.
+serrf_corr_features = 5
+
+# [String] Accepted legacy joblib backend setting.
+serrf_backend = "loky"
+
+# [String or Integer] Accepted legacy feature-batch scheduling setting.
+serrf_batch_size = "auto"
+
+# --- SignalCorrector / QC-SVR ---
+
+# [String] Native SVR kernel. The rbf kernel matches masscleaner/e1071.
+svr_kernel = "rbf"
+
+# [Float] Native SVR cost. The R reference fixes this at 1.
+svr_c = 10
+
+# [Float] Native SVR gamma. The R reference fixes this at 1.
+svr_gamma = 1.0
+
+# --- SignalCorrector / RUV-III and QC-RUV ---
+
+# [Integer] Unwanted-factor count shared by original RUV-III and Python
+# QC-RUV. Python can use declared internal standards/ORFs. R requires explicit
+# control IDs.
+ruv_k = 1
+
+# --- SignalCorrector / WaveICA 2.0 ---
+
+# [Integer] Number of independent components.
+waveica_components = 10
+
+# [Float] WaveICA cutoff threshold.
+waveica_cutoff = 0.1
+
+# [Integer] Native spline knot count. R uses its original setting.
+waveica_spline_knots = 5
+
+# [Integer] Native optimization iteration limit. R uses its original setting.
+waveica_max_iter = 1000
+
+# --- SignalCorrector / Parallelism ---
+
+# [String] Native QC-SVR and batch QC-RFSC parallel backend.
+regression_backend = "loky"
+
+# [String or Integer] Native regression joblib task batch size.
+regression_batch_size = "auto"
+
+# ==============================================================================
+# MissingValueImputer
+# ==============================================================================
+[MissingValueImputer]
+
+# --- MissingValueImputer / S-route and left-censored cells ---
+
+# [Float] S-route constant-imputation multiplier, using the historical name.
+mnar_fraction = 0.5
+
+# --- MissingValueImputer / KNN and LLS ---
+
+# [Integer] Number of neighboring samples used by KNN.
+knn_neighbors = 5
+
+# [Integer] Number of neighboring samples used by LLS.
+lls_neighbors = 15
+
+# --- MissingValueImputer / BPCA ---
+
+# [Integer] Number of principal components.
+bpca_components = 2
+
+# [Integer] Maximum EM/Bayesian update steps.
+bpca_max_iter = 100
+
+# [Float] Residual-precision convergence threshold.
+bpca_tol = 0.0001

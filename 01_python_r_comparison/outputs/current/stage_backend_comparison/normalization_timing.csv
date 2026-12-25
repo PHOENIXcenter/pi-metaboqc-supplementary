@@ -1,0 +1,11 @@
+protocol,method,seed,backend,phase,seconds,workers,estimator_n_jobs,rf_n_jobs,timing_scope,measurement_origin
+paired_public_full,VSN,123,python,full,0.29958089999854565,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,123,r,full,0.5235117999836802,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,37,python,full,0.22723509999923408,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,37,r,full,0.5094247999368235,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,307,python,full,0.19340989994816482,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,307,r,full,0.5709021000657231,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,601,python,full,0.2157022999599576,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,601,r,full,0.4979528000112623,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,911,python,full,0.18652970006223768,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current
+paired_public_full,VSN,911,r,full,0.550464199972339,8,8,,"required preparation, normalization fit and transform; no scoring/plots",current

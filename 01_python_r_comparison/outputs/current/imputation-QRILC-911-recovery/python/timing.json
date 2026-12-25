@@ -1,0 +1,1 @@
+{"seconds": 0.41804190003313124, "timing_scope": "required routing, final imputation and completion; no masking/scoring", "method": "QRILC", "backend": "python", "workers": 8, "estimator_n_jobs": null, "provenance": []}

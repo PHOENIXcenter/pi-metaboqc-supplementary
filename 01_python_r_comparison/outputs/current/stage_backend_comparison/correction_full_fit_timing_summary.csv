@@ -1,0 +1,13 @@
+protocol,method,timing_scope,workers,paired_seeds,python_mean_seconds,r_mean_seconds,geometric_python_over_r,python_over_r_ci95_lower,python_over_r_ci95_upper
+paired_public_full,Cubic spline correction,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,0.36652076001046224,0.15120797998970376,2.423877040273343,2.317999161576643,2.5345910403039644
+paired_public_full,MetaNorm-rGAM,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,8.68342690001009,4.4792550600017425,1.9382479556049752,1.8596834999008003,2.0201314565662716
+paired_public_full,MetaNorm-rLOESS,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,3.6438004800118504,7.806033979961649,0.4668383535982855,0.4595571954104963,0.4742348734104494
+paired_public_full,MetaNorm-tGAM,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,18.116719159984495,8.046709960012231,2.2460870315928148,2.1445448470900264,2.3524371431704734
+paired_public_full,QC-RFSC,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,2.6431778999976814,4.810805719986092,0.5431507071247236,0.4683382585920651,0.6299137113781068
+paired_public_full,QC-RLSC,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,13.287519260006956,5.9389838799950665,2.2395751925740406,2.0669812380644608,2.42658082755013
+paired_public_full,QC-RSC,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,0.7457980199949816,0.35723817999241875,2.083625032308875,1.7847669147947371,2.432526757009875
+paired_public_full,QC-SVR,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,0.7705737999989651,17.332139680010734,0.03332191388114233,0.01316936084446506,0.08431312330308983
+paired_public_full,RUV-III,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,0.3151820800150745,0.49787194000091406,0.6331665177755068,0.6192352360507892,0.6474112193432734
+paired_public_full,SERRF,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,5.215308299998287,71.66804937999696,0.07180777141097885,0.05855241057388709,0.08806394108240177
+paired_public_full,TIGER,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,48.24176422000164,63.225306919997095,0.7635975802572249,0.743931237414491,0.7837838166349476
+paired_public_full,WaveICA 2.0,"required preparation, Full fit, prediction and restoration; no OOF/scoring",8,5,0.46059336003381757,1.8910903199808673,0.24467815667552326,0.2098787015146999,0.2852476212310604

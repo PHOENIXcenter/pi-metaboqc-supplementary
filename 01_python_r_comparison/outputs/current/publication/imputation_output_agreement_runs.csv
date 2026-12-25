@@ -1,0 +1,61 @@
+method,seed,position_set,fit_phase,interpretation,scale,eligible_cells,paired_cells,coverage_pct,rmse,spearman_pooled,spearman_feature_median,spearman_feature_count
+BPCA,123,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,37,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,307,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,601,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,911,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,123,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,37,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,307,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,601,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,911,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.0,1.0,1.0,38
+BPCA,123,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.0,1.0,1.0,250
+BPCA,37,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.0,1.0,1.0,250
+BPCA,307,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.0,1.0,1.0,250
+BPCA,601,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.0,1.0,1.0,250
+BPCA,911,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.0,1.0,1.0,250
+BPCA,123,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.0,0.9999999999999998,1.0,250
+BPCA,37,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.0,0.9999999999999998,1.0,250
+BPCA,307,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.0,0.9999999999999998,1.0,250
+BPCA,601,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.0,0.9999999999999998,1.0,250
+BPCA,911,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.0,0.9999999999999998,1.0,250
+RF,123,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.22629167441373266,0.9828296843073291,0.8740050253511014,38
+RF,37,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.21827105589307766,0.981342961518824,0.8552631578947368,38
+RF,307,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.21998003989418427,0.9810447828695004,0.8685523172479694,38
+RF,601,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.21945960674428047,0.9817800170942871,0.8490567051793707,38
+RF,911,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,0.2280073223002554,0.9805769995196847,0.8399784355429516,38
+RF,123,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.2076412773224808,0.9812537955715747,0.8467192082111437,38
+RF,37,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.2104913402092518,0.9819733400172617,0.8375525886958448,38
+RF,307,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.21935860367390214,0.9813294063318224,0.8684113645458184,38
+RF,601,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.21890290539590537,0.9814408747886993,0.8452481088129031,38
+RF,911,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,0.20228018663545055,0.9839942638880741,0.8760583031549426,38
+RF,123,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.11783254510324957,0.9993957458514684,0.9595721428330124,250
+RF,37,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.12525994862620318,0.9992732069098773,0.9592474776685302,250
+RF,307,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.1148993795146022,0.9993982466090336,0.9608211233211232,250
+RF,601,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.12002511037509503,0.9993094639872607,0.9635573122529644,250
+RF,911,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,0.12137700464887044,0.9992991309216419,0.9646484234719528,250
+RF,123,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.15054889690734802,0.9984347876204035,0.9560487186345311,250
+RF,37,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.1558400642857178,0.9983774380583794,0.9598701298701299,250
+RF,307,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.1539165918915559,0.9984566566757721,0.9596991896991897,250
+RF,601,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.15643775026825676,0.9984004508408341,0.9627523900387468,250
+RF,911,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,0.15032634022754113,0.9985556822987225,0.9646484234719528,250
+QRILC,123,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,1.8720664923344903,0.20361864065762844,0.19240947044749745,38
+QRILC,37,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,1.8881016804968647,0.17844314977381276,0.15043362353738515,38
+QRILC,307,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,1.8399631037236195,0.2082059505373617,0.20933135702752825,38
+QRILC,601,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,1.8050714044022078,0.2153947462216822,0.20470673405366158,38
+QRILC,911,native_full,full,Original missing positions from the Full fit,log2(1+x),2322,2322,100.0,1.8852849613161557,0.2055198021722728,0.1889521358196178,38
+QRILC,123,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,2.269227072990321,0.09852341524721836,0.0948591336140388,38
+QRILC,37,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,2.257262035724344,0.10176158914333615,0.09257502112782043,38
+QRILC,307,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,2.2869642604910827,0.09485452023860122,0.06133531428427391,38
+QRILC,601,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,2.204023278047382,0.09980613358030875,0.08755683381016567,38
+QRILC,911,native_recovery,recovery,Original missing positions from the recovery fit,log2(1+x),2322,2322,100.0,2.313475589667875,0.09455978358287992,0.1059475344852279,38
+QRILC,123,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,2.412453832866182,0.12891728468726965,0.1214275080376304,250
+QRILC,37,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,2.316138770289701,0.15129952682871806,0.15192618549396045,250
+QRILC,307,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,2.374881412291544,0.1377780316556428,0.14928006775832864,250
+QRILC,601,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,2.408431574829695,0.13986702619470168,0.13683190872096418,250
+QRILC,911,masked_recovery,recovery,Artificially masked positions from the recovery fit,log2(1+x),5408,5408,100.0,2.3426377953678466,0.13068735637664294,0.1316968892820286,250
+QRILC,123,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,2.3703397780524518,0.12042653491066353,0.12085166785912868,250
+QRILC,37,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,2.2986113698515838,0.1369799771309515,0.15051264524948735,250
+QRILC,307,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,2.3488179580042137,0.12589217559880084,0.14680971202710336,250
+QRILC,601,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,2.348899642401431,0.1286389399236628,0.12969060582490707,250
+QRILC,911,all_missing_recovery,recovery,Original missing plus masked positions from the recovery fit,log2(1+x),7730,7730,100.0,2.333916104409689,0.12079223686005658,0.1272197874365057,250

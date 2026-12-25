@@ -1,0 +1,52 @@
+dataset,stage,features,injections,cells,nonfinite,logged,scaled,finite_percent,case
+Three-batch plasma dataset,raw,376,466,175216,17899,False,False,89.7846087115332,pi-metaboqc
+Three-batch plasma dataset,sample_mv_filtered,376,466,175216,17899,False,False,89.7846087115332,pi-metaboqc
+Three-batch plasma dataset,high_mv_filtered,346,466,161236,6778,False,False,95.79622416829989,pi-metaboqc
+Three-batch plasma dataset,corrected/TIGER corrected,346,466,161236,6778,False,False,95.79622416829989,pi-metaboqc
+Three-batch plasma dataset,quality_filtered,250,466,116500,5145,False,False,95.58369098712446,pi-metaboqc
+Three-batch plasma dataset,imputed,250,466,116500,2823,False,False,97.57682403433476,pi-metaboqc
+Three-batch plasma dataset,normalized,250,442,110500,0,True,False,100.0,pi-metaboqc
+MetNormalizer dataset,raw,1351,177,239127,0,False,False,100.0,MetNormalizer
+MetNormalizer dataset,sample_mv_filtered,1351,177,239127,0,False,False,100.0,MetNormalizer
+MetNormalizer dataset,high_mv_filtered,1351,177,239127,0,False,False,100.0,MetNormalizer
+MetNormalizer dataset,corrected/SERRF,1351,177,239127,0,False,False,100.0,MetNormalizer
+MetNormalizer dataset,quality_filtered,1314,177,232578,0,False,False,100.0,MetNormalizer
+MetNormalizer dataset,imputed,1314,177,232578,0,False,False,100.0,MetNormalizer
+MetNormalizer dataset,normalized,1314,177,232578,0,True,False,100.0,MetNormalizer
+SERRF dataset,raw,259,1287,333333,0,False,False,100.0,SERRF
+SERRF dataset,sample_mv_filtered,259,1287,333333,0,False,False,100.0,SERRF
+SERRF dataset,high_mv_filtered,259,1287,333333,0,False,False,100.0,SERRF
+SERRF dataset,corrected/TIGER corrected,259,1287,333333,0,False,False,100.0,SERRF
+SERRF dataset,quality_filtered,258,1287,332046,0,False,False,100.0,SERRF
+SERRF dataset,imputed,258,1287,332046,0,False,False,100.0,SERRF
+SERRF dataset,normalized,258,1287,332046,0,True,False,100.0,SERRF
+notame dataset,raw,80,50,4000,289,False,False,92.775,notame
+notame dataset,sample_mv_filtered,80,50,4000,289,False,False,92.775,notame
+notame dataset,high_mv_filtered,80,50,4000,289,False,False,92.775,notame
+notame dataset,corrected/TIGER corrected,80,50,4000,289,False,False,92.775,notame
+notame dataset,quality_filtered,79,50,3950,285,False,False,92.78481012658229,notame
+notame dataset,imputed,79,50,3950,0,False,False,100.0,notame
+notame dataset,normalized,79,50,3950,0,True,False,100.0,notame
+ST002251 dataset (ESI+),raw,2562,261,668682,16182,False,False,97.5800156128025,ST002251_Pos
+ST002251 dataset (ESI+),sample_mv_filtered,2562,261,668682,16182,False,False,97.5800156128025,ST002251_Pos
+ST002251 dataset (ESI+),high_mv_filtered,2500,261,652500,0,False,False,100.0,ST002251_Pos
+ST002251 dataset (ESI+),corrected/Intra-batch corrected,2500,261,652500,65,False,False,99.99003831417625,ST002251_Pos
+ST002251 dataset (ESI+),corrected/Inter-batch corrected,2500,261,652500,65,False,False,99.99003831417625,ST002251_Pos
+ST002251 dataset (ESI+),quality_filtered,2230,261,582030,41,False,False,99.99295568956926,ST002251_Pos
+ST002251 dataset (ESI+),imputed,2230,261,582030,0,False,False,100.0,ST002251_Pos
+ST002251 dataset (ESI+),normalized,2230,250,557500,0,True,False,100.0,ST002251_Pos
+ST002251 dataset (ESI−),raw,2184,261,570024,0,False,False,100.0,ST002251_Neg
+ST002251 dataset (ESI−),sample_mv_filtered,2184,261,570024,0,False,False,100.0,ST002251_Neg
+ST002251 dataset (ESI−),high_mv_filtered,2184,261,570024,0,False,False,100.0,ST002251_Neg
+ST002251 dataset (ESI−),corrected/Intra-batch corrected,2184,261,570024,104,False,False,99.98175515416897,ST002251_Neg
+ST002251 dataset (ESI−),corrected/Inter-batch corrected,2184,261,570024,104,False,False,99.98175515416897,ST002251_Neg
+ST002251 dataset (ESI−),quality_filtered,2101,261,548361,45,False,False,99.991793727125,ST002251_Neg
+ST002251 dataset (ESI−),imputed,2101,261,548361,0,False,False,100.0,ST002251_Neg
+ST002251 dataset (ESI−),normalized,2101,250,525250,0,True,False,100.0,ST002251_Neg
+WaveICA dataset,raw,6402,729,4667058,89669,False,False,98.07868254476377,WaveICA
+WaveICA dataset,sample_mv_filtered,6402,729,4667058,89669,False,False,98.07868254476377,WaveICA
+WaveICA dataset,high_mv_filtered,6314,729,4602906,80846,False,False,98.24358785515064,WaveICA
+WaveICA dataset,corrected/TIGER corrected,6314,729,4602906,80867,False,False,98.24313162163207,WaveICA
+WaveICA dataset,quality_filtered,5883,729,4288707,77196,False,False,98.20001692817904,WaveICA
+WaveICA dataset,imputed,5883,729,4288707,0,False,False,100.0,WaveICA
+WaveICA dataset,normalized,5883,729,4288707,0,True,False,100.0,WaveICA

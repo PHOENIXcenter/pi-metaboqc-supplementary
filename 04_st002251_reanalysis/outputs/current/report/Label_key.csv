@@ -1,0 +1,508 @@
+﻿key,mode,feature_id,label,Table_II,Table_E4,raw_main_named,final_main_named,raw_named_pass,final_named_pass,final_named_cat_pass,raw_ics_named,final_ics_named
+Pos12,Pos,2-Oxo-6-pentyltetrahydro-2H-pyran-3-carboxylic acid_1.738,2-Oxo-6-pentyltetrahydro-2H-pyran-3-carboxylic acid,False,False,True,True,False,False,False,False,True
+Pos20,Pos,"(2E,6E)-2,6-Nonadienal_1.741","(2E,6E)-2,6-Nonadienal",False,False,True,True,True,True,True,False,False
+Pos25,Pos,Hexyl 2-furoate_1.741,Hexyl 2-furoate,False,False,True,True,True,True,False,True,True
+Pos26,Pos,ADIPATE (less likely METHYLGLUTARATE) (may need manual integration),ADIPATE (less likely METHYLGLUTARATE) (may need manual integration),False,False,False,False,False,False,False,False,False
+Pos27,Pos,carbazeran_1.742,carbazeran,False,False,True,True,True,True,True,False,True
+Pos28,Pos,"(2S)-3-Hydroxy-1,2-propanediyl dibutanoate_1.742","(2S)-3-Hydroxy-1,2-propanediyl dibutanoate",False,False,True,True,False,False,False,False,True
+Pos35,Pos,6-Hydroxy-2-hexynoic acid_1.742,6-Hydroxy-2-hexynoic acid,False,False,False,False,False,False,False,False,False
+Pos47,Pos,"Hexa-2,4-dienedial (1)_1.743","Hexa-2,4-dienedial",False,False,True,True,True,True,True,False,True
+Pos48,Pos,"cis-5,6-dihydroxy-4-isopropylcyclohexa-1,3-dienecarboxylic acid_1.744","cis-5,6-dihydroxy-4-isopropylcyclohexa-1,3-dienecarboxylic acid",False,False,False,False,False,False,False,False,False
+Pos59,Pos,"Phellamurin (mzLogic match, not predicted comp)_1.745","Phellamurin (mzLogic match, not predicted comp)",False,False,False,False,False,False,False,False,False
+Pos60,Pos,SORBATE,SORBATE,False,False,False,False,False,False,False,False,False
+Pos64,Pos,"4-Hydroxy-2,6,6-trimethyl-3-oxo-1,4-cyclohexadiene-1-carbaldehyde_1.745","4-Hydroxy-2,6,6-trimethyl-3-oxo-1,4-cyclohexadiene-1-carbaldehyde",False,False,False,False,False,False,False,False,False
+Pos66,Pos,wine lactone_1.745,wine lactone,False,False,False,False,False,False,False,False,False
+Pos67,Pos,"6-Hydroxy-5-methyl-4,11-dioxoundecanoic acid_1.745","6-Hydroxy-5-methyl-4,11-dioxoundecanoic acid",False,False,False,False,False,False,False,False,False
+Pos79,Pos,"4-(1,2-Dihydroxy-2-propanyl)-1-methyl-1,2-cyclohexanediol_1.747","4-(1,2-Dihydroxy-2-propanyl)-1-methyl-1,2-cyclohexanediol",False,False,False,False,False,False,False,False,False
+Pos84,Pos,"[3-(3,4-methylenedioxyphenyl)-2-(mercaptomethyl)-1-oxoprolyl]alanine_1.747","[3-(3,4-methylenedioxyphenyl)-2-(mercaptomethyl)-1-oxoprolyl]alanine",False,False,False,False,False,False,False,False,False
+Pos85,Pos,2-Methyl-5-propionylfuran_1.747,2-Methyl-5-propionylfuran,False,False,False,False,False,False,False,False,False
+Pos88,Pos,Indole-3-carboxilic acid-O-sulphate (1)_1.747,Indole-3-carboxilic acid-O-sulphate,False,False,False,False,False,False,False,False,False
+Pos89,Pos,"5,8,12-Trihydroxy-2-oxododecanoic acid_1.747","5,8,12-Trihydroxy-2-oxododecanoic acid",False,False,True,True,True,True,True,False,True
+Pos94,Pos,Bilirubin_1.749,Bilirubin,False,False,False,False,False,False,False,False,False
+Pos97,Pos,"(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one_1.749","(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one",False,False,False,False,False,False,False,False,False
+Pos105,Pos,"Dibenzo-1,4-dioxin_1.752","Dibenzo-1,4-dioxin",False,False,False,False,False,False,False,False,False
+Pos107,Pos,7-Octenoic acid_1.754,7-Octenoic acid,False,False,False,False,False,False,False,False,False
+Pos116,Pos,"(2Z,4Z,6Z)-2,4,6-Nonatrienal_1.759","(2Z,4Z,6Z)-2,4,6-Nonatrienal",False,False,False,False,False,False,False,False,False
+Pos131,Pos,"Benzyl (2R,3S)-3-hydroxy-2-methylbutanoate_1.767","Benzyl (2R,3S)-3-hydroxy-2-methylbutanoate",False,False,False,False,False,False,False,False,False
+Pos140,Pos,Ethyl 2-pyrrolecarboxylate_1.775,Ethyl 2-pyrrolecarboxylate,False,False,False,False,False,False,False,False,False
+Pos144,Pos,3-(2-HYDROXYPHENYL)PROPANOATE,3-(2-HYDROXYPHENYL)PROPANOATE,False,False,False,False,False,False,False,False,False
+Pos147,Pos,"2-(Hydroxymethyl)-3,5-dimethoxyphenol_1.779","2-(Hydroxymethyl)-3,5-dimethoxyphenol",False,False,False,False,False,False,False,False,False
+Pos158,Pos,2444643WXK_1.785,2444643WXK,False,False,False,False,False,False,False,False,False
+Pos162,Pos,Massoia lactone_1.79,Massoia lactone,False,False,True,True,True,True,True,True,True
+Pos170,Pos,4-Methoxybenzaldehyde_1.795,4-Methoxybenzaldehyde,False,False,False,False,False,False,False,False,False
+Pos171,Pos,2-oxohex-4-enoic acid_1.795,2-oxohex-4-enoic acid,False,False,False,True,False,True,True,False,False
+Pos173,Pos,CORTISOL,CORTISOL,False,False,False,False,False,False,False,False,False
+Pos179,Pos,cis-2-Carboxycyclohexyl-acetic acid_1.799,cis-2-Carboxycyclohexyl-acetic acid,False,False,True,True,False,True,True,False,False
+Pos187,Pos,Homovanillyl alcohol_1.801,Homovanillyl alcohol,False,False,True,False,True,False,False,False,False
+Pos192,Pos,3-(4-Hydroxy-3-methoxyphenyl)-2-methylpropanoic acid_1.803,3-(4-Hydroxy-3-methoxyphenyl)-2-methylpropanoic acid,False,False,False,False,False,False,False,False,False
+Pos195,Pos,Diethyl(2R_3R)-2-methyl-3-hydroxysuccinate_1.804,Diethyl(2R_3R)-2-methyl-3-hydroxysuccinate,False,False,True,True,False,False,False,False,False
+Pos197,Pos,4-(Acetyloxy)-�-ethenylbenzenemethanol_1.805,4-(Acetyloxy)-�-ethenylbenzenemethanol,False,False,False,False,False,False,False,False,False
+Pos206,Pos,NPPB_1.809,NPPB,False,False,False,False,False,False,False,False,False
+Pos211,Pos,NP-014891 (loss of water)_1.811,NP-014891 (loss of water),False,False,False,False,False,False,False,False,False
+Pos217,Pos,Isoscoparin_1.813,Isoscoparin,False,False,True,True,False,False,False,False,False
+Pos220,Pos,N-Acetylgalactosamine 6-sulfate_1.815,N-Acetylgalactosamine 6-sulfate,False,False,False,False,False,False,False,False,False
+Pos221,Pos,(Z)-_-ocimene_1.816,(Z)-_-ocimene,False,False,False,False,False,False,False,False,False
+Pos228,Pos,9-Aminononanoic acid_1.82,9-Aminononanoic acid,False,False,True,True,True,True,True,False,False
+Pos230,Pos,2-(1-Pyrrolidinyl)-3-pentanone_1.821,2-(1-Pyrrolidinyl)-3-pentanone,False,False,True,True,True,True,True,False,False
+Pos231,Pos,9-oxodecenoic acid_1.822,9-oxodecenoic acid,False,False,False,False,False,False,False,False,False
+Pos235,Pos,Asparenomycin A_1.825,Asparenomycin A,False,False,False,False,False,False,False,False,False
+Pos251,Pos,Isobutylparaben_1.835,Isobutylparaben,False,False,False,False,False,False,False,False,False
+Pos255,Pos,Voglibose_1.837,Voglibose,False,False,True,True,False,False,False,False,False
+Pos263,Pos,N-ACETYLLEUCINE,N-Acetylleucine,False,True,False,False,False,False,False,False,False
+Pos288,Pos,INDOLE-3-ACETATE,INDOLE-3-ACETATE,False,False,False,False,False,False,False,False,False
+Pos290,Pos,Cyanohydroxy butene_1.877,Cyanohydroxy butene,False,False,True,True,True,True,True,False,False
+Pos297,Pos,"3,4-Methyleneazelaic acid_1.883","3,4-Methyleneazelaic acid",False,False,True,True,True,True,True,False,False
+Pos306,Pos,6-Hydroxycaproic acid_1.89,6-Hydroxycaproic acid,False,False,True,True,False,False,False,False,True
+Pos308,Pos,(3E)-3-Methyl-3-pentenoic acid_1.89,(3E)-3-Methyl-3-pentenoic acid,False,False,True,True,False,False,False,False,False
+Pos309,Pos,GLYCOCHENODEOXYCHOLATE (Peak 1),GLYCOCHENODEOXYCHOLATE,False,False,False,True,False,True,True,False,False
+Pos314,Pos,"5-Acetyl-2,4-dimethylthiazole_1.892","5-Acetyl-2,4-dimethylthiazole",True,False,True,True,True,True,True,False,False
+Pos315,Pos,"4-{(Z)-[(4E,7Z,16Z,19Z)-1-Hydroxy-4,7,10,13,16,19-docosahexaen-1-ylidene]amino}butanoic acid_1.892","4-{(Z)-[(4E,7Z,16Z,19Z)-1-Hydroxy-4,7,10,13,16,19-docosahexaen-1-ylidene]amino}butanoic acid",False,False,False,False,False,False,False,False,False
+Pos337,Pos,(+)-Retronecine_1.904,(+)-Retronecine,False,False,False,False,False,False,False,False,False
+Pos341,Pos,"(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one_1.907","(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one",False,False,False,False,False,False,False,False,False
+Pos342,Pos,"6-Deoxy-2,3-di-O-methyl-D-allopyranose_1.908","6-Deoxy-2,3-di-O-methyl-D-allopyranose",False,False,True,True,True,True,True,False,False
+Pos371,Pos,CAFFEINE,CAFFEINE,False,False,False,False,False,False,False,False,False
+Pos377,Pos,6-(1H-Pyrrol-1-yl)norleucine_1.929,6-(1H-Pyrrol-1-yl)norleucine,False,False,False,False,False,False,False,False,False
+Pos380,Pos,Nicotinuricacid_1.931,Nicotinuricacid,False,False,False,False,False,False,False,False,False
+Pos383,Pos,Northienamycin_1.932,Northienamycin,False,False,False,False,False,False,False,False,False
+Pos397,Pos,Indole-3-carboxilic acid-O-sulphate (2)_1.941,Indole-3-carboxilic acid-O-sulphate,False,False,False,False,False,False,False,False,False
+Pos409,Pos,CYCLO(-SER-TYR)_1.944,CYCLO(-SER-TYR),False,False,False,False,False,False,False,False,False
+Pos410,Pos,Isoprene (1)_1.945,Isoprene,False,False,True,True,True,True,True,True,True
+Pos414,Pos,N-Methylcaprolactam_1.945,N-Methylcaprolactam,True,True,True,True,False,True,True,True,True
+Pos428,Pos,2-METHYLBUTANAL,2-Methylbutanal,True,True,True,True,False,False,False,True,True
+Pos429,Pos,Pyridine_1.948,Pyridine,False,False,True,True,False,False,False,True,True
+Pos432,Pos,"10-Hydroxy-7a-methyl-3-methylenedecahydro-2H-furo[3',2':7,8]cycloocta[1,2-b]pyran-2,6(7H)-dione_1.948","10-Hydroxy-7a-methyl-3-methylenedecahydro-2H-furo[3',2':7,8]cycloocta[1,2-b]pyran-2,6(7H)-dione",False,False,False,False,False,False,False,False,False
+Pos440,Pos,HIPPURATE,Hippurate,True,True,True,True,True,True,True,False,True
+Pos552,Pos,Indole-3-carboxilic acid-O-sulphate (3)_1.963,Indole-3-carboxilic acid-O-sulphate,False,False,False,False,False,False,False,False,False
+Pos558,Pos,"3,6,9,12-tetraoxatridecan-1-ol_1.964","3,6,9,12-tetraoxatridecan-1-ol",False,False,True,True,False,False,False,False,False
+Pos563,Pos,Dambonitol_1.964,Dambonitol,False,False,True,True,True,True,True,False,False
+Pos590,Pos,Paracetamol-cysteine_1.967,Paracetamol-cysteine,False,False,False,False,False,False,False,False,False
+Pos594,Pos,N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK),N-Acetyl-N-formyl-5-methoxykynurenamine (AFMK),False,False,False,False,False,False,False,False,False
+Pos597,Pos,"1-hexadecanoyl-2-(8Z,11Z,14Z-icosatrienoyl)-sn-glycero-3-phosphoethanolamine_1.968","1-hexadecanoyl-2-(8Z,11Z,14Z-icosatrienoyl)-sn-glycero-3-phosphoethanolamine",False,False,False,False,False,False,False,False,False
+Pos601,Pos,1-(1Z-octadecenyl)-2-linoleoyl-sn-glycero-3-phosphoethanolamine_1.968,1-(1Z-octadecenyl)-2-linoleoyl-sn-glycero-3-phosphoethanolamine,False,False,False,False,False,False,False,False,False
+Pos607,Pos,1-(1Z-octadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_1.969,1-(1Z-octadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine,False,False,False,False,False,False,False,False,False
+Pos615,Pos,1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_1.97,1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine,False,False,False,False,False,False,False,False,False
+Pos622,Pos,1-hexadecanoyl-2-[(Z)-octadec-9-enoyl]-sn-glycerol 3-(2-aminoethylphosphonate)_1.971,1-hexadecanoyl-2-[(Z)-octadec-9-enoyl]-sn-glycerol 3-(2-aminoethylphosphonate),False,False,False,False,False,False,False,False,False
+Pos635,Pos,"3-Acetyl-7-methyl-1,4,5,6,7,7a-hexahydro-2H-pyrrolo[3,2-b]pyridin-2-one_1.974","3-Acetyl-7-methyl-1,4,5,6,7,7a-hexahydro-2H-pyrrolo[3,2-b]pyridin-2-one",False,False,False,False,False,False,False,False,False
+Pos669,Pos,Diatrizoic acid_1.993,Diatrizoic acid,False,False,False,False,False,False,False,False,False
+Pos716,Pos,4-Piperidone_2.467,4-Piperidone,False,False,False,False,False,False,False,False,False
+Pos717,Pos,THEOBROMINE (Peak 2),THEOBROMINE,False,False,False,False,False,False,False,False,False
+Pos738,Pos,"5-Ethyl-3-methoxy-1,2-benzenediol_2.737","5-Ethyl-3-methoxy-1,2-benzenediol",False,False,True,False,True,False,False,False,False
+Pos745,Pos,Metrizoic acid (peak 1)_2.748,Metrizoic acid,False,False,True,True,False,False,False,False,False
+Pos752,Pos,4-ACETAMIDOBUTANOATE (Peak 2),4-Acetamidobutanoate,False,False,False,False,False,False,False,False,False
+Pos775,Pos,GLYCOCHOLATE (Peak 2),GLYCOCHOLATE,False,False,False,False,False,False,False,False,False
+Pos777,Pos,alpha-N-Phenylacetyl-L-glutamine_2.78,alpha-N-Phenylacetyl-L-glutamine,False,False,False,False,False,False,False,False,False
+Pos778,Pos,N-ACETYLALANINE (Peak 2),N-ACETYLALANINE,False,False,False,False,False,False,False,False,False
+Pos794,Pos,Diatrizoic acid_2.843,Diatrizoic acid,False,False,False,False,False,False,False,False,False
+Pos814,Pos,N-ACETYLGLYCINE,N-ACETYLGLYCINE,False,False,False,False,False,False,False,False,False
+Pos825,Pos,KYNURENATE,Kynurenate,True,True,True,True,True,True,True,True,True
+Pos827,Pos,N-(3-acetamidopropyl)pyrrolidin-2-one_2.976,N-(3-acetamidopropyl)pyrrolidin-2-one,False,False,False,False,False,False,False,False,False
+Pos833,Pos,D-PYROGLUTAMATE,D-PYROGLUTAMATE,False,False,False,False,False,False,False,False,False
+Pos856,Pos,"(7Z,17Z,21R)-27-Amino-24-hydroxy-24-oxido-19,23,25-trioxa-24lambda~5~-phosphaheptacosa-7,17-dien-21-yl (5Z,8Z,11Z,14Z)-5,8,11,14-icosatetraenoate_3.118","(7Z,17Z,21R)-27-Amino-24-hydroxy-24-oxido-19,23,25-trioxa-24lambda~5~-phosphaheptacosa-7,17-dien-21-yl (5Z,8Z,11Z,14Z)-5,8,11,14-icosatetraenoate",False,False,False,False,False,False,False,False,False
+Pos859,Pos,"(19R)-25-Amino-22-hydroxy-22-oxido-17,21,23-trioxa-22lambda~5~-phosphapentacosan-19-yl (4Z,7Z,10Z,13Z,16Z)-4,7,10,13,16-docosapentaenoate_3.127","(19R)-25-Amino-22-hydroxy-22-oxido-17,21,23-trioxa-22lambda~5~-phosphapentacosan-19-yl (4Z,7Z,10Z,13Z,16Z)-4,7,10,13,16-docosapentaenoate",False,False,False,False,False,False,False,False,False
+Pos866,Pos,1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_3.199,1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine,False,False,False,False,False,False,False,False,False
+Pos904,Pos,NICOTINAMIDE,NICOTINAMIDE,False,False,False,False,False,False,False,False,False
+Pos927,Pos,"NAE 23:2;O2 (60, 85, M+H-59 m/z)_3.864","NAE 23:2;O2 (60, 85, M+H-59 m/z)",False,False,False,False,False,False,False,False,False
+Pos931,Pos,"CAR 18:2 (85 m/z, no M+H-59 m/z)_3.899","CAR 18:2 (85 m/z, no M+H-59 m/z)",False,False,False,False,False,False,False,False,False
+Pos934,Pos,PALMITOYLCARNITINE (Peak 1),PALMITOYLCARNITINE,False,False,False,False,False,False,False,False,False
+Pos956,Pos,LAUROYLCARNITINE (Peak 1),LAUROYLCARNITINE,False,False,False,False,False,False,False,False,False
+Pos965,Pos,Decanoylcarnitine_4.226,Decanoylcarnitine,False,False,False,False,False,False,False,False,False
+Pos971,Pos,"NAE 15:2;O2 (60, 85, M+H-59 m/z)_4.264","NAE 15:2;O2 (60, 85, M+H-59 m/z)",False,False,False,False,False,False,False,False,False
+Pos1010,Pos,1-linoleoyl-sn-glycero-3-phosphoethanolamine (2)_4.346,1-linoleoyl-sn-glycero-3-phosphoethanolamine,False,False,False,False,False,False,False,False,False
+Pos1015,Pos,PE O-22:6_4.359,PE O-22:6,False,False,False,False,False,False,False,False,False
+Pos1021,Pos,2-arachidonyl-sn-glycero-3-phosphoethanolamine_4.378,2-arachidonyl-sn-glycero-3-phosphoethanolamine,False,False,False,False,False,False,False,False,False
+Pos1027,Pos,"NAE 13:1;O2 (60, 85, M+H-59 m/z)_4.394","NAE 13:1;O2 (60, 85, M+H-59 m/z)",False,False,False,False,False,False,False,False,False
+Pos1032,Pos,1-Stearoyl-2-hydroxy-sn-glycero-3-PE_4.398,1-Stearoyl-2-hydroxy-sn-glycero-3-PE,False,False,True,False,True,False,False,False,False
+Pos1037,Pos,XANTHINE,XANTHINE,False,False,False,False,False,False,False,False,False
+Pos1038,Pos,1-Oleoyl-2-hydroxy-sn-glycero-3-PE_4.408,1-Oleoyl-2-hydroxy-sn-glycero-3-PE,False,False,False,False,False,False,False,False,False
+Pos1047,Pos,"2-[(4E,7E,10E,13E,16E,19E)-4,7,10,13,16,19-Docosahexaenoyloxy]-3-(hexadecyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.427","2-[(4E,7E,10E,13E,16E,19E)-4,7,10,13,16,19-Docosahexaenoyloxy]-3-(hexadecyloxy)propyl 2-(trimethylammonio)ethyl phosphate",False,False,False,False,False,False,False,False,False
+Pos1058,Pos,1-linoleoyl-sn-glycero-3-phosphoethanolamine (1)_4.435,1-linoleoyl-sn-glycero-3-phosphoethanolamine,False,False,True,True,True,True,True,False,False
+Pos1063,Pos,"1-[(9Z)-octadecenoyl]-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl]-sn-glycero-3-phosphocholine_4.447","1-[(9Z)-octadecenoyl]-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl]-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1064,Pos,1-STEAROYL-2-DOCOSAHEXANOYL-SN-GLYCERO-3-PHOSPHOCHOLINE_4.449,1-STEAROYL-2-DOCOSAHEXANOYL-SN-GLYCERO-3-PHOSPHOCHOLINE,False,False,False,False,False,False,False,False,False
+Pos1065,Pos,"PC(14:1(9Z)/22:2(13Z,16Z))_4.45","PC(14:1(9Z)/22:2(13Z,16Z))",False,False,False,False,False,False,False,False,False
+Pos1068,Pos,"3-(Hexadecyloxy)-2-[(5E,8E,11E,14E,17E)-5,8,11,14,17-icosapentaenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.453","3-(Hexadecyloxy)-2-[(5E,8E,11E,14E,17E)-5,8,11,14,17-icosapentaenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate",False,False,False,False,False,False,False,False,False
+Pos1069,Pos,SM 40:4;O4 (184 m/z) (1)_4.454,SM 40:4;O4 (184 m/z),False,False,False,False,False,False,False,False,False
+Pos1077,Pos,SHexCer 37:2;O3 (184 m/z)_4.461,SHexCer 37:2;O3 (184 m/z),False,False,False,False,False,False,False,False,False
+Pos1078,Pos,"1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3- phosphocholine_4.463","1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3- phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1083,Pos,PC 38:4_4.471,PC 38:4,False,False,False,False,False,False,False,False,False
+Pos1087,Pos,SM 40:4;O4_4.472,SM 40:4;O4,False,False,False,False,False,False,False,False,False
+Pos1093,Pos,"1-hexadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3-phosphocholine_4.476","1-hexadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1094,Pos,URIDINE,URIDINE,False,False,False,False,False,False,False,False,False
+Pos1095,Pos,1-Palmitoyl-2-docosahexaenoyl-sn-glycero-3-phosphocholine_4.481,1-Palmitoyl-2-docosahexaenoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1096,Pos,"PC(P-16:0/22:4(7Z,10Z,13Z,16Z))_4.482","PC(P-16:0/22:4(7Z,10Z,13Z,16Z))",False,False,False,False,False,False,False,False,False
+Pos1102,Pos,"(2R)-2-[(7Z,10Z,13Z,16Z)-7,10,13,16-Docosatetraenoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.487","(2R)-2-[(7Z,10Z,13Z,16Z)-7,10,13,16-Docosatetraenoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate",False,False,False,False,False,False,False,False,False
+Pos1106,Pos,1-O-octadecyl-2-arachidonoyl-sn-glycero-3-phosphocholine_4.497,1-O-octadecyl-2-arachidonoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1118,Pos,"PC(14:0/22:5(4Z,7Z,10Z,13Z,16Z))_4.509","PC(14:0/22:5(4Z,7Z,10Z,13Z,16Z))",False,False,False,False,False,False,False,False,False
+Pos1120,Pos,"1-(9Z)-hexadecenoyl-2-(13Z,16Z)-docosadienoyl-sn-glycero-3-phosphocholine_4.511","1-(9Z)-hexadecenoyl-2-(13Z,16Z)-docosadienoyl-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1122,Pos,1-palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine_4.512,1-palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1124,Pos,"PC(P-16:0/20:3(5Z,8Z,11Z))_4.517","PC(P-16:0/20:3(5Z,8Z,11Z))",False,False,False,False,False,False,False,False,False
+Pos1125,Pos,"1-pentadecanoyl-2-[(5Z,8Z,11Z,14Z)-eicosatetraenoyl]-sn-glycero-3-phosphocholine_4.517","1-pentadecanoyl-2-[(5Z,8Z,11Z,14Z)-eicosatetraenoyl]-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1130,Pos,"1-(1Z-hexadecenyl)-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine_4.527","1-(1Z-hexadecenyl)-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1131,Pos,"1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine (2)_4.527","1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1135,Pos,HexCer 38:5;O6_4.533,HexCer 38:5;O6,False,False,False,False,False,False,False,False,False
+Pos1141,Pos,"PC(16:1(9Z)/20:2(11Z,14Z))_4.537","PC(16:1(9Z)/20:2(11Z,14Z))",False,False,False,False,False,False,False,False,False
+Pos1143,Pos,SM 38:2;O4_4.542,SM 38:2;O4,False,False,False,False,False,False,False,False,False
+Pos1144,Pos,Dioleoylphosphatidylcholine_4.543,Dioleoylphosphatidylcholine,False,False,False,False,False,False,False,False,False
+Pos1146,Pos,(2R)-2-[(15Z)-15-Tetracosenoyloxy]-3-[(9Z)-9-tetradecenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.545,(2R)-2-[(15Z)-15-Tetracosenoyloxy]-3-[(9Z)-9-tetradecenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate,False,False,False,False,False,False,False,False,False
+Pos1147,Pos,1-Oleoyl-2-Stearoyl-sn-Glycero-3-Phosphocholine_4.548,1-Oleoyl-2-Stearoyl-sn-Glycero-3-Phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1149,Pos,(4S)-4-[(2E)-2-Octenoyloxy]-4-(trimethylammonio)butanoate_4.553,(4S)-4-[(2E)-2-Octenoyloxy]-4-(trimethylammonio)butanoate,False,False,False,False,False,False,False,False,False
+Pos1151,Pos,"PC(o-18:1(9Z)/18:2(9Z,12Z))_4.557","PC(o-18:1(9Z)/18:2(9Z,12Z))",False,False,False,False,False,False,False,False,False
+Pos1156,Pos,"(2R)-2-[(11Z,14Z)-11,14-Icosadienoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.562","(2R)-2-[(11Z,14Z)-11,14-Icosadienoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate",False,False,False,False,False,False,False,False,False
+Pos1157,Pos,PC O-35:3_4.564,PC O-35:3,False,False,False,False,False,False,False,False,False
+Pos1159,Pos,"PC(o-18:0/18:2(9Z,12Z))_4.569","PC(o-18:0/18:2(9Z,12Z))",False,False,False,False,False,False,False,False,False
+Pos1163,Pos,"PC(14:0/20:3(5Z,8Z,11Z))_4.582","PC(14:0/20:3(5Z,8Z,11Z))",False,False,False,False,False,False,False,False,False
+Pos1164,Pos,PC 34:2_4.583,PC 34:2,False,False,False,False,False,False,False,False,False
+Pos1169,Pos,"HexCer 36:4;O6 (86, 184 m/z)_4.591","HexCer 36:4;O6 (86, 184 m/z)",False,False,False,False,False,False,False,False,False
+Pos1178,Pos,1-Pentadecanoyl-2-oleoyl-sn-glycero-3-phosphocholine_4.597,1-Pentadecanoyl-2-oleoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1180,Pos,1-Pentadecanoyl-2-linoleoyl-sn-glycero-3-phosphocholine_4.601,1-Pentadecanoyl-2-linoleoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1181,Pos,"1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine (1)_4.604","1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1182,Pos,1-[(9Z)-octadecenyl]-2-hexadecanoyl-sn-glycero-3-phosphocholine_4.605,1-[(9Z)-octadecenyl]-2-hexadecanoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1185,Pos,1-Palmitoyl-2-palmitoleoyl-sn-glycero-3-phosphocholine_4.61,1-Palmitoyl-2-palmitoleoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1186,Pos,"1-tetradecanoyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine_4.613","1-tetradecanoyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1188,Pos,DL-Dipalmitoylphosphatidylcholine_4.619,DL-Dipalmitoylphosphatidylcholine,False,False,False,False,False,False,False,False,False
+Pos1200,Pos,HYPOXANTHINE,HYPOXANTHINE,False,False,False,False,False,False,False,False,False
+Pos1305,Pos,N-[(15Z)-tetracosenoyl]sphing-4-enine-1-phosphocholine_4.903,N-[(15Z)-tetracosenoyl]sphing-4-enine-1-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1316,Pos,SM 41:2;O2_4.919,SM 41:2;O2,False,False,False,False,False,False,False,False,False
+Pos1322,Pos,N-[(13Z)-docosenoyl]sphing-4-enine-1-phosphocholine_4.936,N-[(13Z)-docosenoyl]sphing-4-enine-1-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1328,Pos,C22 Sphingomyelin (d18:1/22:0)_4.942,C22 Sphingomyelin (d18:1/22:0),False,False,False,False,False,False,False,False,False
+Pos1343,Pos,C20 Sphingomyelin (d18:1/20:0)_4.965,C20 Sphingomyelin (d18:1/20:0),False,False,False,False,False,False,False,False,False
+Pos1352,Pos,SM 38:2;O2_4.968,SM 38:2;O2,False,False,False,False,False,False,False,False,False
+Pos1353,Pos,N-PALMITOYLDIHYDROSPHINGOMYELIN_4.968,N-PALMITOYLDIHYDROSPHINGOMYELIN,False,False,False,False,False,False,False,False,False
+Pos1370,Pos,"NAE 10:1;O2 (60, 85, M+H-59 m/z fragment)_4.992","NAE 10:1;O2 (60, 85, M+H-59 m/z fragment)",False,False,False,False,False,False,False,False,False
+Pos1373,Pos,N-STEAROYLSPHINGOMYELIN_4.994,N-STEAROYLSPHINGOMYELIN,False,False,False,False,False,False,False,False,False
+Pos1376,Pos,N-oleoylsphingosine-1-phosphocholine_4.995,N-oleoylsphingosine-1-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1388,Pos,Palmitoyl sphingomyelin_5.033,Palmitoyl sphingomyelin,False,False,False,False,False,False,False,False,False
+Pos1402,Pos,SM 34:2;O2_5.041,SM 34:2;O2,False,False,False,False,False,False,False,False,False
+Pos1405,Pos,"(9Z,21R,33R,44Z)-24,27,30-Trihydroxy-24,30-dioxido-18,36-dioxo-19,23,25,29,31,35-hexaoxa-24lambda~5~,30lambda~5~-diphosphatripentaconta-9,44-diene-21,33-diyl (9Z,9'Z)bis(-9-octadecenoate)_5.042","(9Z,21R,33R,44Z)-24,27,30-Trihydroxy-24,30-dioxido-18,36-dioxo-19,23,25,29,31,35-hexaoxa-24lambda~5~,30lambda~5~-diphosphatripentaconta-9,44-diene-21,33-diyl (9Z,9'Z)bis(-9-octadecenoate)",False,False,False,False,False,False,False,False,False
+Pos1416,Pos,"2-Aminoethyl (2S,3R,4E)-2-(docosanoylamino)-3-hydroxy-4-tetradecen-1-yl hydrogen phosphate_5.056","2-Aminoethyl (2S,3R,4E)-2-(docosanoylamino)-3-hydroxy-4-tetradecen-1-yl hydrogen phosphate",False,False,False,False,False,False,False,False,False
+Pos1423,Pos,N-myristoylsphingosine-1-phosphocholine_5.073,N-myristoylsphingosine-1-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1466,Pos,LPC O-16:1 (but missing M+H-18 m/z)_5.263,LPC O-16:1 (but missing M+H-18 m/z),False,False,False,False,False,False,False,False,False
+Pos1477,Pos,PC O-20:1_5.28,PC O-20:1,False,False,False,False,False,False,False,False,False
+Pos1479,Pos,"(2R)-3-Hydroxy-2-[(9Z,12E)-9,12-octadecadienoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_5.283","(2R)-3-Hydroxy-2-[(9Z,12E)-9,12-octadecadienoyloxy]propyl 2-(trimethylammonio)ethyl phosphate",False,False,False,False,False,False,False,False,False
+Pos1485,Pos,"1-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine_5.293","1-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1493,Pos,DL-_-Aminocaprylic acid_5.305,DL-_-Aminocaprylic acid,False,False,False,False,False,False,False,False,False
+Pos1500,Pos,LPC 20:2_5.313,LPC 20:2,False,False,False,False,False,False,False,False,False
+Pos1511,Pos,1-arachidonoyl-sn-glycero-3-phosphocholine_5.319,1-arachidonoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1521,Pos,_5.323,,False,False,False,False,False,False,False,False,False
+Pos1529,Pos,Platelet-activating factor (peak 1)_5.325,Platelet-activating factor,False,False,False,False,False,False,False,False,False
+Pos1536,Pos,"1-[(8Z,11Z,14Z)-icosatrienoyl]-sn-glycero-3-phosphocholine_5.328","1-[(8Z,11Z,14Z)-icosatrienoyl]-sn-glycero-3-phosphocholine",False,False,False,False,False,False,False,False,False
+Pos1539,Pos,INOSINE,Inosine,True,False,True,False,True,False,False,False,False
+Pos1581,Pos,1-heptadecanoyl-sn-glycero-3-phosphocholine_5.36,1-heptadecanoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1602,Pos,1-Linoleoyl-2-Hydroxy-sn-glycero-3-PC_5.379,1-Linoleoyl-2-Hydroxy-sn-glycero-3-PC,False,False,False,False,False,False,False,False,False
+Pos1620,Pos,LPC 16:0_5.398,LPC 16:0,False,False,False,False,False,False,False,False,False
+Pos1642,Pos,"(2S,3R,4E)-3-Hydroxy-2-(tricosanoylamino)-4-octadecen-1-yl 5-acetamido-6-[(1S,2R)-2-({5-acetamido-3,5-dideoxy-6-[(1R,2R)-1,2,3-trihydroxypropyl]-beta-L-threo-hex-2-ulopyranonosyl}oxy)-1,3-dihydroxypro
+pyl]-3,5-dideoxy-beta-L-threo-hex-2-ulopyranonosyl-(2->3)-beta-D-galactopyranosyl-(1->4)-beta-D-glucopyranoside_5.408","(2S,3R,4E)-3-Hydroxy-2-(tricosanoylamino)-4-octadecen-1-yl 5-acetamido-6-[(1S,2R)-2-({5-acetamido-3,5-dideoxy-6-[(1R,2R)-1,2,3-trihydroxypropyl]-beta-L-threo-hex-2-ulopyranonosyl}oxy)-1,3-dihydroxypro
+pyl]-3,5-dideoxy-beta-L-threo-hex-2-ulopyranonosyl-(2->3)-beta-D-galactopyranosyl-(1->4)-beta-D-glucopyranoside",False,False,False,False,False,False,False,False,False
+Pos1645,Pos,"LysoPC(18:3(6Z,9Z,12Z))_5.409","LysoPC(18:3(6Z,9Z,12Z))",False,False,True,True,True,True,True,False,False
+Pos1659,Pos,Lyso-PAF C-18_5.425,Lyso-PAF C-18,False,False,False,False,False,False,False,False,False
+Pos1661,Pos,1-[(9Z)-hexadecenoyl]-sn-glycero-3-phosphocholine_5.428,1-[(9Z)-hexadecenoyl]-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1669,Pos,1-pentadecanoyl-sn-glycero-3-phosphocholine_5.44,1-pentadecanoyl-sn-glycero-3-phosphocholine,False,False,False,False,False,False,False,False,False
+Pos1671,Pos,LPC O-18:1_5.446,LPC O-18:1,False,False,False,False,False,False,False,False,False
+Pos1681,Pos,L-alpha-lysophosphatidylcholine_5.484,L-alpha-lysophosphatidylcholine,False,False,False,False,False,False,False,False,False
+Pos1688,Pos,LPC O-16:0_5.499,LPC O-16:0,False,False,False,False,False,False,False,False,False
+Pos1689,Pos,"4-(2-Aminoethyl)benzenesulfonylfluoride (MS2 match, not predicted comp because of fluorine)_5.5",4-(2-Aminoethyl) benzenesulfonyl fluoride,True,True,True,True,False,False,True,True,False
+Pos1695,Pos,hypaphorine_5.559,hypaphorine,False,False,False,False,False,False,False,False,False
+Pos1728,Pos,Phe-Trp_5.754,Phe-Trp,False,False,False,False,False,False,False,False,False
+Pos1730,Pos,Pseudouridine_5.788,Pseudouridine,False,False,False,False,False,False,False,False,False
+Pos1734,Pos,O-Propanoylcarnitine_5.791,O-Propanoylcarnitine,True,True,True,True,True,True,True,True,False
+Pos1766,Pos,URATE,URATE,False,False,False,False,False,False,False,False,False
+Pos1774,Pos,PHENYLALANINE,Phenylalanine,False,False,False,False,False,False,False,False,False
+Pos1777,Pos,trans-p-Coumaraldehyde_6.295,trans-p-Coumaraldehyde,False,False,False,False,False,False,False,False,False
+Pos1778,Pos,Indole_6.296,Indole,False,False,False,False,False,False,False,False,False
+Pos1789,Pos,LEUCINE,Leucine,False,False,False,False,False,False,False,False,False
+Pos1790,Pos,Piperidine (1)_6.455,Piperidine,False,False,False,False,False,False,False,False,False
+Pos1792,Pos,O-ACETYLCARNITINE,O-ACETYLCARNITINE,False,False,False,False,False,False,False,False,False
+Pos1801,Pos,KYNURENINE,KYNURENINE,False,False,False,False,False,False,False,False,False
+Pos1812,Pos,ALLANTOIN,Allantoin,True,True,True,False,True,False,False,True,False
+Pos1818,Pos,ISOLEUCINE,ISOLEUCINE,False,False,False,False,False,False,False,False,False
+Pos1820,Pos,Isoprene (2)_6.636,Isoprene,False,False,False,False,False,False,False,False,False
+Pos1824,Pos,TRYPTOPHAN,Tryptophan,False,False,False,True,False,True,True,False,False
+Pos1843,Pos,Ecgonine_6.908,Ecgonine,False,False,False,False,False,False,False,False,False
+Pos1848,Pos,Prolylleucine_6.947,Prolylleucine,False,False,False,False,False,False,False,False,False
+Pos1849,Pos,METHIONINE,Methionine,False,False,False,False,False,False,False,False,False
+Pos1851,Pos,2-Methylthiazolidine_6.97,2-Methylthiazolidine,False,False,False,False,False,False,False,False,False
+Pos1852,Pos,3-Methylsulfolene_6.97,3-Methylsulfolene,False,False,False,False,False,False,False,False,False
+Pos1856,Pos,Acetyl-_-methylcholine_7.004,Acetyl-b-methylcholine,True,False,True,True,True,True,True,False,False
+Pos1875,Pos,"(2E)-Penta-2,4-dienoic acid_7.035","(2E)-Penta-2,4-dienoic acid",False,False,True,True,False,False,False,False,True
+Pos1876,Pos,5-Ethyl-4-hydroxy-3(2H)-furanone_7.035,5-Ethyl-4-hydroxy-3(2H)-furanone,False,False,True,True,False,False,False,False,False
+Pos1879,Pos,"Hexa-2,4-dienedial (2)_7.036","Hexa-2,4-dienedial",False,False,True,True,False,False,False,False,False
+Pos1880,Pos,HEXITOL,Hexitol,True,True,True,True,False,False,False,False,True
+Pos1884,Pos,Levulinic acid_7.036,Levulinic acid,False,False,True,True,False,False,False,False,True
+Pos1885,Pos,2-DEOXY-D-GLUCOSE,2-Deoxy-D-glucose,True,True,True,True,False,False,False,False,True
+Pos1902,Pos,UROCANATE (Peak 2),UROCANATE,False,False,False,False,False,False,False,False,False
+Pos1953,Pos,D-(+)-Glucose (M+NH4)_7.08,D-Glucose,True,False,True,True,False,False,False,False,False
+Pos2001,Pos,1-Methylguanine_7.118,1-Methylguanine,False,False,False,False,False,False,False,False,False
+Pos2008,Pos,Piperidine (2)_7.18,Piperidine,False,False,True,True,True,True,True,False,False
+Pos2017,Pos,VALINE,Valine,False,False,False,False,False,False,False,False,False
+Pos2018,Pos,3-Buten-1-amine_7.223,3-Buten-1-amine,False,False,False,False,False,False,False,False,False
+Pos2020,Pos,2-(Diethylamino)ethanol_7.231,2-(Diethylamino)ethanol,False,False,False,False,False,False,False,False,False
+Pos2023,Pos,DEOXYCARNITINE,Deoxycarnitine,True,True,True,True,True,True,True,True,True
+Pos2025,Pos,PROPANOLAMINE_7.337,PROPANOLAMINE,False,False,False,False,False,False,False,False,False
+Pos2029,Pos,4-Sulfanyldihydro-3(2H)-furanone_7.381,4-Sulfanyldihydro-3(2H)-furanone,False,False,False,False,False,False,False,False,False
+Pos2032,Pos,HOMOCYSTEINE,HOMOCYSTEINE,False,False,False,False,False,False,False,False,False
+Pos2034,Pos,PIPECOLATE,PIPECOLATE,False,False,False,False,False,False,False,False,False
+Pos2037,Pos,4-hydroxy-3-methoxyamphetamine_7.405,4-hydroxy-3-methoxyamphetamine,False,False,False,False,False,False,False,False,False
+Pos2063,Pos,4-GUANIDINOBUTANOATE,4-GUANIDINOBUTANOATE,False,False,False,False,False,False,False,False,False
+Pos2069,Pos,Ala-Leu_7.456,Ala-Leu,False,False,False,False,False,False,False,False,False
+Pos2078,Pos,"2,4,6-Octatriyn-1-ol_7.467","2,4,6-Octatriyn-1-ol",False,False,False,False,False,False,False,False,False
+Pos2080,Pos,Indole_7.468,Indole,False,False,False,False,False,False,False,False,False
+Pos2081,Pos,Benzenol_7.468,Benzenol,False,False,False,False,False,False,False,False,False
+Pos2082,Pos,4-Hydroxybenzaldehyde_7.468,4-Hydroxybenzaldehyde,False,False,False,False,False,False,False,False,False
+Pos2083,Pos,N-Benzylformamide_7.468,N-Benzylformamide,False,False,False,False,False,False,False,False,False
+Pos2084,Pos,2-Hydroxycinnamic acid_7.468,2-Hydroxycinnamic acid,False,False,False,False,False,False,False,False,False
+Pos2085,Pos,phenylpropiolic acid_7.469,phenylpropiolic acid,False,False,False,False,False,False,False,False,False
+Pos2087,Pos,TYROSINE,Tyrosine,False,False,False,False,False,False,False,False,False
+Pos2090,Pos,Stachydrine_7.485,Stachydrine,False,False,False,False,False,False,False,False,False
+Pos2091,Pos,N-Acetylleucylleucine_7.492,N-Acetylleucylleucine,False,False,False,False,False,False,False,False,False
+Pos2093,Pos,Allysine_7.498,Allysine,False,False,False,False,False,False,False,False,False
+Pos2094,Pos,TRIGONELLINE,TRIGONELLINE,False,False,False,False,False,False,False,False,False
+Pos2101,Pos,BETAINE,BETAINE,False,False,False,False,False,False,False,False,False
+Pos2108,Pos,PROLINE,PROLINE,False,False,False,False,False,False,False,False,False
+Pos2114,Pos,4-chlorobenzenesulfonylurea_7.701,4-chlorobenzenesulfonylurea,False,False,False,False,False,False,False,False,False
+Pos2115,Pos,N-METHYL-ALANINE,N-METHYL-ALANINE,False,False,False,False,False,False,False,False,False
+Pos2119,Pos,L-CARNITINE,L-Carnitine,True,True,True,True,True,True,True,False,False
+Pos2121,Pos,CREATINE (peak 2),CREATINE,False,False,False,False,False,False,False,False,False
+Pos2122,Pos,Dihydrothymine (2)_7.822,Dihydrothymine,False,False,False,False,False,False,False,False,False
+Pos2128,Pos,CREATININE,CREATININE,False,False,False,False,False,False,False,False,False
+Pos2133,Pos,CHOLINE,Choline,False,True,False,False,False,False,False,False,False
+Pos2134,Pos,beta-Alanine_7.906,beta-Alanine,False,False,False,False,False,False,False,False,False
+Pos2159,Pos,N-ALPHA-ACETYLLYSINE,N-Alpha-acetyllysine,False,True,False,False,False,False,False,False,False
+Pos2166,Pos,TAURINE,TAURINE,False,False,False,False,False,False,False,False,False
+Pos2176,Pos,Bisphenol S_8.45,Bisphenol S,False,False,False,True,False,True,True,False,False
+Pos2177,Pos,METHIONINE SULFONE,METHIONINE SULFONE,False,False,False,False,False,False,False,False,False
+Pos2179,Pos,AMINOADIPATE,Aminoadipate,False,False,False,False,False,False,False,False,False
+Pos2183,Pos,TRANS-4-HYDROXY-L-PROLINE,TRANS-4-HYDROXY-L-PROLINE,False,False,False,False,False,False,False,False,False
+Pos2190,Pos,CREATINE (peak 3)_8.71,CREATINE,False,False,False,False,False,False,False,False,False
+Pos2193,Pos,Dihydrothymine (3)_8.773,Dihydrothymine,False,False,False,False,False,False,False,False,False
+Pos2200,Pos,THREONINE,THREONINE,False,False,False,False,False,False,False,False,False
+Pos2207,Pos,Tetrahydro-5-oxo-2- furancarboxyli_9.002,Tetrahydro-5-oxo-2- furancarboxyli,False,False,False,False,False,False,False,False,False
+Pos2210,Pos,GLUTAMATE,GLUTAMATE,False,False,False,False,False,False,False,False,False
+Pos2212,Pos,L-ALANINE,L-ALANINE,False,False,False,False,False,False,False,False,False
+Pos2214,Pos,1-AMINOCYCLOPROPANECARBOXYLATE,1-AMINOCYCLOPROPANECARBOXYLATE,False,False,False,False,False,False,False,False,False
+Pos2217,Pos,HOMOSERINE,Homoserine,True,True,True,True,True,True,True,True,True
+Pos2230,Pos,METHIONINE SULFOXIDE,Methionine sulfoxide,True,True,True,True,True,True,False,True,True
+Pos2240,Pos,GLUTAMINE,GLUTAMINE,False,False,False,False,False,False,False,False,False
+Pos2243,Pos,Nitrosoguvacoline (2)_9.465,Nitrosoguvacoline,False,False,True,True,True,True,True,False,False
+Pos2244,Pos,�-L-Glutamyl-L-glutamine_9.482,�-L-Glutamyl-L-glutamine,False,False,False,False,False,False,False,False,False
+Pos2248,Pos,GUANIDINOSUCCINATE,GUANIDINOSUCCINATE,False,False,False,False,False,False,False,False,False
+Pos2250,Pos,GUANIDINOACETATE,Guanidinoacetate,False,False,False,False,False,False,False,False,False
+Pos2252,Pos,GLYCINE,GLYCINE,False,False,False,False,False,False,False,False,False
+Pos2256,Pos,ASPARAGINE,Asparagine,True,True,True,True,True,True,True,True,True
+Pos2261,Pos,SERINE,Serine,True,False,True,True,True,True,True,False,False
+Pos2262,Pos,dehydroalanine_9.763,dehydroalanine,False,False,True,True,True,True,True,False,False
+Pos2265,Pos,CITRULLINE,Citrulline,False,True,False,True,False,True,True,False,False
+Pos2266,Pos,4-Methylene-L-glutamine_9.96,4-Methylene-L-glutamine,False,False,False,True,False,True,True,False,False
+Pos2277,Pos,L-alpha-Glycerylphosphorylcholine_10.144,L-alpha-Glycerylphosphorylcholine,False,False,False,False,False,False,False,False,False
+Pos2409,Pos,CYSTINE,CYSTINE,False,False,False,False,False,False,False,False,False
+Pos2414,Pos,SYMMETRIC DIMETHYLARGININE (SDMA),SDMA,True,True,True,True,True,True,True,False,False
+Pos2418,Pos,"ASYMMETRIC N,N-DIMETHYLARGININE (ADMA)","ASYMMETRIC N,N-DIMETHYLARGININE (ADMA)",False,False,False,False,False,False,False,False,False
+Pos2426,Pos,1-METHYL-L-HISTIDINE,1-METHYL-L-HISTIDINE,False,False,False,False,False,False,False,False,False
+Pos2427,Pos,HISTIDINE,Histidine,True,True,True,True,True,True,True,True,True
+Pos2429,Pos,3-METHYL-L-HISTIDINE,3-METHYL-L-HISTIDINE,False,False,False,False,False,False,False,False,False
+Pos2434,Pos,N6-METHYLLYSINE_14.242,N6-METHYLLYSINE,False,False,False,False,False,False,False,False,False
+Pos2435,Pos,"N~6~,N~6~-Dimethyllysine_14.257","N~6~,N~6~-Dimethyllysine",False,False,False,False,False,False,False,False,False
+Pos2438,Pos,Glutaronitrile (1)_14.486,Glutaronitrile,False,False,False,False,False,False,False,True,True
+Pos2439,Pos,Betazole_14.489,Betazole,False,False,False,False,False,False,False,True,True
+Pos2442,Pos,ARGININE,Arginine,False,True,False,True,False,True,True,True,True
+Pos2452,Pos,LYSINE,Lysine,True,True,True,True,True,True,True,True,True
+Pos2457,Pos,L-ORNITHINE,Ornithine,True,True,True,True,True,True,True,True,True
+Pos2458,Pos,"N,N,N-TRIMETHYLLYSINE","N,N,N-TRIMETHYLLYSINE",False,False,False,False,False,False,False,False,False
+Pos2460,Pos,5-HYDROXYLYSINE,5-HYDROXYLYSINE,False,False,False,False,False,False,False,False,False
+Pos2461,Pos,ANSERINE,ANSERINE,False,False,False,False,False,False,False,False,False
+Pos2465,Pos,CARNOSINE,CARNOSINE,False,False,False,False,False,False,False,False,False
+Pos2470,Pos,Glutaronitrile (2)_17.79,Glutaronitrile,False,False,False,False,False,False,False,False,False
+Pos2471,Pos,HISTAMINE,HISTAMINE,False,False,False,False,False,False,False,False,False
+Neg24,Neg,guaiacol sulfate_1.765,guaiacol sulfate,False,False,False,False,False,False,False,False,False
+Neg30,Neg,3-(4-Methoxyphenyl)propyl hydrogen sulfate_1.766,3-(4-Methoxyphenyl)propyl hydrogen sulfate,False,False,False,False,False,False,False,False,False
+Neg31,Neg,p-Cresylsulfate_1.766,p-Cresylsulfate,False,False,True,False,True,False,False,False,False
+Neg36,Neg,"(2S)-3-Hydroxy-1,2-propanediyl dibutanoate_1.767","(2S)-3-Hydroxy-1,2-propanediyl dibutanoate",False,False,True,True,False,False,False,True,True
+Neg40,Neg,tcmdc-125859_1.768,tcmdc-125859,False,False,False,False,False,False,False,False,False
+Neg42,Neg,2-bromostearic acid_1.769,2-bromostearic acid,False,False,False,False,False,False,False,False,False
+Neg43,Neg,3-METHYL-2-OXOVALERATE,3-Methyl-2-oxovalerate,True,False,True,False,True,False,False,False,False
+Neg47,Neg,SALICYLATE (Peak 1),SALICYLATE,False,False,False,False,False,False,False,False,False
+Neg56,Neg,Isoxaben_1.774,Isoxaben,False,False,False,False,False,False,False,False,False
+Neg71,Neg,AZELATE,AZELATE,False,False,False,True,False,True,True,False,False
+Neg80,Neg,5-Hydroxydecanedioic acid_1.789,5-Hydroxydecanedioic acid,False,False,False,False,False,False,False,True,True
+Neg82,Neg,4-Methyl-2-oxotetrahydro-2H-pyran-4-yl methacrylate_1.791,4-Methyl-2-oxotetrahydro-2H-pyran-4-yl methacrylate,False,False,False,True,False,False,False,False,False
+Neg84,Neg,9-Oxodecanoic acid_1.793,9-Oxodecanoic acid,False,False,True,True,False,False,False,True,True
+Neg86,Neg,10-HYDROXYDECANOATE (Peak 1),10-HYDROXYDECANOATE,False,False,False,False,False,False,False,False,False
+Neg89,Neg,diacetyl trimer_1.8,diacetyl trimer,False,False,True,True,False,False,False,False,False
+Neg90,Neg,CMPF_1.802,3-Carboxy-4-methyl-5-propyl-2-furanpropionic acid (CMPF),True,False,True,True,False,False,False,False,True
+Neg108,Neg,BENZYL ALCOHOL (Peak 1),BENZYL ALCOHOL,False,False,False,False,False,False,False,False,False
+Neg112,Neg,2-oxohex-4-enoic acid_1.816,2-oxohex-4-enoic acid,False,False,True,True,False,False,False,False,True
+Neg118,Neg,2-Methylfuran_1.82,2-Methylfuran,False,False,True,True,False,False,False,False,True
+Neg123,Neg,5-Hydroxydecanedioic acid_1.823,5-Hydroxydecanedioic acid,False,False,False,False,False,False,False,True,True
+Neg129,Neg,"Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate_1.824","Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate",False,False,True,True,False,False,False,False,True
+Neg142,Neg,Triacetin_1.83,Triacetin,False,False,True,True,False,False,False,True,True
+Neg156,Neg,SUBERATE,SUBERATE,False,False,False,True,False,True,True,False,True
+Neg161,Neg,INDOLE-3-ACETATE,INDOLE-3-ACETATE,False,False,False,False,False,False,False,False,False
+Neg163,Neg,[4-(Sulfooxy)phenyl]acetic acid_1.836,[4-(Sulfooxy)phenyl]acetic acid,False,False,False,False,False,False,False,False,False
+Neg186,Neg,3-Indolehydracrylic acid_1.871,3-Indolehydracrylic acid,False,False,False,True,False,True,True,False,False
+Neg194,Neg,N-ACETYLLEUCINE,N-Acetylleucine,False,False,False,False,False,False,False,False,False
+Neg196,Neg,1-Cyclohexenecarboxylic Acid_1.881,1-Cyclohexenecarboxylic Acid,False,False,False,True,False,False,False,False,False
+Neg197,Neg,3-Hydroxysuberic acid_1.882,3-Hydroxysuberic acid,False,False,True,True,True,True,True,True,True
+Neg198,Neg,2-(1-Formylethyl)-5-methylcyclopentanecarboxylic acid_1.882,2-(1-Formylethyl)-5-methylcyclopentanecarboxylic acid,False,False,False,False,False,False,False,False,False
+Neg211,Neg,LPC O-14:2_1.911,LPC O-14:2,False,False,True,True,True,True,True,False,False
+Neg219,Neg,guaiacol sulfate_1.914,guaiacol sulfate,False,False,False,False,False,False,False,False,False
+Neg229,Neg,6-CARBOXYHEXANOATE,6-Carboxyhexanoate,True,True,True,True,True,True,False,True,True
+Neg236,Neg,"(4R,5R)-3,4,5-Trihydroxy-5-(hydroxymethyl)-2-methoxy-2-cyclohexen-1-one_1.928","(4R,5R)-3,4,5-Trihydroxy-5-(hydroxymethyl)-2-methoxy-2-cyclohexen-1-one",False,False,True,True,True,False,False,False,False
+Neg238,Neg,Succinylacetone_1.932,Succinylacetone,False,False,False,True,False,False,False,False,False
+Neg262,Neg,"3,6-Dideoxy-4-C-[(1S)-1-hydroxyethyl]-beta-D-ribo-hexopyranose_1.946","3,6-Dideoxy-4-C-[(1S)-1-hydroxyethyl]-beta-D-ribo-hexopyranose",False,False,True,True,True,True,True,False,False
+Neg266,Neg,Diethyl tartrate_1.948,Diethyl tartrate,False,False,False,False,False,False,False,False,False
+Neg270,Neg,6-Hydroxyheptanoic acid_1.95,6-Hydroxyheptanoic acid,False,False,False,False,False,False,False,False,False
+Neg283,Neg,3-METHYLGLUTACONATE,3-METHYLGLUTACONATE,False,False,False,False,False,False,False,False,False
+Neg287,Neg,METHYL ACETOACETATE (peak 2),METHYL ACETOACETATE,False,False,False,False,False,False,False,False,False
+Neg296,Neg,ACETOIN,ACETOIN,False,False,False,False,False,False,False,False,False
+Neg300,Neg,6-Hydroxycaproic acid_1.961,6-Hydroxycaproic acid,False,False,False,False,False,False,False,False,False
+Neg306,Neg,3-[(2Z)-1-Oxo-2-buten-2-yl]pentanedioic acid_1.962,3-[(2Z)-1-Oxo-2-buten-2-yl]pentanedioic acid,False,False,False,False,False,False,False,False,False
+Neg308,Neg,N-ACETYLPROLINE (Peak 1),N-ACETYLPROLINE,False,False,False,False,False,False,False,False,False
+Neg309,Neg,3-Hydroxyvaleric acid_1.963,3-Hydroxyvaleric acid,False,False,False,False,False,False,False,False,False
+Neg310,Neg,lorcinadol_1.964,lorcinadol,False,False,False,False,False,False,False,False,False
+Neg311,Neg,HIPPURATE,Hippurate,True,True,True,True,True,True,True,True,True
+Neg315,Neg,Saccharin_1.965,Saccharin,False,False,False,False,False,False,False,False,False
+Neg317,Neg,ACETOACETATE,ACETOACETATE,False,False,False,False,False,False,False,False,False
+Neg330,Neg,N-ACETYLMETHIONINE,N-ACETYLMETHIONINE,False,False,False,False,False,False,False,False,False
+Neg350,Neg,"3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid_1.975","3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid",False,False,False,False,False,False,False,False,False
+Neg355,Neg,5-Hydroxydecanedioic acid_1.975,5-Hydroxydecanedioic acid,False,False,False,False,False,False,False,False,False
+Neg357,Neg,CAFFEATE (Peak 1),CAFFEATE,False,False,False,False,False,False,False,False,False
+Neg364,Neg,2-METHYLMALEATE (Peak 1),2-METHYLMALEATE,False,False,False,False,False,False,False,False,False
+Neg365,Neg,Ethylene diacrylate_1.978,Ethylene diacrylate,False,False,False,False,False,False,False,False,False
+Neg370,Neg,4-ACETAMIDOBUTANOATE (Peak 1),4-Acetamidobutanoate,True,False,True,True,True,True,False,False,False
+Neg372,Neg,Danshensu_1.979,Danshensu,False,False,False,False,False,False,False,False,False
+Neg373,Neg,2H-Pyran_1.979,2H-Pyran,False,False,False,False,False,False,False,False,False
+Neg376,Neg,N-FORMYL-L-METHIONINE,N-Formyl-L-methionine,True,False,True,True,False,False,False,False,False
+Neg378,Neg,"1,3,4,5-Tetrahydroxycyclohexanecarboxylic acid_1.98","1,3,4,5-Tetrahydroxycyclohexanecarboxylic acid",False,False,False,False,False,False,False,False,False
+Neg381,Neg,"2-Hydroxy-6-oxo-2,4-heptadienoic acid_1.981","2-Hydroxy-6-oxo-2,4-heptadienoic acid",False,False,False,False,False,False,False,False,False
+Neg382,Neg,Valeric acid_1.981,Valeric acid,False,False,False,False,False,False,False,False,False
+Neg383,Neg,METHYGLUTARATE (or ADIPATE) (peak 2),METHYGLUTARATE (or ADIPATE),False,False,False,False,False,False,False,False,False
+Neg392,Neg,7-Hydroxy-5-heptynoic acid_1.982,7-Hydroxy-5-heptynoic acid,False,False,False,False,False,False,False,False,False
+Neg393,Neg,octenedioic acid_1.982,octenedioic acid,False,False,False,False,False,False,False,False,False
+Neg394,Neg,KETOPANTOLACTONE_1.982,KETOPANTOLACTONE,False,False,False,False,False,False,False,False,False
+Neg395,Neg,BUTANOATE,BUTANOATE,False,False,False,False,False,False,False,False,False
+Neg420,Neg,Benzyl hydrogen sulfate_1.986,Benzyl hydrogen sulfate,False,False,True,True,True,True,True,False,False
+Neg425,Neg,GLUTARATE_1.987,GLUTARATE,False,False,False,False,False,False,False,False,False
+Neg437,Neg,N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK),N-Acetyl-N-formyl-5-methoxykynurenamine (AFMK),True,False,True,True,True,True,True,False,False
+Neg442,Neg,3-HYDROXYBENZALDEHYDE (Peak 2),3-Hydroxybenzaldehyde,True,False,True,True,True,False,True,False,False
+Neg446,Neg,3-Hydroxysuberic acid_1.991,3-Hydroxysuberic acid,False,False,False,False,False,False,False,False,False
+Neg448,Neg,CITRATE,CITRATE,False,False,False,True,False,True,True,False,False
+Neg475,Neg,Ethylene diacrylate (peak 2) (but M+FA-H)_1.997,Ethylene diacrylate (peak 2) (but M+FA-H),False,False,False,False,False,False,False,False,False
+Neg476,Neg,3-HYDROXYBUTYRATE (Peak 1),3-HYDROXYBUTYRATE,False,False,False,False,False,False,False,False,False
+Neg482,Neg,Acesulfame_1.999,Acesulfame,False,False,False,False,False,False,False,False,False
+Neg484,Neg,PG 44:10;O_1.999,PG 44:10;O,False,False,False,False,False,False,False,False,False
+Neg495,Neg,guaiacol sulfate_2.003,guaiacol sulfate,False,False,False,False,False,False,False,False,False
+Neg520,Neg,FUMARATE (Peak 1) (or MALEATE),FUMARATE (Peak 1) (or MALEATE),False,False,False,False,False,False,False,False,False
+Neg534,Neg,monodechloroaminopyrrolnitrin_2.022,monodechloroaminopyrrolnitrin,False,False,True,True,True,True,False,False,False
+Neg556,Neg,Adipic acid_2.338,Adipic acid,False,False,False,False,False,False,False,False,False
+Neg565,Neg,2-Hydroxy-2-methylbutyric acid_2.447,2-Hydroxy-2-methylbutyric acid,False,False,False,False,False,False,False,False,False
+Neg567,Neg,3-Hydroxybutyric acid (peak 2)_2.459,3-Hydroxybutyric acid,False,False,False,False,False,False,False,False,False
+Neg571,Neg,"1,3-Cyclohexanedicarboxylic acid_2.596","1,3-Cyclohexanedicarboxylic acid",False,False,False,False,False,False,False,False,False
+Neg577,Neg,PYRUVATE (Peak 1),PYRUVATE,False,False,False,False,False,False,False,False,False
+Neg583,Neg,N-ACETYLALANINE (Peak 1),N-ACETYLALANINE,False,False,False,False,False,False,False,False,False
+Neg584,Neg,ETHYLMALONATE (Peak 2)_2.705,ETHYLMALONATE,False,False,False,False,False,False,False,False,False
+Neg591,Neg,"Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate_2.725","Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate",False,False,False,False,False,False,False,False,False
+Neg600,Neg,3-(4-Methoxyphenyl)propyl hydrogen sulfate_2.74,3-(4-Methoxyphenyl)propyl hydrogen sulfate,False,False,False,False,False,False,False,False,False
+Neg601,Neg,"3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid_2.747","3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid",False,False,True,True,True,True,True,True,True
+Neg607,Neg,4-Hydroxybutyric acid (GHB)_2.763,4-Hydroxybutyric acid (GHB),False,False,False,False,False,False,False,False,False
+Neg610,Neg,PYROCATECHOL,PYROCATECHOL,False,False,False,False,False,False,False,False,False
+Neg614,Neg,HYDROPHENYLLACTIC ACID,HYDROPHENYLLACTIC ACID,False,False,False,False,False,False,False,False,False
+Neg623,Neg,MALEATE (Peak 2),MALEATE,False,False,False,False,False,False,False,False,False
+Neg626,Neg,BENZOATE (Peak 2),BENZOATE,False,False,False,False,False,False,False,False,False
+Neg634,Neg,"2,3-DIHYDROXYBENZOATE (or 2,4-)","2,3-DIHYDROXYBENZOATE (or 2,4-)",False,False,False,False,False,False,False,False,False
+Neg635,Neg,"4,5-Dihydroxy-3-oxo-1-cyclohexene-1-carboxylic acid_2.779","4,5-Dihydroxy-3-oxo-1-cyclohexene-1-carboxylic acid",False,False,False,False,False,False,False,False,False
+Neg645,Neg,2-HYDROXYBUTYRATE,2-HYDROXYBUTYRATE,False,False,False,False,False,False,False,False,False
+Neg658,Neg,Malonic acid_2.793,Malonic acid,False,False,True,False,True,False,False,False,False
+Neg659,Neg,Pyrogallol-2-O-sulphate_2.793,Pyrogallol-2-O-sulphate,False,False,False,False,False,False,False,False,False
+Neg667,Neg,DIACETYL,Diacetyl,True,False,True,True,True,True,True,False,False
+Neg677,Neg,METHYLMALONATE (or SUCCINATE),METHYLMALONATE (or SUCCINATE),False,False,False,False,False,False,False,False,False
+Neg712,Neg,N-ACETYLGLYCINE,N-ACETYLGLYCINE,False,False,False,False,False,False,False,False,False
+Neg750,Neg,L-PYROGLUTAMATE (or D-),L-PYROGLUTAMATE (or D-),False,False,False,False,False,False,False,False,False
+Neg770,Neg,URACIL,URACIL,False,False,False,False,False,False,False,False,False
+Neg773,Neg,N-ACETYLGLUTAMATE,N-ACETYLGLUTAMATE,False,False,False,False,False,False,False,False,False
+Neg784,Neg,LACTATE,LACTATE,False,False,False,False,False,False,False,False,False
+Neg790,Neg,INDOXYL SULFATE,Indoxyl sulfate,True,True,True,True,True,True,True,True,True
+Neg818,Neg,N-ACETYLASPARTATE,N-ACETYLASPARTATE,False,False,False,False,False,False,False,False,False
+Neg836,Neg,N-ACETYLSERINE,N-Acetylserine,False,True,False,True,False,True,True,True,False
+Neg883,Neg,Itaconic acid (or citraconate)_3.996,Itaconic acid (or citraconate),False,False,False,False,False,False,False,False,False
+Neg884,Neg,TRANS-ACONITATE,TRANS-ACONITATE,False,False,False,False,False,False,False,False,False
+Neg931,Neg,N-ACETYLASPARAGINE,N-Acetylasparagine,True,True,True,True,True,True,True,True,True
+Neg947,Neg,Diaplasinin_4.39,Diaplasinin,False,False,False,False,False,False,False,False,False
+Neg958,Neg,XANTHINE,XANTHINE,False,False,False,False,False,False,False,False,False
+Neg962,Neg,"{4-[(1E)-4-Chloro-1,2-diphenyl-1-buten-1-yl]phenoxy}acetaldehyde_4.427","{4-[(1E)-4-Chloro-1,2-diphenyl-1-buten-1-yl]phenoxy}acetaldehyde",False,False,False,False,False,False,False,False,False
+Neg967,Neg,epothilone C_4.447,epothilone C,False,False,True,True,True,True,True,False,False
+Neg973,Neg,"(2R)-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-4,7,10,13,16,19-Docosahexaenoyloxy]-3-[(8Z,11Z,14Z)-8,11,14-icosatrienoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.477","(2R)-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-4,7,10,13,16,19-Docosahexaenoyloxy]-3-[(8Z,11Z,14Z)-8,11,14-icosatrienoyloxy]propyl 2-(trimethylammonio)ethyl phosphate",False,False,False,False,False,False,False,False,False
+Neg979,Neg,URIDINE,URIDINE,False,False,False,False,False,False,False,False,False
+Neg1004,Neg,HYPOXANTHINE,HYPOXANTHINE,False,False,False,False,False,False,False,False,False
+Neg1017,Neg,GLUCONOLACTONE,GLUCONOLACTONE,False,False,False,False,False,False,False,False,False
+Neg1022,Neg,DL-Lactic Acid_4.691,DL-Lactic Acid,False,False,False,False,False,False,False,False,False
+Neg1083,Neg,RIBOSE,RIBOSE,False,False,False,False,False,False,False,False,False
+Neg1107,Neg,D-(-)-Arabinose_5.156,D-(-)-Arabinose,False,False,False,False,False,False,False,False,False
+Neg1108,Neg,UROCANATE (Peak 1),UROCANATE,False,False,False,False,False,False,False,False,False
+Neg1141,Neg,LPS 18:0;O_5.32,LPS 18:0;O,False,False,False,False,False,False,False,False,False
+Neg1143,Neg,PS 22:3_5.337,PS 22:3,False,False,False,False,False,False,False,False,False
+Neg1145,Neg,PS O-20:0;O_5.343,PS O-20:0;O,False,False,False,False,False,False,False,False,False
+Neg1147,Neg,INOSINE,Inosine,False,False,False,False,False,False,False,False,False
+Neg1149,Neg,"O-{[(2R)-2,3-Bis(decanoyloxy)propoxy](hydroxy)phosphoryl}-L-serine_5.364","O-{[(2R)-2,3-Bis(decanoyloxy)propoxy](hydroxy)phosphoryl}-L-serine",False,False,False,False,False,False,False,False,False
+Neg1154,Neg,PS 20:1_5.396,PS 20:1,False,False,False,False,False,False,False,False,False
+Neg1164,Neg,Ethyl sulfate_5.461,Ethyl sulfate,False,False,False,False,False,False,False,False,False
+Neg1172,Neg,L-GULONOLACTONE,L-GULONOLACTONE,False,False,False,False,False,False,False,False,False
+Neg1188,Neg,FUCOSE (peak 2),FUCOSE,False,False,False,False,False,False,False,False,False
+Neg1249,Neg,"1-Pentofuranosyl-2,4(1H,3H)-pyrimidinedione_5.81","1-Pentofuranosyl-2,4(1H,3H)-pyrimidinedione",False,False,True,True,True,True,True,True,True
+Neg1278,Neg,RIBITOL (or ARIBITOL or XYLITOL),RIBITOL (or ARIBITOL or XYLITOL),False,False,False,False,False,False,False,False,False
+Neg1286,Neg,3-Carboxy-1-(5-O-phosphonopentofuranosyl)pyridinium_6.292,3-Carboxy-1-(5-O-phosphonopentofuranosyl)pyridinium,False,False,False,False,False,False,False,False,False
+Neg1288,Neg,URATE,URATE,False,False,False,False,False,False,False,False,False
+Neg1289,Neg,Famotidine_6.295,Famotidine,False,False,False,False,False,False,False,False,False
+Neg1293,Neg,PHENYLALANINE,Phenylalanine,False,True,False,False,False,False,False,True,False
+Neg1300,Neg,5-hydroxyisouric acid_6.333,5-hydroxyisouric acid,False,False,True,False,True,False,False,True,False
+Neg1317,Neg,"2,3,4-Trihydroxy-3-methylbutyl dihydrogen phosphate_6.476","2,3,4-Trihydroxy-3-methylbutyl dihydrogen phosphate",False,False,False,False,False,False,False,False,False
+Neg1321,Neg,LEUCINE,Leucine,False,True,False,False,False,False,False,False,False
+Neg1325,Neg,FRUCTOSE,FRUCTOSE,False,False,False,False,False,False,False,False,False
+Neg1333,Neg,ALLANTOIN,Allantoin,True,True,True,False,True,False,False,True,False
+Neg1347,Neg,TRYPTOPHAN,Tryptophan,True,True,True,False,False,False,False,False,False
+Neg1366,Neg,METHIONINE,Methionine,True,True,True,True,True,False,True,True,True
+Neg1374,Neg,ALLOSE (or GALACTOSE or GULOSE),Allose/galactose/gulose,True,True,True,True,False,False,True,True,True
+Neg1379,Neg,MANNITOL (or SORBITOL or GALACTITOL),Hexitol,True,False,True,True,False,False,False,False,False
+Neg1391,Neg,GALACTOSE (Peak 1) (or GULOSE),Galactose/gulose,True,True,True,True,False,False,False,True,False
+Neg1394,Neg,Glucoheptonic Acid_7.097,Glucoheptonic Acid,False,False,False,False,False,False,False,False,False
+Neg1395,Neg,D-(_)-Erythrose_7.098,D-(_)-Erythrose,False,False,False,False,False,False,False,False,False
+Neg1405,Neg,NORVALINE (or VALINE),Valine,True,True,True,True,True,True,True,True,True
+Neg1415,Neg,"2,3,4-Trihydroxy-3-methylbutyl dihydrogen phosphate_7.47","2,3,4-Trihydroxy-3-methylbutyl dihydrogen phosphate",False,False,False,False,False,False,False,False,False
+Neg1417,Neg,Glucoheptonic Acid_7.477,Glucoheptonic Acid,False,False,False,False,False,False,False,False,False
+Neg1421,Neg,GALACTOSE (Peak 2) (or GULOSE)_7.479,Galactose/gulose,False,False,False,False,False,False,False,False,False
+Neg1428,Neg,TYROSINE,Tyrosine,False,True,False,False,False,False,False,True,False
+Neg1435,Neg,2-AMINOISOBUTYRATE,2-AMINOISOBUTYRATE,False,False,False,False,False,False,False,False,False
+Neg1453,Neg,CREATINE,CREATINE,False,False,False,False,False,False,False,False,False
+Neg1456,Neg,D-lysopine_7.833,D-lysopine,False,False,True,True,False,False,False,False,False
+Neg1457,Neg,5-Nitrilonorvaline_7.834,5-Nitrilonorvaline,False,False,False,False,False,False,False,False,False
+Neg1460,Neg,N-METHYLGLUTAMATE,N-Methylglutamate,False,True,False,False,False,False,False,True,True
+Neg1472,Neg,Citric acid (confident)_7.925,Citric acid (confident),False,False,False,False,False,False,False,False,False
+Neg1477,Neg,TRANS-4-HYDROXY-L-PROLINE,TRANS-4-HYDROXY-L-PROLINE,False,False,False,False,False,False,False,False,False
+Neg1478,Neg,Demethylphosphinothricin_7.94,Demethylphosphinothricin,False,False,False,False,False,False,False,False,False
+Neg1514,Neg,TAURINE,TAURINE,False,False,False,False,False,False,False,False,False
+Neg1516,Neg,Bisphenol S_8.458,Bisphenol S,False,False,False,False,False,False,False,False,False
+Neg1526,Neg,METHIONINE SULFONE,METHIONINE SULFONE,False,False,False,False,False,False,False,False,False
+Neg1528,Neg,AMINOADIPATE,Aminoadipate,False,True,False,False,False,False,False,True,True
+Neg1530,Neg,CIS-4-HYDROXY-D-PROLINE,CIS-4-HYDROXY-D-PROLINE,False,False,False,False,False,False,False,False,False
+Neg1538,Neg,5-Nitrilonorvaline (peak 2)_8.769,5-Nitrilonorvaline,False,False,False,False,False,False,False,False,False
+Neg1542,Neg,MYOINOSITOL,MYOINOSITOL,False,False,False,False,False,False,False,False,False
+Neg1544,Neg,Glucoheptonic Acid_8.798,Glucoheptonic Acid,False,False,False,False,False,False,False,False,False
+Neg1552,Neg,THREONINE,THREONINE,False,False,False,False,False,False,False,False,False
+Neg1564,Neg,GAMMA-AMINOBUTYRATE,GAMMA-AMINOBUTYRATE,False,False,False,False,False,False,False,False,False
+Neg1566,Neg,GLUTAMATE,GLUTAMATE,False,False,False,False,False,False,False,False,False
+Neg1587,Neg,HOMOSERINE,Homoserine,True,True,True,True,True,True,True,True,True
+Neg1613,Neg,METHIONINE SULFOXIDE,Methionine sulfoxide,True,True,True,True,True,True,False,True,True
+Neg1618,Neg,ASPARTATE,ASPARTATE,False,False,False,False,False,False,False,False,False
+Neg1623,Neg,GLUTAMINE,GLUTAMINE,False,False,False,True,False,True,False,False,False
+Neg1624,Neg,pyroglutamine_9.45,pyroglutamine,False,False,True,True,True,True,True,False,False
+Neg1625,Neg,"(3R,4R)-4-(3,4-Dihydroxybenzyl)-3-(3-hydroxybenzyl)dihydro-2(3H)-furanone_9.45","(3R,4R)-4-(3,4-Dihydroxybenzyl)-3-(3-hydroxybenzyl)dihydro-2(3H)-furanone",False,False,True,False,True,False,False,False,False
+Neg1635,Neg,Norophthalmic acid_9.468,Norophthalmic acid,False,False,False,False,False,False,False,False,False
+Neg1648,Neg,GUANIDINOSUCCINATE,GUANIDINOSUCCINATE,False,False,False,False,False,False,False,False,False
+Neg1649,Neg,GUANIDINOACETATE,Guanidinoacetate,True,True,True,True,True,True,True,False,False
+Neg1661,Neg,ASPARAGINE,Asparagine,True,True,True,True,False,True,False,True,True
+Neg1670,Neg,SERINE,Serine,True,True,True,True,True,True,True,True,False
+Neg1687,Neg,CITRULLINE,Citrulline,True,True,True,True,True,True,True,True,True
+Neg1688,Neg,Ornithine_9.939,Ornithine,False,False,True,True,True,True,True,True,True
+Neg1707,Neg,Flumazenil_10.118,Flumazenil,False,False,False,False,False,False,False,False,False
+Neg2103,Neg,HISTIDINE,Histidine,True,True,True,True,True,True,True,True,True
+Neg2109,Neg,3-METHYL-L-HISTIDINE,3-METHYL-L-HISTIDINE,False,False,False,False,False,False,False,False,False
+Neg2121,Neg,ARGININE,Arginine,False,True,False,False,False,False,False,True,True
+Neg2127,Neg,LYSINE,Lysine,True,True,True,True,True,True,True,True,True
+Neg2132,Neg,L-ORNITHINE,Ornithine,True,True,True,True,True,True,True,True,True

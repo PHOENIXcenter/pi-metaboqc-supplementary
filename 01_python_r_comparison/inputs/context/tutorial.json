@@ -1,0 +1,32 @@
+{
+  "report_sha256": "dd786783abdb673140248b81d09125a192f4d0f749807f1f7b37668fc949a6fd",
+  "sources": {
+    "correction": {
+      "source": "02_MV_Filtered/Filtered_Data_MV_Features.csv",
+      "sha256": "411fef948c0dd575784163d7c9750fca7b4a4b725201810379fc2a4289c92292",
+      "shape": [
+        346,
+        466
+      ],
+      "selected_method": "TIGER"
+    },
+    "imputation": {
+      "source": "04_Quality_Filtered/Filtered_Data_Low-quality_Features.csv",
+      "sha256": "5b590a78bd1a9214f2760d29444c59c2106719e5ee90400fc0dab7e1f4ca90ad",
+      "shape": [
+        250,
+        466
+      ],
+      "selected_method": "KNN"
+    },
+    "normalization": {
+      "source": "05_Imputation/Imputed_Data_KNN.csv",
+      "sha256": "fef99c4b3b25e7e9295785d3191244170c7c33d2cbcb2f8d5ba2662a83c58118",
+      "shape": [
+        250,
+        466
+      ],
+      "selected_method": "PQN"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Section,Capability,π-MetaboQC,pmp,notame,PCPFM
+Software and entry points,Version,1.6.0,1.26.0,1.4.0,1.1.3
+Software and entry points,Primary language,Python,R,R,Python
+Software and entry points,Local package interface,✓,✓,✓,✓
+Software and entry points,Supplied command-line workflow,✓,ND,ND,✓
+Software and entry points,Peak extraction from mzML within the workflow,ND,ND,ND,✓
+Processing of feature matrices,Blank-based feature screening,✓,✓,✓,✓
+Processing of feature matrices,Pooled-QC drift fit by injection order,✓,✓,✓,ND
+Processing of feature matrices,Between-batch adjustment,✓,✓,✓,✓
+Processing of feature matrices,Imputation,✓,✓,✓,✓
+Processing of feature matrices,Normalization,✓,✓,✓,✓
+Selection and validation,Automatic method ranking by stage,"C, I, N",ND,ND,ND
+Selection and validation,Held-out QC data for ranking drift methods,✓,ND,ND,ND
+Selection and validation,Masked observations for ranking imputers,✓,ND,ND,ND
+Processing records and reports,Processing history or run log,✓,✓,✓,✓
+Processing records and reports,Feature-level screening flags or decisions,✓,✓,✓,ND
+Processing records and reports,Built-in workflow report,"MD, PDF",ND,ND,PDF

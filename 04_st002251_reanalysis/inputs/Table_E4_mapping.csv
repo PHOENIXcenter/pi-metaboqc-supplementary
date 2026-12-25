@@ -1,0 +1,50 @@
+published_name,mode,published_log2FC,feature_id
+2-Deoxy-D-glucose,Pos,1.19,2-DEOXY-D-GLUCOSE
+2-Methylbutanal,Pos,0.23,2-METHYLBUTANAL
+4-(2-Aminoethyl) benzenesulfonyl fluoride,Pos,0.53,"4-(2-Aminoethyl)benzenesulfonylfluoride (MS2 match, not predicted comp because of fluorine)_5.5"
+6-Carboxyhexanoate,Neg,0.58,6-CARBOXYHEXANOATE
+Allantoin,Pos,-0.4,ALLANTOIN
+Allantoin,Neg,-0.4,ALLANTOIN
+Allose/galactose/gulose,Neg,-0.69,ALLOSE (or GALACTOSE or GULOSE)
+Aminoadipate,Neg,-0.4,AMINOADIPATE
+Arginine,Pos,-0.31,ARGININE
+Arginine,Neg,-0.31,ARGININE
+Asparagine,Pos,-0.31,ASPARAGINE
+Asparagine,Neg,-0.31,ASPARAGINE
+Choline,Pos,-0.16,CHOLINE
+Citrulline,Pos,-0.29,CITRULLINE
+Citrulline,Neg,-0.29,CITRULLINE
+Deoxycarnitine,Pos,-0.3,DEOXYCARNITINE
+Galactose/gulose,Neg,-0.34,GALACTOSE (Peak 1) (or GULOSE)
+Guanidinoacetate,Neg,-0.35,GUANIDINOACETATE
+Hexitol,Pos,1.22,HEXITOL
+Hippurate,Pos,-0.92,HIPPURATE
+Hippurate,Neg,-0.92,HIPPURATE
+Histidine,Pos,-0.27,HISTIDINE
+Histidine,Neg,-0.27,HISTIDINE
+Homoserine,Pos,-0.27,HOMOSERINE
+Homoserine,Neg,-0.27,HOMOSERINE
+Indoxyl sulfate,Neg,-0.48,INDOXYL SULFATE
+Kynurenate,Pos,-0.47,KYNURENATE
+L-Carnitine,Pos,-0.18,L-CARNITINE
+Leucine,Neg,-0.25,LEUCINE
+Lysine,Pos,-0.43,LYSINE
+Lysine,Neg,-0.43,LYSINE
+Methionine,Neg,-0.5,METHIONINE
+Methionine sulfoxide,Pos,-0.74,METHIONINE SULFOXIDE
+Methionine sulfoxide,Neg,-0.74,METHIONINE SULFOXIDE
+N-Acetylasparagine,Neg,-0.48,N-ACETYLASPARAGINE
+N-Acetylleucine,Pos,-0.4,N-ACETYLLEUCINE
+N-Acetylserine,Neg,-0.24,N-ACETYLSERINE
+N-Alpha-acetyllysine,Pos,-0.21,N-ALPHA-ACETYLLYSINE
+N-Methylcaprolactam,Pos,0.29,N-Methylcaprolactam_1.945
+N-Methylglutamate,Neg,-0.52,N-METHYLGLUTAMATE
+O-Propanoylcarnitine,Pos,-0.37,O-Propanoylcarnitine_5.791
+Ornithine,Pos,-0.43,L-ORNITHINE
+Ornithine,Neg,-0.43,L-ORNITHINE
+Phenylalanine,Neg,-0.25,PHENYLALANINE
+Serine,Neg,-0.2,SERINE
+SDMA,Pos,-0.2,SYMMETRIC DIMETHYLARGININE (SDMA)
+Tryptophan,Neg,-0.33,TRYPTOPHAN
+Tyrosine,Neg,-0.41,TYROSINE
+Valine,Neg,-0.34,NORVALINE (or VALINE)

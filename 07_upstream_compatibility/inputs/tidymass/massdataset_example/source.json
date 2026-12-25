@@ -1,0 +1,70 @@
+{
+  "software": "TidyMass / massdataset",
+  "example": "Package example for massdataset::export_mass_dataset",
+  "package_version": "0.99.3",
+  "upstream_revision": "24c895abe9cd3ff422aaa620fb73335582efdd70",
+  "documentation": "https://github.com/tidymass/massdataset/blob/24c895abe9cd3ff422aaa620fb73335582efdd70/vignettes/data_import_and_export.Rmd",
+  "csv_exporter": "https://github.com/tidymass/massdataset/blob/24c895abe9cd3ff422aaa620fb73335582efdd70/R/export_mass_dataset.R",
+  "package_data": "https://github.com/tidymass/massdataset/tree/24c895abe9cd3ff422aaa620fb73335582efdd70/data",
+  "license": "https://github.com/tidymass/massdataset/blob/24c895abe9cd3ff422aaa620fb73335582efdd70/LICENSE",
+  "origin": "Generated locally with the official export_mass_dataset(file_type='csv') function from the bundled TidyMass example. All five in-memory package datasets and the export function body were compared to the pinned upstream sources before export.",
+  "runtime": {
+    "R": "4.5.2",
+    "readr": "2.2.0"
+  },
+  "upstream_sha256": {
+    "R/export_mass_dataset.R": "06f7a6ea54d888b8b4ad78a360e22017482ff3824011974f07af3e9832753493",
+    "data/expression_data.rda": "69b2ff6199cadb35cec6e444d20246fa10b35b75bfe5ea4936f0e2d12ec849c3",
+    "data/sample_info.rda": "21120efb1c4549a31731d8a02262c2a08b0023fccd7faa21fe9e802347e06825",
+    "data/variable_info.rda": "f7273457d57c3473b48e22756bef0400311cdbd319f88b40830b83d44fa35570",
+    "data/sample_info_note.rda": "86a2789b52027b933bdca2140d2852b01b51a77b40f5647ecf9187e98ee65f35",
+    "data/variable_info_note.rda": "2547166afaae5ff526a226a83b7efe302089047d097bde32d587507c60178d0c"
+  },
+  "files": [
+    {
+      "filename": "expression_data.csv",
+      "bytes": 87975,
+      "sha256": "6d476ac5618dea837d4b964159cd524f26b7d65748759ccd493df411a0fe2321"
+    },
+    {
+      "filename": "sample_info.csv",
+      "bytes": 204,
+      "sha256": "860f1f2c5dd6fb8357a68d80e8da339e5fe9be13d3e9f3baea51289fd3f197bf"
+    },
+    {
+      "filename": "variable_info.csv",
+      "bytes": 48687,
+      "sha256": "937e121630b14f981c55a455b75ab560cf2bf2134a282966747ea096a9b7a4f5"
+    },
+    {
+      "filename": "sample_info_note.csv",
+      "bytes": 89,
+      "sha256": "d373e420f97198fc7f769ed25f75a11fce1cf9c91e984e5735a0408f7d0cfa2c"
+    },
+    {
+      "filename": "variable_info_note.csv",
+      "bytes": 49,
+      "sha256": "17e7f46750825be7208c9a8150c0ba94d32e0c9a4629e4e501146ba9138a4901"
+    }
+  ],
+  "r_object": {
+    "shape": [
+      1000,
+      8
+    ],
+    "finite_entries": 4171,
+    "missing_entries": 3829,
+    "zeros": 0,
+    "feature_ids_lf_utf8_sha256": "a291413006a85f9a99f7906a353cf9262943f7a4000ed3e0ec452362c30b717b",
+    "sample_ids_lf_utf8_sha256": "77bfb9e9128f9e143674a7a6dcc44939d49e9aff9e192c940067a510b0b2583b",
+    "finite_values_row_major_le_float64_sha256": "2a3a546c5c5a013eab111fd5f2a389b7f2a9a90f60c241267203cffce3920b73",
+    "missing_mask_row_major_uint8_sha256": "ef02a51eb196d681cbc82a4dde1d84c831a98424268f94ab93b7a280704de5ca"
+  },
+  "source_fields": {
+    "feature_id": "variable_info.csv:variable_id, in expression row order",
+    "sample_id": "sample_info.csv:sample_id; also expression column headers",
+    "role": "sample_info.csv:class",
+    "injection_order": "sample_info.csv:injection.order",
+    "batch": null
+  }
+}

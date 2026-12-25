@@ -1,0 +1,29 @@
+{
+  "cohort": "pi-metaboqc",
+  "stage_boundaries": {
+    "correction": "high_mv_filtered",
+    "imputation": "quality_filtered",
+    "normalization": "imputed"
+  },
+  "source_manifest_sha256": "7dfaafc84e832c1b18cb455856639fd738ce60fe6cec643cadaedbe025ba5746",
+  "files": {
+    "context/pipeline_parameters.json": "a9ee1da7aedc280a5990669538a29b95da7ae0d3c147b4392703a912eeeca92e",
+    "context/tutorial.json": "7dfaafc84e832c1b18cb455856639fd738ce60fe6cec643cadaedbe025ba5746",
+    "correction_input.csv": "411fef948c0dd575784163d7c9750fca7b4a4b725201810379fc2a4289c92292",
+    "context/correction_candidates.csv": "d22f2de78b5de9ca8e2a631eb047342444b2b67343fe1a7578a7aea37ac5d2cd",
+    "imputation_input.csv": "5b590a78bd1a9214f2760d29444c59c2106719e5ee90400fc0dab7e1f4ca90ad",
+    "context/imputation_candidates.csv": "385e2a9aa013e20ab7c9a64b005c694335be124cedd2f9d07d9973de61daf378",
+    "normalization_input.csv": "fef99c4b3b25e7e9295785d3191244170c7c33d2cbcb2f8d5ba2662a83c58118",
+    "context/normalization_candidates.csv": "187bf424900540be48a216662ca3d30d11347bceabed4576018765bdb846e7c0",
+    "context/recovery_masks/measured_holdout_seed123.csv": "6b4f5ad92b98fedec1924a113a8b7c7cc014d215fa0be37a18684991012539a6",
+    "context/recovery_masks/measured_holdout_seed123.json": "57bd884fa7e1a402381a4ab46c3cf6832a0bdaae66b1f06394d0668f9c912a4c",
+    "context/recovery_masks/measured_holdout_seed37.csv": "c29f7a655ffea3f392707edb8f04a6d625d948790ff84383324e70eb658cc4a2",
+    "context/recovery_masks/measured_holdout_seed37.json": "6f998cbd3f35562baf76fb7c4e1b89c60bbb4c9f5e360862690fb06ef741ba63",
+    "context/recovery_masks/measured_holdout_seed307.csv": "985a2522df03d1e9413dbc511997b2effe05d1506b508fe8437f9c4b4e4b0950",
+    "context/recovery_masks/measured_holdout_seed307.json": "e398d6078b90c7e8d3a70542239a4f7cedee4325176ee527663de17019551ff0",
+    "context/recovery_masks/measured_holdout_seed601.csv": "2ada4d7b04611cbad321a9c04efc1de426c48b0f6c3fe8d0cb94a3a313dc2182",
+    "context/recovery_masks/measured_holdout_seed601.json": "db00a59aff6e2fcfbc66cce3b5318d47321eb7e902a4b3d5f78c573ab13a3ad9",
+    "context/recovery_masks/measured_holdout_seed911.csv": "4909026bce0e019ea00744905467bd771247767da501db75cc846f0f1646f5b2",
+    "context/recovery_masks/measured_holdout_seed911.json": "3f51e9416e0ba9a54a93cd5895534c4274a6d9ebabe82a9b6e3222110c7d09d6"
+  }
+}

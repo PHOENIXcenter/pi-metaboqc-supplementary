@@ -1,0 +1,50 @@
+dataset,method,rank,selected,eligible,implementation,status,role,auto_score,rle_alignment_change_score,variance_stabilization_score,qc_structure_change_score,sample_structure_score,case
+Three-batch plasma dataset,PQN,1,True,True,python,ok,production,0.6758,0.7641,0.5,0.5042,0.9783,pi-metaboqc
+Three-batch plasma dataset,MDFC,2,False,True,python,ok,production,0.6611,0.7103,0.5,0.5045,0.9857,pi-metaboqc
+Three-batch plasma dataset,ROBUST_LOG_ONLY,3,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0,pi-metaboqc
+Three-batch plasma dataset,VSN,4,False,True,python,ok,production,0.5805,0.5276,0.4674,0.4691,0.9408,pi-metaboqc
+Three-batch plasma dataset,TIC,5,False,True,python,ok,production,0.577,0.5,0.4655,0.5,0.9367,pi-metaboqc
+Three-batch plasma dataset,QUANTILE,6,False,True,python,ok,production,0.5647,0.7338,0.3443,0.2605,0.9461,pi-metaboqc
+Three-batch plasma dataset,MEDIAN,7,False,True,python,ok,production,0.5242,0.3233,0.4812,0.5,0.9142,pi-metaboqc
+MetNormalizer dataset,MDFC,1,True,True,python,ok,production,0.6568,0.6856,0.5114,0.5,0.9886,MetNormalizer
+MetNormalizer dataset,PQN,2,False,True,python,ok,production,0.6427,0.6495,0.5,0.5,0.9891,MetNormalizer
+MetNormalizer dataset,ROBUST_LOG_ONLY,3,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0,MetNormalizer
+MetNormalizer dataset,QUANTILE,4,False,True,python,ok,production,0.5603,0.4683,0.4376,0.4716,0.9712,MetNormalizer
+MetNormalizer dataset,VSN,5,False,True,python,ok,production,0.519,0.3566,0.382,0.5,0.9871,MetNormalizer
+MetNormalizer dataset,TIC,6,False,True,python,ok,production,0.5064,0.2076,0.5,0.4926,0.9781,MetNormalizer
+MetNormalizer dataset,MEDIAN,7,False,True,python,ok,production,0.4124,0.0,0.439,0.4536,0.9501,MetNormalizer
+SERRF dataset,PQN,1,True,True,python,ok,production,0.6854,0.7738,0.5416,0.5215,0.9322,SERRF
+SERRF dataset,MDFC,2,False,True,python,ok,production,0.6671,0.7147,0.5449,0.5153,0.9307,SERRF
+SERRF dataset,QUANTILE,3,False,True,python,ok,production,0.6437,0.7782,0.5,0.3829,0.9181,SERRF
+SERRF dataset,VSN,4,False,True,python,ok,production,0.6406,0.648,0.5312,0.5,0.9344,SERRF
+SERRF dataset,TIC,5,False,True,python,ok,production,0.6404,0.6246,0.5416,0.5144,0.9384,SERRF
+SERRF dataset,ROBUST_LOG_ONLY,6,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0,SERRF
+SERRF dataset,MEDIAN,7,False,True,python,ok,production,0.5334,0.3072,0.516,0.5,0.9323,SERRF
+notame dataset,TIC,1,True,True,python,ok,production,0.644,0.632,0.5305,0.5,0.9764,notame
+notame dataset,QUANTILE,2,False,True,python,ok,production,0.6414,0.7644,0.5213,0.3958,0.8826,notame
+notame dataset,PQN,3,False,True,python,ok,production,0.6047,0.5497,0.4838,0.5,0.9732,notame
+notame dataset,ROBUST_LOG_ONLY,4,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0,notame
+notame dataset,VSN,5,False,True,python,ok,production,0.5906,0.3985,0.5808,0.5,0.9842,notame
+notame dataset,MDFC,6,False,True,python,ok,production,0.5748,0.4329,0.5104,0.5,0.9593,notame
+notame dataset,MEDIAN,7,False,True,python,ok,production,0.442,0.0,0.5,0.4834,0.9765,notame
+ST002251 dataset (ESI+),PQN,1,True,True,python,ok,production,0.679,0.7533,0.5207,0.5,0.984,ST002251_Pos
+ST002251 dataset (ESI+),MDFC,2,False,True,python,ok,production,0.6713,0.7319,0.5195,0.5,0.9795,ST002251_Pos
+ST002251 dataset (ESI+),VSN,3,False,True,python,ok,production,0.6624,0.7231,0.5136,0.5,0.9572,ST002251_Pos
+ST002251 dataset (ESI+),ROBUST_LOG_ONLY,4,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0,ST002251_Pos
+ST002251 dataset (ESI+),TIC,5,False,True,python,ok,production,0.5967,0.5444,0.5,0.4852,0.9314,ST002251_Pos
+ST002251 dataset (ESI+),QUANTILE,6,False,True,python,ok,production,0.5788,0.752,0.325,0.3323,0.9463,ST002251_Pos
+ST002251 dataset (ESI+),MEDIAN,7,False,True,python,ok,production,0.5762,0.4475,0.5,0.5,0.96,ST002251_Pos
+ST002251 dataset (ESI−),PQN,1,True,True,python,ok,production,0.6776,0.7525,0.5316,0.5069,0.9549,ST002251_Neg
+ST002251 dataset (ESI−),MDFC,2,False,True,python,ok,production,0.6629,0.7288,0.5186,0.506,0.9371,ST002251_Neg
+ST002251 dataset (ESI−),VSN,3,False,True,python,ok,production,0.6416,0.6485,0.5,0.5085,0.9765,ST002251_Neg
+ST002251 dataset (ESI−),ROBUST_LOG_ONLY,4,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0,ST002251_Neg
+ST002251 dataset (ESI−),QUANTILE,5,False,True,python,ok,production,0.5823,0.6647,0.3451,0.4503,0.9462,ST002251_Neg
+ST002251 dataset (ESI−),MEDIAN,6,False,True,python,ok,production,0.554,0.389,0.4738,0.5078,0.9681,ST002251_Neg
+ST002251 dataset (ESI−),TIC,7,False,True,python,ok,production,0.5121,0.3187,0.4533,0.5,0.9022,ST002251_Neg
+WaveICA dataset,PQN,1,True,True,python,ok,production,0.6695,0.7384,0.5,0.5,0.9897,WaveICA
+WaveICA dataset,MDFC,2,False,True,python,ok,production,0.6501,0.6681,0.5,0.5,0.9982,WaveICA
+WaveICA dataset,ROBUST_LOG_ONLY,3,False,True,python,ok,production,0.6,0.5,0.5,0.5,1.0,WaveICA
+WaveICA dataset,VSN,4,False,True,python,ok,production,0.5265,0.2814,0.5,0.5,0.9606,WaveICA
+WaveICA dataset,MEDIAN,5,False,True,python,ok,production,0.4978,0.1829,0.5,0.5,0.9646,WaveICA
+WaveICA dataset,TIC,6,False,True,python,ok,production,0.4808,0.3475,0.5,0.5,0.6327,WaveICA
+WaveICA dataset,QUANTILE,7,False,True,python,ok,production,0.4663,0.3533,0.3163,0.375,0.9523,WaveICA

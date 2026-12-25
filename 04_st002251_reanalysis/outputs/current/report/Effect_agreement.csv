@@ -1,0 +1,4 @@
+﻿comparison,n,same_direction,rho,median_abs_log2FC_difference
+Table II,40,40,0.9818882073154406,0.0278948798269925
+Table II excluding three reviewed assignments,37,37,0.9773483073144552,0.027881421299454007
+Table E4,39,39,0.9467822624141373,0.04938137187499958

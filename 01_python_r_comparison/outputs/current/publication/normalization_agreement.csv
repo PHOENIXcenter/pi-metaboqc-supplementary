@@ -1,0 +1,2 @@
+method,population,scale,seed_pairs,paired_cells,rmse_median,rmse_min,rmse_max,pooled_spearman_median
+VSN,Study,signed native glog2,5,99500,9.745570266756667e-11,9.745570266756667e-11,9.745570266756667e-11,1.0

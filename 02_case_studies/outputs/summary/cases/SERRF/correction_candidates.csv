@@ -1,0 +1,13 @@
+method,rank,selected,eligible,implementation,status,auto_score,qc_performance,heldout_qc_gain,oof_consistency,sample_structure
+TIGER,1,True,True,python,ok,0.6698,0.7082,0.3885,0.7999,0.7444
+SERRF,2,False,True,python,ok,0.6507,0.7767,0.4056,0.638,0.6568
+RUV-III,3,False,True,python,ok,0.6357,0.5648,0.4023,0.9731,0.6734
+QC-RSC,4,False,True,python,ok,0.6152,0.6542,0.2724,0.7987,0.6966
+MetaNorm-tGAM,5,False,True,python,ok,0.6123,0.5862,0.2742,0.9199,0.6952
+MetaNorm-rGAM,6,False,True,python,ok,0.6117,0.5846,0.2732,0.9217,0.6946
+QC-RLSC,7,False,True,python,ok,0.6072,0.6542,0.2667,0.764,0.6967
+QC-RFSC,8,False,True,python,ok,0.5995,0.7189,0.123,0.738,0.6989
+QC-SVR,9,False,True,python,ok,0.5879,0.5864,0.1233,0.942,0.7016
+MetaNorm-rLOESS,10,False,True,python,ok,0.5861,0.6111,0.1148,0.9,0.6935
+Cubic spline correction,11,False,True,python,ok,0.5516,0.5058,0.1692,0.8753,0.702
+WaveICA 2.0,12,False,True,python,ok,0.4351,0.2679,0.0855,0.9636,0.5909

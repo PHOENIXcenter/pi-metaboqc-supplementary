@@ -1,0 +1,7 @@
+method,rank,selected,eligible,implementation,status,role,auto_score,reconstruction,distribution,sample_structure
+KNN,1,True,True,python,ok,production,0.9538,0.9288,0.9798,0.9515
+BPCA,2,False,True,python,ok,production,0.9459,0.9226,0.9707,0.9431
+Median,3,False,True,python,ok,production,0.8398,0.9178,0.9668,0.4296
+LLS,4,False,True,python,ok,production,0.8396,0.9176,0.9667,0.4296
+MinProb,5,False,True,python,ok,production,0.3746,0.4504,0.3027,0.3665
+QRILC,6,False,True,python,ok,production,0.3056,0.3612,0.2393,0.327

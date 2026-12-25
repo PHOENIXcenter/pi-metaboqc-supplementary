@@ -1,0 +1,89 @@
+{
+  "dataset": "demo",
+  "scenario": "base",
+  "analysis": "native full-data workflow comparison",
+  "blank_samples_preserved_for_native_workflow_filtering": 24,
+  "sample_type_counts": {
+    "Sample": 398,
+    "QC": 44,
+    "Blank": 24
+  },
+  "blank_handling": "Preserve Blank in shared input; each workflow applies its native blank feature filter.",
+  "nonpositive_values_as_missing": true,
+  "shape": [
+    376,
+    466
+  ],
+  "features": 376,
+  "samples": 466,
+  "qc_samples": 44,
+  "study_samples": 398,
+  "blank_samples": 24,
+  "matrix_sha256": "4fd9cd6fb91bc45c00218edb1c485ec6b08c25281a5c973c6a10a887b6ff94a4",
+  "folds_sha256": "2ddce7191e14e965db1d6059279f16904129da0f05cc7e856466b2cc117c9e33",
+  "qc_fold_options": {
+    "cv_folds": 3,
+    "random_state": 123,
+    "strategy": "random",
+    "reserve_boundary_anchors": false,
+    "min_heldout_qc": 3
+  },
+  "qc_support_policy": {
+    "min_qc_for_correction": 4,
+    "min_qc_for_oof": 5,
+    "min_distinct_orders": 4,
+    "min_qc_for_metric": 3,
+    "min_subject_for_d_ratio": 3
+  },
+  "metadata_sha256": "ce274688677200d900b144a2061c3deadcdcbbb6842ba2398c8ec5b2badccf33",
+  "source_matrix_sha256": "b0d324098b73987fbe3a36509793d2a0360e09357ae9a27bf7fe3c6ad561c4f4",
+  "source_metadata_sha256": "d59787a13fee0f4a551a3139d612e2f618103483883fe6e9ebefcd317c53cb09",
+  "original_missing": 17899,
+  "batch_role_counts": [
+    {
+      "Batch": "B1",
+      "Sample Type": "Blank",
+      "n": 8
+    },
+    {
+      "Batch": "B1",
+      "Sample Type": "QC",
+      "n": 14
+    },
+    {
+      "Batch": "B1",
+      "Sample Type": "Sample",
+      "n": 132
+    },
+    {
+      "Batch": "B2",
+      "Sample Type": "Blank",
+      "n": 8
+    },
+    {
+      "Batch": "B2",
+      "Sample Type": "QC",
+      "n": 14
+    },
+    {
+      "Batch": "B2",
+      "Sample Type": "Sample",
+      "n": 133
+    },
+    {
+      "Batch": "B3",
+      "Sample Type": "Blank",
+      "n": 8
+    },
+    {
+      "Batch": "B3",
+      "Sample Type": "QC",
+      "n": 16
+    },
+    {
+      "Batch": "B3",
+      "Sample Type": "Sample",
+      "n": 133
+    }
+  ]
+}

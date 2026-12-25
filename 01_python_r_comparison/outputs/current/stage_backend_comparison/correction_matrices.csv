@@ -1,0 +1,121 @@
+protocol,method,seed,backend,phase,sample_scope,path,features,samples
+paired_public_full,SERRF,123,python,full,all_input_samples,outputs/current/correction-SERRF-123-full/python/output.csv.gz,346,466
+paired_public_full,SERRF,123,r,full,all_input_samples,outputs/current/correction-SERRF-123-full/r/output.csv.gz,346,466
+paired_public_full,SERRF,37,python,full,all_input_samples,outputs/current/correction-SERRF-37-full/python/output.csv.gz,346,466
+paired_public_full,SERRF,37,r,full,all_input_samples,outputs/current/correction-SERRF-37-full/r/output.csv.gz,346,466
+paired_public_full,SERRF,307,python,full,all_input_samples,outputs/current/correction-SERRF-307-full/python/output.csv.gz,346,466
+paired_public_full,SERRF,307,r,full,all_input_samples,outputs/current/correction-SERRF-307-full/r/output.csv.gz,346,466
+paired_public_full,SERRF,601,python,full,all_input_samples,outputs/current/correction-SERRF-601-full/python/output.csv.gz,346,466
+paired_public_full,SERRF,601,r,full,all_input_samples,outputs/current/correction-SERRF-601-full/r/output.csv.gz,346,466
+paired_public_full,SERRF,911,python,full,all_input_samples,outputs/current/correction-SERRF-911-full/python/output.csv.gz,346,466
+paired_public_full,SERRF,911,r,full,all_input_samples,outputs/current/correction-SERRF-911-full/r/output.csv.gz,346,466
+paired_public_full,RUV-III,123,python,full,all_input_samples,outputs/current/correction-RUV-III-123-full/python/output.csv.gz,346,466
+paired_public_full,RUV-III,123,r,full,all_input_samples,outputs/current/correction-RUV-III-123-full/r/output.csv.gz,346,466
+paired_public_full,RUV-III,37,python,full,all_input_samples,outputs/current/correction-RUV-III-37-full/python/output.csv.gz,346,466
+paired_public_full,RUV-III,37,r,full,all_input_samples,outputs/current/correction-RUV-III-37-full/r/output.csv.gz,346,466
+paired_public_full,RUV-III,307,python,full,all_input_samples,outputs/current/correction-RUV-III-307-full/python/output.csv.gz,346,466
+paired_public_full,RUV-III,307,r,full,all_input_samples,outputs/current/correction-RUV-III-307-full/r/output.csv.gz,346,466
+paired_public_full,RUV-III,601,python,full,all_input_samples,outputs/current/correction-RUV-III-601-full/python/output.csv.gz,346,466
+paired_public_full,RUV-III,601,r,full,all_input_samples,outputs/current/correction-RUV-III-601-full/r/output.csv.gz,346,466
+paired_public_full,RUV-III,911,python,full,all_input_samples,outputs/current/correction-RUV-III-911-full/python/output.csv.gz,346,466
+paired_public_full,RUV-III,911,r,full,all_input_samples,outputs/current/correction-RUV-III-911-full/r/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,123,python,full,all_input_samples,outputs/current/correction-WaveICA_2.0-123-full/python/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,123,r,full,all_input_samples,outputs/current/correction-WaveICA_2.0-123-full/r/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,37,python,full,all_input_samples,outputs/current/correction-WaveICA_2.0-37-full/python/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,37,r,full,all_input_samples,outputs/current/correction-WaveICA_2.0-37-full/r/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,307,python,full,all_input_samples,outputs/current/correction-WaveICA_2.0-307-full/python/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,307,r,full,all_input_samples,outputs/current/correction-WaveICA_2.0-307-full/r/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,601,python,full,all_input_samples,outputs/current/correction-WaveICA_2.0-601-full/python/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,601,r,full,all_input_samples,outputs/current/correction-WaveICA_2.0-601-full/r/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,911,python,full,all_input_samples,outputs/current/correction-WaveICA_2.0-911-full/python/output.csv.gz,346,466
+paired_public_full,WaveICA 2.0,911,r,full,all_input_samples,outputs/current/correction-WaveICA_2.0-911-full/r/output.csv.gz,346,466
+paired_public_full,QC-RLSC,123,python,full,all_input_samples,outputs/current/correction-QC-RLSC-123-full/python/output.csv.gz,346,466
+paired_public_full,QC-RLSC,123,r,full,all_input_samples,outputs/current/correction-QC-RLSC-123-full/r/output.csv.gz,346,466
+paired_public_full,QC-RLSC,37,python,full,all_input_samples,outputs/current/correction-QC-RLSC-37-full/python/output.csv.gz,346,466
+paired_public_full,QC-RLSC,37,r,full,all_input_samples,outputs/current/correction-QC-RLSC-37-full/r/output.csv.gz,346,466
+paired_public_full,QC-RLSC,307,python,full,all_input_samples,outputs/current/correction-QC-RLSC-307-full/python/output.csv.gz,346,466
+paired_public_full,QC-RLSC,307,r,full,all_input_samples,outputs/current/correction-QC-RLSC-307-full/r/output.csv.gz,346,466
+paired_public_full,QC-RLSC,601,python,full,all_input_samples,outputs/current/correction-QC-RLSC-601-full/python/output.csv.gz,346,466
+paired_public_full,QC-RLSC,601,r,full,all_input_samples,outputs/current/correction-QC-RLSC-601-full/r/output.csv.gz,346,466
+paired_public_full,QC-RLSC,911,python,full,all_input_samples,outputs/current/correction-QC-RLSC-911-full/python/output.csv.gz,346,466
+paired_public_full,QC-RLSC,911,r,full,all_input_samples,outputs/current/correction-QC-RLSC-911-full/r/output.csv.gz,346,466
+paired_public_full,QC-RSC,123,python,full,all_input_samples,outputs/current/correction-QC-RSC-123-full/python/output.csv.gz,346,466
+paired_public_full,QC-RSC,123,r,full,all_input_samples,outputs/current/correction-QC-RSC-123-full/r/output.csv.gz,346,466
+paired_public_full,QC-RSC,37,python,full,all_input_samples,outputs/current/correction-QC-RSC-37-full/python/output.csv.gz,346,466
+paired_public_full,QC-RSC,37,r,full,all_input_samples,outputs/current/correction-QC-RSC-37-full/r/output.csv.gz,346,466
+paired_public_full,QC-RSC,307,python,full,all_input_samples,outputs/current/correction-QC-RSC-307-full/python/output.csv.gz,346,466
+paired_public_full,QC-RSC,307,r,full,all_input_samples,outputs/current/correction-QC-RSC-307-full/r/output.csv.gz,346,466
+paired_public_full,QC-RSC,601,python,full,all_input_samples,outputs/current/correction-QC-RSC-601-full/python/output.csv.gz,346,466
+paired_public_full,QC-RSC,601,r,full,all_input_samples,outputs/current/correction-QC-RSC-601-full/r/output.csv.gz,346,466
+paired_public_full,QC-RSC,911,python,full,all_input_samples,outputs/current/correction-QC-RSC-911-full/python/output.csv.gz,346,466
+paired_public_full,QC-RSC,911,r,full,all_input_samples,outputs/current/correction-QC-RSC-911-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,123,python,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-123-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,123,r,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-123-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,37,python,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-37-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,37,r,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-37-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,307,python,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-307-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,307,r,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-307-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,601,python,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-601-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,601,r,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-601-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,911,python,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-911-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rLOESS,911,r,full,all_input_samples,outputs/current/correction-MetaNorm-rLOESS-911-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,123,python,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-123-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,123,r,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-123-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,37,python,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-37-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,37,r,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-37-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,307,python,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-307-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,307,r,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-307-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,601,python,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-601-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,601,r,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-601-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,911,python,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-911-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-rGAM,911,r,full,all_input_samples,outputs/current/correction-MetaNorm-rGAM-911-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,123,python,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-123-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,123,r,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-123-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,37,python,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-37-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,37,r,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-37-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,307,python,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-307-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,307,r,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-307-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,601,python,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-601-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,601,r,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-601-full/r/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,911,python,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-911-full/python/output.csv.gz,346,466
+paired_public_full,MetaNorm-tGAM,911,r,full,all_input_samples,outputs/current/correction-MetaNorm-tGAM-911-full/r/output.csv.gz,346,466
+paired_public_full,QC-SVR,123,python,full,all_input_samples,outputs/current/correction-QC-SVR-123-full/python/output.csv.gz,346,466
+paired_public_full,QC-SVR,123,r,full,all_input_samples,outputs/current/correction-QC-SVR-123-full/r/output.csv.gz,346,466
+paired_public_full,QC-SVR,37,python,full,all_input_samples,outputs/current/correction-QC-SVR-37-full/python/output.csv.gz,346,466
+paired_public_full,QC-SVR,37,r,full,all_input_samples,outputs/current/correction-QC-SVR-37-full/r/output.csv.gz,346,466
+paired_public_full,QC-SVR,307,python,full,all_input_samples,outputs/current/correction-QC-SVR-307-full/python/output.csv.gz,346,466
+paired_public_full,QC-SVR,307,r,full,all_input_samples,outputs/current/correction-QC-SVR-307-full/r/output.csv.gz,346,466
+paired_public_full,QC-SVR,601,python,full,all_input_samples,outputs/current/correction-QC-SVR-601-full/python/output.csv.gz,346,466
+paired_public_full,QC-SVR,601,r,full,all_input_samples,outputs/current/correction-QC-SVR-601-full/r/output.csv.gz,346,466
+paired_public_full,QC-SVR,911,python,full,all_input_samples,outputs/current/correction-QC-SVR-911-full/python/output.csv.gz,346,466
+paired_public_full,QC-SVR,911,r,full,all_input_samples,outputs/current/correction-QC-SVR-911-full/r/output.csv.gz,346,466
+paired_public_full,TIGER,123,python,full,all_input_samples,outputs/current/correction-TIGER-123-full/python/output.csv.gz,346,466
+paired_public_full,TIGER,123,r,full,all_input_samples,outputs/current/correction-TIGER-123-full/r/output.csv.gz,346,466
+paired_public_full,TIGER,37,python,full,all_input_samples,outputs/current/correction-TIGER-37-full/python/output.csv.gz,346,466
+paired_public_full,TIGER,37,r,full,all_input_samples,outputs/current/correction-TIGER-37-full/r/output.csv.gz,346,466
+paired_public_full,TIGER,307,python,full,all_input_samples,outputs/current/correction-TIGER-307-full/python/output.csv.gz,346,466
+paired_public_full,TIGER,307,r,full,all_input_samples,outputs/current/correction-TIGER-307-full/r/output.csv.gz,346,466
+paired_public_full,TIGER,601,python,full,all_input_samples,outputs/current/correction-TIGER-601-full/python/output.csv.gz,346,466
+paired_public_full,TIGER,601,r,full,all_input_samples,outputs/current/correction-TIGER-601-full/r/output.csv.gz,346,466
+paired_public_full,TIGER,911,python,full,all_input_samples,outputs/current/correction-TIGER-911-full/python/output.csv.gz,346,466
+paired_public_full,TIGER,911,r,full,all_input_samples,outputs/current/correction-TIGER-911-full/r/output.csv.gz,346,466
+paired_public_full,QC-RFSC,123,python,full,all_input_samples,outputs/current/correction-QC-RFSC-123-full/python/output.csv.gz,346,466
+paired_public_full,QC-RFSC,123,r,full,all_input_samples,outputs/current/correction-QC-RFSC-123-full/r/output.csv.gz,346,466
+paired_public_full,QC-RFSC,37,python,full,all_input_samples,outputs/current/correction-QC-RFSC-37-full/python/output.csv.gz,346,466
+paired_public_full,QC-RFSC,37,r,full,all_input_samples,outputs/current/correction-QC-RFSC-37-full/r/output.csv.gz,346,466
+paired_public_full,QC-RFSC,307,python,full,all_input_samples,outputs/current/correction-QC-RFSC-307-full/python/output.csv.gz,346,466
+paired_public_full,QC-RFSC,307,r,full,all_input_samples,outputs/current/correction-QC-RFSC-307-full/r/output.csv.gz,346,466
+paired_public_full,QC-RFSC,601,python,full,all_input_samples,outputs/current/correction-QC-RFSC-601-full/python/output.csv.gz,346,466
+paired_public_full,QC-RFSC,601,r,full,all_input_samples,outputs/current/correction-QC-RFSC-601-full/r/output.csv.gz,346,466
+paired_public_full,QC-RFSC,911,python,full,all_input_samples,outputs/current/correction-QC-RFSC-911-full/python/output.csv.gz,346,466
+paired_public_full,QC-RFSC,911,r,full,all_input_samples,outputs/current/correction-QC-RFSC-911-full/r/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,123,python,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-123-full/python/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,123,r,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-123-full/r/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,37,python,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-37-full/python/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,37,r,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-37-full/r/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,307,python,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-307-full/python/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,307,r,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-307-full/r/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,601,python,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-601-full/python/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,601,r,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-601-full/r/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,911,python,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-911-full/python/output.csv.gz,346,466
+paired_public_full,Cubic spline correction,911,r,full,all_input_samples,outputs/current/correction-Cubic_spline_correction-911-full/r/output.csv.gz,346,466

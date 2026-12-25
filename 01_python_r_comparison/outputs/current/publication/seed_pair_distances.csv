@@ -1,0 +1,401 @@
+stage,method,comparison,first_seed,second_seed,metric,scale,cells,strata,distance,first_backend,second_backend,position_set
+Correction,Cubic spline correction,Python/R,123,123,RMSE,log2(1+x),149412,,1.019466781763462e-07,python,r,measured Study/QC
+Correction,Cubic spline correction,Python/R,37,37,RMSE,log2(1+x),149412,,1.019466781763462e-07,python,r,measured Study/QC
+Correction,Cubic spline correction,Python/R,307,307,RMSE,log2(1+x),149412,,1.019466781763462e-07,python,r,measured Study/QC
+Correction,Cubic spline correction,Python/R,601,601,RMSE,log2(1+x),149412,,1.019466781763462e-07,python,r,measured Study/QC
+Correction,Cubic spline correction,Python/R,911,911,RMSE,log2(1+x),149412,,1.019466781763462e-07,python,r,measured Study/QC
+Correction,Cubic spline correction,R/R,123,37,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,123,307,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,123,601,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,123,911,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,37,307,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,37,601,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,37,911,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,307,601,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,307,911,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,R/R,601,911,RMSE,log2(1+x),149412,,0.0,r,r,measured Study/QC
+Correction,Cubic spline correction,Python/Python,123,37,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,123,307,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,123,601,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,123,911,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,37,307,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,37,601,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,37,911,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,307,601,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,307,911,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,Cubic spline correction,Python/Python,601,911,RMSE,log2(1+x),149412,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/R,123,123,RMSE,log2(1+x),148896,,0.014815406814894329,python,r,measured Study/QC
+Correction,MetaNorm-rGAM,Python/R,37,37,RMSE,log2(1+x),148896,,0.014815406814894329,python,r,measured Study/QC
+Correction,MetaNorm-rGAM,Python/R,307,307,RMSE,log2(1+x),148896,,0.014815406814894329,python,r,measured Study/QC
+Correction,MetaNorm-rGAM,Python/R,601,601,RMSE,log2(1+x),148896,,0.014815406814894329,python,r,measured Study/QC
+Correction,MetaNorm-rGAM,Python/R,911,911,RMSE,log2(1+x),148896,,0.014815406814894329,python,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,123,37,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,123,307,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,123,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,123,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,37,307,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,37,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,37,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,307,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,307,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,R/R,601,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,123,37,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,123,307,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,123,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,123,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,37,307,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,37,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,37,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,307,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,307,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rGAM,Python/Python,601,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/R,123,123,RMSE,log2(1+x),148120,,0.004965504897882161,python,r,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/R,37,37,RMSE,log2(1+x),148120,,0.004965504897882161,python,r,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/R,307,307,RMSE,log2(1+x),148120,,0.004965504897882161,python,r,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/R,601,601,RMSE,log2(1+x),148120,,0.004965504897882161,python,r,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/R,911,911,RMSE,log2(1+x),148120,,0.004965504897882161,python,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,123,37,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,123,307,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,123,601,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,123,911,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,37,307,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,37,601,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,37,911,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,307,601,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,307,911,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,R/R,601,911,RMSE,log2(1+x),148120,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,123,37,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,123,307,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,123,601,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,123,911,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,37,307,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,37,601,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,37,911,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,307,601,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,307,911,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-rLOESS,Python/Python,601,911,RMSE,log2(1+x),148120,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/R,123,123,RMSE,log2(1+x),148896,,0.00015898982062909853,python,r,measured Study/QC
+Correction,MetaNorm-tGAM,Python/R,37,37,RMSE,log2(1+x),148896,,0.00015898982062909853,python,r,measured Study/QC
+Correction,MetaNorm-tGAM,Python/R,307,307,RMSE,log2(1+x),148896,,0.00015898982062909853,python,r,measured Study/QC
+Correction,MetaNorm-tGAM,Python/R,601,601,RMSE,log2(1+x),148896,,0.00015898982062909853,python,r,measured Study/QC
+Correction,MetaNorm-tGAM,Python/R,911,911,RMSE,log2(1+x),148896,,0.00015898982062909853,python,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,123,37,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,123,307,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,123,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,123,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,37,307,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,37,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,37,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,307,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,307,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,R/R,601,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,123,37,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,123,307,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,123,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,123,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,37,307,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,37,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,37,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,307,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,307,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,MetaNorm-tGAM,Python/Python,601,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RFSC,Python/R,123,123,RMSE,log2(1+x),148619,,0.07999136900792021,python,r,measured Study/QC
+Correction,QC-RFSC,Python/R,37,37,RMSE,log2(1+x),148619,,0.07532570135007885,python,r,measured Study/QC
+Correction,QC-RFSC,Python/R,307,307,RMSE,log2(1+x),148619,,0.0790093420286124,python,r,measured Study/QC
+Correction,QC-RFSC,Python/R,601,601,RMSE,log2(1+x),148619,,0.07846782060310352,python,r,measured Study/QC
+Correction,QC-RFSC,Python/R,911,911,RMSE,log2(1+x),148619,,0.07830030643876798,python,r,measured Study/QC
+Correction,QC-RFSC,R/R,123,37,RMSE,log2(1+x),148619,,0.023562824560207477,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,123,307,RMSE,log2(1+x),148619,,0.019827107108232114,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,123,601,RMSE,log2(1+x),148619,,0.023551907926120816,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,123,911,RMSE,log2(1+x),148619,,0.026449064974992238,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,37,307,RMSE,log2(1+x),148619,,0.021931042693141254,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,37,601,RMSE,log2(1+x),148619,,0.02550795878455411,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,37,911,RMSE,log2(1+x),148619,,0.024318322329733646,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,307,601,RMSE,log2(1+x),148619,,0.021281881038391293,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,307,911,RMSE,log2(1+x),148619,,0.024839694517419,r,r,measured Study/QC
+Correction,QC-RFSC,R/R,601,911,RMSE,log2(1+x),148619,,0.024059850767386936,r,r,measured Study/QC
+Correction,QC-RFSC,Python/Python,123,37,RMSE,log2(1+x),148619,,0.02286210110830031,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,123,307,RMSE,log2(1+x),148619,,0.01918317076179965,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,123,601,RMSE,log2(1+x),148619,,0.0209549857137703,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,123,911,RMSE,log2(1+x),148619,,0.01929308084034648,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,37,307,RMSE,log2(1+x),148619,,0.01848679609042908,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,37,601,RMSE,log2(1+x),148619,,0.019447482176387563,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,37,911,RMSE,log2(1+x),148619,,0.020172918740883908,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,307,601,RMSE,log2(1+x),148619,,0.02005835414067418,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,307,911,RMSE,log2(1+x),148619,,0.018016722023405013,python,python,measured Study/QC
+Correction,QC-RFSC,Python/Python,601,911,RMSE,log2(1+x),148619,,0.019875278813681008,python,python,measured Study/QC
+Correction,QC-RLSC,Python/R,123,123,RMSE,log2(1+x),148689,,0.03229832198353,python,r,measured Study/QC
+Correction,QC-RLSC,Python/R,37,37,RMSE,log2(1+x),148689,,0.03229832198353,python,r,measured Study/QC
+Correction,QC-RLSC,Python/R,307,307,RMSE,log2(1+x),148689,,0.03229832198353,python,r,measured Study/QC
+Correction,QC-RLSC,Python/R,601,601,RMSE,log2(1+x),148689,,0.03229832198353,python,r,measured Study/QC
+Correction,QC-RLSC,Python/R,911,911,RMSE,log2(1+x),148689,,0.03229832198353,python,r,measured Study/QC
+Correction,QC-RLSC,R/R,123,37,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,123,307,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,123,601,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,123,911,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,37,307,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,37,601,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,37,911,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,307,601,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,307,911,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,R/R,601,911,RMSE,log2(1+x),148689,,0.0,r,r,measured Study/QC
+Correction,QC-RLSC,Python/Python,123,37,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,123,307,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,123,601,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,123,911,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,37,307,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,37,601,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,37,911,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,307,601,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,307,911,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RLSC,Python/Python,601,911,RMSE,log2(1+x),148689,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/R,123,123,RMSE,log2(1+x),148896,,0.0057626824954379605,python,r,measured Study/QC
+Correction,QC-RSC,Python/R,37,37,RMSE,log2(1+x),148896,,0.0057626824954379605,python,r,measured Study/QC
+Correction,QC-RSC,Python/R,307,307,RMSE,log2(1+x),148896,,0.0057626824954379605,python,r,measured Study/QC
+Correction,QC-RSC,Python/R,601,601,RMSE,log2(1+x),148896,,0.0057626824954379605,python,r,measured Study/QC
+Correction,QC-RSC,Python/R,911,911,RMSE,log2(1+x),148896,,0.0057626824954379605,python,r,measured Study/QC
+Correction,QC-RSC,R/R,123,37,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,123,307,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,123,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,123,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,37,307,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,37,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,37,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,307,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,307,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,R/R,601,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,QC-RSC,Python/Python,123,37,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,123,307,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,123,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,123,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,37,307,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,37,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,37,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,307,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,307,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-RSC,Python/Python,601,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/R,123,123,RMSE,log2(1+x),148595,,0.00012169052064082588,python,r,measured Study/QC
+Correction,QC-SVR,Python/R,37,37,RMSE,log2(1+x),148595,,0.00012169052064082588,python,r,measured Study/QC
+Correction,QC-SVR,Python/R,307,307,RMSE,log2(1+x),148595,,0.00012169052064082588,python,r,measured Study/QC
+Correction,QC-SVR,Python/R,601,601,RMSE,log2(1+x),148595,,0.00012169052064082588,python,r,measured Study/QC
+Correction,QC-SVR,Python/R,911,911,RMSE,log2(1+x),148595,,0.00012169052064082588,python,r,measured Study/QC
+Correction,QC-SVR,R/R,123,37,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,123,307,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,123,601,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,123,911,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,37,307,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,37,601,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,37,911,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,307,601,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,307,911,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,R/R,601,911,RMSE,log2(1+x),148595,,0.0,r,r,measured Study/QC
+Correction,QC-SVR,Python/Python,123,37,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,123,307,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,123,601,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,123,911,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,37,307,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,37,601,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,37,911,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,307,601,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,307,911,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,QC-SVR,Python/Python,601,911,RMSE,log2(1+x),148595,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/R,123,123,RMSE,log2(1+x),148896,,5.613741953234714e-15,python,r,measured Study/QC
+Correction,RUV-III,Python/R,37,37,RMSE,log2(1+x),148896,,5.613741953234714e-15,python,r,measured Study/QC
+Correction,RUV-III,Python/R,307,307,RMSE,log2(1+x),148896,,5.613741953234714e-15,python,r,measured Study/QC
+Correction,RUV-III,Python/R,601,601,RMSE,log2(1+x),148896,,5.613741953234714e-15,python,r,measured Study/QC
+Correction,RUV-III,Python/R,911,911,RMSE,log2(1+x),148896,,5.613741953234714e-15,python,r,measured Study/QC
+Correction,RUV-III,R/R,123,37,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,123,307,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,123,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,123,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,37,307,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,37,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,37,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,307,601,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,307,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,R/R,601,911,RMSE,log2(1+x),148896,,0.0,r,r,measured Study/QC
+Correction,RUV-III,Python/Python,123,37,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,123,307,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,123,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,123,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,37,307,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,37,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,37,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,307,601,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,307,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,RUV-III,Python/Python,601,911,RMSE,log2(1+x),148896,,0.0,python,python,measured Study/QC
+Correction,SERRF,Python/R,123,123,RMSE,log2(1+x),148896,,0.06820785378384583,python,r,measured Study/QC
+Correction,SERRF,Python/R,37,37,RMSE,log2(1+x),148896,,0.08252146791048595,python,r,measured Study/QC
+Correction,SERRF,Python/R,307,307,RMSE,log2(1+x),148896,,0.07384236038726198,python,r,measured Study/QC
+Correction,SERRF,Python/R,601,601,RMSE,log2(1+x),148896,,0.08010373162336978,python,r,measured Study/QC
+Correction,SERRF,Python/R,911,911,RMSE,log2(1+x),148896,,0.06869345409261791,python,r,measured Study/QC
+Correction,SERRF,R/R,123,37,RMSE,log2(1+x),148896,,0.06059354329239533,r,r,measured Study/QC
+Correction,SERRF,R/R,123,307,RMSE,log2(1+x),148896,,0.07132847443561484,r,r,measured Study/QC
+Correction,SERRF,R/R,123,601,RMSE,log2(1+x),148896,,0.06746145610503315,r,r,measured Study/QC
+Correction,SERRF,R/R,123,911,RMSE,log2(1+x),148896,,0.06761202948954818,r,r,measured Study/QC
+Correction,SERRF,R/R,37,307,RMSE,log2(1+x),148896,,0.07595510387310421,r,r,measured Study/QC
+Correction,SERRF,R/R,37,601,RMSE,log2(1+x),148896,,0.0696956560741455,r,r,measured Study/QC
+Correction,SERRF,R/R,37,911,RMSE,log2(1+x),148896,,0.07198605679841637,r,r,measured Study/QC
+Correction,SERRF,R/R,307,601,RMSE,log2(1+x),148896,,0.08160982649194075,r,r,measured Study/QC
+Correction,SERRF,R/R,307,911,RMSE,log2(1+x),148896,,0.062264378705799615,r,r,measured Study/QC
+Correction,SERRF,R/R,601,911,RMSE,log2(1+x),148896,,0.07485074508674923,r,r,measured Study/QC
+Correction,SERRF,Python/Python,123,37,RMSE,log2(1+x),148896,,0.07266083435765408,python,python,measured Study/QC
+Correction,SERRF,Python/Python,123,307,RMSE,log2(1+x),148896,,0.07285941406661979,python,python,measured Study/QC
+Correction,SERRF,Python/Python,123,601,RMSE,log2(1+x),148896,,0.07162197523368093,python,python,measured Study/QC
+Correction,SERRF,Python/Python,123,911,RMSE,log2(1+x),148896,,0.069496509529563,python,python,measured Study/QC
+Correction,SERRF,Python/Python,37,307,RMSE,log2(1+x),148896,,0.0773459401691226,python,python,measured Study/QC
+Correction,SERRF,Python/Python,37,601,RMSE,log2(1+x),148896,,0.07809198128275571,python,python,measured Study/QC
+Correction,SERRF,Python/Python,37,911,RMSE,log2(1+x),148896,,0.06594397384388356,python,python,measured Study/QC
+Correction,SERRF,Python/Python,307,601,RMSE,log2(1+x),148896,,0.07015104713021715,python,python,measured Study/QC
+Correction,SERRF,Python/Python,307,911,RMSE,log2(1+x),148896,,0.0653635596506915,python,python,measured Study/QC
+Correction,SERRF,Python/Python,601,911,RMSE,log2(1+x),148896,,0.07092508304261681,python,python,measured Study/QC
+Correction,TIGER,Python/R,123,123,RMSE,log2(1+x),148896,,0.013373092317881868,python,r,measured Study/QC
+Correction,TIGER,Python/R,37,37,RMSE,log2(1+x),148896,,0.014433818957597789,python,r,measured Study/QC
+Correction,TIGER,Python/R,307,307,RMSE,log2(1+x),148896,,0.014490628421160542,python,r,measured Study/QC
+Correction,TIGER,Python/R,601,601,RMSE,log2(1+x),148896,,0.013640657839236783,python,r,measured Study/QC
+Correction,TIGER,Python/R,911,911,RMSE,log2(1+x),148896,,0.013487668247927163,python,r,measured Study/QC
+Correction,TIGER,R/R,123,37,RMSE,log2(1+x),148896,,0.010618929183291645,r,r,measured Study/QC
+Correction,TIGER,R/R,123,307,RMSE,log2(1+x),148896,,0.010597763439520288,r,r,measured Study/QC
+Correction,TIGER,R/R,123,601,RMSE,log2(1+x),148896,,0.010154741914739508,r,r,measured Study/QC
+Correction,TIGER,R/R,123,911,RMSE,log2(1+x),148896,,0.008876983779346793,r,r,measured Study/QC
+Correction,TIGER,R/R,37,307,RMSE,log2(1+x),148896,,0.00909671019381767,r,r,measured Study/QC
+Correction,TIGER,R/R,37,601,RMSE,log2(1+x),148896,,0.00879903571603681,r,r,measured Study/QC
+Correction,TIGER,R/R,37,911,RMSE,log2(1+x),148896,,0.008618434284917197,r,r,measured Study/QC
+Correction,TIGER,R/R,307,601,RMSE,log2(1+x),148896,,0.0084737402755013,r,r,measured Study/QC
+Correction,TIGER,R/R,307,911,RMSE,log2(1+x),148896,,0.009032142696588589,r,r,measured Study/QC
+Correction,TIGER,R/R,601,911,RMSE,log2(1+x),148896,,0.00793966183937141,r,r,measured Study/QC
+Correction,TIGER,Python/Python,123,37,RMSE,log2(1+x),148896,,0.007874222665410508,python,python,measured Study/QC
+Correction,TIGER,Python/Python,123,307,RMSE,log2(1+x),148896,,0.009310523407669241,python,python,measured Study/QC
+Correction,TIGER,Python/Python,123,601,RMSE,log2(1+x),148896,,0.007946051607643494,python,python,measured Study/QC
+Correction,TIGER,Python/Python,123,911,RMSE,log2(1+x),148896,,0.007878384652354855,python,python,measured Study/QC
+Correction,TIGER,Python/Python,37,307,RMSE,log2(1+x),148896,,0.008935488443646323,python,python,measured Study/QC
+Correction,TIGER,Python/Python,37,601,RMSE,log2(1+x),148896,,0.008047740438218197,python,python,measured Study/QC
+Correction,TIGER,Python/Python,37,911,RMSE,log2(1+x),148896,,0.007035047734703533,python,python,measured Study/QC
+Correction,TIGER,Python/Python,307,601,RMSE,log2(1+x),148896,,0.008363855479369511,python,python,measured Study/QC
+Correction,TIGER,Python/Python,307,911,RMSE,log2(1+x),148896,,0.009912252172357526,python,python,measured Study/QC
+Correction,TIGER,Python/Python,601,911,RMSE,log2(1+x),148896,,0.00861374934638548,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/R,123,123,RMSE,log2(1+x),132665,,9.035736135849671e-09,python,r,measured Study/QC
+Correction,WaveICA 2.0,Python/R,37,37,RMSE,log2(1+x),132665,,9.035736135849671e-09,python,r,measured Study/QC
+Correction,WaveICA 2.0,Python/R,307,307,RMSE,log2(1+x),132665,,9.035736135849671e-09,python,r,measured Study/QC
+Correction,WaveICA 2.0,Python/R,601,601,RMSE,log2(1+x),132665,,9.035736135849671e-09,python,r,measured Study/QC
+Correction,WaveICA 2.0,Python/R,911,911,RMSE,log2(1+x),132665,,9.035736135849671e-09,python,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,123,37,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,123,307,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,123,601,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,123,911,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,37,307,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,37,601,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,37,911,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,307,601,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,307,911,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,R/R,601,911,RMSE,log2(1+x),132665,,0.0,r,r,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,123,37,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,123,307,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,123,601,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,123,911,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,37,307,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,37,601,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,37,911,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,307,601,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,307,911,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Correction,WaveICA 2.0,Python/Python,601,911,RMSE,log2(1+x),132665,,0.0,python,python,measured Study/QC
+Imputation,BPCA,Python/R,123,123,RMSE,log2(1+x),2322,,0.0,python,r,native_full
+Imputation,BPCA,Python/R,37,37,RMSE,log2(1+x),2322,,0.0,python,r,native_full
+Imputation,BPCA,Python/R,307,307,RMSE,log2(1+x),2322,,0.0,python,r,native_full
+Imputation,BPCA,Python/R,601,601,RMSE,log2(1+x),2322,,0.0,python,r,native_full
+Imputation,BPCA,Python/R,911,911,RMSE,log2(1+x),2322,,0.0,python,r,native_full
+Imputation,BPCA,R/R,123,37,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,123,307,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,123,601,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,123,911,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,37,307,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,37,601,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,37,911,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,307,601,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,307,911,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,R/R,601,911,RMSE,log2(1+x),2322,,0.0,r,r,native_full
+Imputation,BPCA,Python/Python,123,37,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,123,307,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,123,601,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,123,911,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,37,307,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,37,601,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,37,911,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,307,601,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,307,911,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,BPCA,Python/Python,601,911,RMSE,log2(1+x),2322,,0.0,python,python,native_full
+Imputation,QRILC,Python/R,123,123,RMSE,log2(1+x),2322,,1.8720664923344903,python,r,native_full
+Imputation,QRILC,Python/R,37,37,RMSE,log2(1+x),2322,,1.8881016804968647,python,r,native_full
+Imputation,QRILC,Python/R,307,307,RMSE,log2(1+x),2322,,1.8399631037236195,python,r,native_full
+Imputation,QRILC,Python/R,601,601,RMSE,log2(1+x),2322,,1.8050714044022078,python,r,native_full
+Imputation,QRILC,Python/R,911,911,RMSE,log2(1+x),2322,,1.8852849613161557,python,r,native_full
+Imputation,QRILC,R/R,123,37,RMSE,log2(1+x),2322,,1.9102969769726186,r,r,native_full
+Imputation,QRILC,R/R,123,307,RMSE,log2(1+x),2322,,1.9002341319252756,r,r,native_full
+Imputation,QRILC,R/R,123,601,RMSE,log2(1+x),2322,,1.8572551419779852,r,r,native_full
+Imputation,QRILC,R/R,123,911,RMSE,log2(1+x),2322,,1.8561352047704187,r,r,native_full
+Imputation,QRILC,R/R,37,307,RMSE,log2(1+x),2322,,1.8953293666338416,r,r,native_full
+Imputation,QRILC,R/R,37,601,RMSE,log2(1+x),2322,,1.8759941852837907,r,r,native_full
+Imputation,QRILC,R/R,37,911,RMSE,log2(1+x),2322,,1.9018513398955619,r,r,native_full
+Imputation,QRILC,R/R,307,601,RMSE,log2(1+x),2322,,1.8763422865816963,r,r,native_full
+Imputation,QRILC,R/R,307,911,RMSE,log2(1+x),2322,,1.8899199166421259,r,r,native_full
+Imputation,QRILC,R/R,601,911,RMSE,log2(1+x),2322,,1.8660221865932005,r,r,native_full
+Imputation,QRILC,Python/Python,123,37,RMSE,log2(1+x),2322,,1.844735328600083,python,python,native_full
+Imputation,QRILC,Python/Python,123,307,RMSE,log2(1+x),2322,,1.8674041450249834,python,python,native_full
+Imputation,QRILC,Python/Python,123,601,RMSE,log2(1+x),2322,,1.8623536162773136,python,python,native_full
+Imputation,QRILC,Python/Python,123,911,RMSE,log2(1+x),2322,,1.8320940158611205,python,python,native_full
+Imputation,QRILC,Python/Python,37,307,RMSE,log2(1+x),2322,,1.853172104997077,python,python,native_full
+Imputation,QRILC,Python/Python,37,601,RMSE,log2(1+x),2322,,1.8361766557624288,python,python,native_full
+Imputation,QRILC,Python/Python,37,911,RMSE,log2(1+x),2322,,1.891241897158352,python,python,native_full
+Imputation,QRILC,Python/Python,307,601,RMSE,log2(1+x),2322,,1.894076891805114,python,python,native_full
+Imputation,QRILC,Python/Python,307,911,RMSE,log2(1+x),2322,,1.8963285599657502,python,python,native_full
+Imputation,QRILC,Python/Python,601,911,RMSE,log2(1+x),2322,,1.8857221951651537,python,python,native_full
+Imputation,RF,Python/R,123,123,RMSE,log2(1+x),2322,,0.22629167441373266,python,r,native_full
+Imputation,RF,Python/R,37,37,RMSE,log2(1+x),2322,,0.21827105589307766,python,r,native_full
+Imputation,RF,Python/R,307,307,RMSE,log2(1+x),2322,,0.21998003989418427,python,r,native_full
+Imputation,RF,Python/R,601,601,RMSE,log2(1+x),2322,,0.21945960674428047,python,r,native_full
+Imputation,RF,Python/R,911,911,RMSE,log2(1+x),2322,,0.2280073223002554,python,r,native_full
+Imputation,RF,R/R,123,37,RMSE,log2(1+x),2322,,0.22280914000146787,r,r,native_full
+Imputation,RF,R/R,123,307,RMSE,log2(1+x),2322,,0.21945238953802718,r,r,native_full
+Imputation,RF,R/R,123,601,RMSE,log2(1+x),2322,,0.2228369108823476,r,r,native_full
+Imputation,RF,R/R,123,911,RMSE,log2(1+x),2322,,0.22973263681101544,r,r,native_full
+Imputation,RF,R/R,37,307,RMSE,log2(1+x),2322,,0.22312757550034823,r,r,native_full
+Imputation,RF,R/R,37,601,RMSE,log2(1+x),2322,,0.21833984474627416,r,r,native_full
+Imputation,RF,R/R,37,911,RMSE,log2(1+x),2322,,0.22228427643117932,r,r,native_full
+Imputation,RF,R/R,307,601,RMSE,log2(1+x),2322,,0.21727884640130377,r,r,native_full
+Imputation,RF,R/R,307,911,RMSE,log2(1+x),2322,,0.22267883258848106,r,r,native_full
+Imputation,RF,R/R,601,911,RMSE,log2(1+x),2322,,0.21643299890770684,r,r,native_full
+Imputation,RF,Python/Python,123,37,RMSE,log2(1+x),2322,,0.1964246390315177,python,python,native_full
+Imputation,RF,Python/Python,123,307,RMSE,log2(1+x),2322,,0.20879699355125292,python,python,native_full
+Imputation,RF,Python/Python,123,601,RMSE,log2(1+x),2322,,0.19031728289625546,python,python,native_full
+Imputation,RF,Python/Python,123,911,RMSE,log2(1+x),2322,,0.19918712296380991,python,python,native_full
+Imputation,RF,Python/Python,37,307,RMSE,log2(1+x),2322,,0.20756941531771686,python,python,native_full
+Imputation,RF,Python/Python,37,601,RMSE,log2(1+x),2322,,0.19093004935774954,python,python,native_full
+Imputation,RF,Python/Python,37,911,RMSE,log2(1+x),2322,,0.19474989395768635,python,python,native_full
+Imputation,RF,Python/Python,307,601,RMSE,log2(1+x),2322,,0.20369937197607402,python,python,native_full
+Imputation,RF,Python/Python,307,911,RMSE,log2(1+x),2322,,0.20345584752483356,python,python,native_full
+Imputation,RF,Python/Python,601,911,RMSE,log2(1+x),2322,,0.19675079706030002,python,python,native_full
+Normalization,VSN,Python/R,123,123,RMSE,signed native glog2,99500,,9.745570266756667e-11,python,r,measured Study
+Normalization,VSN,Python/R,37,37,RMSE,signed native glog2,99500,,9.745570266756667e-11,python,r,measured Study
+Normalization,VSN,Python/R,307,307,RMSE,signed native glog2,99500,,9.745570266756667e-11,python,r,measured Study
+Normalization,VSN,Python/R,601,601,RMSE,signed native glog2,99500,,9.745570266756667e-11,python,r,measured Study
+Normalization,VSN,Python/R,911,911,RMSE,signed native glog2,99500,,9.745570266756667e-11,python,r,measured Study
+Normalization,VSN,R/R,123,37,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,123,307,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,123,601,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,123,911,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,37,307,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,37,601,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,37,911,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,307,601,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,307,911,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,R/R,601,911,RMSE,signed native glog2,99500,,0.0,r,r,measured Study
+Normalization,VSN,Python/Python,123,37,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,123,307,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,123,601,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,123,911,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,37,307,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,37,601,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,37,911,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,307,601,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,307,911,RMSE,signed native glog2,99500,,0.0,python,python,measured Study
+Normalization,VSN,Python/Python,601,911,RMSE,signed native glog2,99500,,0.0,python,python,measured Study

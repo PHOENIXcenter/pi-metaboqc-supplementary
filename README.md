@@ -1,79 +1,113 @@
 # pi-metaboqc-supplementary
 
-Notebook-first supporting analyses for [pi-metaboqc](https://github.com/PHOENIXcenter/pi-metaboqc). Each notebook contains its analysis code and saved tables and figures, readable in VS Code or Jupyter. This public repository contains reproducible analyses, not author-only manuscript assembly scripts.
+Reproducible analyses and supporting results for [π-MetaboQC](https://github.com/PHOENIXcenter/pi-metaboqc). This repository contains the prepared intermediate data, provenance records, analysis scripts, and notebooks used to generate the figures and tables.
 
-## Analyses
+## Reproduce the deposited figures and tables
 
-| Order | Entry point | Scope |
-|---|---|---|
-| 01 | [Python–R comparison](01_python_r_comparison/01_python_r_comparison.ipynb) | Figure 5 and Table S3: agreement, fixed-seed QRILC distributional comparison, QC-adapted/original RUV comparison, and measured execution time |
-| 02 | [Default-workflow case studies](02_case_studies/README.md) | Eight prepared datasets, with one complete-workflow notebook per dataset |
-| 03 | [Weight sensitivity](03_ablation_sensitivity/01_weight_sensitivity.ipynb) | Figure 6, Figure S2, and Table S2: normalized weight scans, selection regions, transition intervals, and exact ties |
-| 04 | [ST002251 reanalysis](04_st002251_reanalysis/README.md) | Figure S3 and Tables S5–S7: positive/negative preprocessing, metabolite recurrence, pathway correspondence, and literature context |
+The quickest reproduction path uses the prepared intermediate data and fitted results distributed in this repository. It recalculates report statistics, rebuilds tables, and renders figures inline in the notebooks. It does not refit the underlying correction, imputation, or normalization models.
 
-Sections 01 and 03 each have one notebook. Section 03 retains its directory name for path compatibility; stage ablation and component-removal experiments are no longer included. Shared matrices, metadata, and scientific configuration are in `data/processed/`. Section-specific inputs and tables are retained where needed to execute an analysis or reproduce the reported evidence.
+### 1. Prepare the Python environment
 
-All current analysis configurations use seed `123`, including the core tutorial and the eight case-study datasets. The synchronized three-batch workflow selects RUV-III, LLS, and PQN. Section 01 uses one run per implementation at this workflow seed. The R SERRF adapter also applies the configured seed to its per-forest calls at runtime, without changing the verified upstream source file. The QRILC point is not a repeated-seed variability estimate.
+Use the `metaboqc` environment with the project core package and the dependencies listed here. The example assumes the supplementary and core repositories are adjacent. Install the core checkout used for this analysis, then register the notebook kernel.
 
-## Installation
-
-Use Python 3.10+ in the notebook kernel's environment:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-If the evaluated release is unavailable from PyPI, install the matching local core source before the supplementary dependencies:
-
-```bash
+```powershell
+conda activate metaboqc
 python -m pip install -e ../pi-metaboqc
 python -m pip install -r requirements.txt
+python -m ipykernel install --user --name metaboqc --display-name "Python (metaboqc)"
 ```
 
-The section 04 preprocessing notebooks work with the installed core package; a sibling source repository is not required. A local source checkout can also be selected with `PIMQC_SOURCE_ROOT`. See the [section 04 setup](04_st002251_reanalysis/README.md).
+The notebooks in `06_workflow_comparison` also include a verification notebook for PCPFM. It uses the separate `pcpfm_py312` kernel and the environment files in [`06_workflow_comparison/environment/`](06_workflow_comparison/environment/). The summary notebook that draws Figure 4 uses `metaboqc` and the already prepared PCPFM result.
 
-### Optional R dependencies
+### 2. Run all reporting notebooks
 
-Reading saved outputs and redrawing retained comparison tables do not require R. Recomputing Python–R comparisons and fresh pathway enrichment do:
+From the repository root, run:
 
-```bash
-python -m pip install "rpy2>=3.6,<3.7"
+```powershell
+python replay_supplementary.py --execute --status .runs/replay.json
 ```
 
-Install R separately and expose it through `PATH` or `R_HOME`. Algorithm packages are documented in the [core R backend guide](https://github.com/PHOENIXcenter/pi-metaboqc/blob/main/docs/r_backend.md). Section 01 automatically prepares the checksum-pinned original SERRF source in a per-user cache, with an optional offline path override. This notebook setup does not install R packages, launch Shiny, or relicense third-party source. Missing dependencies must not become successful timings or silent Python substitutions.
+This executes the 11 reporting notebooks in fresh kernels, recalculates reported summaries, and refreshes 36 inline figure panels. The notebook code cells are run in order. The saved notebooks contain the corresponding figures and tables as outputs. A progress record is written after each notebook to `.runs/replay.json`.
 
-Fresh section 04 enrichment needs MetaboAnalystR and its compound and KEGG/SMPDB reference libraries. Package installation is not performed automatically.
+To run only notebooks that produce the primary figures and selected supporting figures, use:
 
-## Running and reading results
+```powershell
+python replay_supplementary.py --execute --only P M B G --status .runs/figures.json
+```
 
-1. Read the opening cells and select the installed environment as the notebook kernel.
-2. Run cells in order, or use **Run All** from a fresh kernel.
-3. Save the notebook to retain outputs in VS Code. Saving a notebook does not save live Python variables.
+To check notebook structure and saved panel outputs without executing cells, use:
 
-Section 01 defaults to `RECOMPUTE=True` and refits the Python–R comparisons from the five bundled matrices. With Python and R dependencies installed, use **Run All** without editing a source path. The notebook downloads the pinned Shiny-SERRF `app.R` on first use, verifies its SHA-256, and stores it in the operating system's per-user cache outside this repository. Subsequent runs reuse only that verified source, not prior scientific results. The R adapter parses the `serrfR` function and never launches Shiny or evaluates the application. For offline use, optionally set `SERRF_SOURCE` or `PIMQC_SERRF_R_SOURCE` to a verified local file; `DOWNLOAD_SERRF_SOURCE=False` prohibits downloads. Consult upstream terms before reuse or redistribution; the downloaded source is not covered by this repository's licence. Missing R dependencies, network failures, or invalid source checksums stop before fitting with a specific message. Set `RECOMPUTE=False` only for a publication-evidence replay. Fresh results go to `generated/`, without overwriting published evidence. Runtime depends on timer boundaries and environment; a fresh measurement need not reproduce an old elapsed time exactly.
+```powershell
+python replay_supplementary.py --check-only --status .runs/check.json
+```
 
-Section 03 executes a fresh three-stage run on the bundled tutorial matrix, then changes weights that sum to one while holding the freshly fitted candidate component scores fixed. These are preference-sensitivity analyses, not pipeline-stage ablations or resampling uncertainty estimates. Keep exact ties and alternative winners when reading the intervals.
+### 3. What the reporting notebooks read and regenerate
 
-Section 02 executes the full configured workflow. Run dataset notebooks sequentially without reducing samples, candidates, trees, seeds, or folds. These cases establish runnability under documented conditions, not superiority over other tools. Names beginning with `#` are excluded from the case-study evidence.
+Each case notebook reads its section's deposited intermediate data and rebuilds the corresponding summaries and inline plots. The intermediates include prepared feature tables, metadata, fitted matrices or predictions, evaluation masks, and feature-level evidence. They are documented with checksums or run manifests where applicable.
 
-Section 04 separates computed enrichment from manually curated literature context. References and category assignments are editable tabular inputs loaded by the analysis notebook; they are not algorithmically inferred biological validation. Nominal pathway P values and adjusted results retain their distinct interpretations. This is reanalysis of the same pediatric-asthma study, not an independent validation cohort.
+| Notebook | Deposited inputs it reads | Results it rebuilds |
+|---|---|---|
+| [`07_upstream_compatibility/inspect_upstream_exports.ipynb`](07_upstream_compatibility/inspect_upstream_exports.ipynb) | Four prepared exports and saved import-check records | Input identity and compatibility summaries |
+| [`02_case_studies/reproduce_plasma_stages.ipynb`](02_case_studies/reproduce_plasma_stages.ipynb) | Tutorial stage records, fitted outputs, scorecards, weight-grid results, and masking records | Plasma workflow panels, AUTO score summaries, sensitivity plots, and quality-assessment panels |
+| [`03_imputation_and_missingness_validation/validate_imputation.ipynb`](03_imputation_and_missingness_validation/validate_imputation.ipynb) | Simulation tables, masks, predictions, observed-data summaries, and dilution records | Missingness diagnostic, recovery, observed-data, and dilution panels |
+| [`05_internal_standard_validation/validate_heldout_internal_standards.ipynb`](05_internal_standard_validation/validate_heldout_internal_standards.ipynb) | Deposited standard-specific correction and normalization records | Supporting tables for the internal-standard checks |
+| [`01_python_r_comparison/compare_stage_backends.ipynb`](01_python_r_comparison/compare_stage_backends.ipynb) | Paired Python/R outputs, seed-pair distances, recovery predictions, and timing records | Figure 3 panels and implementation-comparison tables |
+| [`06_workflow_comparison/summarize_workflow_comparison.ipynb`](06_workflow_comparison/summarize_workflow_comparison.ipynb) | Shared workflow matrices, QC folds, portable predictions, and evidence tables | Figure 4, Tables S7–S8, and pooled-batch sensitivity summaries |
+| [`04_st002251_reanalysis/reanalyze_st002251_features.ipynb`](04_st002251_reanalysis/reanalyze_st002251_features.ipynb) | Deposited ST002251 ion-mode matrices, feature records, and publication mappings | Feature-level reanalysis figures and tables |
+| [`02_case_studies/summarize_case_studies.ipynb`](02_case_studies/summarize_case_studies.ipynb) | The three-batch tutorial and four released external-run summaries plus two ST002251 modes | Table S9 summaries across seven inputs from six studies |
 
-OOF QC evaluation and descriptive full-model diagnostics remain distinct throughout. Historical scientific outputs are identified as such; notebook consolidation and plot-only refreshes are not new model fits. Manuscript and SI figures are displayed inline and can be exported without screenshots.
+The reporting route is intended for readers who want to reproduce the manuscript-facing calculations and visualizations from the deposited analysis results. It is the recommended first route for reviewers because computationally expensive model fits are not required.
 
-## Data sources
+## Refit models from prepared inputs
 
-Prepared-input and retained-output dimensions are reported in the corresponding notebooks.
+The repository also contains scripts and notebooks for independent refits. Refitting is a separate, more computationally demanding route. It can require R and method-specific packages, additional kernels, and access to the core `pi-metaboqc` checkout. New results are written under new run IDs so the deposited results are retained.
 
-| Dataset | Source |
+### Three-batch tutorial
+
+Run the isolated tutorial from the repository root. It requires the sibling `pi-metaboqc` checkout unless its location is supplied to the runner.
+
+```powershell
+python run_tutorial_isolated.py tutorial-01
+```
+
+The tutorial regenerates stage fits and outputs before downstream checks. After the tutorial completes, the optional boundary-anchor experiment can be run with:
+
+```powershell
+python 02_case_studies/scripts/refit_boundary_anchors.py --run-id anchors-01 --tutorial-root .runs/tutorial-01/tutorial/tutorial_output
+```
+
+### Stage implementation benchmark
+
+The full Python/R comparison fits 95 paired tasks across methods, stages, and seeds. It requires the configured Python core, R, `rpy2`, and method packages. The run records timings and takes substantially longer than replaying the submitted results. Follow the detailed steps in [`01_python_r_comparison/README.md`](01_python_r_comparison/README.md).
+
+### External case-study workflows
+
+The seven inputs cover six studies. For four external datasets, prepared feature tables and metadata are supplied in [`data/processed/`](data/processed/), and the submitted fitted evidence is supplied under `02_case_studies/outputs/summary/cases/`. This lets the reporting notebook summarize all seven inputs without rerunning those fits.
+
+If independently refitting those external workflows, use [`02_case_studies/scripts/refit_external.py`](02_case_studies/scripts/refit_external.py) with a new run ID. Fit the datasets one at a time and run WaveICA last. The WaveICA data contain 6,402 features across 729 injections, and its model fit is the most time-consuming case-study step. Allow a long run and avoid running it concurrently with other intensive benchmarks. The released WaveICA intermediate evidence is already available, so refitting it is unnecessary for regenerating Table S9 and its supporting summaries.
+
+Conversion from original source formats is another separate step. It requires the source files and, for some cases, R packages. Follow the conversion and external-refit instructions in [`02_case_studies/README.md`](02_case_studies/README.md).
+
+### Workflow comparison and other validation refits
+
+Independent full-workflow fits in Section 06 require the `metaboqc` and `pcpfm_py312` kernels and R installations for pmp and notame. The submitted Figure 4 can be regenerated from the supplied portable matrices and fitted results without those refits. See [`06_workflow_comparison/README.md`](06_workflow_comparison/README.md) for the separate fresh-run sequence.
+
+The imputation validation, internal-standard checks, ST002251 downstream analysis, and upstream import checks also have optional recomputation paths. Each section README specifies its inputs, dependencies, output location, and whether the recomputation refits a model or only rebuilds summaries.
+
+## Repository layout
+
+| Section | Purpose |
 |---|---|
-| Three-batch tutorial | Coded in-house example distributed with [pi-metaboqc](https://github.com/PHOENIXcenter/pi-metaboqc) |
-| MetNormalizer | Shen et al., *Metabolomics* (2016), [doi:10.1007/s11306-016-1026-5](https://doi.org/10.1007/s11306-016-1026-5); [software](https://github.com/jaspershen/MetNormalizer) |
-| SERRF | Fan et al., *Analytical Chemistry* (2019), [doi:10.1021/acs.analchem.8b05592](https://doi.org/10.1021/acs.analchem.8b05592); [data/tool](https://slfan2013.github.io/SERRF-online/) |
-| notame | Klavus et al., *Metabolites* (2020), [doi:10.3390/metabo10040135](https://doi.org/10.3390/metabo10040135); [software](https://github.com/hanhineva-lab/notame) |
-| WaveICA 2.0 | Deng et al., *Metabolomics* (2021), [doi:10.1007/s11306-021-01839-7](https://doi.org/10.1007/s11306-021-01839-7); [software/data](https://github.com/dengkuistat/WaveICA_2.0) |
-| hRUV BioHEART | Molania et al., *Nature Communications* (2021), [doi:10.1038/s41467-021-25210-5](https://doi.org/10.1038/s41467-021-25210-5); [data](https://github.com/SydneyBioX/BioHEART_metabolomics) |
-| ST002251 positive/negative | Cottrill et al., *JACI* (2023), [doi:10.1016/j.jaci.2022.07.027](https://doi.org/10.1016/j.jaci.2022.07.027); [Metabolomics Workbench](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002251) |
+| `01_python_r_comparison/` | Cross-language implementation comparisons and seed variability |
+| `02_case_studies/` | Tutorial-stage reporting and the seven-input case-study summary |
+| `03_imputation_and_missingness_validation/` | Missingness diagnostics and imputation recovery experiments |
+| `04_st002251_reanalysis/` | Feature-level reanalysis of the two ST002251 ion modes |
+| `05_internal_standard_validation/` | Validation using five isotope-labelled internal standards |
+| `06_workflow_comparison/` | Full-workflow comparison, Figure 4, and supporting tables |
+| `07_upstream_compatibility/` | Import checks for upstream peak-table exports |
+| `data/processed/` | Prepared source matrices and metadata for external case studies |
+| `study_runtime/` | Shared input, run, and output verification utilities |
 
-## License
+## Data sources and reuse
 
-Repository code and documentation use the [MIT License](LICENSE). Third-party datasets and software retain their original terms. Cite their source publications in addition to this repository when reusing the analyses.
+The section-specific READMEs document the source datasets, transformations, and checksums. Third-party datasets and software retain their original terms. Cite the source publication when reusing data or analyses. Repository code and documentation use the [MIT License](LICENSE).

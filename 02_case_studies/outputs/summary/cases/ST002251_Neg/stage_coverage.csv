@@ -1,0 +1,9 @@
+stage,features,injections,cells,nonfinite,logged,scaled,finite_percent
+raw,2184,261,570024,0,False,False,100.0
+sample_mv_filtered,2184,261,570024,0,False,False,100.0
+high_mv_filtered,2184,261,570024,0,False,False,100.0
+corrected/Intra-batch corrected,2184,261,570024,104,False,False,99.98175515416895
+corrected/Inter-batch corrected,2184,261,570024,104,False,False,99.98175515416895
+quality_filtered,2101,261,548361,45,False,False,99.99179372712501
+imputed,2101,261,548361,0,False,False,100.0
+normalized,2101,250,525250,0,True,False,100.0

@@ -1,0 +1,37 @@
+dataset,batch,injections,qc,samples,blanks,qc_fraction,first_qc_order,last_qc_order,largest_inter_qc_rank_gap,samples_outside_qc_range,batch_qc_count_allows_full,batch_qc_count_allows_oof,case
+Three-batch plasma dataset,B1,154,14,132,8,0.0909090909090909,11,169,13.0,0,True,True,pi-metaboqc
+Three-batch plasma dataset,B2,155,14,133,8,0.0903225806451612,180,338,14.0,0,True,True,pi-metaboqc
+Three-batch plasma dataset,B3,157,16,133,8,0.1019108280254777,349,541,16.0,0,True,True,pi-metaboqc
+MetNormalizer dataset,Batch-1,177,23,154,0,0.1299435028248587,1,177,8.0,0,True,True,MetNormalizer
+SERRF dataset,Batch-A,332,32,300,0,0.0963855421686747,1,335,11.0,0,True,True,SERRF
+SERRF dataset,Batch-B,333,33,300,0,0.0990990990990991,336,671,11.0,0,True,True,SERRF
+SERRF dataset,Batch-C,332,32,300,0,0.0963855421686747,672,1006,11.0,0,True,True,SERRF
+SERRF dataset,Batch-D,290,28,262,0,0.096551724137931,1007,1299,11.0,0,True,True,SERRF
+notame dataset,Batch-1,25,5,20,0,0.2,1,25,6.0,0,True,True,notame
+notame dataset,Batch-2,25,5,20,0,0.2,26,50,6.0,0,True,True,notame
+ST002251 dataset (ESI+),Batch01,27,6,20,1,0.2222222222222222,2,27,11.0,0,True,True,ST002251_Pos
+ST002251 dataset (ESI+),Batch02,23,3,19,1,0.1304347826086956,29,50,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch03,24,3,20,1,0.125,52,74,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch04,24,3,20,1,0.125,76,98,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch05,24,3,20,1,0.125,100,122,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch06,24,3,20,1,0.125,124,146,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch07,24,3,20,1,0.125,148,170,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch08,24,3,20,1,0.125,172,194,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch09,24,3,20,1,0.125,196,218,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch10,22,3,18,1,0.1363636363636363,220,240,10.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI+),Batch11,21,3,17,1,0.1428571428571428,242,261,11.0,0,True,False,ST002251_Pos
+ST002251 dataset (ESI−),Batch01,27,6,20,1,0.2222222222222222,2,27,11.0,0,True,True,ST002251_Neg
+ST002251 dataset (ESI−),Batch02,23,3,19,1,0.1304347826086956,29,50,11.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch03,24,3,20,1,0.125,52,74,11.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch04,24,3,20,1,0.125,76,98,11.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch05,24,3,20,1,0.125,100,122,11.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch06,24,3,20,1,0.125,124,146,11.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch07,24,3,20,1,0.125,148,170,11.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch08,24,3,20,1,0.125,172,194,11.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch09,24,3,20,1,0.125,196,218,11.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch10,22,3,18,1,0.1363636363636363,220,240,10.0,0,True,False,ST002251_Neg
+ST002251 dataset (ESI−),Batch11,21,3,17,1,0.1428571428571428,242,261,11.0,0,True,False,ST002251_Neg
+WaveICA dataset,Batch-1,217,25,192,0,0.1152073732718894,1,217,9.0,0,True,True,WaveICA
+WaveICA dataset,Batch-2,217,25,192,0,0.1152073732718894,218,434,9.0,0,True,True,WaveICA
+WaveICA dataset,Batch-3,208,24,184,0,0.1153846153846153,435,642,16.0,0,True,True,WaveICA
+WaveICA dataset,Batch-4,87,11,76,0,0.1264367816091954,643,733,9.0,0,True,True,WaveICA

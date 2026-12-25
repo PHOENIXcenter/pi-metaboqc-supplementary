@@ -1,0 +1,4 @@
+case,batch,injections,qc,samples,blanks,qc_fraction,first_qc_order,last_qc_order,largest_inter_qc_rank_gap,samples_outside_qc_range,batch_qc_count_allows_full,batch_qc_count_allows_oof
+pi-metaboqc,B1,154,14,132,8,0.09090909090909091,11,169,13.0,0,True,True
+pi-metaboqc,B2,155,14,133,8,0.09032258064516129,180,338,14.0,0,True,True
+pi-metaboqc,B3,157,16,133,8,0.10191082802547771,349,541,16.0,0,True,True

@@ -1,0 +1,9 @@
+study,branch,selected_method,input_features,retained_features,input_analytical_samples,retained_analytical_samples,input_missing,retained_missing,input_missing_fraction,input_complete_subject_features,common_observed_qc_rsd_pct,complete_features_both_groups,group_effect_change_median_abs,paired_group_effect_features,group_effect_change_p95_abs,group_effect_change_max_abs,group_effect_change_above_0p25,cells_primary,cells_excluded_feature,cells_fallback
+st001443,Before imputation,,739,739,1298,1298,227205,227205,0.23686383339831654,159,,,,0,,,0,,,
+st001443,Fixed KNN,KNN,739,739,1298,1298,227205,0,0.23686383339831654,159,,,,0,,,0,227205.0,,
+st001443,"AUTO, random",KNN,739,739,1298,1298,227205,0,0.23686383339831654,159,,,,0,,,0,227205.0,,
+st001443,"AUTO, support-aware",KNN,739,739,1298,1298,227205,0,0.23686383339831654,159,,,,0,,,0,227205.0,,
+krutkin,Before imputation,,4244,4244,54,54,32675,32675,0.1425760114497155,2353,,,0.0,3715,0.0,0.0,0,,,
+krutkin,Fixed KNN,KNN,4244,4244,54,54,32675,0,0.1425760114497155,2353,,,3.552713678800501e-15,3715,0.1972717911307097,1.5034452743273885,124,32675.0,,
+krutkin,"AUTO, random",KNN,4244,4244,54,54,32675,0,0.1425760114497155,2353,,,3.552713678800501e-15,3715,0.1972717911307097,1.5034452743273885,124,32675.0,,
+krutkin,"AUTO, support-aware",LLS,4244,4230,54,54,32675,0,0.1425760114497155,2353,,,3.552713678800501e-15,3715,0.9395911349805913,3.909695109685826,572,31787.0,737.0,151.0

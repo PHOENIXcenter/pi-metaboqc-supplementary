@@ -1,0 +1,377 @@
+Feature_ID,quality_route,Zero_Detection_Batches,Ratio_Check,RSD_Check,Quality-filtering status,final_decision,exclusion_reason
+Feat-023,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-324,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-307,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-252,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-243,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-248,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-220,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-225,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-227,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-229,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-230,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-213,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-189,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-151,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-135,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-109,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-119,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-037,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-038,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-039,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-042,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-061,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-068,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-053,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-054,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-057,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-058,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-059,INVALID,B1,,,Not reached,removed_missingness,QC and study samples both undetected in B1
+Feat-005,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+Feat-006,INVALID,,,,Not reached,removed_missingness,Fail MV rules
+CA-d4,R-route,,Passed,Passed,Retained,retained,
+Feat-349,R-route,,Passed,Passed,Retained,retained,
+Feat-350,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-351,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-352,R-route,,Passed,Passed,Retained,retained,
+Feat-353,R-route,,Passed,Passed,Retained,retained,
+Feat-354,R-route,,Blank undetected (treated as zero),Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-355,R-route,,Passed,Passed,Retained,retained,
+Feat-356,R-route,,Passed,Passed,Retained,retained,
+Feat-357,R-route,,Passed,Passed,Retained,retained,
+Feat-358,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-359,R-route,,Blank undetected (treated as zero),Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-360,R-route,,Passed,Passed,Retained,retained,
+Feat-361,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-362,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-011,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-014,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-056,R-route,,Passed,Passed,Retained,retained,
+Feat-364,R-route,,Passed,Passed,Retained,retained,
+CDCA-d4,R-route,,Passed,Passed,Retained,retained,
+Choline-d4,R-route,,Passed,Passed,Retained,retained,
+Phenylalanine-d5,R-route,,Passed,Passed,Retained,retained,
+Carnitine C10:0-d3,R-route,,Passed,Passed,Retained,retained,
+Feat-001,R-route,,Passed,Passed,Retained,retained,
+Feat-002,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-003,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-004,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-007,R-route,,Passed,Passed,Retained,retained,
+Feat-008,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-009,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-010,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-370,R-route,,Passed,Passed,Retained,retained,
+Feat-069,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-070,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-071,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-072,R-route,,Passed,Passed,Retained,retained,
+Feat-073,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-074,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-075,R-route,,Passed,Passed,Retained,retained,
+Feat-044,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-045,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-046,R-route,,Passed,Passed,Retained,retained,
+Feat-047,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-048,R-route,,Passed,Passed,Retained,retained,
+Feat-049,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-050,R-route,,Passed,Passed,Retained,retained,
+Feat-051,R-route,,Passed,Passed,Retained,retained,
+Feat-052,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-083,R-route,,Passed,Passed,Retained,retained,
+Feat-084,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-085,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-086,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-087,R-route,,Passed,Passed,Retained,retained,
+Feat-088,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-089,R-route,,Blank undetected (treated as zero),Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-371,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-091,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-060,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-062,R-route,,Passed,Passed,Retained,retained,
+Feat-063,R-route,,Passed,Passed,Retained,retained,
+Feat-064,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-065,R-route,,Passed,Passed,Retained,retained,
+Feat-066,R-route,,Passed,Passed,Retained,retained,
+Feat-067,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-099,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-100,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-101,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-102,R-route,,Passed,Passed,Retained,retained,
+Feat-103,R-route,,Passed,Passed,Retained,retained,
+Feat-104,R-route,,Passed,Passed,Retained,retained,
+Feat-105,R-route,,Passed,Passed,Retained,retained,
+Feat-106,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-107,R-route,,Passed,Passed,Retained,retained,
+Feat-076,R-route,,Passed,Passed,Retained,retained,
+Feat-077,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-078,R-route,,Passed,Passed,Retained,retained,
+Feat-079,R-route,,Passed,Passed,Retained,retained,
+Feat-080,R-route,,Passed,Passed,Retained,retained,
+Feat-081,R-route,,Passed,Passed,Retained,retained,
+Feat-082,R-route,,Passed,Passed,Retained,retained,
+Feat-031,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-032,R-route,,Passed,Passed,Retained,retained,
+Feat-033,R-route,,Passed,Passed,Retained,retained,
+Feat-034,R-route,,Passed,Passed,Retained,retained,
+Feat-035,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-036,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-040,R-route,,Passed,Passed,Retained,retained,
+Feat-041,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-043,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-092,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-093,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-094,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-095,R-route,,Passed,Passed,Retained,retained,
+Feat-096,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-097,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-098,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-110,R-route,,Passed,Passed,Retained,retained,
+Feat-111,R-route,,Passed,Passed,Retained,retained,
+Feat-112,R-route,,Passed,Passed,Retained,retained,
+Feat-113,R-route,,Passed,Passed,Retained,retained,
+Feat-114,R-route,,Passed,Passed,Retained,retained,
+Feat-115,R-route,,Passed,Passed,Retained,retained,
+Feat-116,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-117,R-route,,Passed,Passed,Retained,retained,
+Feat-118,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-120,R-route,,Passed,Passed,Retained,retained,
+Feat-121,R-route,,Passed,Passed,Retained,retained,
+Feat-122,R-route,,Passed,Passed,Retained,retained,
+Feat-123,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-028,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-029,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-030,R-route,,Passed,Passed,Retained,retained,
+Feat-124,R-route,,Passed,Passed,Retained,retained,
+Feat-125,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-126,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-127,R-route,,Passed,Passed,Retained,retained,
+Feat-128,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-129,R-route,,Passed,Passed,Retained,retained,
+Feat-130,R-route,,Passed,Passed,Retained,retained,
+Feat-131,R-route,,Passed,Passed,Retained,retained,
+Feat-132,R-route,,Passed,Passed,Retained,retained,
+Feat-133,R-route,,Passed,Passed,Retained,retained,
+Feat-134,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-136,R-route,,Passed,Passed,Retained,retained,
+Feat-137,R-route,,Passed,Passed,Retained,retained,
+Feat-138,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-139,R-route,,Passed,Passed,Retained,retained,
+Feat-108,R-route,,Passed,Passed,Retained,retained,
+Feat-171,R-route,,Passed,Passed,Retained,retained,
+Feat-140,R-route,,Passed,Passed,Retained,retained,
+Feat-141,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-142,R-route,,Passed,Passed,Retained,retained,
+Feat-143,R-route,,Passed,Passed,Retained,retained,
+Feat-144,R-route,,Passed,Passed,Retained,retained,
+Feat-145,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-146,R-route,,Passed,Passed,Retained,retained,
+Feat-147,R-route,,Passed,Passed,Retained,retained,
+Feat-148,R-route,,Passed,Passed,Retained,retained,
+Feat-149,R-route,,Passed,Passed,Retained,retained,
+Feat-150,R-route,,Passed,Passed,Retained,retained,
+Feat-152,R-route,,Passed,Passed,Retained,retained,
+Feat-153,R-route,,Passed,Passed,Retained,retained,
+Feat-154,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-155,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-187,R-route,,Passed,Passed,Retained,retained,
+Feat-156,R-route,,Passed,Passed,Retained,retained,
+Feat-157,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-158,R-route,,Passed,Passed,Retained,retained,
+Feat-159,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-160,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-161,R-route,,Passed,Passed,Retained,retained,
+Feat-162,R-route,,Passed,Passed,Retained,retained,
+Feat-163,R-route,,Passed,Passed,Retained,retained,
+Feat-164,R-route,,Passed,Passed,Retained,retained,
+Feat-165,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-166,R-route,,Passed,Passed,Retained,retained,
+Feat-167,R-route,,Passed,Passed,Retained,retained,
+Feat-168,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-169,R-route,,Passed,Passed,Retained,retained,
+Feat-170,R-route,,Passed,Passed,Retained,retained,
+Feat-203,R-route,,Passed,Passed,Retained,retained,
+Feat-172,R-route,,Passed,Passed,Retained,retained,
+Feat-173,R-route,,Passed,Passed,Retained,retained,
+Feat-174,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-175,R-route,,Blank undetected (treated as zero),Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-176,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-177,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-178,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-179,R-route,,Passed,Passed,Retained,retained,
+Feat-180,R-route,,Passed,Passed,Retained,retained,
+Feat-181,R-route,,Passed,Passed,Retained,retained,
+Feat-182,R-route,,Passed,Passed,Retained,retained,
+Feat-183,R-route,,Passed,Passed,Retained,retained,
+Feat-184,R-route,,Passed,Passed,Retained,retained,
+Feat-185,R-route,,Passed,Passed,Retained,retained,
+Feat-186,R-route,,Passed,Passed,Retained,retained,
+Feat-218,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-219,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-188,R-route,,Passed,Passed,Retained,retained,
+Feat-190,R-route,,Passed,Passed,Retained,retained,
+Feat-191,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-192,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-193,R-route,,Passed,Passed,Retained,retained,
+Feat-194,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-195,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-196,R-route,,Passed,Passed,Retained,retained,
+Feat-197,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-198,R-route,,Passed,Passed,Retained,retained,
+Feat-199,R-route,,Passed,Passed,Retained,retained,
+Feat-200,R-route,,Passed,Passed,Retained,retained,
+Feat-201,R-route,,Passed,Passed,Retained,retained,
+Feat-202,R-route,,Passed,Passed,Retained,retained,
+Feat-233,R-route,,Passed,Passed,Retained,retained,
+Feat-234,R-route,,Blank undetected (treated as zero),Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-235,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-204,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-205,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-206,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-207,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-208,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-209,R-route,,Passed,Passed,Retained,retained,
+Feat-210,R-route,,Passed,Passed,Retained,retained,
+Feat-211,R-route,,Passed,Passed,Retained,retained,
+Feat-212,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-214,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-215,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-216,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-242,R-route,,Passed,Passed,Retained,retained,
+Feat-244,R-route,,Passed,Passed,Retained,retained,
+Feat-245,R-route,,Passed,Passed,Retained,retained,
+Feat-246,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-247,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-249,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-250,R-route,,Passed,Passed,Retained,retained,
+Feat-251,R-route,,Passed,Passed,Retained,retained,
+Feat-221,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-222,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-223,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-224,R-route,,Passed,Passed,Retained,retained,
+Feat-226,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-228,R-route,,Passed,Passed,Retained,retained,
+Feat-231,R-route,,Passed,Passed,Retained,retained,
+Feat-232,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-258,R-route,,Passed,Passed,Retained,retained,
+Feat-259,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-260,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-261,R-route,,Passed,Passed,Retained,retained,
+Feat-262,R-route,,Passed,Passed,Retained,retained,
+Feat-263,R-route,,Passed,Passed,Retained,retained,
+Feat-264,R-route,,Passed,Passed,Retained,retained,
+Feat-265,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-266,R-route,,Passed,Passed,Retained,retained,
+Feat-267,R-route,,Passed,Passed,Retained,retained,
+Feat-236,R-route,,Passed,Passed,Retained,retained,
+Feat-237,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-238,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-239,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-240,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-241,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-273,R-route,,Passed,Passed,Retained,retained,
+Feat-274,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-275,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-276,R-route,,Passed,Passed,Retained,retained,
+Feat-277,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-278,R-route,,Passed,Passed,Retained,retained,
+Feat-279,R-route,,Passed,Passed,Retained,retained,
+Feat-280,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-281,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-282,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-283,R-route,,Passed,Passed,Retained,retained,
+Feat-253,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-254,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-255,R-route,,Passed,Passed,Retained,retained,
+Feat-256,R-route,,Passed,Passed,Retained,retained,
+Feat-257,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-289,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-290,R-route,,Passed,Passed,Retained,retained,
+Feat-291,R-route,,Passed,Passed,Retained,retained,
+Feat-292,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-293,R-route,,Passed,Passed,Retained,retained,
+Feat-294,R-route,,Passed,Passed,Retained,retained,
+Feat-295,R-route,,Passed,Passed,Retained,retained,
+Feat-296,R-route,,Passed,Passed,Retained,retained,
+Feat-297,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-298,R-route,,Passed,Passed,Retained,retained,
+Feat-299,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-268,R-route,,Passed,Passed,Retained,retained,
+Feat-269,R-route,,Passed,Passed,Retained,retained,
+Feat-270,R-route,,Passed,Passed,Retained,retained,
+Feat-271,R-route,,Passed,Passed,Retained,retained,
+Feat-272,R-route,,Passed,Passed,Retained,retained,
+Feat-304,R-route,,Passed,Passed,Retained,retained,
+Feat-305,R-route,,Passed,Passed,Retained,retained,
+Feat-306,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-308,R-route,,Passed,Passed,Retained,retained,
+Feat-309,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-310,R-route,,Passed,Passed,Retained,retained,
+Feat-311,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-312,R-route,,Passed,Passed,Retained,retained,
+Feat-313,R-route,,Passed,Passed,Retained,retained,
+Feat-314,R-route,,Passed,Passed,Retained,retained,
+Feat-315,R-route,,Passed,Passed,Retained,retained,
+Feat-284,R-route,,Passed,Passed,Retained,retained,
+Feat-285,R-route,,Passed,Passed,Retained,retained,
+Feat-286,R-route,,Passed,Passed,Retained,retained,
+Feat-287,R-route,,Passed,Passed,Retained,retained,
+Feat-288,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-319,R-route,,Passed,Passed,Retained,retained,
+Feat-320,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-321,R-route,,Passed,Passed,Retained,retained,
+Feat-322,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-323,R-route,,Passed,Passed,Retained,retained,
+Feat-325,R-route,,Passed,Passed,Retained,retained,
+Feat-326,R-route,,Passed,Passed,Retained,retained,
+Feat-327,R-route,,Passed,Passed,Retained,retained,
+Feat-328,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-329,R-route,,Passed,Passed,Retained,retained,
+Feat-330,R-route,,Passed,Passed,Retained,retained,
+Feat-331,R-route,,Passed,Passed,Retained,retained,
+Feat-300,R-route,,Passed,Passed,Retained,retained,
+Feat-301,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-302,R-route,,Passed,Passed,Retained,retained,
+Feat-303,R-route,,Passed,Passed,Retained,retained,
+Feat-335,R-route,,Passed,Passed,Retained,retained,
+Feat-336,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-337,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-338,R-route,,Passed,Passed,Retained,retained,
+Feat-339,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-340,R-route,,Passed,Passed,Retained,retained,
+Feat-341,R-route,,Blank undetected (treated as zero),Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-342,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-343,R-route,,Passed,Passed,Retained,retained,
+Feat-344,R-route,,Passed,Passed,Retained,retained,
+Feat-346,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-347,R-route,,Passed,Passed,Retained,retained,
+Feat-316,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-317,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-318,R-route,,Passed,Passed,Retained,retained,
+Feat-348,R-route,,Passed,Passed,Retained,retained,
+Feat-015,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-016,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-017,R-route,,Passed,Passed,Retained,retained,
+Feat-018,R-route,,Passed,Passed,Retained,retained,
+Feat-019,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-020,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-021,R-route,,Passed,Passed,Retained,retained,
+Feat-022,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-024,R-route,,Passed,Passed,Retained,retained,
+Feat-025,R-route,,Passed,Passed,Retained,retained,
+Feat-026,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-027,R-route,,Passed,Passed,Retained,retained,
+Feat-332,R-route,,Passed,Passed,Retained,retained,
+Feat-333,R-route,,Passed,Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-363,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-055,R-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-013,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-012,R-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-365,R-route,,Passed,Passed,Retained,retained,
+Feat-366,R-route,,Passed,Passed,Retained,retained,
+Feat-367,R-route,,Passed,Passed,Retained,retained,
+Feat-368,R-route,,Passed,Passed,Retained,retained,
+Feat-334,S-route,,Blank undetected (treated as zero),Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit
+Feat-090,S-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-369,S-route,,Blank undetected (treated as zero),Passed,Retained,retained,
+Feat-217,S-route,,Failed,Skipped,Excluded by Blank/QC gate,removed_blank_qc,Blank/QC ratio exceeds the configured limit
+Feat-345,S-route,,Blank undetected (treated as zero),Failed,Excluded by QC-RSD gate,removed_qc_rsd,QC-RSD exceeds the configured limit

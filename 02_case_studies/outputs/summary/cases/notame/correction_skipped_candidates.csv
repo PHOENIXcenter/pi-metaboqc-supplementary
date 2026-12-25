@@ -1,0 +1,2 @@
+method,status,minimum_qc_required,minimum_batch_qc_count,qc_counts_by_batch,reason
+MetaNorm-rLOESS,skipped,6,5,"{'Batch-1': 5, 'Batch-2': 5}","requires at least 6 QC samples in every Batch, the least-supported Batch has 5"

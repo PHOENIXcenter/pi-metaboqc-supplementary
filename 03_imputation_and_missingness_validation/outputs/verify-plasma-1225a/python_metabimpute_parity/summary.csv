@@ -1,0 +1,5 @@
+scope,method,feature_instances,labels_matching,prescreen_flags_matching,coverage_flags_matching,native_p_values,python_p_values,raw_p_records_matching,adjusted_p_records_matching
+all_features,Cucconi,5640,5640,5640,5640,1869,1869,5640,5640
+all_features,KS,5640,5640,5640,5640,1869,1869,5640,5640
+targets,Cucconi,1500,1500,1500,1500,984,984,1500,1500
+targets,KS,1500,1500,1500,1500,984,984,1500,1500

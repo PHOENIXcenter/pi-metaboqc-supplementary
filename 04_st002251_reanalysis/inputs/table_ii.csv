@@ -1,0 +1,51 @@
+published_name,mode,candidate_IDs,published_log2FC,found_in_sensitivity_analysis,published_cohort_independent,feature_id
+2-Deoxy-D-glucose,Pos,2-DEOXY-D-GLUCOSE,1.67,Yes,No,2-DEOXY-D-GLUCOSE
+2-Methylbutanal,Pos,2-METHYLBUTANAL,0.27,Yes,No,2-METHYLBUTANAL
+4-(2-Aminoethyl) benzenesulfonyl fluoride,Pos,"4-(2-Aminoethyl)benzenesulfonylfluoride (MS2 match, not predicted comp because of fluorine)_5.5",1.53,Yes,No,"4-(2-Aminoethyl)benzenesulfonylfluoride (MS2 match, not predicted comp because of fluorine)_5.5"
+"5-Acetyl-2,4-dimethylthiazole",Pos,"5-Acetyl-2,4-dimethylthiazole_1.892",0.35,No,Yes,"5-Acetyl-2,4-dimethylthiazole_1.892"
+Acetyl-b-methylcholine,Pos,Acetyl-_-methylcholine_7.004,-0.29,No,Yes,Acetyl-_-methylcholine_7.004
+Allantoin,Pos,ALLANTOIN,-0.32,Yes,Yes,ALLANTOIN
+Asparagine,Pos,ASPARAGINE,-0.26,Yes,Yes,ASPARAGINE
+D-Glucose,Pos,D-(+)-Glucose (M+NH4)_7.08,-0.24,No,No,D-(+)-Glucose (M+NH4)_7.08
+Deoxycarnitine,Pos,DEOXYCARNITINE,-0.25,Yes,Yes,DEOXYCARNITINE
+Hexitol,Pos,HEXITOL,1.61,Yes,No,HEXITOL
+Hippurate,Pos,HIPPURATE,-0.64,Yes,Yes,HIPPURATE
+Histidine,Pos,HISTIDINE,-0.21,Yes,Yes,HISTIDINE
+Homoserine,Pos,HOMOSERINE,-0.2,Yes,Yes,HOMOSERINE
+Inosine,Pos,INOSINE,-0.62,No,Yes,INOSINE
+Kynurenate,Pos,KYNURENATE,-0.33,Yes,Yes,KYNURENATE
+L-Carnitine,Pos,L-CARNITINE,-0.13,Yes,Yes,L-CARNITINE
+Lysine,Pos,LYSINE,-0.32,Yes,Yes,LYSINE
+Methionine sulfoxide,Pos,METHIONINE SULFOXIDE,-0.73,Yes,Yes,METHIONINE SULFOXIDE
+N-Methylcaprolactam,Pos,N-Methylcaprolactam_1.945,0.31,Yes,Yes,N-Methylcaprolactam_1.945
+O-Propanoylcarnitine,Pos,O-Propanoylcarnitine_5.791,-0.33,Yes,Yes,O-Propanoylcarnitine_5.791
+Ornithine,Pos,L-ORNITHINE,-0.39,Yes,Yes,L-ORNITHINE
+Serine,Pos,SERINE,-0.17,Yes,Yes,SERINE
+SDMA,Pos,SYMMETRIC DIMETHYLARGININE (SDMA),-0.17,Yes,Yes,SYMMETRIC DIMETHYLARGININE (SDMA)
+3-Hydroxybenzaldehyde,Neg,3-HYDROXYBENZALDEHYDE (Peak 2),0.69,No,Yes,3-HYDROXYBENZALDEHYDE (Peak 2)
+3-Methyl-2-oxovalerate,Neg,3-METHYL-2-OXOVALERATE,-0.23,No,Yes,3-METHYL-2-OXOVALERATE
+4-Acetamidobutanoate,Neg,4-ACETAMIDOBUTANOATE (Peak 1),-0.37,No,Yes,4-ACETAMIDOBUTANOATE (Peak 1)
+6-Carboxyhexanoate,Neg,6-CARBOXYHEXANOATE,0.54,Yes,Yes,6-CARBOXYHEXANOATE
+Allantoin,Neg,ALLANTOIN,-0.32,Yes,Yes,ALLANTOIN
+Allose/galactose/gulose,Neg,ALLOSE (or GALACTOSE or GULOSE),-0.77,Yes,No,ALLOSE (or GALACTOSE or GULOSE)
+Asparagine,Neg,ASPARAGINE,-0.26,Yes,Yes,ASPARAGINE
+Citrulline,Neg,CITRULLINE,-0.33,Yes,Yes,CITRULLINE
+3-Carboxy-4-methyl-5-propyl-2-furanpropionic acid (CMPF),Neg,CMPF_1.802,1.11,No,Yes,CMPF_1.802
+Diacetyl,Neg,DIACETYL,0.75,No,Yes,DIACETYL
+Galactose/gulose,Neg,GALACTOSE (Peak 1) (or GULOSE) / GALACTOSE (Peak 2) (or GULOSE)_7.479,-0.38,Yes,No,GALACTOSE (Peak 1) (or GULOSE)
+Guanidinoacetate,Neg,GUANIDINOACETATE,-0.31,Yes,Yes,GUANIDINOACETATE
+Hexitol,Neg,MANNITOL (or SORBITOL or GALACTITOL),1.61,Yes,No,MANNITOL (or SORBITOL or GALACTITOL)
+Hippurate,Neg,HIPPURATE,-0.64,Yes,Yes,HIPPURATE
+Histidine,Neg,HISTIDINE,-0.21,Yes,Yes,HISTIDINE
+Homoserine,Neg,HOMOSERINE,-0.2,Yes,Yes,HOMOSERINE
+Indoxyl sulfate,Neg,INDOXYL SULFATE,-0.45,Yes,Yes,INDOXYL SULFATE
+Lysine,Neg,LYSINE,-0.32,Yes,Yes,LYSINE
+Methionine,Neg,METHIONINE,-0.4,Yes,Yes,METHIONINE
+Methionine sulfoxide,Neg,METHIONINE SULFOXIDE,-0.73,Yes,Yes,METHIONINE SULFOXIDE
+N-Acetyl-N-formyl-5-methoxykynurenamine (AFMK),Neg,N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK),-0.42,No,Yes,N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK)
+N-Acetylasparagine,Neg,N-ACETYLASPARAGINE,-0.61,Yes,Yes,N-ACETYLASPARAGINE
+N-Formyl-L-methionine,Neg,N-FORMYL-L-METHIONINE,-0.26,No,No,N-FORMYL-L-METHIONINE
+Ornithine,Neg,Ornithine_9.939 / L-ORNITHINE,-0.39,Yes,Yes,L-ORNITHINE
+Serine,Neg,SERINE,-0.17,Yes,Yes,SERINE
+Tryptophan,Neg,TRYPTOPHAN,-0.28,Yes,Yes,TRYPTOPHAN
+Valine,Neg,NORVALINE (or VALINE),-0.24,Yes,Yes,NORVALINE (or VALINE)

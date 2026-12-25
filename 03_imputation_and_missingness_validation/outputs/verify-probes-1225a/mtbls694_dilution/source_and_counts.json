@@ -1,0 +1,21 @@
+{
+  "input_files": [
+    {
+      "filename": "DEVSET U RPOS Basic CSV.csv",
+      "url": "https://raw.githubusercontent.com/phenomecentre/nPYc-Toolbox-Tutorials/909d58ddca29565f89309ac2cef94c80ab39db35/DEVSET%20U%20RPOS%20Basic%20CSV.csv",
+      "sha256": "3fd796d2feaaa3ebd0120fe49ea6a4bba5aee2d621580a8a8e6e48aaaaf1a4bd",
+      "bytes": 23649
+    },
+    {
+      "filename": "DEVSET U RPOS xcms.csv",
+      "url": "https://raw.githubusercontent.com/phenomecentre/nPYc-Toolbox-Tutorials/909d58ddca29565f89309ac2cef94c80ab39db35/DEVSET%20U%20RPOS%20xcms.csv",
+      "sha256": "8b3ac2f23644b5f54b194339ed8e132fd1202cffe5628af8359e070c53b05cc0",
+      "bytes": 75936466
+    }
+  ],
+  "features": 20733,
+  "higher_detection_at_100_vs_1": 3046,
+  "equal": 17660,
+  "lower_detection_at_100_vs_1": 27,
+  "positive_definition": "finite XCMS area > 0"
+}

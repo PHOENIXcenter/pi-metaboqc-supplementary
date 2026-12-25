@@ -1,0 +1,26 @@
+dataset,stage,method,rank,selected,eligible,score,status,scorecard_source,case
+Three-batch plasma dataset,Correction,TIGER,1,True,True,0.6456141264436814,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,SERRF,2,False,True,0.6319619718008187,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,QC-RFSC,3,False,True,0.6012510715256235,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,QC-RSC,4,False,True,0.5942281308110882,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,MetaNorm-rGAM,5,False,True,0.5887858359871038,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,MetaNorm-tGAM,6,False,True,0.5877010532351947,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,QC-SVR,7,False,True,0.5849764599945121,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,QC-RLSC,8,False,True,0.5795827976121991,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,MetaNorm-rLOESS,9,False,True,0.5735556998876492,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,RUV-III,10,False,True,0.571610110282263,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,Cubic spline correction,11,False,True,0.5488557922146254,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Correction,WaveICA 2.0,12,False,True,0.3723994647675338,scored,scripts/plasma_panels_correction.py,pi-metaboqc
+Three-batch plasma dataset,Imputation,KNN,1,True,True,0.9537605955595441,scored,outputs/tutorial_sensitivity/05_Imputation/Weight_Sensitivity/Imputation_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Imputation,BPCA,2,False,True,0.9459122652828393,scored,outputs/tutorial_sensitivity/05_Imputation/Weight_Sensitivity/Imputation_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Imputation,Median,3,False,True,0.8397800543689633,scored,outputs/tutorial_sensitivity/05_Imputation/Weight_Sensitivity/Imputation_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Imputation,LLS,4,False,True,0.8396279068673141,scored,outputs/tutorial_sensitivity/05_Imputation/Weight_Sensitivity/Imputation_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Imputation,MinProb,5,False,True,0.37457105912349786,scored,outputs/tutorial_sensitivity/05_Imputation/Weight_Sensitivity/Imputation_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Imputation,QRILC,6,False,True,0.30561517405235694,scored,outputs/tutorial_sensitivity/05_Imputation/Weight_Sensitivity/Imputation_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Normalization,PQN,1,True,True,0.6757505481447827,scored,outputs/tutorial_sensitivity/06_Normalized_Data/Weight_Sensitivity/Normalization_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Normalization,MDFC,2,False,True,0.6611225639094847,scored,outputs/tutorial_sensitivity/06_Normalized_Data/Weight_Sensitivity/Normalization_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Normalization,ROBUST_LOG_ONLY,3,False,True,0.6000000000000001,scored,outputs/tutorial_sensitivity/06_Normalized_Data/Weight_Sensitivity/Normalization_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Normalization,VSN,4,False,True,0.5804706210322507,scored,outputs/tutorial_sensitivity/06_Normalized_Data/Weight_Sensitivity/Normalization_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Normalization,TIC,5,False,True,0.5769977314861633,scored,outputs/tutorial_sensitivity/06_Normalized_Data/Weight_Sensitivity/Normalization_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Normalization,QUANTILE,6,False,True,0.5647489957016218,scored,outputs/tutorial_sensitivity/06_Normalized_Data/Weight_Sensitivity/Normalization_Weight_Sensitivity_Scorecard.json,pi-metaboqc
+Three-batch plasma dataset,Normalization,MEDIAN,7,False,True,0.5241786946786384,scored,outputs/tutorial_sensitivity/06_Normalized_Data/Weight_Sensitivity/Normalization_Weight_Sensitivity_Scorecard.json,pi-metaboqc

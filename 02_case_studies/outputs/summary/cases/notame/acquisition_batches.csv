@@ -1,0 +1,3 @@
+case,batch,injections,qc,samples,blanks,qc_fraction,first_qc_order,last_qc_order,largest_inter_qc_rank_gap,samples_outside_qc_range,batch_qc_count_allows_full,batch_qc_count_allows_oof
+notame,Batch-1,25,5,20,0,0.2,1,25,6.0,0,True,True
+notame,Batch-2,25,5,20,0,0.2,26,50,6.0,0,True,True

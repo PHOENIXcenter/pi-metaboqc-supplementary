@@ -1,0 +1,2185 @@
+Feature_ID,Base_Type,Ratio_Value,Ratio_Check,RSD_Value,RSD_Check,Stage2_Status,Quality-filtering status
+C8 H6 N10 S_2.768,R-route,0.2095,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+113.99265_2.769,R-route,0.2681,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C4 H4 O4 S2_2.771,R-route,0.3499,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C9 H15 N O5 S_2.773,R-route,0.4176,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+3-Hydroxysuberic acid_2.787,R-route,1.283,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C2 H4 O3_2.792,R-route,0.6155,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C12 H14 N2 O P2 S_2.797,R-route,0.2056,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C11 H16 O6_2.798,R-route,0.258,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C8 H10 O3 S_2.8,R-route,0.3065,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C11 H3 N8 O P_2.801,R-route,0.3184,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+805.7152_2.804,R-route,0.3115,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C2 H8 N6 O10_2.831,R-route,0.2082,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C6 H8 O7 S_2.845,R-route,0.2166,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C3 H6 O5 S_2.854,R-route,0.3746,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C6 H8 O5 S_2.86,R-route,0.214,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C8 H12 O6_2.923,R-route,0.2661,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C2 H6 O4 S_2.945,R-route,2.0589,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C3 H6 O6 S_4.046,R-route,0.2994,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C6 H8 O5_4.086,R-route,0.222,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+188.8678_4.265,R-route,0.2249,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+188.86777_4.36,R-route,0.2299,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C H Cl3 N O2 P3_4.386,R-route,0.7729,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C6 H14 O6_4.412,R-route,0.275,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C17 H15 N3 O6_4.419,R-route,0.2494,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C4 H3 N3_4.668,R-route,0.2185,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C7 H20 N4 O6 P2_4.765,R-route,0.3391,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C H Cl3 N O2 P3_4.804,R-route,0.2955,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C5 H16 N7 O8 P3 S_4.864,R-route,0.5777,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C21 H18 O13 S_4.931,R-route,0.2672,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+72.02069_4.935,R-route,0.4194,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C5 H6 O3_5.152,R-route,0.3188,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C6 H2 N6_5.364,R-route,0.2252,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C4 H N3 O5 P2_5.509,R-route,0.2939,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+113.99486_5.539,R-route,0.2273,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C4 H6 O3_5.857,R-route,0.4356,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+389.10933_8.09,R-route,0.2263,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C13 H26 O9 P2_8.7,R-route,0.62,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C16 H29 N2 O14 P_8.786,R-route,0.2937,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C3 H7 Cl2 N P2 S4_8.856,R-route,0.2247,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+97.9767_8.925,R-route,0.6194,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C3 H4 Cl4 N3 P S2_9.59,R-route,0.3374,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+97.97675_9.829,R-route,0.5975,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+79.96628_10.054,R-route,0.7534,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+171.87765_10.075,R-route,0.3024,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C4 H7 O5 P3 S_10.142,R-route,0.4288,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+165.96374_10.144,R-route,0.3438,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C H4 N4 P2 S_11.321,R-route,0.4191,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C5 H13 O3 P3_11.441,R-route,0.2973,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C16 H45 N10 O10 P_14.478,R-route,0.2163,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C4 H4 Cl N2 O2 P S_14.631,R-route,0.2236,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C6 H N8 O P3_18.438,R-route,0.4197,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+220.85823_18.439,R-route,0.2105,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C2 H N O12 S_18.445,R-route,0.3409,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C3 H5 Cl N4 O10 S_18.744,R-route,0.5467,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+275.97923_19.257,R-route,0.2323,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C6 H11 Cl O P2 S4_19.483,R-route,0.3508,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C2 H4 Br N3 O9 S_19.495,R-route,0.319,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+247.8932_19.518,R-route,0.3001,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C3 H N2 O5 P_19.524,R-route,0.2855,Failed,N/A,Skipped,Drop,Excluded by Blank/QC gate
+C5 H15 N8 O P S_1.937,R-route,0.0351,Passed,0.3157,Failed,Drop,Excluded by QC-RSD gate
+C9 H12 O4_1.981,R-route,0.0191,Passed,0.3078,Failed,Drop,Excluded by QC-RSD gate
+570.74788_2.07,R-route,0.0007,Passed,0.3487,Failed,Drop,Excluded by QC-RSD gate
+"Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate_2.763",R-route,0.0046,Passed,0.3013,Failed,Drop,Excluded by QC-RSD gate
+Pyrogallol-2-O-sulphate_2.773,R-route,0.0007,Passed,0.3685,Failed,Drop,Excluded by QC-RSD gate
+345.709_3.999,R-route,0.0007,Passed,0.3648,Failed,Drop,Excluded by QC-RSD gate
+343.71378_4.004,R-route,0.0006,Passed,0.3811,Failed,Drop,Excluded by QC-RSD gate
+240.91052_4.218,R-route,0.0008,Passed,0.3474,Failed,Drop,Excluded by QC-RSD gate
+695.66272_5.71,R-route,0.01,Passed,0.3244,Failed,Drop,Excluded by QC-RSD gate
+232.81725_5.78,R-route,0.003,Passed,0.3248,Failed,Drop,Excluded by QC-RSD gate
+253.74339_5.832,R-route,0.0007,Passed,0.3732,Failed,Drop,Excluded by QC-RSD gate
+218.05492_7.059,R-route,0.0,Passed,0.3644,Failed,Drop,Excluded by QC-RSD gate
+C8 H13 N O2 P2_7.418,R-route,0.0001,Passed,0.3341,Failed,Drop,Excluded by QC-RSD gate
+C6 H13 Cl O6_7.76,R-route,0.0002,Passed,0.4032,Failed,Drop,Excluded by QC-RSD gate
+C8 H11 N6 O2 P3 S_9.714,R-route,0.0299,Passed,0.7098,Failed,Drop,Excluded by QC-RSD gate
+C4 H4 Cl N8 O15 P3 S2_10.135,R-route,0.0193,Passed,0.3512,Failed,Drop,Excluded by QC-RSD gate
+C5 H8 Cl N2 O15 P3 S2_10.139,R-route,0.0138,Passed,0.306,Failed,Drop,Excluded by QC-RSD gate
+1431.63147_10.2,R-route,0.0017,Passed,0.3044,Failed,Drop,Excluded by QC-RSD gate
+1499.6265_10.201,R-route,0.0016,Passed,0.3622,Failed,Drop,Excluded by QC-RSD gate
+1703.59845_10.234,R-route,0.0024,Passed,0.3358,Failed,Drop,Excluded by QC-RSD gate
+C3 H3 N6 O4 P S_10.576,R-route,0.0009,Passed,0.3627,Failed,Drop,Excluded by QC-RSD gate
+Trifluoroacetic acid_11.106,R-route,0.0183,Passed,0.3858,Failed,Drop,Excluded by QC-RSD gate
+98.01902_11.682,R-route,0.0722,Passed,0.3108,Failed,Drop,Excluded by QC-RSD gate
+CYSTINE,R-route,0.0099,Passed,0.3321,Failed,Drop,Excluded by QC-RSD gate
+241.91778_1.73,R-route,0.0022,Passed,0.2117,Passed,Keep,Retained
+145.9299_1.731,R-route,0.0013,Passed,0.2057,Passed,Keep,Retained
+C3 H3 N2 O7 P S4_1.731,R-route,0.0017,Passed,0.2702,Passed,Keep,Retained
+C3 H Cl N6 P2 S5_1.732,R-route,0.0353,Passed,0.1763,Passed,Keep,Retained
+147.9455_1.732,R-route,0.0012,Passed,0.2023,Passed,Keep,Retained
+191.93527_1.732,R-route,0.0005,Passed,0.2133,Passed,Keep,Retained
+387.83291_1.733,R-route,0.0021,Passed,0.2147,Passed,Keep,Retained
+181.90649_1.734,R-route,0.0049,Passed,0.1712,Passed,Keep,Retained
+137.91658_1.735,R-route,0.0483,Passed,0.1313,Passed,Keep,Retained
+198.89664_1.738,R-route,0.035,Passed,0.1423,Passed,Keep,Retained
+171.87759_1.74,R-route,0.0242,Passed,0.1661,Passed,Keep,Retained
+C3 H5 N2 O5 P3 S3_1.743,R-route,0.0017,Passed,0.2855,Passed,Keep,Retained
+191.93535_1.745,R-route,0.0005,Passed,0.2136,Passed,Keep,Retained
+C11 H6 N3 O P_1.757,R-route,0.0064,Passed,0.2202,Passed,Keep,Retained
+C5 H14 N O16 P_1.758,R-route,0.0099,Passed,0.2097,Passed,Keep,Retained
+C8 H7 N O4 S_1.758,R-route,0.0303,Passed,0.1484,Passed,Keep,Retained
+80.96403_1.761,R-route,0.0374,Passed,0.1157,Passed,Keep,Retained
+C8 H9 N O5 S_1.762,R-route,0.0285,Passed,0.1346,Passed,Keep,Retained
+C10 H22 N8 O2_1.762,R-route,0.034,Passed,0.1307,Passed,Keep,Retained
+C15 H34 N6 O18 S_1.762,R-route,0.0207,Passed,0.1388,Passed,Keep,Retained
+C15 H25 O6 P_1.763,R-route,0.0002,Passed,0.2068,Passed,Keep,Retained
+C6 H14 Br N8 O4 P_1.763,R-route,0.0126,Passed,0.1859,Passed,Keep,Retained
+C12 H10 O14_1.763,R-route,0.0138,Passed,0.2135,Passed,Keep,Retained
+C10 H18 N6 O4_1.764,R-route,0.0301,Passed,0.1633,Passed,Keep,Retained
+guaiacol sulfate_1.765,R-route,0.0021,Passed,0.2021,Passed,Keep,Retained
+464.2369_1.765,R-route,0.0002,Passed,0.2109,Passed,Keep,Retained
+C15 H20 N8 O3_1.765,R-route,0.0003,Passed,0.2056,Passed,Keep,Retained
+C21 H53 N8 O15 P3_1.765,R-route,0.0111,Passed,0.1868,Passed,Keep,Retained
+C9 H14 N8_1.766,R-route,0.0031,Passed,0.194,Passed,Keep,Retained
+C7 H2 O16 S_1.766,R-route,0.018,Passed,0.1151,Passed,Keep,Retained
+3-(4-Methoxyphenyl)propyl hydrogen sulfate_1.766,R-route,0.0001,Passed,0.2084,Passed,Keep,Retained
+p-Cresylsulfate_1.766,R-route,0.0001,Passed,0.2082,Passed,Keep,Retained
+C12 H30 N6 O10_1.766,R-route,0.0141,Passed,0.1562,Passed,Keep,Retained
+C20 H37 Br N2 O2_1.766,R-route,0.0144,Passed,0.1437,Passed,Keep,Retained
+C12 H27 O4 P S_1.767,R-route,0.027,Passed,0.1708,Passed,Keep,Retained
+C30 H28 O2 S_1.767,R-route,0.0217,Passed,0.111,Passed,Keep,Retained
+"(2S)-3-Hydroxy-1,2-propanediyl dibutanoate_1.767",R-route,0.0,Passed,0.2075,Passed,Keep,Retained
+C28 H28 O2 S_1.768,R-route,0.0247,Passed,0.1134,Passed,Keep,Retained
+C45 H53 P_1.768,R-route,0.0282,Passed,0.1863,Passed,Keep,Retained
+295.12413_1.768,R-route,0.0135,Passed,0.1261,Passed,Keep,Retained
+tcmdc-125859_1.768,R-route,0.0145,Passed,0.1658,Passed,Keep,Retained
+C12 H8 N9 O4 P_1.768,R-route,0.0073,Passed,0.1787,Passed,Keep,Retained
+2-bromostearic acid_1.769,R-route,0.0006,Passed,0.2021,Passed,Keep,Retained
+3-METHYL-2-OXOVALERATE,R-route,0.0001,Passed,0.21,Passed,Keep,Retained
+C4 H10 N8 O9 P2_1.769,R-route,0.0101,Passed,0.2004,Passed,Keep,Retained
+C14 H26 N6 O15_1.77,R-route,0.0051,Passed,0.1804,Passed,Keep,Retained
+330.23225_1.77,R-route,0.0315,Passed,0.1671,Passed,Keep,Retained
+SALICYLATE (Peak 1),R-route,0.0154,Passed,0.1091,Passed,Keep,Retained
+C25 H14 N2 O S_1.77,R-route,0.0418,Passed,0.0796,Passed,Keep,Retained
+C16 H24 N4 O5 S_1.771,R-route,0.0209,Passed,0.1373,Passed,Keep,Retained
+C10 H35 N10 O9 P3 S_1.771,R-route,0.0128,Passed,0.1403,Passed,Keep,Retained
+C7 H10 O6 S_1.771,R-route,0.0033,Passed,0.1864,Passed,Keep,Retained
+C7 H19 N8 O P_1.771,R-route,0.0044,Passed,0.1969,Passed,Keep,Retained
+C10 H23 N4 O P S_1.771,R-route,0.0047,Passed,0.1721,Passed,Keep,Retained
+C23 H38 N2 O6_1.773,R-route,0.0292,Passed,0.1011,Passed,Keep,Retained
+C38 H54 O4 S_1.773,R-route,0.0195,Passed,0.1117,Passed,Keep,Retained
+Isoxaben_1.774,R-route,0.0023,Passed,0.1915,Passed,Keep,Retained
+C23 H18 O_1.774,R-route,0.0554,Passed,0.0976,Passed,Keep,Retained
+C16 H16 O5 P2 S_1.774,R-route,0.0188,Passed,0.113,Passed,Keep,Retained
+C12 H20 O5_1.775,R-route,0.0033,Passed,0.2115,Passed,Keep,Retained
+C13 H25 N O3_1.775,R-route,0.0115,Passed,0.1203,Passed,Keep,Retained
+C28 H38 N6 O2 P2 S_1.775,R-route,0.0199,Passed,0.141,Passed,Keep,Retained
+C11 H21 Cl O5_1.776,R-route,0.0003,Passed,0.2074,Passed,Keep,Retained
+C9 H9 N O4 S_1.776,R-route,0.0071,Passed,0.1472,Passed,Keep,Retained
+C12 H20 O4_1.776,R-route,0.0372,Passed,0.1075,Passed,Keep,Retained
+C13 H29 N8 P3_1.778,R-route,0.01,Passed,0.1504,Passed,Keep,Retained
+C11 H21 N4 O11 P_1.778,R-route,0.0209,Passed,0.1198,Passed,Keep,Retained
+C26 H22 N2 O5 S_1.779,R-route,0.0299,Passed,0.1111,Passed,Keep,Retained
+C8 H18 Cl2 O7 P2_1.779,R-route,0.0052,Passed,0.1615,Passed,Keep,Retained
+C9 H15 N6 O2 P3_1.779,R-route,0.0067,Passed,0.1777,Passed,Keep,Retained
+C15 H13 Cl2 N2 P_1.779,R-route,0.0067,Passed,0.1704,Passed,Keep,Retained
+AZELATE,R-route,0.0006,Passed,0.2041,Passed,Keep,Retained
+C5 H12 O4 S_1.78,R-route,0.0209,Passed,0.0855,Passed,Keep,Retained
+C14 H20 N2 O3 S_1.78,R-route,0.0452,Passed,0.1169,Passed,Keep,Retained
+C38 H48 N4 S_1.78,R-route,0.0033,Passed,0.2026,Passed,Keep,Retained
+C24 H21 N2 O10 P3_1.781,R-route,0.0013,Passed,0.1926,Passed,Keep,Retained
+C16 H7 N O2_1.781,R-route,0.004,Passed,0.1813,Passed,Keep,Retained
+358.18754_1.783,R-route,0.0366,Passed,0.0649,Passed,Keep,Retained
+C18 H26 N4 O P2_1.785,R-route,0.0252,Passed,0.0853,Passed,Keep,Retained
+C14 H29 N6 O2 P_1.788,R-route,0.0289,Passed,0.0992,Passed,Keep,Retained
+5-Hydroxydecanedioic acid_1.789,R-route,0.0056,Passed,0.1708,Passed,Keep,Retained
+C13 H18 O4_1.789,R-route,0.0385,Passed,0.0621,Passed,Keep,Retained
+4-Methyl-2-oxotetrahydro-2H-pyran-4-yl methacrylate_1.791,R-route,0.0024,Passed,0.1506,Passed,Keep,Retained
+C8 H18 O3 S_1.791,R-route,0.0058,Passed,0.1445,Passed,Keep,Retained
+9-Oxodecanoic acid_1.793,R-route,0.0,Passed,0.2089,Passed,Keep,Retained
+C9 H12 O4_1.797,R-route,0.0141,Passed,0.0982,Passed,Keep,Retained
+10-HYDROXYDECANOATE (Peak 1),R-route,0.0202,Passed,0.0872,Passed,Keep,Retained
+C12 H24 N8 O S_1.798,R-route,0.0292,Passed,0.0744,Passed,Keep,Retained
+C9 H4 N2 O7 P2_1.799,R-route,0.0007,Passed,0.2564,Passed,Keep,Retained
+diacetyl trimer_1.8,R-route,0.0018,Passed,0.1682,Passed,Keep,Retained
+CMPF_1.802,R-route,0.0048,Passed,0.1562,Passed,Keep,Retained
+C8 H7 N O3_1.802,R-route,0.0232,Passed,0.0637,Passed,Keep,Retained
+C18 H32 N2 O10_1.803,R-route,0.0015,Passed,0.1921,Passed,Keep,Retained
+C6 H7 N O2_1.803,R-route,0.0157,Passed,0.1145,Passed,Keep,Retained
+C9 H4 N4 O6 P2 S_1.804,R-route,0.0015,Passed,0.1954,Passed,Keep,Retained
+C12 H19 N10 P_1.804,R-route,0.0052,Passed,0.189,Passed,Keep,Retained
+C10 H7 N5 O4 P2 S_1.805,R-route,0.0112,Passed,0.1121,Passed,Keep,Retained
+C19 H29 N2 O7 P3_1.805,R-route,0.0053,Passed,0.2005,Passed,Keep,Retained
+C10 H12 O6 S_1.806,R-route,0.0164,Passed,0.0965,Passed,Keep,Retained
+C14 H20 O5_1.807,R-route,0.0259,Passed,0.0787,Passed,Keep,Retained
+C19 H32 O P2 S_1.807,R-route,0.017,Passed,0.1436,Passed,Keep,Retained
+C21 H50 N6 O12_1.811,R-route,0.0104,Passed,0.1354,Passed,Keep,Retained
+C13 H20 O5_1.811,R-route,0.0053,Passed,0.1454,Passed,Keep,Retained
+316.14695_1.812,R-route,0.0315,Passed,0.0702,Passed,Keep,Retained
+C18 H15 N2 O17 P_1.812,R-route,0.0018,Passed,0.1859,Passed,Keep,Retained
+C14 H22 O5_1.813,R-route,0.0276,Passed,0.0868,Passed,Keep,Retained
+C9 H4 N2 O7 P2_1.814,R-route,0.0006,Passed,0.2005,Passed,Keep,Retained
+99.95619_1.815,R-route,0.0006,Passed,0.2595,Passed,Keep,Retained
+BENZYL ALCOHOL (Peak 1),R-route,0.014,Passed,0.1794,Passed,Keep,Retained
+C10 H24 N8 P2_1.815,R-route,0.0018,Passed,0.1921,Passed,Keep,Retained
+C10 H19 N O3_1.816,R-route,0.0284,Passed,0.179,Passed,Keep,Retained
+C16 H28 N2 S2_1.816,R-route,0.0187,Passed,0.202,Passed,Keep,Retained
+2-oxohex-4-enoic acid_1.816,R-route,0.0022,Passed,0.1815,Passed,Keep,Retained
+C18 H31 O P S_1.817,R-route,0.0146,Passed,0.0997,Passed,Keep,Retained
+C22 H32 O5 S_1.818,R-route,0.005,Passed,0.1474,Passed,Keep,Retained
+C19 H30 O P2 S_1.819,R-route,0.0261,Passed,0.0978,Passed,Keep,Retained
+332.12927_1.819,R-route,0.0168,Passed,0.0811,Passed,Keep,Retained
+C11 H28 N2 O P2 S2_1.819,R-route,0.0398,Passed,0.06,Passed,Keep,Retained
+2-Methylfuran_1.82,R-route,0.0036,Passed,0.1687,Passed,Keep,Retained
+C7 H4 Cl2 O3_1.82,R-route,0.0444,Passed,0.0862,Passed,Keep,Retained
+500.20978_1.821,R-route,0.0076,Passed,0.1225,Passed,Keep,Retained
+174.08663_1.822,R-route,0.0054,Passed,0.1438,Passed,Keep,Retained
+C5 H12 N6 O3_1.822,R-route,0.0048,Passed,0.1493,Passed,Keep,Retained
+5-Hydroxydecanedioic acid_1.823,R-route,0.0056,Passed,0.1702,Passed,Keep,Retained
+C11 H12 N10_1.823,R-route,0.0126,Passed,0.1569,Passed,Keep,Retained
+C14 H28 N6 O6 S_1.824,R-route,0.0008,Passed,0.1915,Passed,Keep,Retained
+C5 H8 O_1.824,R-route,0.0008,Passed,0.2216,Passed,Keep,Retained
+C17 H33 Cl2 N2 O2 P_1.824,R-route,0.0291,Passed,0.0972,Passed,Keep,Retained
+C10 H22 N6 O4_1.824,R-route,0.0011,Passed,0.195,Passed,Keep,Retained
+"Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate_1.824",R-route,0.0,Passed,0.224,Passed,Keep,Retained
+C11 H18 O5_1.825,R-route,0.0009,Passed,0.1945,Passed,Keep,Retained
+330.15952_1.826,R-route,0.0095,Passed,0.1295,Passed,Keep,Retained
+C13 H18 O5_1.826,R-route,0.043,Passed,0.0849,Passed,Keep,Retained
+C12 H25 N4 P S_1.826,R-route,0.0192,Passed,0.0796,Passed,Keep,Retained
+C12 H16 N10 O13_1.826,R-route,0.0104,Passed,0.1401,Passed,Keep,Retained
+C14 H28 Cl O4 P_1.827,R-route,0.0202,Passed,0.107,Passed,Keep,Retained
+329.16105_1.828,R-route,0.0083,Passed,0.1359,Passed,Keep,Retained
+C12 H18 O5_1.829,R-route,0.0106,Passed,0.1243,Passed,Keep,Retained
+C11 H3 N6 O4 P3 S3_1.829,R-route,0.0068,Passed,0.1544,Passed,Keep,Retained
+C9 H9 N O5 S_1.829,R-route,0.0198,Passed,0.1216,Passed,Keep,Retained
+C5 H15 N8 O2 P_1.83,R-route,0.0047,Passed,0.1519,Passed,Keep,Retained
+C9 H17 Cl O5_1.83,R-route,0.0004,Passed,0.2126,Passed,Keep,Retained
+Triacetin_1.83,R-route,0.0009,Passed,0.1997,Passed,Keep,Retained
+C20 H23 N8 P_1.83,R-route,0.001,Passed,0.1971,Passed,Keep,Retained
+C32 H52 O10 P2_1.83,R-route,0.0467,Passed,0.1082,Passed,Keep,Retained
+171.87761_1.831,R-route,0.0085,Passed,0.1661,Passed,Keep,Retained
+173.87466_1.831,R-route,0.0166,Passed,0.129,Passed,Keep,Retained
+660.31894_1.831,R-route,0.0098,Passed,0.1223,Passed,Keep,Retained
+C19 H27 O7 P S2_1.832,R-route,0.0023,Passed,0.1943,Passed,Keep,Retained
+C4 H12 N5 O2 P_1.832,R-route,0.0277,Passed,0.068,Passed,Keep,Retained
+204.13506_1.832,R-route,0.0053,Passed,0.1596,Passed,Keep,Retained
+C14 H7 Br N2 O3_1.832,R-route,0.0062,Passed,0.1524,Passed,Keep,Retained
+C8 H19 N8 O P_1.832,R-route,0.0084,Passed,0.1399,Passed,Keep,Retained
+C6 H14 N5 O6 P3_1.832,R-route,0.0069,Passed,0.1486,Passed,Keep,Retained
+C10 H14 O5_1.833,R-route,0.01,Passed,0.132,Passed,Keep,Retained
+C3 H11 Cl N10 O P2_1.833,R-route,0.025,Passed,0.1169,Passed,Keep,Retained
+SUBERATE,R-route,0.0052,Passed,0.1971,Passed,Keep,Retained
+C12 H7 O7 P_1.834,R-route,0.0042,Passed,0.1782,Passed,Keep,Retained
+C26 H42 N O P S_1.834,R-route,0.0194,Passed,0.0944,Passed,Keep,Retained
+C9 H23 O3 P3_1.834,R-route,0.0241,Passed,0.0867,Passed,Keep,Retained
+C9 H9 N_1.834,R-route,0.0058,Passed,0.1515,Passed,Keep,Retained
+INDOLE-3-ACETATE,R-route,0.0178,Passed,0.0978,Passed,Keep,Retained
+C7 H13 O11 P_1.835,R-route,0.0018,Passed,0.2092,Passed,Keep,Retained
+[4-(Sulfooxy)phenyl]acetic acid_1.836,R-route,0.0209,Passed,0.1088,Passed,Keep,Retained
+C22 H20 O_1.837,R-route,0.0022,Passed,0.1806,Passed,Keep,Retained
+C11 H14 O5_1.839,R-route,0.015,Passed,0.1132,Passed,Keep,Retained
+C14 H25 N3 O S2_1.839,R-route,0.0346,Passed,0.075,Passed,Keep,Retained
+C27 H28 N4 O6 S_1.84,R-route,0.0635,Passed,0.0965,Passed,Keep,Retained
+C29 H32 N10 O S2_1.84,R-route,0.0382,Passed,0.0458,Passed,Keep,Retained
+C18 H16 N6 O6 S_1.841,R-route,0.0408,Passed,0.0613,Passed,Keep,Retained
+C11 H12 O4_1.841,R-route,0.013,Passed,0.1216,Passed,Keep,Retained
+C11 H14 O6 S_1.841,R-route,0.033,Passed,0.0702,Passed,Keep,Retained
+C13 H24 N2 O4 S_1.842,R-route,0.0012,Passed,0.195,Passed,Keep,Retained
+C11 H14 O4_1.843,R-route,0.0043,Passed,0.1619,Passed,Keep,Retained
+C16 H34 N6 S3_1.844,R-route,0.0047,Passed,0.1537,Passed,Keep,Retained
+C16 H32 Cl O5 P_1.846,R-route,0.0268,Passed,0.1349,Passed,Keep,Retained
+464.28859_1.848,R-route,0.0099,Passed,0.1506,Passed,Keep,Retained
+C28 H38 N2 O2 S_1.851,R-route,0.0443,Passed,0.0596,Passed,Keep,Retained
+C13 H18 O6_1.854,R-route,0.018,Passed,0.1125,Passed,Keep,Retained
+C11 H17 N10 P_1.855,R-route,0.0057,Passed,0.1608,Passed,Keep,Retained
+276.15706_1.857,R-route,0.0082,Passed,0.1426,Passed,Keep,Retained
+C13 H15 N2 O9 P_1.864,R-route,0.0137,Passed,0.1362,Passed,Keep,Retained
+190.86477_1.867,R-route,0.0153,Passed,0.12,Passed,Keep,Retained
+C8 H16 O3_1.868,R-route,0.0202,Passed,0.0859,Passed,Keep,Retained
+C6 H6 O_1.869,R-route,0.0033,Passed,0.1896,Passed,Keep,Retained
+C10 H12 O4_1.869,R-route,0.0044,Passed,0.1622,Passed,Keep,Retained
+3-Indolehydracrylic acid_1.871,R-route,0.0168,Passed,0.101,Passed,Keep,Retained
+188.86781_1.871,R-route,0.0063,Passed,0.1722,Passed,Keep,Retained
+C39 H76 N3 O8 P_1.873,R-route,0.0206,Passed,0.127,Passed,Keep,Retained
+C3 H6 N4 O P2_1.874,R-route,0.0059,Passed,0.153,Passed,Keep,Retained
+C10 H24 N5 O5 P S3_1.874,R-route,0.0413,Passed,0.2189,Passed,Keep,Retained
+C12 H18 N3 O6 P3_1.875,R-route,0.0254,Passed,0.1341,Passed,Keep,Retained
+C8 H6 O8 S_1.876,R-route,0.0176,Passed,0.1205,Passed,Keep,Retained
+C4 H2 N2 O3_1.876,R-route,0.0218,Passed,0.0892,Passed,Keep,Retained
+N-ACETYLLEUCINE,R-route,0.0101,Passed,0.1239,Passed,Keep,Retained
+C11 H16 O4_1.88,R-route,0.021,Passed,0.1032,Passed,Keep,Retained
+1-Cyclohexenecarboxylic Acid_1.881,R-route,0.0023,Passed,0.1893,Passed,Keep,Retained
+3-Hydroxysuberic acid_1.882,R-route,0.0155,Passed,0.1053,Passed,Keep,Retained
+2-(1-Formylethyl)-5-methylcyclopentanecarboxylic acid_1.882,R-route,0.0014,Passed,0.1878,Passed,Keep,Retained
+C18 H29 N5 O7 S_1.883,R-route,0.0798,Passed,0.057,Passed,Keep,Retained
+C7 H10 O4_1.89,R-route,0.0193,Passed,0.1258,Passed,Keep,Retained
+C34 H48 N3 P3 S_1.898,R-route,0.0067,Passed,0.1489,Passed,Keep,Retained
+C4 H5 N O2_1.9,R-route,0.0194,Passed,0.095,Passed,Keep,Retained
+C5 H6 O3_1.902,R-route,0.0274,Passed,0.0743,Passed,Keep,Retained
+C19 H24 N3 O3 P S_1.902,R-route,0.0444,Passed,0.0532,Passed,Keep,Retained
+C12 H15 N O4_1.902,R-route,0.0185,Passed,0.0904,Passed,Keep,Retained
+C35 H51 N2 P S_1.904,R-route,0.0223,Passed,0.095,Passed,Keep,Retained
+C17 H11 N8 O3 P S3_1.907,R-route,0.062,Passed,0.0481,Passed,Keep,Retained
+C24 H30 N6 O3_1.908,R-route,0.0065,Passed,0.151,Passed,Keep,Retained
+C10 H17 Cl O5_1.909,R-route,0.0318,Passed,0.0663,Passed,Keep,Retained
+C12 H16 O6_1.91,R-route,0.002,Passed,0.1842,Passed,Keep,Retained
+LPC O-14:2_1.911,R-route,0.0003,Passed,0.2039,Passed,Keep,Retained
+C14 H5 Cl N10 O5 S2_1.912,R-route,0.0194,Passed,0.0946,Passed,Keep,Retained
+C49 H83 N6 O7 P_1.912,R-route,0.0089,Passed,0.1227,Passed,Keep,Retained
+C22 H46 Cl N O4 P2_1.912,R-route,0.0086,Passed,0.1254,Passed,Keep,Retained
+C9 H8 Cl2 N O2 P S2_1.912,R-route,0.006,Passed,0.174,Passed,Keep,Retained
+C32 H46 N7 O P3_1.912,R-route,0.0342,Passed,0.075,Passed,Keep,Retained
+C8 H11 N O3 S_1.913,R-route,0.0069,Passed,0.137,Passed,Keep,Retained
+C23 H45 O10 P_1.914,R-route,0.0113,Passed,0.0924,Passed,Keep,Retained
+guaiacol sulfate_1.914,R-route,0.0041,Passed,0.1814,Passed,Keep,Retained
+C7 H9 N O_1.914,R-route,0.0037,Passed,0.172,Passed,Keep,Retained
+C38 H61 N O5 P2 S_1.915,R-route,0.0539,Passed,0.045,Passed,Keep,Retained
+C24 H27 N2 O3 P_1.916,R-route,0.0166,Passed,0.1064,Passed,Keep,Retained
+C9 H18 N6 O5_1.917,R-route,0.0051,Passed,0.1521,Passed,Keep,Retained
+C24 H25 Cl O4_1.918,R-route,0.1229,Passed,0.0626,Passed,Keep,Retained
+C6 H12 N3 O6 P3 S_1.918,R-route,0.0202,Passed,0.1161,Passed,Keep,Retained
+C8 H12 O4_1.919,R-route,0.0126,Passed,0.1187,Passed,Keep,Retained
+C19 H19 Cl O_1.92,R-route,0.0297,Passed,0.0699,Passed,Keep,Retained
+C27 H35 N O9 S_1.921,R-route,0.0253,Passed,0.1029,Passed,Keep,Retained
+6-CARBOXYHEXANOATE,R-route,0.0025,Passed,0.177,Passed,Keep,Retained
+C25 H35 N6 O2 P_1.924,R-route,0.0048,Passed,0.1555,Passed,Keep,Retained
+C11 H14 O5_1.925,R-route,0.0066,Passed,0.1546,Passed,Keep,Retained
+C7 H17 Cl N6 O4_1.926,R-route,0.0423,Passed,0.0617,Passed,Keep,Retained
+C11 H20 O6_1.926,R-route,0.0057,Passed,0.154,Passed,Keep,Retained
+C12 H22 O6_1.927,R-route,0.0026,Passed,0.1824,Passed,Keep,Retained
+C21 H32 O6 S_1.928,R-route,0.0471,Passed,0.0676,Passed,Keep,Retained
+"(4R,5R)-3,4,5-Trihydroxy-5-(hydroxymethyl)-2-methoxy-2-cyclohexen-1-one_1.928",R-route,0.0092,Passed,0.1315,Passed,Keep,Retained
+C10 H16 O5_1.932,R-route,0.0094,Passed,0.1631,Passed,Keep,Retained
+Succinylacetone_1.932,R-route,0.0183,Passed,0.1041,Passed,Keep,Retained
+C10 H11 N O4_1.933,R-route,0.1398,Passed,0.0563,Passed,Keep,Retained
+C5 H17 N8 O P_1.933,R-route,0.0569,Passed,0.0547,Passed,Keep,Retained
+C11 H18 O5_1.933,R-route,0.0045,Passed,0.1662,Passed,Keep,Retained
+671.77725_1.934,R-route,0.0086,Passed,0.1415,Passed,Keep,Retained
+C8 H8 O3_1.935,R-route,0.0297,Passed,0.1392,Passed,Keep,Retained
+C23 H31 N2 O2 P_1.936,R-route,0.0209,Passed,0.0933,Passed,Keep,Retained
+C8 H9 N O2_1.936,R-route,0.122,Passed,0.0496,Passed,Keep,Retained
+C9 H24 N8 O8 S2_1.936,R-route,0.0664,Passed,0.0646,Passed,Keep,Retained
+C6 H6 O3_1.937,R-route,0.0179,Passed,0.102,Passed,Keep,Retained
+C9 H12 O4_1.938,R-route,0.0112,Passed,0.1444,Passed,Keep,Retained
+C9 H18 O4_1.939,R-route,0.0113,Passed,0.1659,Passed,Keep,Retained
+C H2 N7 O3 P_1.94,R-route,0.0184,Passed,0.1171,Passed,Keep,Retained
+C8 H12 O4_1.94,R-route,0.0194,Passed,0.0838,Passed,Keep,Retained
+188.86775_1.941,R-route,0.0074,Passed,0.1475,Passed,Keep,Retained
+C3 H N2 P_1.943,R-route,0.0352,Passed,0.0815,Passed,Keep,Retained
+C4 H3 N10 O2 P3_1.943,R-route,0.08,Passed,0.0443,Passed,Keep,Retained
+MFCD12546417_1.944,R-route,0.0011,Passed,0.1987,Passed,Keep,Retained
+147.94546_1.944,R-route,0.0092,Passed,0.1486,Passed,Keep,Retained
+C9 H14 O5_1.944,R-route,0.0056,Passed,0.1701,Passed,Keep,Retained
+C8 H9 N O3 S_1.944,R-route,0.0053,Passed,0.159,Passed,Keep,Retained
+C6 H7 N O5 S_1.945,R-route,0.0744,Passed,0.1493,Passed,Keep,Retained
+C7 H12 O3_1.946,R-route,0.0043,Passed,0.1633,Passed,Keep,Retained
+"3,6-Dideoxy-4-C-[(1S)-1-hydroxyethyl]-beta-D-ribo-hexopyranose_1.946",R-route,0.0301,Passed,0.1157,Passed,Keep,Retained
+C4 H15 N4 O3 P_1.946,R-route,0.0123,Passed,0.0932,Passed,Keep,Retained
+C36 H45 N2 O P_1.947,R-route,0.0348,Passed,0.076,Passed,Keep,Retained
+C11 H3 N6 O3 P3_1.947,R-route,0.0082,Passed,0.1435,Passed,Keep,Retained
+Diethyl tartrate_1.948,R-route,0.0171,Passed,0.1973,Passed,Keep,Retained
+C15 H26 N3 P3 S_1.948,R-route,0.0735,Passed,0.0779,Passed,Keep,Retained
+C9 H24 N6 S2_1.949,R-route,0.0426,Passed,0.0668,Passed,Keep,Retained
+C7 H13 N O3_1.95,R-route,0.0025,Passed,0.1866,Passed,Keep,Retained
+6-Hydroxyheptanoic acid_1.95,R-route,0.0209,Passed,0.1762,Passed,Keep,Retained
+C5 H6 N9 P_1.95,R-route,0.1569,Passed,0.0517,Passed,Keep,Retained
+C10 H18 O4_1.951,R-route,0.0038,Passed,0.1797,Passed,Keep,Retained
+C9 H9 N O4_1.951,R-route,0.0061,Passed,0.1636,Passed,Keep,Retained
+C27 H40 N2 P2_1.951,R-route,0.0186,Passed,0.1013,Passed,Keep,Retained
+C8 H N2 O3 P_1.951,R-route,0.0273,Passed,0.0984,Passed,Keep,Retained
+C6 H10 O5_1.951,R-route,0.0122,Passed,0.1208,Passed,Keep,Retained
+C20 H36 N6 O S_1.953,R-route,0.0467,Passed,0.0699,Passed,Keep,Retained
+501.80371_1.953,R-route,0.0168,Passed,0.1157,Passed,Keep,Retained
+C10 H14 N2 O4 S_1.954,R-route,0.0098,Passed,0.1308,Passed,Keep,Retained
+C10 H14 O6_1.954,R-route,0.0212,Passed,0.1033,Passed,Keep,Retained
+147.94547_1.955,R-route,0.0148,Passed,0.1421,Passed,Keep,Retained
+C9 H3 N2 O3 P_1.955,R-route,0.0121,Passed,0.1502,Passed,Keep,Retained
+3-METHYLGLUTACONATE,R-route,0.0092,Passed,0.1033,Passed,Keep,Retained
+C13 H20 O6_1.956,R-route,0.0021,Passed,0.1869,Passed,Keep,Retained
+C29 H45 O4 P_1.956,R-route,0.0235,Passed,0.0982,Passed,Keep,Retained
+C33 H28 N8 O6_1.956,R-route,0.0538,Passed,0.0931,Passed,Keep,Retained
+METHYL ACETOACETATE (peak 2),R-route,0.0006,Passed,0.2407,Passed,Keep,Retained
+C9 H17 N O3_1.957,R-route,0.0232,Passed,0.0816,Passed,Keep,Retained
+C6 H10 O2_1.957,R-route,0.0049,Passed,0.2128,Passed,Keep,Retained
+C5 H10 O9_1.957,R-route,0.0165,Passed,0.2354,Passed,Keep,Retained
+C8 H15 N O4_1.958,R-route,0.011,Passed,0.1193,Passed,Keep,Retained
+C36 H32 N8 O14 P2 S_1.958,R-route,0.0533,Passed,0.0987,Passed,Keep,Retained
+C12 H8 N O6 P S_1.958,R-route,0.0408,Passed,0.1009,Passed,Keep,Retained
+C8 H6 O3_1.959,R-route,0.0155,Passed,0.1104,Passed,Keep,Retained
+C6 H10 O3_1.959,R-route,0.0004,Passed,0.2014,Passed,Keep,Retained
+ACETOIN,R-route,0.0057,Passed,0.157,Passed,Keep,Retained
+C6 H9 N8 P_1.96,R-route,0.0345,Passed,0.0887,Passed,Keep,Retained
+C38 H35 N9 O14 P2 S_1.96,R-route,0.0093,Passed,0.132,Passed,Keep,Retained
+C10 H16 N5 O3 P3 S_1.96,R-route,0.0529,Passed,0.1416,Passed,Keep,Retained
+6-Hydroxycaproic acid_1.961,R-route,0.0009,Passed,0.1984,Passed,Keep,Retained
+C12 H18 O5_1.961,R-route,0.0109,Passed,0.1368,Passed,Keep,Retained
+83.96139_1.961,R-route,0.0029,Passed,0.1971,Passed,Keep,Retained
+C9 H10 O7 S_1.961,R-route,0.0157,Passed,0.155,Passed,Keep,Retained
+C10 H2 Cl N6 O P3_1.961,R-route,0.0353,Passed,0.0759,Passed,Keep,Retained
+C21 H13 N8 O18 P3_1.962,R-route,0.0137,Passed,0.1134,Passed,Keep,Retained
+3-[(2Z)-1-Oxo-2-buten-2-yl]pentanedioic acid_1.962,R-route,0.0011,Passed,0.1927,Passed,Keep,Retained
+C9 H10 O3_1.962,R-route,0.0047,Passed,0.1613,Passed,Keep,Retained
+N-ACETYLPROLINE (Peak 1),R-route,0.0171,Passed,0.1031,Passed,Keep,Retained
+3-Hydroxyvaleric acid_1.963,R-route,0.0002,Passed,0.2053,Passed,Keep,Retained
+lorcinadol_1.964,R-route,0.0201,Passed,0.1457,Passed,Keep,Retained
+HIPPURATE,R-route,0.0002,Passed,0.2048,Passed,Keep,Retained
+C8 H9 N O_1.964,R-route,0.0069,Passed,0.1538,Passed,Keep,Retained
+C18 H8 Cl N8 O16 P3 S5_1.965,R-route,0.0625,Passed,0.0657,Passed,Keep,Retained
+C8 H6 O7 S_1.965,R-route,0.0074,Passed,0.1685,Passed,Keep,Retained
+Saccharin_1.965,R-route,0.0011,Passed,0.1951,Passed,Keep,Retained
+C8 H15 N O4_1.965,R-route,0.0617,Passed,0.0566,Passed,Keep,Retained
+ACETOACETATE,R-route,0.0009,Passed,0.2007,Passed,Keep,Retained
+C4 H8 O15 P2_1.966,R-route,0.0155,Passed,0.129,Passed,Keep,Retained
+C13 H19 N4 O6 P_1.966,R-route,0.0091,Passed,0.1401,Passed,Keep,Retained
+214.11991_1.967,R-route,0.0272,Passed,0.0943,Passed,Keep,Retained
+C8 H20 N6 O S2_1.968,R-route,0.0443,Passed,0.1535,Passed,Keep,Retained
+459.85343_1.968,R-route,0.0002,Passed,0.2122,Passed,Keep,Retained
+C21 H5 N3 O17 P2 S_1.968,R-route,0.0009,Passed,0.1981,Passed,Keep,Retained
+C12 H18 O6_1.969,R-route,0.0174,Passed,0.1136,Passed,Keep,Retained
+C8 H2 N7 O8 P_1.969,R-route,0.0086,Passed,0.1429,Passed,Keep,Retained
+C7 H4 N O18 P3_1.969,R-route,0.0003,Passed,0.2148,Passed,Keep,Retained
+C19 H28 O4 P2_1.969,R-route,0.0333,Passed,0.1104,Passed,Keep,Retained
+C10 H12 O5_1.969,R-route,0.0222,Passed,0.1513,Passed,Keep,Retained
+631.75394_1.97,R-route,0.016,Passed,0.1316,Passed,Keep,Retained
+N-ACETYLMETHIONINE,R-route,0.0027,Passed,0.1825,Passed,Keep,Retained
+C9 H14 O5_1.97,R-route,0.0073,Passed,0.1556,Passed,Keep,Retained
+C3 H3 N O2_1.97,R-route,0.009,Passed,0.1735,Passed,Keep,Retained
+C9 H4 N2 O7 P2_1.971,R-route,0.0007,Passed,0.2044,Passed,Keep,Retained
+399.83745_1.971,R-route,0.0003,Passed,0.2079,Passed,Keep,Retained
+C15 H20 N O5 P_1.971,R-route,0.0026,Passed,0.1772,Passed,Keep,Retained
+C5 H8 O2_1.971,R-route,0.0064,Passed,0.1565,Passed,Keep,Retained
+C8 H12 N10 O_1.971,R-route,0.003,Passed,0.1855,Passed,Keep,Retained
+441.84291_1.971,R-route,0.0001,Passed,0.2133,Passed,Keep,Retained
+C11 H27 N10 O3 P_1.972,R-route,0.0543,Passed,0.0658,Passed,Keep,Retained
+C22 H7 N8 O14 P S2_1.973,R-route,0.0199,Passed,0.1047,Passed,Keep,Retained
+C6 H8 N10 O_1.973,R-route,0.0149,Passed,0.131,Passed,Keep,Retained
+C6 H O2 P3_1.973,R-route,0.0001,Passed,0.2133,Passed,Keep,Retained
+C17 H25 N4 O P_1.973,R-route,0.0196,Passed,0.0938,Passed,Keep,Retained
+971.69945_1.973,R-route,0.0001,Passed,0.2072,Passed,Keep,Retained
+615.85068_1.973,R-route,0.0183,Passed,0.0981,Passed,Keep,Retained
+485.82697_1.973,R-route,0.0003,Passed,0.208,Passed,Keep,Retained
+C29 H7 N2 O14 P3_1.974,R-route,0.0331,Passed,0.092,Passed,Keep,Retained
+C7 H10 O4_1.974,R-route,0.0041,Passed,0.167,Passed,Keep,Retained
+C13 H9 N10 O14 P3 S2_1.974,R-route,0.0201,Passed,0.1023,Passed,Keep,Retained
+"3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid_1.975",R-route,0.0008,Passed,0.2017,Passed,Keep,Retained
+672.75632_1.975,R-route,0.0096,Passed,0.1512,Passed,Keep,Retained
+548.81611_1.975,R-route,0.0225,Passed,0.0855,Passed,Keep,Retained
+C10 H14 O5_1.975,R-route,0.008,Passed,0.1512,Passed,Keep,Retained
+C9 H12 N10 O_1.975,R-route,0.0187,Passed,0.0957,Passed,Keep,Retained
+5-Hydroxydecanedioic acid_1.975,R-route,0.0105,Passed,0.138,Passed,Keep,Retained
+973.70577_1.975,R-route,0.0054,Passed,0.2005,Passed,Keep,Retained
+CAFFEATE (Peak 1),R-route,0.0193,Passed,0.1038,Passed,Keep,Retained
+C13 H3 N10 O13 P3 S_1.976,R-route,0.0004,Passed,0.2042,Passed,Keep,Retained
+C7 H6 O4_1.977,R-route,0.0018,Passed,0.1929,Passed,Keep,Retained
+C17 H4 N O12 P3 S2_1.977,R-route,0.0078,Passed,0.1496,Passed,Keep,Retained
+C12 H17 N2 O2 P3 S_1.977,R-route,0.0058,Passed,0.1931,Passed,Keep,Retained
+C6 H11 Cl O4_1.977,R-route,0.0043,Passed,0.1662,Passed,Keep,Retained
+C11 H14 O6_1.977,R-route,0.0416,Passed,0.0629,Passed,Keep,Retained
+2-METHYLMALEATE (Peak 1),R-route,0.0027,Passed,0.1897,Passed,Keep,Retained
+Ethylene diacrylate_1.978,R-route,0.015,Passed,0.1318,Passed,Keep,Retained
+C11 H18 O6_1.978,R-route,0.0048,Passed,0.1758,Passed,Keep,Retained
+C13 H11 N10 O14 P3 S2_1.978,R-route,0.0072,Passed,0.1616,Passed,Keep,Retained
+C18 H20 N6_1.978,R-route,0.0247,Passed,0.1185,Passed,Keep,Retained
+C16 H22 P2_1.979,R-route,0.0192,Passed,0.0994,Passed,Keep,Retained
+4-ACETAMIDOBUTANOATE (Peak 1),R-route,0.0099,Passed,0.1212,Passed,Keep,Retained
+C10 H18 N2 O5 P2_1.979,R-route,0.013,Passed,0.1644,Passed,Keep,Retained
+Danshensu_1.979,R-route,0.021,Passed,0.1373,Passed,Keep,Retained
+2H-Pyran_1.979,R-route,0.0079,Passed,0.1509,Passed,Keep,Retained
+C12 H22 O6_1.979,R-route,0.015,Passed,0.1059,Passed,Keep,Retained
+C15 H23 N4 O P_1.98,R-route,0.0098,Passed,0.146,Passed,Keep,Retained
+N-FORMYL-L-METHIONINE,R-route,0.0035,Passed,0.1755,Passed,Keep,Retained
+1778635_1.98,R-route,0.0095,Passed,0.1474,Passed,Keep,Retained
+"1,3,4,5-Tetrahydroxycyclohexanecarboxylic acid_1.98",R-route,0.0069,Passed,0.1636,Passed,Keep,Retained
+441.84279_1.981,R-route,0.0001,Passed,0.243,Passed,Keep,Retained
+C6 H8 O2_1.981,R-route,0.0039,Passed,0.1742,Passed,Keep,Retained
+"2-Hydroxy-6-oxo-2,4-heptadienoic acid_1.981",R-route,0.0012,Passed,0.1974,Passed,Keep,Retained
+Valeric acid_1.981,R-route,0.0009,Passed,0.1988,Passed,Keep,Retained
+METHYGLUTARATE (or ADIPATE) (peak 2),R-route,0.0,Passed,0.2077,Passed,Keep,Retained
+C8 H8 N2 O_1.981,R-route,0.019,Passed,0.1126,Passed,Keep,Retained
+C9 H13 N O6_1.981,R-route,0.0155,Passed,0.1298,Passed,Keep,Retained
+100.0519_1.981,R-route,0.0001,Passed,0.2075,Passed,Keep,Retained
+C6 H13 N8 O3 P_1.981,R-route,0.0172,Passed,0.1187,Passed,Keep,Retained
+C35 H75 N4 O12 P_1.981,R-route,0.0098,Passed,0.1993,Passed,Keep,Retained
+C8 H10 O3_1.982,R-route,0.0063,Passed,0.1715,Passed,Keep,Retained
+148.06152_1.982,R-route,0.002,Passed,0.1871,Passed,Keep,Retained
+7-Hydroxy-5-heptynoic acid_1.982,R-route,0.0055,Passed,0.1682,Passed,Keep,Retained
+octenedioic acid_1.982,R-route,0.004,Passed,0.1776,Passed,Keep,Retained
+KETOPANTOLACTONE_1.982,R-route,0.0119,Passed,0.1442,Passed,Keep,Retained
+BUTANOATE,R-route,0.012,Passed,0.1312,Passed,Keep,Retained
+C5 H19 N6 O3 P_1.982,R-route,0.0262,Passed,0.1222,Passed,Keep,Retained
+685.80359_1.982,R-route,0.019,Passed,0.2115,Passed,Keep,Retained
+C33 H40 O11_1.982,R-route,0.0186,Passed,0.1213,Passed,Keep,Retained
+C5 H8 O_1.983,R-route,0.0024,Passed,0.1851,Passed,Keep,Retained
+C11 H16 O7_1.983,R-route,0.0501,Passed,0.0707,Passed,Keep,Retained
+C41 H40 N5 O14 P3 S_1.983,R-route,0.0162,Passed,0.1515,Passed,Keep,Retained
+C25 H32 O11_1.983,R-route,0.001,Passed,0.2023,Passed,Keep,Retained
+C3 H4 O3_1.983,R-route,0.0238,Passed,0.1063,Passed,Keep,Retained
+673.89109_1.983,R-route,0.0106,Passed,0.1654,Passed,Keep,Retained
+C20 H29 N2 O3 P S_1.983,R-route,0.0257,Passed,0.0758,Passed,Keep,Retained
+C4 H9 N8 O P_1.984,R-route,0.0229,Passed,0.1137,Passed,Keep,Retained
+506.18417_1.984,R-route,0.0123,Passed,0.1525,Passed,Keep,Retained
+746.47815_1.984,R-route,0.0076,Passed,0.1816,Passed,Keep,Retained
+506.24238_1.984,R-route,0.0218,Passed,0.0904,Passed,Keep,Retained
+C20 H13 N4 O16 P3 S_1.984,R-route,0.0031,Passed,0.2031,Passed,Keep,Retained
+C8 H8 N10_1.984,R-route,0.05,Passed,0.1101,Passed,Keep,Retained
+C24 H34 P2 S_1.985,R-route,0.009,Passed,0.1165,Passed,Keep,Retained
+C19 H32 O2 P2 S_1.985,R-route,0.0032,Passed,0.174,Passed,Keep,Retained
+717.78556_1.985,R-route,0.0147,Passed,0.1366,Passed,Keep,Retained
+C8 H6 O4_1.985,R-route,0.0024,Passed,0.2116,Passed,Keep,Retained
+C7 H8 N10_1.985,R-route,0.0065,Passed,0.1645,Passed,Keep,Retained
+C21 H9 N10 O16 P3_1.986,R-route,0.0054,Passed,0.1661,Passed,Keep,Retained
+C7 H14 O4_1.986,R-route,0.0173,Passed,0.1313,Passed,Keep,Retained
+C15 H34 N10 O9_1.986,R-route,0.0319,Passed,0.117,Passed,Keep,Retained
+Benzyl hydrogen sulfate_1.986,R-route,0.0004,Passed,0.2167,Passed,Keep,Retained
+C9 H16 O6_1.986,R-route,0.0056,Passed,0.17,Passed,Keep,Retained
+C10 H7 N2 O8 P3_1.987,R-route,0.0021,Passed,0.1866,Passed,Keep,Retained
+C16 H31 O7 P S_1.987,R-route,0.0118,Passed,0.1279,Passed,Keep,Retained
+C20 H43 N6 O P3 S_1.987,R-route,0.0256,Passed,0.0764,Passed,Keep,Retained
+GLUTARATE_1.987,R-route,0.0025,Passed,0.1876,Passed,Keep,Retained
+C18 H28 O5 P2_1.987,R-route,0.0319,Passed,0.1159,Passed,Keep,Retained
+C16 H28 N4 O5 S_1.987,R-route,0.0056,Passed,0.1596,Passed,Keep,Retained
+C31 H35 N3 O S_1.988,R-route,0.0189,Passed,0.1007,Passed,Keep,Retained
+C20 H39 Br N2 S_1.988,R-route,0.0237,Passed,0.1016,Passed,Keep,Retained
+C19 H20 N6 O7_1.988,R-route,0.0161,Passed,0.1005,Passed,Keep,Retained
+C20 H36 N10 O4 S_1.988,R-route,0.0345,Passed,0.0977,Passed,Keep,Retained
+527.73266_1.988,R-route,0.0007,Passed,0.208,Passed,Keep,Retained
+C28 H39 N3 O S_1.988,R-route,0.0044,Passed,0.1804,Passed,Keep,Retained
+C31 H28 O_1.989,R-route,0.0372,Passed,0.1984,Passed,Keep,Retained
+487.8426_1.989,R-route,0.0013,Passed,0.202,Passed,Keep,Retained
+C29 H42 N O2 P S_1.989,R-route,0.0006,Passed,0.2071,Passed,Keep,Retained
+N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK),R-route,0.0026,Passed,0.1916,Passed,Keep,Retained
+C16 H25 N4 O7 P S_1.989,R-route,0.0043,Passed,0.1842,Passed,Keep,Retained
+C9 H10 N10 S_1.99,R-route,0.01,Passed,0.1467,Passed,Keep,Retained
+C19 H44 N9 O8 P_1.99,R-route,0.0216,Passed,0.1114,Passed,Keep,Retained
+C4 H3 N9 O3 P2_1.99,R-route,0.012,Passed,0.1616,Passed,Keep,Retained
+3-HYDROXYBENZALDEHYDE (Peak 2),R-route,0.0128,Passed,0.1666,Passed,Keep,Retained
+759.80037_1.991,R-route,0.0082,Passed,0.113,Passed,Keep,Retained
+C18 H38 N6 O10 S_1.991,R-route,0.0111,Passed,0.1321,Passed,Keep,Retained
+C25 H39 N O9 S_1.991,R-route,0.0023,Passed,0.1869,Passed,Keep,Retained
+3-Hydroxysuberic acid_1.991,R-route,0.0194,Passed,0.1304,Passed,Keep,Retained
+583.7596_1.992,R-route,0.0212,Passed,0.138,Passed,Keep,Retained
+CITRATE,R-route,0.0005,Passed,0.2228,Passed,Keep,Retained
+C18 H22 N2 O5_1.992,R-route,0.0334,Passed,0.0816,Passed,Keep,Retained
+C46 H73 N O4 P2_1.992,R-route,0.0112,Passed,0.1561,Passed,Keep,Retained
+C8 H3 N2 O10 P S5_1.993,R-route,0.0031,Passed,0.1833,Passed,Keep,Retained
+C37 H76 N O7 P3_1.993,R-route,0.0109,Passed,0.1907,Passed,Keep,Retained
+C2 H4 N O8 P S_1.993,R-route,0.0112,Passed,0.1897,Passed,Keep,Retained
+C6 H14 N6 O P2_1.993,R-route,0.0079,Passed,0.1501,Passed,Keep,Retained
+C30 H71 N9 O4 P2 S_1.993,R-route,0.0193,Passed,0.1354,Passed,Keep,Retained
+102.06734_1.993,R-route,0.0116,Passed,0.1548,Passed,Keep,Retained
+C46 H73 N O3 P2_1.994,R-route,0.0039,Passed,0.1941,Passed,Keep,Retained
+C5 H4 O3_1.994,R-route,0.0125,Passed,0.1275,Passed,Keep,Retained
+116.92777_1.994,R-route,0.005,Passed,0.1429,Passed,Keep,Retained
+C48 H65 N5 O_1.994,R-route,0.0244,Passed,0.1258,Passed,Keep,Retained
+C46 H75 N O4 P2_1.995,R-route,0.0053,Passed,0.1821,Passed,Keep,Retained
+C39 H66 N9 P S_1.995,R-route,0.0043,Passed,0.1908,Passed,Keep,Retained
+C46 H71 N O3 P2_1.995,R-route,0.0082,Passed,0.1662,Passed,Keep,Retained
+973.71528_1.995,R-route,0.0021,Passed,0.1946,Passed,Keep,Retained
+C18 H2 N2 O18 P2 S2_1.995,R-route,0.0305,Passed,0.1196,Passed,Keep,Retained
+C4 H4 N6 O3 P2_1.995,R-route,0.0066,Passed,0.1937,Passed,Keep,Retained
+C30 H71 N9 O9 P2_1.995,R-route,0.0174,Passed,0.1224,Passed,Keep,Retained
+C35 H71 N3 O12_1.995,R-route,0.0266,Passed,0.1423,Passed,Keep,Retained
+C44 H65 N9 O2_1.995,R-route,0.004,Passed,0.1893,Passed,Keep,Retained
+C34 H80 N7 P3 S2_1.995,R-route,0.0141,Passed,0.1592,Passed,Keep,Retained
+C39 H73 N3 O6 P2_1.995,R-route,0.007,Passed,0.1756,Passed,Keep,Retained
+C8 H17 N2 O7 P3_1.996,R-route,0.0098,Passed,0.2525,Passed,Keep,Retained
+955.62918_1.996,R-route,0.0026,Passed,0.204,Passed,Keep,Retained
+C11 H3 N2 O3 P_1.997,R-route,0.0089,Passed,0.1851,Passed,Keep,Retained
+Ethylene diacrylate (peak 2) (but M+FA-H)_1.997,R-route,0.0154,Passed,0.1432,Passed,Keep,Retained
+3-HYDROXYBUTYRATE (Peak 1),R-route,0.0011,Passed,0.2122,Passed,Keep,Retained
+974.71838_1.997,R-route,0.0118,Passed,0.1635,Passed,Keep,Retained
+C47 H76 N3 P3_1.998,R-route,0.0152,Passed,0.1874,Passed,Keep,Retained
+C38 H79 N8 O9 P3_1.998,R-route,0.0072,Passed,0.1622,Passed,Keep,Retained
+C32 H75 N8 O16 P_1.998,R-route,0.004,Passed,0.1877,Passed,Keep,Retained
+99.95619_1.998,R-route,0.0003,Passed,0.2267,Passed,Keep,Retained
+Acesulfame_1.999,R-route,0.0023,Passed,0.2211,Passed,Keep,Retained
+C38 H76 N4 O17_1.999,R-route,0.0087,Passed,0.1442,Passed,Keep,Retained
+PG 44:10;O_1.999,R-route,0.0008,Passed,0.2046,Passed,Keep,Retained
+C41 H75 N2 O13 P_2,R-route,0.0048,Passed,0.1704,Passed,Keep,Retained
+C30 H71 N9 O3 P2 S_2,R-route,0.0293,Passed,0.1203,Passed,Keep,Retained
+813.71898_2.001,R-route,0.0184,Passed,0.1529,Passed,Keep,Retained
+C42 H78 N4 O12 S_2.001,R-route,0.0031,Passed,0.2013,Passed,Keep,Retained
+C9 H10 N10 O_2.001,R-route,0.0408,Passed,0.0727,Passed,Keep,Retained
+836.51506_2.001,R-route,0.0143,Passed,0.1394,Passed,Keep,Retained
+C9 H16 O6 S_2.002,R-route,0.0025,Passed,0.2035,Passed,Keep,Retained
+C7 H13 N8 P S_2.002,R-route,0.0313,Passed,0.148,Passed,Keep,Retained
+C9 H14 O5 S_2.002,R-route,0.0011,Passed,0.2121,Passed,Keep,Retained
+C6 H6 O_2.003,R-route,0.0098,Passed,0.1384,Passed,Keep,Retained
+guaiacol sulfate_2.003,R-route,0.0036,Passed,0.1709,Passed,Keep,Retained
+C8 H10 O3 S_2.005,R-route,0.0183,Passed,0.1456,Passed,Keep,Retained
+147.94554_2.005,R-route,0.0264,Passed,0.1462,Passed,Keep,Retained
+113.99264_2.005,R-route,0.0044,Passed,0.1866,Passed,Keep,Retained
+C9 H14 O4 S_2.006,R-route,0.0092,Passed,0.1533,Passed,Keep,Retained
+759.67258_2.006,R-route,0.0063,Passed,0.1746,Passed,Keep,Retained
+191.93519_2.007,R-route,0.0113,Passed,0.178,Passed,Keep,Retained
+C6 H8 O6 S_2.007,R-route,0.0005,Passed,0.217,Passed,Keep,Retained
+C10 H8 O3 S_2.008,R-route,0.0378,Passed,0.1752,Passed,Keep,Retained
+571.7505_2.009,R-route,0.0067,Passed,0.1582,Passed,Keep,Retained
+C10 H10 O7 S_2.01,R-route,0.026,Passed,0.1071,Passed,Keep,Retained
+127.91189_2.01,R-route,0.0001,Passed,0.2531,Passed,Keep,Retained
+81.97234_2.011,R-route,0.0215,Passed,0.1202,Passed,Keep,Retained
+101.96014_2.011,R-route,0.0539,Passed,0.0989,Passed,Keep,Retained
+787.74101_2.011,R-route,0.0014,Passed,0.1895,Passed,Keep,Retained
+776.73613_2.012,R-route,0.0179,Passed,0.1257,Passed,Keep,Retained
+847.80355_2.012,R-route,0.005,Passed,0.1367,Passed,Keep,Retained
+C8 H8 O7 S_2.012,R-route,0.023,Passed,0.1291,Passed,Keep,Retained
+C7 H7 N O4 S_2.013,R-route,0.0025,Passed,0.1878,Passed,Keep,Retained
+C6 H6 O2_2.013,R-route,0.0173,Passed,0.142,Passed,Keep,Retained
+C8 H12 O5 S_2.014,R-route,0.0004,Passed,0.2551,Passed,Keep,Retained
+C19 H14 O2 S_2.015,R-route,0.0548,Passed,0.1382,Passed,Keep,Retained
+C9 H9 N O4 S_2.015,R-route,0.0276,Passed,0.1231,Passed,Keep,Retained
+C26 H37 N5 O4 S_2.015,R-route,0.0094,Passed,0.1606,Passed,Keep,Retained
+C5 H4 O6 S_2.016,R-route,0.0113,Passed,0.147,Passed,Keep,Retained
+FUMARATE (Peak 1) (or MALEATE),R-route,0.0099,Passed,0.1584,Passed,Keep,Retained
+C11 H9 N2 O2 P_2.017,R-route,0.0546,Passed,0.1774,Passed,Keep,Retained
+569.74451_2.017,R-route,0.0001,Passed,0.2303,Passed,Keep,Retained
+713.6948_2.017,R-route,0.0085,Passed,0.1419,Passed,Keep,Retained
+C6 H6 O6 S_2.017,R-route,0.0097,Passed,0.1758,Passed,Keep,Retained
+803.73597_2.017,R-route,0.0148,Passed,0.1265,Passed,Keep,Retained
+C4 H12 N6 P2_2.017,R-route,0.0451,Passed,0.1531,Passed,Keep,Retained
+C5 H7 N7 O P2_2.017,R-route,0.0471,Passed,0.0685,Passed,Keep,Retained
+C8 H10 O5 S_2.02,R-route,0.0308,Passed,0.1258,Passed,Keep,Retained
+C8 H12 O4 S_2.02,R-route,0.0211,Passed,0.1259,Passed,Keep,Retained
+833.78298_2.02,R-route,0.0017,Passed,0.1902,Passed,Keep,Retained
+C2 H3 N8 O P S_2.02,R-route,0.0491,Passed,0.1143,Passed,Keep,Retained
+C7 H12 N6 O5 S_2.021,R-route,0.0767,Passed,0.0805,Passed,Keep,Retained
+C7 H8 O3 S_2.022,R-route,0.0314,Passed,0.1249,Passed,Keep,Retained
+monodechloroaminopyrrolnitrin_2.022,R-route,0.0465,Passed,0.0798,Passed,Keep,Retained
+C2 H6 O4 S_2.022,R-route,0.0351,Passed,0.0784,Passed,Keep,Retained
+C2 H3 N8 O14 P_2.023,R-route,0.0313,Passed,0.09,Passed,Keep,Retained
+C8 H9 N O5 S_2.025,R-route,0.0621,Passed,0.0916,Passed,Keep,Retained
+C6 H10 O4 S_2.029,R-route,0.0347,Passed,0.0835,Passed,Keep,Retained
+C3 H5 N O3 S_2.029,R-route,0.0231,Passed,0.0934,Passed,Keep,Retained
+C5 H10 O4 S_2.029,R-route,0.0753,Passed,0.0728,Passed,Keep,Retained
+C21 H34 O8 S2_2.052,R-route,0.0191,Passed,0.0991,Passed,Keep,Retained
+672.71833_2.053,R-route,0.0612,Passed,0.0663,Passed,Keep,Retained
+676.73467_2.136,R-route,0.0062,Passed,0.1076,Passed,Keep,Retained
+C7 H4 N O18 P3_2.24,R-route,0.002,Passed,0.1956,Passed,Keep,Retained
+C2 H6 O5 S_2.242,R-route,0.04,Passed,0.0495,Passed,Keep,Retained
+399.83751_2.245,R-route,0.0007,Passed,0.2031,Passed,Keep,Retained
+441.84299_2.264,R-route,0.0003,Passed,0.2135,Passed,Keep,Retained
+C4 H6 O3_2.277,R-route,0.0056,Passed,0.1452,Passed,Keep,Retained
+C19 H2 N6 O14 P2 S_2.279,R-route,0.0116,Passed,0.1271,Passed,Keep,Retained
+C9 H10 O3_2.285,R-route,0.0481,Passed,0.11,Passed,Keep,Retained
+C13 H3 N10 O13 P3 S_2.297,R-route,0.0113,Passed,0.1101,Passed,Keep,Retained
+C11 H8 N8 O2 P2_2.324,R-route,0.0313,Passed,0.0998,Passed,Keep,Retained
+759.80038_2.324,R-route,0.0078,Passed,0.1502,Passed,Keep,Retained
+813.71934_2.325,R-route,0.0363,Passed,0.1118,Passed,Keep,Retained
+Adipic acid_2.338,R-route,0.0034,Passed,0.0483,Passed,Keep,Retained
+C5 H10 O2_2.346,R-route,0.0084,Passed,0.041,Passed,Keep,Retained
+C9 H2 Cl N2 O2 P_2.347,R-route,0.0765,Passed,0.118,Passed,Keep,Retained
+C10 H3 N2 O4 P_2.357,R-route,0.0681,Passed,0.0568,Passed,Keep,Retained
+C5 H8 O_2.363,R-route,0.0187,Passed,0.0534,Passed,Keep,Retained
+C11 H3 N2 O3 P_2.366,R-route,0.0733,Passed,0.0823,Passed,Keep,Retained
+C6 H11 Cl O4_2.367,R-route,0.041,Passed,0.0463,Passed,Keep,Retained
+C8 H10 N10_2.376,R-route,0.0688,Passed,0.0415,Passed,Keep,Retained
+C7 H7 N O4_2.435,R-route,0.1473,Passed,0.055,Passed,Keep,Retained
+2-Hydroxy-2-methylbutyric acid_2.447,R-route,0.0305,Passed,0.025,Passed,Keep,Retained
+C8 H N2 O3 P_2.453,R-route,0.0615,Passed,0.0347,Passed,Keep,Retained
+3-Hydroxybutyric acid (peak 2)_2.459,R-route,0.0038,Passed,0.1756,Passed,Keep,Retained
+C5 H8 O2_2.46,R-route,0.0859,Passed,0.0425,Passed,Keep,Retained
+C4 H O7 P S_2.564,R-route,0.0258,Passed,0.0728,Passed,Keep,Retained
+213.88822_2.587,R-route,0.0338,Passed,0.055,Passed,Keep,Retained
+"1,3-Cyclohexanedicarboxylic acid_2.596",R-route,0.0287,Passed,0.2468,Passed,Keep,Retained
+C11 H24 N2 O2 P2 S_2.6,R-route,0.0277,Passed,0.0572,Passed,Keep,Retained
+C7 H14 O4_2.602,R-route,0.0194,Passed,0.0315,Passed,Keep,Retained
+C2 H7 N4 O6 P3_2.63,R-route,0.0276,Passed,0.0537,Passed,Keep,Retained
+C4 H5 N4 P3 S_2.633,R-route,0.0171,Passed,0.0668,Passed,Keep,Retained
+C16 H34 N2 O6 S2_2.668,R-route,0.082,Passed,0.0735,Passed,Keep,Retained
+PYRUVATE (Peak 1),R-route,0.0005,Passed,0.1784,Passed,Keep,Retained
+859.80362_2.679,R-route,0.0152,Passed,0.1063,Passed,Keep,Retained
+C4 H8 O2_2.68,R-route,0.0201,Passed,0.0405,Passed,Keep,Retained
+C7 H N6 O11 P S3_2.686,R-route,0.0224,Passed,0.0525,Passed,Keep,Retained
+787.74085_2.687,R-route,0.0091,Passed,0.1143,Passed,Keep,Retained
+C25 H39 N O8 S_2.696,R-route,0.0415,Passed,0.1107,Passed,Keep,Retained
+N-ACETYLALANINE (Peak 1),R-route,0.0016,Passed,0.1203,Passed,Keep,Retained
+ETHYLMALONATE (Peak 2)_2.705,R-route,0.0029,Passed,0.185,Passed,Keep,Retained
+C H2 N7 O2 P_2.709,R-route,0.0051,Passed,0.2079,Passed,Keep,Retained
+527.73273_2.71,R-route,0.0016,Passed,0.1032,Passed,Keep,Retained
+C9 H6 P2_2.71,R-route,0.0077,Passed,0.1723,Passed,Keep,Retained
+C3 H7 N O2_2.71,R-route,0.0134,Passed,0.0456,Passed,Keep,Retained
+C7 H15 N4 P3_2.711,R-route,0.0277,Passed,0.0457,Passed,Keep,Retained
+C6 H6 O_2.712,R-route,0.0105,Passed,0.0658,Passed,Keep,Retained
+"Diethyl (2R,3R)-2-hydroxy-3-methylsuccinate_2.725",R-route,0.0032,Passed,0.1098,Passed,Keep,Retained
+C8 H10 O3_2.726,R-route,0.0104,Passed,0.0775,Passed,Keep,Retained
+C11 H18 N2 O4_2.727,R-route,0.1037,Passed,0.0445,Passed,Keep,Retained
+787.74103_2.728,R-route,0.0083,Passed,0.2334,Passed,Keep,Retained
+C9 H5 O2 P_2.729,R-route,0.0669,Passed,0.0734,Passed,Keep,Retained
+C4 H9 N9 O2 S_2.731,R-route,0.0095,Passed,0.1469,Passed,Keep,Retained
+817.84209_2.738,R-route,0.0155,Passed,0.1249,Passed,Keep,Retained
+859.8037_2.74,R-route,0.0086,Passed,0.2285,Passed,Keep,Retained
+C7 H18 Cl N2 O P S_2.74,R-route,0.0008,Passed,0.2343,Passed,Keep,Retained
+3-(4-Methoxyphenyl)propyl hydrogen sulfate_2.74,R-route,0.0008,Passed,0.122,Passed,Keep,Retained
+"3,4,5-Trihydroxy-1-cyclohexenecarboxylic acid_2.747",R-route,0.109,Passed,0.0458,Passed,Keep,Retained
+MFCD12546417_2.749,R-route,0.0003,Passed,0.1818,Passed,Keep,Retained
+C10 H16 O6_2.751,R-route,0.0139,Passed,0.1885,Passed,Keep,Retained
+C12 H16 N P_2.751,R-route,0.0249,Passed,0.1143,Passed,Keep,Retained
+C6 H8 O4_2.755,R-route,0.042,Passed,0.1042,Passed,Keep,Retained
+C10 H16 O5_2.758,R-route,0.0572,Passed,0.0877,Passed,Keep,Retained
+4-Hydroxybutyric acid (GHB)_2.763,R-route,0.0014,Passed,0.1335,Passed,Keep,Retained
+C6 H7 N O5 S_2.764,R-route,0.092,Passed,0.0246,Passed,Keep,Retained
+PYROCATECHOL,R-route,0.0345,Passed,0.1089,Passed,Keep,Retained
+803.73625_2.768,R-route,0.0341,Passed,0.1208,Passed,Keep,Retained
+583.75983_2.768,R-route,0.0106,Passed,0.0167,Passed,Keep,Retained
+HYDROPHENYLLACTIC ACID,R-route,0.0986,Passed,0.1023,Passed,Keep,Retained
+C8 H8 O7 S_2.77,R-route,0.0711,Passed,0.0783,Passed,Keep,Retained
+729.74939_2.77,R-route,0.0251,Passed,0.0994,Passed,Keep,Retained
+779.76863_2.772,R-route,0.0743,Passed,0.1336,Passed,Keep,Retained
+C16 H16 O5 P2 S_2.774,R-route,0.0886,Passed,0.056,Passed,Keep,Retained
+MALEATE (Peak 2),R-route,0.0045,Passed,0.171,Passed,Keep,Retained
+C8 H10 O5_2.775,R-route,0.1076,Passed,0.0483,Passed,Keep,Retained
+973.71516_2.775,R-route,0.0164,Passed,0.1305,Passed,Keep,Retained
+BENZOATE (Peak 2),R-route,0.1401,Passed,0.1274,Passed,Keep,Retained
+C4 H5 N O4 S_2.776,R-route,0.003,Passed,0.0188,Passed,Keep,Retained
+C8 H18 O3 S_2.777,R-route,0.0919,Passed,0.0115,Passed,Keep,Retained
+C6 H8 O6 S_2.778,R-route,0.016,Passed,0.0203,Passed,Keep,Retained
+C6 H N2 O11 P3 S_2.778,R-route,0.0052,Passed,0.1643,Passed,Keep,Retained
+C11 H11 N O3_2.778,R-route,0.007,Passed,0.1675,Passed,Keep,Retained
+776.73618_2.778,R-route,0.0237,Passed,0.0477,Passed,Keep,Retained
+487.84261_2.778,R-route,0.002,Passed,0.0114,Passed,Keep,Retained
+"2,3-DIHYDROXYBENZOATE (or 2,4-)",R-route,0.0082,Passed,0.0356,Passed,Keep,Retained
+"4,5-Dihydroxy-3-oxo-1-cyclohexene-1-carboxylic acid_2.779",R-route,0.0115,Passed,0.0325,Passed,Keep,Retained
+506.18412_2.78,R-route,0.0399,Passed,0.0398,Passed,Keep,Retained
+C5 H4 N10 O_2.78,R-route,0.0937,Passed,0.0906,Passed,Keep,Retained
+C26 H28 N4 O7_2.78,R-route,0.0029,Passed,0.0221,Passed,Keep,Retained
+C24 H34 P2 S_2.781,R-route,0.0822,Passed,0.0357,Passed,Keep,Retained
+975.73079_2.783,R-route,0.0307,Passed,0.1175,Passed,Keep,Retained
+C4 H11 N8 P S_2.783,R-route,0.0269,Passed,0.0897,Passed,Keep,Retained
+C10 H12 O5 S_2.784,R-route,0.0343,Passed,0.0994,Passed,Keep,Retained
+C3 H2 N10_2.784,R-route,0.0509,Passed,0.0539,Passed,Keep,Retained
+817.75191_2.785,R-route,0.0924,Passed,0.0742,Passed,Keep,Retained
+2-HYDROXYBUTYRATE,R-route,0.0011,Passed,0.1102,Passed,Keep,Retained
+C5 H4 O6 S_2.785,R-route,0.0442,Passed,0.1906,Passed,Keep,Retained
+C8 H7 N O4 S_2.785,R-route,0.0246,Passed,0.1058,Passed,Keep,Retained
+C10 H14 O6_2.786,R-route,0.1562,Passed,0.0875,Passed,Keep,Retained
+C23 H41 N5 O P2_2.786,R-route,0.0321,Passed,0.0295,Passed,Keep,Retained
+C8 H8 O6 S_2.789,R-route,0.0288,Passed,0.1022,Passed,Keep,Retained
+C4 H4 O7 S_2.789,R-route,0.0376,Passed,0.0884,Passed,Keep,Retained
+C9 H10 O7 S_2.789,R-route,0.0179,Passed,0.1343,Passed,Keep,Retained
+C13 H16 N2 O4_2.791,R-route,0.0115,Passed,0.1533,Passed,Keep,Retained
+C11 H5 N2 O3 P_2.791,R-route,0.0714,Passed,0.0662,Passed,Keep,Retained
+C16 H26 N4 O5 S_2.792,R-route,0.0273,Passed,0.0563,Passed,Keep,Retained
+Malonic acid_2.793,R-route,0.0282,Passed,0.1115,Passed,Keep,Retained
+Pyrogallol-2-O-sulphate_2.793,R-route,0.0006,Passed,0.204,Passed,Keep,Retained
+877.85853_2.793,R-route,0.0202,Passed,0.1486,Passed,Keep,Retained
+C18 H28 O5 P2_2.794,R-route,0.1636,Passed,0.0496,Passed,Keep,Retained
+C8 H Cl N2 O12 P2 S2_2.796,R-route,0.0113,Passed,0.03,Passed,Keep,Retained
+C4 H8 O4_2.797,R-route,0.0617,Passed,0.1333,Passed,Keep,Retained
+C2 H3 N O4 S_2.798,R-route,0.1277,Passed,0.1873,Passed,Keep,Retained
+DIACETYL,R-route,0.0927,Passed,0.0952,Passed,Keep,Retained
+C8 H2 N4 O12 P2 S3_2.799,R-route,0.0191,Passed,0.1108,Passed,Keep,Retained
+C6 H4 O5_2.8,R-route,0.1821,Passed,0.1589,Passed,Keep,Retained
+C6 H4 N10 S_2.8,R-route,0.1952,Passed,0.1299,Passed,Keep,Retained
+C32 H47 N6 O5 P S_2.801,R-route,0.083,Passed,0.0987,Passed,Keep,Retained
+C6 H10 O6 S_2.804,R-route,0.039,Passed,0.0892,Passed,Keep,Retained
+C23 H31 N8 O P3_2.805,R-route,0.1283,Passed,0.1028,Passed,Keep,Retained
+METHYLMALONATE (or SUCCINATE),R-route,0.0924,Passed,0.104,Passed,Keep,Retained
+731.76484_2.808,R-route,0.0406,Passed,0.074,Passed,Keep,Retained
+C10 H8 O3 S_2.808,R-route,0.1866,Passed,0.0362,Passed,Keep,Retained
+C20 H29 O7 P S_2.81,R-route,0.1674,Passed,0.0457,Passed,Keep,Retained
+C21 H31 O4 P3_2.823,R-route,0.1846,Passed,0.0991,Passed,Keep,Retained
+C5 H6 O8 S_2.834,R-route,0.0946,Passed,0.0402,Passed,Keep,Retained
+C6 H8 O6 S2_2.841,R-route,0.0718,Passed,0.0325,Passed,Keep,Retained
+C5 H4 O6 S_2.845,R-route,0.027,Passed,0.0903,Passed,Keep,Retained
+C5 H6 O6 S_2.846,R-route,0.053,Passed,0.0163,Passed,Keep,Retained
+C9 H9 N O4 S_2.848,R-route,0.0158,Passed,0.0971,Passed,Keep,Retained
+C9 H10 O7 S_2.851,R-route,0.0324,Passed,0.0912,Passed,Keep,Retained
+C19 H43 O8 P3 S_2.853,R-route,0.1628,Passed,0.058,Passed,Keep,Retained
+C8 H8 O7 S_2.855,R-route,0.0281,Passed,0.0944,Passed,Keep,Retained
+C9 H14 O5 S_2.856,R-route,0.0164,Passed,0.1218,Passed,Keep,Retained
+840.7723_2.858,R-route,0.0624,Passed,0.0762,Passed,Keep,Retained
+C4 H8 N6 O3 P2_2.859,R-route,0.1348,Passed,0.0538,Passed,Keep,Retained
+C7 H6 O6 S_2.86,R-route,0.0102,Passed,0.1551,Passed,Keep,Retained
+C9 H9 N O5 S_2.866,R-route,0.0434,Passed,0.0837,Passed,Keep,Retained
+C6 H2 N10 O S_2.867,R-route,0.029,Passed,0.0945,Passed,Keep,Retained
+C7 H4 N O18 P3_2.87,R-route,0.0038,Passed,0.0405,Passed,Keep,Retained
+C9 H8 O7 S_2.871,R-route,0.0255,Passed,0.0613,Passed,Keep,Retained
+613.73634_2.873,R-route,0.0059,Passed,0.1193,Passed,Keep,Retained
+441.84292_2.881,R-route,0.0019,Passed,0.0426,Passed,Keep,Retained
+C19 H11 N O7 S_2.885,R-route,0.0485,Passed,0.0459,Passed,Keep,Retained
+569.74446_2.887,R-route,0.0002,Passed,0.0696,Passed,Keep,Retained
+C13 H15 N4 O P S_2.893,R-route,0.0647,Passed,0.024,Passed,Keep,Retained
+C6 H18 N O P3 S2_2.897,R-route,0.1094,Passed,0.056,Passed,Keep,Retained
+C8 H12 O5 S_2.897,R-route,0.0006,Passed,0.1961,Passed,Keep,Retained
+81.97234_2.898,R-route,0.0427,Passed,0.0336,Passed,Keep,Retained
+833.78289_2.899,R-route,0.0022,Passed,0.0305,Passed,Keep,Retained
+631.74043_2.903,R-route,0.0183,Passed,0.1349,Passed,Keep,Retained
+N-ACETYLGLYCINE,R-route,0.0097,Passed,0.1551,Passed,Keep,Retained
+C8 H8 O6 S_2.92,R-route,0.0129,Passed,0.2433,Passed,Keep,Retained
+C8 H8 O7 S_2.92,R-route,0.0476,Passed,0.0454,Passed,Keep,Retained
+C7 H6 O6 S_2.923,R-route,0.0248,Passed,0.2236,Passed,Keep,Retained
+C10 H23 O3 P3_2.927,R-route,0.0667,Passed,0.0578,Passed,Keep,Retained
+C6 H5 N2 O9 P S_2.928,R-route,0.02,Passed,0.0366,Passed,Keep,Retained
+C8 H4 N4 O12 P2 S2_2.929,R-route,0.085,Passed,0.082,Passed,Keep,Retained
+672.7182_2.932,R-route,0.0024,Passed,0.106,Passed,Keep,Retained
+817.78743_2.935,R-route,0.0365,Passed,0.0365,Passed,Keep,Retained
+C9 H9 N O5 S_2.937,R-route,0.0368,Passed,0.0857,Passed,Keep,Retained
+C7 H12 O4 S_2.938,R-route,0.0527,Passed,0.063,Passed,Keep,Retained
+C33 H77 N9 O18_2.941,R-route,0.003,Passed,0.0491,Passed,Keep,Retained
+C8 H12 O4 S_2.942,R-route,0.0112,Passed,0.0162,Passed,Keep,Retained
+179.88718_2.943,R-route,0.0092,Passed,0.1327,Passed,Keep,Retained
+243.86202_2.944,R-route,0.0131,Passed,0.1136,Passed,Keep,Retained
+759.6725_2.944,R-route,0.0411,Passed,0.0953,Passed,Keep,Retained
+C8 H8 O6 S_2.944,R-route,0.0244,Passed,0.1682,Passed,Keep,Retained
+C6 H12 N5 P S3_2.945,R-route,0.0145,Passed,0.1159,Passed,Keep,Retained
+739.73682_2.948,R-route,0.0674,Passed,0.058,Passed,Keep,Retained
+808.79603_2.949,R-route,0.1166,Passed,0.0537,Passed,Keep,Retained
+C8 H10 N2 O4_2.95,R-route,0.0671,Passed,0.0422,Passed,Keep,Retained
+C9 H9 N O4_2.95,R-route,0.0304,Passed,0.0716,Passed,Keep,Retained
+C7 H6 O6 S_2.952,R-route,0.0433,Passed,0.1526,Passed,Keep,Retained
+C6 H6 N4 O2_2.957,R-route,0.0761,Passed,0.0295,Passed,Keep,Retained
+C43 H72 N8 O6 P2_2.959,R-route,0.0079,Passed,0.1796,Passed,Keep,Retained
+C47 H71 N10 O5 P_2.962,R-route,0.0022,Passed,0.0955,Passed,Keep,Retained
+C7 H7 N O6 S_2.972,R-route,0.0191,Passed,0.2,Passed,Keep,Retained
+599.76561_2.972,R-route,0.0028,Passed,0.1794,Passed,Keep,Retained
+C25 H30 O12_2.974,R-route,0.1053,Passed,0.0812,Passed,Keep,Retained
+C8 H5 N O6 S_2.981,R-route,0.0488,Passed,0.0674,Passed,Keep,Retained
+C24 H39 N4 O4 P3_2.987,R-route,0.0264,Passed,0.0876,Passed,Keep,Retained
+C53 H77 N4 P3_2.992,R-route,0.0085,Passed,0.1302,Passed,Keep,Retained
+C8 H21 O3 P3 S_2.998,R-route,0.1045,Passed,0.0476,Passed,Keep,Retained
+C8 H8 O7 S_3,R-route,0.0606,Passed,0.0823,Passed,Keep,Retained
+C6 H11 N O4_3.004,R-route,0.0046,Passed,0.1564,Passed,Keep,Retained
+742.78073_3.009,R-route,0.001,Passed,0.1967,Passed,Keep,Retained
+L-PYROGLUTAMATE (or D-),R-route,0.0007,Passed,0.2037,Passed,Keep,Retained
+C9 H12 O5 S_3.016,R-route,0.1021,Passed,0.0495,Passed,Keep,Retained
+C2 H6 O15_3.021,R-route,0.0669,Passed,0.052,Passed,Keep,Retained
+C10 H18 O6_3.029,R-route,0.14,Passed,0.0705,Passed,Keep,Retained
+826.75184_3.043,R-route,0.0103,Passed,0.1378,Passed,Keep,Retained
+C30 H35 N6 P S_3.045,R-route,0.0626,Passed,0.0568,Passed,Keep,Retained
+C8 H12 O5 S_3.045,R-route,0.0072,Passed,0.1134,Passed,Keep,Retained
+819.73054_3.065,R-route,0.0628,Passed,0.0446,Passed,Keep,Retained
+C9 H11 N O6 S_3.072,R-route,0.0424,Passed,0.0648,Passed,Keep,Retained
+C43 H72 N3 O7 P_3.081,R-route,0.0233,Passed,0.1015,Passed,Keep,Retained
+C6 H10 O5_3.084,R-route,0.024,Passed,0.1266,Passed,Keep,Retained
+C46 H65 N9 O2_3.09,R-route,0.0137,Passed,0.1411,Passed,Keep,Retained
+C41 H68 N9 P S_3.135,R-route,0.0044,Passed,0.1704,Passed,Keep,Retained
+C44 H65 N9 O2_3.142,R-route,0.0038,Passed,0.182,Passed,Keep,Retained
+C5 H2 N4 O4_3.146,R-route,0.0088,Passed,0.1979,Passed,Keep,Retained
+C6 H6 N4 O5_3.152,R-route,0.0054,Passed,0.1688,Passed,Keep,Retained
+C8 H9 N O5 S_3.153,R-route,0.0022,Passed,0.1882,Passed,Keep,Retained
+C8 H10 O6 S_3.158,R-route,0.0102,Passed,0.1363,Passed,Keep,Retained
+844.76723_3.162,R-route,0.0166,Passed,0.2152,Passed,Keep,Retained
+C41 H71 N3 O5 P2_3.167,R-route,0.0075,Passed,0.1595,Passed,Keep,Retained
+URACIL,R-route,0.1951,Passed,0.106,Passed,Keep,Retained
+C6 H12 O7_3.191,R-route,0.0373,Passed,0.0519,Passed,Keep,Retained
+C8 H9 N O6 S_3.203,R-route,0.014,Passed,0.281,Passed,Keep,Retained
+N-ACETYLGLUTAMATE,R-route,0.0111,Passed,0.1227,Passed,Keep,Retained
+C38 H72 N5 O2 P3_3.215,R-route,0.0033,Passed,0.1793,Passed,Keep,Retained
+C3 H8 O4 S2_3.234,R-route,0.0579,Passed,0.0415,Passed,Keep,Retained
+C7 H12 N6 O5 S_3.246,R-route,0.0591,Passed,0.1463,Passed,Keep,Retained
+C8 H7 N O5 S_3.261,R-route,0.0089,Passed,0.1271,Passed,Keep,Retained
+C7 H8 O3_3.269,R-route,0.0789,Passed,0.0531,Passed,Keep,Retained
+C42 H73 N O11_3.288,R-route,0.0049,Passed,0.1893,Passed,Keep,Retained
+C46 H71 N O4 P2_3.318,R-route,0.0099,Passed,0.1307,Passed,Keep,Retained
+C6 H6 O6_3.323,R-route,0.0262,Passed,0.1071,Passed,Keep,Retained
+C32 H73 N9 O3 P2 S_3.337,R-route,0.0076,Passed,0.1389,Passed,Keep,Retained
+C46 H70 N3 O2 P_3.339,R-route,0.0072,Passed,0.1484,Passed,Keep,Retained
+LACTATE,R-route,0.0002,Passed,0.2755,Passed,Keep,Retained
+C5 H10 O4_3.355,R-route,0.0287,Passed,0.0944,Passed,Keep,Retained
+C6 H10 O4 S_3.356,R-route,0.0823,Passed,0.0665,Passed,Keep,Retained
+826.75198_3.361,R-route,0.0008,Passed,0.2031,Passed,Keep,Retained
+C46 H66 N3 O3 P_3.363,R-route,0.0083,Passed,0.1298,Passed,Keep,Retained
+C8 H8 O7 S_3.367,R-route,0.0198,Passed,0.049,Passed,Keep,Retained
+INDOXYL SULFATE,R-route,0.0002,Passed,0.1985,Passed,Keep,Retained
+C13 H10 N9 O3 P S_3.371,R-route,0.0149,Passed,0.0992,Passed,Keep,Retained
+C7 H10 O6_3.374,R-route,0.0026,Passed,0.1732,Passed,Keep,Retained
+811.78126_3.38,R-route,0.0058,Passed,0.1568,Passed,Keep,Retained
+C6 H6 N4 O4_3.382,R-route,0.0016,Passed,0.19,Passed,Keep,Retained
+826.75165_3.396,R-route,0.0009,Passed,0.2299,Passed,Keep,Retained
+C31 H72 N7 O4 P3_3.403,R-route,0.0073,Passed,0.1516,Passed,Keep,Retained
+C6 H8 N2 O4_3.409,R-route,0.036,Passed,0.0799,Passed,Keep,Retained
+C45 H69 N5 P2_3.44,R-route,0.0079,Passed,0.166,Passed,Keep,Retained
+C9 H6 O6_3.444,R-route,0.025,Passed,0.1379,Passed,Keep,Retained
+C4 H8 O10_3.446,R-route,0.0515,Passed,0.2271,Passed,Keep,Retained
+C33 H76 N7 O5 P3_3.453,R-route,0.0039,Passed,0.1801,Passed,Keep,Retained
+748.73701_3.459,R-route,0.0304,Passed,0.1249,Passed,Keep,Retained
+C3 H5 N O3 S_3.459,R-route,0.0107,Passed,0.1749,Passed,Keep,Retained
+C9 H23 O4 P3_3.464,R-route,0.0303,Passed,0.1015,Passed,Keep,Retained
+C4 H8 N10 S2_3.47,R-route,0.0222,Passed,0.2352,Passed,Keep,Retained
+C9 H16 O8_3.474,R-route,0.037,Passed,0.0795,Passed,Keep,Retained
+C42 H71 N O6 S_3.487,R-route,0.0174,Passed,0.1334,Passed,Keep,Retained
+C26 H37 N5 O4 S_3.492,R-route,0.0131,Passed,0.0561,Passed,Keep,Retained
+C36 H72 N5 O3 P3_3.505,R-route,0.0057,Passed,0.1711,Passed,Keep,Retained
+C5 H10 O5_3.515,R-route,0.0284,Passed,0.0876,Passed,Keep,Retained
+83.96137_3.541,R-route,0.0396,Passed,0.0421,Passed,Keep,Retained
+697.70016_3.546,R-route,0.0298,Passed,0.0461,Passed,Keep,Retained
+C42 H80 N4 O10 P2_3.55,R-route,0.016,Passed,0.152,Passed,Keep,Retained
+C5 H10 O6 S_3.552,R-route,0.0456,Passed,0.0469,Passed,Keep,Retained
+C5 H8 O5_3.581,R-route,0.0209,Passed,0.0763,Passed,Keep,Retained
+C8 H7 N2 O P_3.595,R-route,0.0483,Passed,0.0495,Passed,Keep,Retained
+C2 H5 N8 O P S_3.603,R-route,0.0269,Passed,0.0281,Passed,Keep,Retained
+N-ACETYLASPARTATE,R-route,0.0014,Passed,0.1929,Passed,Keep,Retained
+C45 H99 N6 O3 P_3.609,R-route,0.0281,Passed,0.0773,Passed,Keep,Retained
+C6 H7 N O4 S_3.61,R-route,0.0028,Passed,0.1766,Passed,Keep,Retained
+C8 H7 N O5 S_3.627,R-route,0.0041,Passed,0.1632,Passed,Keep,Retained
+842.75216_3.631,R-route,0.0372,Passed,0.0523,Passed,Keep,Retained
+C5 H3 N3 O4 P2_3.637,R-route,0.0293,Passed,0.0799,Passed,Keep,Retained
+504.84039_3.641,R-route,0.0283,Passed,0.0655,Passed,Keep,Retained
+503.83699_3.646,R-route,0.0029,Passed,0.1562,Passed,Keep,Retained
+C6 H N8 O4 P_3.66,R-route,0.0139,Passed,0.0558,Passed,Keep,Retained
+C5 H5 N O4 S_3.67,R-route,0.0057,Passed,0.1404,Passed,Keep,Retained
+585.739_3.673,R-route,0.0084,Passed,0.1186,Passed,Keep,Retained
+C7 H6 O7 S_3.685,R-route,0.0034,Passed,0.176,Passed,Keep,Retained
+725.72143_3.707,R-route,0.0168,Passed,0.0922,Passed,Keep,Retained
+C11 H20 N2 O6 P2 S_3.708,R-route,0.0352,Passed,0.0527,Passed,Keep,Retained
+C8 H19 N O10 S_3.711,R-route,0.0228,Passed,0.0678,Passed,Keep,Retained
+C8 H21 N4 O9 P_3.713,R-route,0.0089,Passed,0.1047,Passed,Keep,Retained
+C13 H17 N2 P3_3.713,R-route,0.0115,Passed,0.1015,Passed,Keep,Retained
+760.79563_3.72,R-route,0.0149,Passed,0.0727,Passed,Keep,Retained
+N-ACETYLSERINE,R-route,0.0013,Passed,0.1203,Passed,Keep,Retained
+C10 H12 O12 P2_3.748,R-route,0.0474,Passed,0.0473,Passed,Keep,Retained
+C8 H13 N O5_3.763,R-route,0.0901,Passed,0.0841,Passed,Keep,Retained
+C2 H4 O3_3.773,R-route,0.137,Passed,0.0617,Passed,Keep,Retained
+C5 H6 O4_3.788,R-route,0.043,Passed,0.0962,Passed,Keep,Retained
+C4 H6 O2_3.79,R-route,0.0552,Passed,0.0384,Passed,Keep,Retained
+C H2 N P3 S5_3.808,R-route,0.0093,Passed,0.11,Passed,Keep,Retained
+380.6738_3.809,R-route,0.0058,Passed,0.2325,Passed,Keep,Retained
+C4 H8 O4_3.832,R-route,0.0021,Passed,0.2035,Passed,Keep,Retained
+472.59539_3.84,R-route,0.0011,Passed,0.2713,Passed,Keep,Retained
+C6 H8 O9 S_3.842,R-route,0.007,Passed,0.1061,Passed,Keep,Retained
+741.65048_3.847,R-route,0.0008,Passed,0.1885,Passed,Keep,Retained
+345.709_3.848,R-route,0.0003,Passed,0.2051,Passed,Keep,Retained
+380.67396_3.855,R-route,0.0071,Passed,0.1206,Passed,Keep,Retained
+343.71369_3.86,R-route,0.0004,Passed,0.1987,Passed,Keep,Retained
+C8 H N3 O6 P2 S_3.861,R-route,0.0053,Passed,0.1414,Passed,Keep,Retained
+300.87708_3.865,R-route,0.0021,Passed,0.1746,Passed,Keep,Retained
+472.59521_3.881,R-route,0.0011,Passed,0.1759,Passed,Keep,Retained
+271.86282_3.883,R-route,0.0116,Passed,0.0782,Passed,Keep,Retained
+C19 H30 O8 S2_3.889,R-route,0.0141,Passed,0.1319,Passed,Keep,Retained
+317.73805_3.891,R-route,0.0042,Passed,0.1677,Passed,Keep,Retained
+C2 H4 O3_3.897,R-route,0.1183,Passed,0.0845,Passed,Keep,Retained
+741.65045_3.897,R-route,0.001,Passed,0.2081,Passed,Keep,Retained
+396.7331_3.9,R-route,0.0073,Passed,0.0977,Passed,Keep,Retained
+347.70596_3.9,R-route,0.0011,Passed,0.1771,Passed,Keep,Retained
+564.52554_3.901,R-route,0.0002,Passed,0.2038,Passed,Keep,Retained
+439.63195_3.902,R-route,0.0024,Passed,0.1476,Passed,Keep,Retained
+438.63226_3.905,R-route,0.0015,Passed,0.176,Passed,Keep,Retained
+127.91185_3.905,R-route,0.0019,Passed,0.1111,Passed,Keep,Retained
+435.63647_3.91,R-route,0.0001,Passed,0.2143,Passed,Keep,Retained
+C6 H8 O6_3.911,R-route,0.0052,Passed,0.1262,Passed,Keep,Retained
+562.53036_3.911,R-route,0.0003,Passed,0.203,Passed,Keep,Retained
+C5 H10 O6_3.915,R-route,0.0189,Passed,0.085,Passed,Keep,Retained
+437.6318_3.915,R-route,0.0001,Passed,0.2125,Passed,Keep,Retained
+C10 H24 N2 O4 P2_3.928,R-route,0.0248,Passed,0.0553,Passed,Keep,Retained
+C9 H18 O8_3.93,R-route,0.0074,Passed,0.1179,Passed,Keep,Retained
+225.06855_3.938,R-route,0.0153,Passed,0.1559,Passed,Keep,Retained
+C H2 N P3 S5_3.941,R-route,0.0064,Passed,0.1781,Passed,Keep,Retained
+345.70901_3.947,R-route,0.0003,Passed,0.2008,Passed,Keep,Retained
+372.72427_3.959,R-route,0.0053,Passed,0.1069,Passed,Keep,Retained
+C5 H8 O4 S_3.964,R-route,0.0026,Passed,0.1634,Passed,Keep,Retained
+C6 H9 N8 O P3 S_3.966,R-route,0.049,Passed,0.0442,Passed,Keep,Retained
+777.75658_3.966,R-route,0.0234,Passed,0.0908,Passed,Keep,Retained
+C8 H14 O6_3.976,R-route,0.0126,Passed,0.0774,Passed,Keep,Retained
+380.67391_3.981,R-route,0.0079,Passed,0.2221,Passed,Keep,Retained
+C4 H6 O2_3.996,R-route,0.0067,Passed,0.1207,Passed,Keep,Retained
+C5 H4 O3_3.996,R-route,0.0141,Passed,0.1125,Passed,Keep,Retained
+Itaconic acid (or citraconate)_3.996,R-route,0.0082,Passed,0.1098,Passed,Keep,Retained
+TRANS-ACONITATE,R-route,0.0005,Passed,0.1054,Passed,Keep,Retained
+C6 H8 O7 S_3.999,R-route,0.0025,Passed,0.15,Passed,Keep,Retained
+C7 H10 N2 O4_3.999,R-route,0.0106,Passed,0.086,Passed,Keep,Retained
+837.74617_4,R-route,0.0416,Passed,0.0694,Passed,Keep,Retained
+C6 H6 O5 S_4.008,R-route,0.0141,Passed,0.0314,Passed,Keep,Retained
+C7 H8 O6 S_4.032,R-route,0.002,Passed,0.0571,Passed,Keep,Retained
+C6 H12 O5_4.063,R-route,0.1759,Passed,0.1152,Passed,Keep,Retained
+C6 H6 O6 S_4.066,R-route,0.1412,Passed,0.045,Passed,Keep,Retained
+C2 H4 O3_4.095,R-route,0.0823,Passed,0.0623,Passed,Keep,Retained
+C6 H6 O7 S_4.099,R-route,0.1341,Passed,0.1177,Passed,Keep,Retained
+C11 H6 N3 O4 P_4.103,R-route,0.0204,Passed,0.0614,Passed,Keep,Retained
+C7 H12 N2 O4_4.104,R-route,0.0128,Passed,0.0945,Passed,Keep,Retained
+C16 H12 N2 O7_4.123,R-route,0.0311,Passed,0.0615,Passed,Keep,Retained
+C4 H8 O6 S_4.136,R-route,0.0673,Passed,0.0457,Passed,Keep,Retained
+C6 H10 O5 S_4.146,R-route,0.013,Passed,0.0804,Passed,Keep,Retained
+C4 H4 N10 S_4.178,R-route,0.0385,Passed,0.056,Passed,Keep,Retained
+C4 H7 Br O3 P2_4.198,R-route,0.0012,Passed,0.1909,Passed,Keep,Retained
+C5 H3 O11 P_4.199,R-route,0.0082,Passed,0.1067,Passed,Keep,Retained
+169.89381_4.203,R-route,0.0131,Passed,0.1474,Passed,Keep,Retained
+215.88682_4.205,R-route,0.0192,Passed,0.2041,Passed,Keep,Retained
+307.81754_4.208,R-route,0.0032,Passed,0.1717,Passed,Keep,Retained
+676.73459_4.208,R-route,0.0015,Passed,0.2359,Passed,Keep,Retained
+225.91551_4.211,R-route,0.0217,Passed,0.1082,Passed,Keep,Retained
+C H2 N3 O P3 S_4.213,R-route,0.0016,Passed,0.1831,Passed,Keep,Retained
+C H N3 O6 P2 S_4.216,R-route,0.0012,Passed,0.1873,Passed,Keep,Retained
+C6 H O5 P3_4.218,R-route,0.006,Passed,0.1206,Passed,Keep,Retained
+244.90939_4.223,R-route,0.0082,Passed,0.1072,Passed,Keep,Retained
+C2 H4 O10 P2_4.223,R-route,0.0369,Passed,0.0643,Passed,Keep,Retained
+242.90592_4.23,R-route,0.0002,Passed,0.2065,Passed,Keep,Retained
+214.92332_4.231,R-route,0.0033,Passed,0.1631,Passed,Keep,Retained
+C8 H16 N3 O4 P_4.234,R-route,0.02,Passed,0.0787,Passed,Keep,Retained
+C8 H19 O6 P_4.242,R-route,0.0451,Passed,0.2521,Passed,Keep,Retained
+C7 H O4 P3_4.244,R-route,0.001,Passed,0.194,Passed,Keep,Retained
+C9 H3 O6 P S_4.248,R-route,0.0923,Passed,0.0551,Passed,Keep,Retained
+C9 H16 O6 S_4.252,R-route,0.1625,Passed,0.0412,Passed,Keep,Retained
+C9 H9 N O6 S_4.27,R-route,0.0695,Passed,0.0376,Passed,Keep,Retained
+C22 H43 N O9_4.27,R-route,0.0034,Passed,0.1641,Passed,Keep,Retained
+C21 H42 N3 O6 P_4.286,R-route,0.0066,Passed,0.1311,Passed,Keep,Retained
+503.83687_4.301,R-route,0.0165,Passed,0.2753,Passed,Keep,Retained
+C10 H14 N2 O6_4.306,R-route,0.0229,Passed,0.0211,Passed,Keep,Retained
+C15 H16 N O6 P_4.314,R-route,0.0684,Passed,0.0556,Passed,Keep,Retained
+N-ACETYLASPARAGINE,R-route,0.0179,Passed,0.0629,Passed,Keep,Retained
+C21 H18 O14 S_4.322,R-route,0.1245,Passed,0.0442,Passed,Keep,Retained
+C8 H9 N O4 S_4.324,R-route,0.0129,Passed,0.1113,Passed,Keep,Retained
+C26 H45 N O3 P2_4.328,R-route,0.0067,Passed,0.1434,Passed,Keep,Retained
+C19 H40 N3 O6 P_4.328,R-route,0.0032,Passed,0.1661,Passed,Keep,Retained
+C22 H39 N7 O P2_4.332,R-route,0.0067,Passed,0.1379,Passed,Keep,Retained
+567.79466_4.348,R-route,0.0096,Passed,0.1434,Passed,Keep,Retained
+C25 H41 N3 O7 S_4.361,R-route,0.0088,Passed,0.1158,Passed,Keep,Retained
+C8 H8 O8 S_4.37,R-route,0.1416,Passed,0.1179,Passed,Keep,Retained
+C10 H9 N2 O9 P3_4.371,R-route,0.0101,Passed,0.0488,Passed,Keep,Retained
+C22 H36 N7 O6 P_4.372,R-route,0.0024,Passed,0.1879,Passed,Keep,Retained
+C16 H12 N2 O7_4.373,R-route,0.0381,Passed,0.072,Passed,Keep,Retained
+C10 H7 N2 O7 P3 S_4.373,R-route,0.0171,Passed,0.1163,Passed,Keep,Retained
+C19 H40 N3 O7 P_4.379,R-route,0.0086,Passed,0.1075,Passed,Keep,Retained
+Diaplasinin_4.39,R-route,0.0009,Passed,0.1869,Passed,Keep,Retained
+C6 H11 N O7 S_4.399,R-route,0.0119,Passed,0.0893,Passed,Keep,Retained
+C28 H41 N O5 S_4.403,R-route,0.0135,Passed,0.1154,Passed,Keep,Retained
+C3 H N6 O6 P S_4.404,R-route,0.1148,Passed,0.062,Passed,Keep,Retained
+765.7759_4.406,R-route,0.0613,Passed,0.1547,Passed,Keep,Retained
+C5 H5 N5 O5_4.408,R-route,0.0092,Passed,0.1226,Passed,Keep,Retained
+C33 H36 N4 O2 S2_4.409,R-route,0.0331,Passed,0.0614,Passed,Keep,Retained
+C16 H17 O4 P_4.41,R-route,0.0313,Passed,0.0523,Passed,Keep,Retained
+C22 H41 N7 O P2_4.41,R-route,0.0017,Passed,0.192,Passed,Keep,Retained
+C28 H52 N5 O5 P S2_4.412,R-route,0.1817,Passed,0.0608,Passed,Keep,Retained
+XANTHINE,R-route,0.0006,Passed,0.2011,Passed,Keep,Retained
+C22 H39 N7 O P2_4.421,R-route,0.0016,Passed,0.1875,Passed,Keep,Retained
+188.0487_4.427,R-route,0.0658,Passed,0.1523,Passed,Keep,Retained
+"{4-[(1E)-4-Chloro-1,2-diphenyl-1-buten-1-yl]phenoxy}acetaldehyde_4.427",R-route,0.0331,Passed,0.063,Passed,Keep,Retained
+C44 H81 N5 O6 P2_4.428,R-route,0.006,Passed,0.1516,Passed,Keep,Retained
+C44 H83 N5 O6 P2_4.428,R-route,0.0072,Passed,0.1632,Passed,Keep,Retained
+116.02777_4.434,R-route,0.1649,Passed,0.1814,Passed,Keep,Retained
+C7 H19 N O8 P2_4.437,R-route,0.0281,Passed,0.1155,Passed,Keep,Retained
+epothilone C_4.447,R-route,0.0011,Passed,0.1943,Passed,Keep,Retained
+C56 H84 N O P3_4.448,R-route,0.0038,Passed,0.151,Passed,Keep,Retained
+C36 H80 N9 O13 P_4.449,R-route,0.0158,Passed,0.1048,Passed,Keep,Retained
+C47 H80 N3 O2 P3_4.455,R-route,0.0045,Passed,0.154,Passed,Keep,Retained
+C5 H9 Cl N8 O4_4.467,R-route,0.0198,Passed,0.077,Passed,Keep,Retained
+C19 H40 N3 O7 P_4.471,R-route,0.0054,Passed,0.1293,Passed,Keep,Retained
+"(2R)-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-4,7,10,13,16,19-Docosahexaenoyloxy]-3-[(8Z,11Z,14Z)-8,11,14-icosatrienoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.477",R-route,0.0016,Passed,0.1842,Passed,Keep,Retained
+857.8171_4.479,R-route,0.0895,Passed,0.1142,Passed,Keep,Retained
+C44 H81 N5 O7 P2_4.479,R-route,0.0033,Passed,0.1583,Passed,Keep,Retained
+C12 H19 N2 O7 P_4.482,R-route,0.0031,Passed,0.1319,Passed,Keep,Retained
+851.54532_4.493,R-route,0.0024,Passed,0.1511,Passed,Keep,Retained
+C14 H16 N2 O P2_4.494,R-route,0.0011,Passed,0.1646,Passed,Keep,Retained
+URIDINE,R-route,0.0014,Passed,0.1667,Passed,Keep,Retained
+C9 H16 O8_4.501,R-route,0.0189,Passed,0.0286,Passed,Keep,Retained
+C7 H12 O7_4.502,R-route,0.0123,Passed,0.0585,Passed,Keep,Retained
+C8 H11 N O4 S_4.518,R-route,0.0442,Passed,0.0453,Passed,Keep,Retained
+C45 H73 N5 O9_4.519,R-route,0.0006,Passed,0.1878,Passed,Keep,Retained
+C6 H6 N4 O3_4.523,R-route,0.0365,Passed,0.061,Passed,Keep,Retained
+C52 H79 N3 O7_4.526,R-route,0.0064,Passed,0.095,Passed,Keep,Retained
+C47 H82 N3 O2 P3_4.534,R-route,0.0103,Passed,0.0792,Passed,Keep,Retained
+829.54895_4.551,R-route,0.0043,Passed,0.1194,Passed,Keep,Retained
+829.55615_4.552,R-route,0.0018,Passed,0.1474,Passed,Keep,Retained
+829.55081_4.555,R-route,0.0048,Passed,0.0968,Passed,Keep,Retained
+C15 H15 N4 O3 P_4.555,R-route,0.1833,Passed,0.0575,Passed,Keep,Retained
+C39 H78 N9 O8 P_4.558,R-route,0.001,Passed,0.1736,Passed,Keep,Retained
+C42 H79 N O13_4.606,R-route,0.0013,Passed,0.1817,Passed,Keep,Retained
+C34 H79 N8 O11 P_4.608,R-route,0.0041,Passed,0.121,Passed,Keep,Retained
+803.54003_4.612,R-route,0.0004,Passed,0.2014,Passed,Keep,Retained
+C42 H79 N O12_4.637,R-route,0.0121,Passed,0.1136,Passed,Keep,Retained
+C39 H74 N9 O P3_4.643,R-route,0.0046,Passed,0.1473,Passed,Keep,Retained
+C41 H79 N O6 P2 S_4.645,R-route,0.0089,Passed,0.1299,Passed,Keep,Retained
+C41 H90 N3 O11 P3_4.649,R-route,0.0937,Passed,0.0599,Passed,Keep,Retained
+C35 H74 N9 O8 P_4.654,R-route,0.0032,Passed,0.1809,Passed,Keep,Retained
+C8 H26 N10 O8 P2_4.659,R-route,0.0149,Passed,0.082,Passed,Keep,Retained
+C7 H14 O8_4.659,R-route,0.0165,Passed,0.0709,Passed,Keep,Retained
+C5 H5 Cl N4 O_4.663,R-route,0.0187,Passed,0.0832,Passed,Keep,Retained
+HYPOXANTHINE,R-route,0.001,Passed,0.1846,Passed,Keep,Retained
+C35 H76 N9 O7 P_4.67,R-route,0.012,Passed,0.1276,Passed,Keep,Retained
+C36 H76 N5 O5 P3_4.672,R-route,0.0056,Passed,0.1489,Passed,Keep,Retained
+C20 H42 N2 O P2_4.676,R-route,0.0988,Passed,0.0599,Passed,Keep,Retained
+C12 H21 N2 O7 P_4.678,R-route,0.0031,Passed,0.1849,Passed,Keep,Retained
+C4 H8 O3_4.679,R-route,0.0388,Passed,0.0502,Passed,Keep,Retained
+C8 H12 O4_4.682,R-route,0.0093,Passed,0.1036,Passed,Keep,Retained
+C6 H10 O5_4.686,R-route,0.0134,Passed,0.0662,Passed,Keep,Retained
+C12 H2 N4 O7 P2_4.687,R-route,0.001,Passed,0.0843,Passed,Keep,Retained
+C13 H33 N4 O7 P S2_4.687,R-route,0.055,Passed,0.0807,Passed,Keep,Retained
+88.01575_4.687,R-route,0.0144,Passed,0.12,Passed,Keep,Retained
+C12 H4 N4 O8 P2_4.687,R-route,0.0018,Passed,0.0753,Passed,Keep,Retained
+C9 H14 N2 O6_4.687,R-route,0.0032,Passed,0.1748,Passed,Keep,Retained
+GLUCONOLACTONE,R-route,0.0433,Passed,0.0693,Passed,Keep,Retained
+C6 H12 N8 O6_4.687,R-route,0.0015,Passed,0.1925,Passed,Keep,Retained
+C5 H8 O5_4.687,R-route,0.0063,Passed,0.1342,Passed,Keep,Retained
+C7 H12 O4_4.69,R-route,0.0468,Passed,0.0778,Passed,Keep,Retained
+C6 H10 O4_4.69,R-route,0.0498,Passed,0.1578,Passed,Keep,Retained
+DL-Lactic Acid_4.691,R-route,0.0045,Passed,0.1155,Passed,Keep,Retained
+C8 H2 N4 O14_4.691,R-route,0.0416,Passed,0.0306,Passed,Keep,Retained
+C5 H9 N O5_4.691,R-route,0.021,Passed,0.1011,Passed,Keep,Retained
+C13 H15 Cl N2 O S_4.692,R-route,0.0012,Passed,0.1953,Passed,Keep,Retained
+C2 H4 O3_4.692,R-route,0.1555,Passed,0.0418,Passed,Keep,Retained
+C10 H7 N2 O7 P3 S_4.693,R-route,0.0048,Passed,0.0882,Passed,Keep,Retained
+C9 H9 N7 O2_4.693,R-route,0.0244,Passed,0.086,Passed,Keep,Retained
+C19 H30 O8 S2_4.694,R-route,0.005,Passed,0.0934,Passed,Keep,Retained
+C4 H N2 O P_4.694,R-route,0.1043,Passed,0.0714,Passed,Keep,Retained
+C6 H12 O4_4.694,R-route,0.0568,Passed,0.0522,Passed,Keep,Retained
+C2 H N4 O16 P3 S_4.695,R-route,0.0384,Passed,0.0644,Passed,Keep,Retained
+C53 H74 N O4 P_4.697,R-route,0.0071,Passed,0.169,Passed,Keep,Retained
+C7 H18 N2 O10_4.697,R-route,0.0188,Passed,0.1014,Passed,Keep,Retained
+C13 H13 N4 O4 P_4.697,R-route,0.0081,Passed,0.1543,Passed,Keep,Retained
+503.83672_4.697,R-route,0.0008,Passed,0.2095,Passed,Keep,Retained
+C7 H12 N2 O3 S_4.697,R-route,0.0195,Passed,0.1035,Passed,Keep,Retained
+281.62642_4.697,R-route,0.0485,Passed,0.1062,Passed,Keep,Retained
+225.0686_4.699,R-route,0.0063,Passed,0.1365,Passed,Keep,Retained
+C5 H10 O4_4.699,R-route,0.0083,Passed,0.0902,Passed,Keep,Retained
+C21 H36 O8 S2_4.7,R-route,0.0771,Passed,0.045,Passed,Keep,Retained
+C31 H66 N9 O8 P_4.701,R-route,0.0451,Passed,0.0866,Passed,Keep,Retained
+C19 H37 N4 P3 S2_4.704,R-route,0.0098,Passed,0.1378,Passed,Keep,Retained
+C6 H6 N4 O3_4.711,R-route,0.0036,Passed,0.1713,Passed,Keep,Retained
+C7 H14 O6 S_4.714,R-route,0.0108,Passed,0.1359,Passed,Keep,Retained
+C4 H6 O5_4.718,R-route,0.013,Passed,0.1156,Passed,Keep,Retained
+C8 H19 N O3 P2_4.721,R-route,0.0125,Passed,0.1001,Passed,Keep,Retained
+C6 H13 Cl O4 S_4.722,R-route,0.0069,Passed,0.1526,Passed,Keep,Retained
+C9 H18 O7 S_4.728,R-route,0.0262,Passed,0.0789,Passed,Keep,Retained
+C6 H7 N5 O2_4.731,R-route,0.0215,Passed,0.1045,Passed,Keep,Retained
+C5 H6 N10 O_4.733,R-route,0.0637,Passed,0.0905,Passed,Keep,Retained
+C10 H25 N8 O5 P S_4.746,R-route,0.1752,Passed,0.0759,Passed,Keep,Retained
+567.79471_4.792,R-route,0.0231,Passed,0.0933,Passed,Keep,Retained
+C5 H11 N O5 S_4.841,R-route,0.0202,Passed,0.1255,Passed,Keep,Retained
+567.79478_4.855,R-route,0.0208,Passed,0.0788,Passed,Keep,Retained
+C6 H13 Cl O5_4.855,R-route,0.0144,Passed,0.1275,Passed,Keep,Retained
+C7 H15 Cl O6_4.865,R-route,0.0147,Passed,0.13,Passed,Keep,Retained
+C9 H17 Cl O7_4.869,R-route,0.0236,Passed,0.1028,Passed,Keep,Retained
+C8 H21 N4 O P3_4.877,R-route,0.0088,Passed,0.1379,Passed,Keep,Retained
+C12 H23 O8 P_4.877,R-route,0.0418,Passed,0.0657,Passed,Keep,Retained
+C14 H18 N O6 P_4.878,R-route,0.0067,Passed,0.1628,Passed,Keep,Retained
+C10 H18 N6 P2_4.88,R-route,0.0509,Passed,0.0906,Passed,Keep,Retained
+C9 H18 O8_4.885,R-route,0.0278,Passed,0.0846,Passed,Keep,Retained
+C10 H7 N2 O7 P3 S_4.886,R-route,0.051,Passed,0.0422,Passed,Keep,Retained
+C5 H11 Cl O5_4.889,R-route,0.0737,Passed,0.0631,Passed,Keep,Retained
+C8 H16 O8_4.893,R-route,0.0117,Passed,0.1364,Passed,Keep,Retained
+C4 H9 N O4 S_4.894,R-route,0.0106,Passed,0.1601,Passed,Keep,Retained
+503.83693_4.898,R-route,0.0064,Passed,0.1863,Passed,Keep,Retained
+C10 H7 N2 O8 P3_4.899,R-route,0.0112,Passed,0.0951,Passed,Keep,Retained
+C45 H92 N6 O5 P2_4.913,R-route,0.0019,Passed,0.1994,Passed,Keep,Retained
+856.64467_4.922,R-route,0.0019,Passed,0.196,Passed,Keep,Retained
+C44 H90 N6 O5 P2_4.929,R-route,0.0068,Passed,0.1629,Passed,Keep,Retained
+C45 H88 N6 O5 P2_4.942,R-route,0.0082,Passed,0.1538,Passed,Keep,Retained
+830.62412_4.959,R-route,0.0021,Passed,0.2004,Passed,Keep,Retained
+C46 H84 N6 O7_4.964,R-route,0.0081,Passed,0.222,Passed,Keep,Retained
+C5 H11 O4 P_4.969,R-route,0.0062,Passed,0.1595,Passed,Keep,Retained
+C44 H80 N6 O7_4.986,R-route,0.0036,Passed,0.1954,Passed,Keep,Retained
+RIBOSE,R-route,0.0012,Passed,0.2063,Passed,Keep,Retained
+C40 H84 N2 O4 P2 S_4.987,R-route,0.004,Passed,0.1928,Passed,Keep,Retained
+802.59276_4.987,R-route,0.0029,Passed,0.1966,Passed,Keep,Retained
+C9 H22 N2 O5 P2_4.988,R-route,0.1208,Passed,0.0736,Passed,Keep,Retained
+C63 H74 N3 O17 P3_4.994,R-route,0.0585,Passed,0.1204,Passed,Keep,Retained
+C41 H76 N2 O11_5.007,R-route,0.0107,Passed,0.1623,Passed,Keep,Retained
+C43 H87 O5 P3_5.011,R-route,0.0013,Passed,0.2116,Passed,Keep,Retained
+C7 H16 O6_5.012,R-route,0.0639,Passed,0.0726,Passed,Keep,Retained
+774.56126_5.012,R-route,0.0012,Passed,0.2111,Passed,Keep,Retained
+C10 H20 N6 P2_5.02,R-route,0.1071,Passed,0.0649,Passed,Keep,Retained
+C42 H85 O5 P3_5.029,R-route,0.0079,Passed,0.1736,Passed,Keep,Retained
+C33 H72 Cl N10 O4 P_5.051,R-route,0.0057,Passed,0.18,Passed,Keep,Retained
+748.54089_5.055,R-route,0.0002,Passed,0.2141,Passed,Keep,Retained
+746.5259_5.066,R-route,0.0008,Passed,0.21,Passed,Keep,Retained
+C36 H77 N6 O3 P3_5.083,R-route,0.0024,Passed,0.1977,Passed,Keep,Retained
+C7 H10 N4 O3_5.088,R-route,0.0139,Passed,0.1514,Passed,Keep,Retained
+C35 H75 N6 O3 P3_5.1,R-route,0.0009,Passed,0.2091,Passed,Keep,Retained
+C39 H77 O5 P3_5.109,R-route,0.0076,Passed,0.1751,Passed,Keep,Retained
+503.83703_5.117,R-route,0.0047,Passed,0.0781,Passed,Keep,Retained
+C H4 O3 S_5.118,R-route,0.0399,Passed,0.1436,Passed,Keep,Retained
+C10 H7 N2 O7 P3 S_5.123,R-route,0.0587,Passed,0.1916,Passed,Keep,Retained
+C6 H10 O6_5.132,R-route,0.0882,Passed,0.0914,Passed,Keep,Retained
+C33 H69 N6 O5 P S_5.137,R-route,0.0106,Passed,0.166,Passed,Keep,Retained
+D-(-)-Arabinose_5.156,R-route,0.0219,Passed,0.1419,Passed,Keep,Retained
+UROCANATE (Peak 1),R-route,0.0227,Passed,0.1113,Passed,Keep,Retained
+C5 H11 Cl O5_5.159,R-route,0.0042,Passed,0.2059,Passed,Keep,Retained
+567.79506_5.183,R-route,0.1723,Passed,0.1774,Passed,Keep,Retained
+C10 H15 N3 O5_5.197,R-route,0.0051,Passed,0.1916,Passed,Keep,Retained
+C40 H43 N O_5.209,R-route,0.0129,Passed,0.1586,Passed,Keep,Retained
+C6 H12 O7_5.213,R-route,0.0114,Passed,0.1612,Passed,Keep,Retained
+C5 H12 O7_5.218,R-route,0.1047,Passed,0.1018,Passed,Keep,Retained
+C14 H16 N O6 P_5.218,R-route,0.0284,Passed,0.0525,Passed,Keep,Retained
+C3 H8 O6 S_5.228,R-route,0.1167,Passed,0.0639,Passed,Keep,Retained
+C36 H34 N4 P2_5.228,R-route,0.021,Passed,0.0434,Passed,Keep,Retained
+C6 H11 N O6 S_5.23,R-route,0.0244,Passed,0.1387,Passed,Keep,Retained
+C23 H45 N9 O5 P2_5.241,R-route,0.0019,Passed,0.2003,Passed,Keep,Retained
+C27 H48 N5 O6 P_5.252,R-route,0.0004,Passed,0.2104,Passed,Keep,Retained
+C12 H24 N2 O3_5.252,R-route,0.0163,Passed,0.1496,Passed,Keep,Retained
+C8 H6 N6 O_5.253,R-route,0.0056,Passed,0.1846,Passed,Keep,Retained
+C10 H9 N2 O9 P3_5.256,R-route,0.0082,Passed,0.0697,Passed,Keep,Retained
+C7 H16 O7_5.259,R-route,0.0083,Passed,0.094,Passed,Keep,Retained
+C16 H26 O2 P2_5.262,R-route,0.0252,Passed,0.1275,Passed,Keep,Retained
+C6 H14 O5_5.265,R-route,0.0075,Passed,0.1299,Passed,Keep,Retained
+C10 H7 N2 O7 P3 S_5.276,R-route,0.0189,Passed,0.0447,Passed,Keep,Retained
+C20 H44 N7 O7 P_5.28,R-route,0.002,Passed,0.1903,Passed,Keep,Retained
+C9 H20 O8_5.281,R-route,0.0158,Passed,0.0955,Passed,Keep,Retained
+C35 H51 N O7_5.283,R-route,0.0147,Passed,0.1211,Passed,Keep,Retained
+C9 H17 Cl O7_5.286,R-route,0.0186,Passed,0.0926,Passed,Keep,Retained
+C9 H21 O4 P3_5.287,R-route,0.0612,Passed,0.0684,Passed,Keep,Retained
+503.83695_5.291,R-route,0.002,Passed,0.0901,Passed,Keep,Retained
+C34 H47 N7 S2_5.292,R-route,0.0115,Passed,0.1193,Passed,Keep,Retained
+C10 H7 N2 O8 P3_5.295,R-route,0.006,Passed,0.0679,Passed,Keep,Retained
+C23 H51 N9 O5 P2_5.298,R-route,0.0108,Passed,0.1241,Passed,Keep,Retained
+C36 H46 N3 O4 P_5.3,R-route,0.0069,Passed,0.1386,Passed,Keep,Retained
+565.30277_5.301,R-route,0.0004,Passed,0.2027,Passed,Keep,Retained
+C28 H50 N5 O4 P3_5.308,R-route,0.0025,Passed,0.1795,Passed,Keep,Retained
+C11 H18 N8 O_5.308,R-route,0.1063,Passed,0.084,Passed,Keep,Retained
+LPS 18:0;O_5.32,R-route,0.0002,Passed,0.2127,Passed,Keep,Retained
+C30 H44 N9 O2 P_5.332,R-route,0.0106,Passed,0.1326,Passed,Keep,Retained
+PS 22:3_5.337,R-route,0.0005,Passed,0.2085,Passed,Keep,Retained
+C8 H12 O4_5.338,R-route,0.0746,Passed,0.0705,Passed,Keep,Retained
+PS O-20:0;O_5.343,R-route,0.0001,Passed,0.2163,Passed,Keep,Retained
+C24 H46 N7 O8 P_5.347,R-route,0.0019,Passed,0.1919,Passed,Keep,Retained
+INOSINE,R-route,0.0197,Passed,0.087,Passed,Keep,Retained
+"O-{[(2R)-2,3-Bis(decanoyloxy)propoxy](hydroxy)phosphoryl}-L-serine_5.364",R-route,0.0002,Passed,0.2127,Passed,Keep,Retained
+C32 H48 N O3 P3_5.368,R-route,0.0117,Passed,0.1183,Passed,Keep,Retained
+C5 H12 O6_5.373,R-route,0.0096,Passed,0.1241,Passed,Keep,Retained
+C25 H50 N O10 P_5.377,R-route,0.0026,Passed,0.1821,Passed,Keep,Retained
+C20 H44 Cl N9 O3 P2_5.396,R-route,0.0071,Passed,0.1355,Passed,Keep,Retained
+PS 20:1_5.396,R-route,0.0001,Passed,0.213,Passed,Keep,Retained
+C4 H8 O4_5.402,R-route,0.0023,Passed,0.034,Passed,Keep,Retained
+C21 H46 N9 O5 P S_5.414,R-route,0.0034,Passed,0.1847,Passed,Keep,Retained
+C24 H48 N O10 P_5.423,R-route,0.0,Passed,0.2138,Passed,Keep,Retained
+C28 H40 N3 O2 P_5.424,R-route,0.0073,Passed,0.0873,Passed,Keep,Retained
+C19 H43 Cl N7 O6 P_5.438,R-route,0.0036,Passed,0.1854,Passed,Keep,Retained
+C23 H48 N7 O P3 S_5.44,R-route,0.0065,Passed,0.1712,Passed,Keep,Retained
+C26 H42 N9 O7 P S2_5.447,R-route,0.01,Passed,0.1859,Passed,Keep,Retained
+C25 H51 N3 O10 S_5.45,R-route,0.0065,Passed,0.175,Passed,Keep,Retained
+C28 H54 N5 P S2_5.455,R-route,0.0116,Passed,0.1576,Passed,Keep,Retained
+Ethyl sulfate_5.461,R-route,0.0009,Passed,0.2378,Passed,Keep,Retained
+C12 H2 N4 O6 P2 S_5.465,R-route,0.0305,Passed,0.083,Passed,Keep,Retained
+503.83697_5.466,R-route,0.0023,Passed,0.0715,Passed,Keep,Retained
+C24 H42 N5 O6 P_5.467,R-route,0.0026,Passed,0.2,Passed,Keep,Retained
+C26 H50 N7 P3_5.472,R-route,0.0036,Passed,0.1894,Passed,Keep,Retained
+C3 H6 O5 S_5.475,R-route,0.0648,Passed,0.084,Passed,Keep,Retained
+C22 H44 N O10 P_5.505,R-route,0.0011,Passed,0.2032,Passed,Keep,Retained
+L-GULONOLACTONE,R-route,0.0496,Passed,0.0465,Passed,Keep,Retained
+C6 H9 N O10_5.518,R-route,0.1903,Passed,0.0921,Passed,Keep,Retained
+C25 H46 N5 O5 P_5.52,R-route,0.0017,Passed,0.1978,Passed,Keep,Retained
+C14 H18 N2 O2_5.561,R-route,0.0958,Passed,0.0701,Passed,Keep,Retained
+C11 H9 N O2_5.562,R-route,0.0455,Passed,0.1114,Passed,Keep,Retained
+C19 H45 N9 O6 P2_5.57,R-route,0.0128,Passed,0.1436,Passed,Keep,Retained
+C6 H13 N O8_5.57,R-route,0.0089,Passed,0.0979,Passed,Keep,Retained
+C6 H13 Cl O5_5.573,R-route,0.0002,Passed,0.0775,Passed,Keep,Retained
+C3 H8 O4 S_5.575,R-route,0.0523,Passed,0.1158,Passed,Keep,Retained
+603.75648_5.578,R-route,0.0839,Passed,0.126,Passed,Keep,Retained
+C9 H18 O8_5.578,R-route,0.0165,Passed,0.0604,Passed,Keep,Retained
+777.8107_5.586,R-route,0.0124,Passed,0.1422,Passed,Keep,Retained
+C4 H8 N3 O11 P_5.592,R-route,0.0066,Passed,0.1786,Passed,Keep,Retained
+C5 H8 N8 O2_5.599,R-route,0.0038,Passed,0.1809,Passed,Keep,Retained
+232.81719_5.599,R-route,0.0054,Passed,0.177,Passed,Keep,Retained
+FUCOSE (peak 2),R-route,0.0001,Passed,0.1688,Passed,Keep,Retained
+C7 H14 O7_5.6,R-route,0.0001,Passed,0.1808,Passed,Keep,Retained
+C6 H13 Br O5_5.609,R-route,0.0007,Passed,0.2066,Passed,Keep,Retained
+251.74574_5.613,R-route,0.0004,Passed,0.2084,Passed,Keep,Retained
+253.74344_5.614,R-route,0.0006,Passed,0.2067,Passed,Keep,Retained
+255.74085_5.616,R-route,0.0032,Passed,0.1896,Passed,Keep,Retained
+249.74778_5.617,R-route,0.0009,Passed,0.2121,Passed,Keep,Retained
+C9 H2 Br Cl N O2 P3 S3_5.618,R-route,0.0094,Passed,0.1693,Passed,Keep,Retained
+C H4 Cl N O10 P2 S4_5.62,R-route,0.0092,Passed,0.1719,Passed,Keep,Retained
+288.70981_5.62,R-route,0.0055,Passed,0.1924,Passed,Keep,Retained
+276.76433_5.626,R-route,0.0031,Passed,0.1985,Passed,Keep,Retained
+302.7709_5.629,R-route,0.0223,Passed,0.1786,Passed,Keep,Retained
+392.65788_5.635,R-route,0.0023,Passed,0.2685,Passed,Keep,Retained
+C H2 Br2 N P S4_5.639,R-route,0.0044,Passed,0.1893,Passed,Keep,Retained
+330.65618_5.653,R-route,0.0022,Passed,0.2105,Passed,Keep,Retained
+297.68841_5.655,R-route,0.0001,Passed,0.2179,Passed,Keep,Retained
+C4 H2 Br N4 O18 P3 S4_5.669,R-route,0.0047,Passed,0.1789,Passed,Keep,Retained
+227.85382_5.672,R-route,0.0065,Passed,0.1141,Passed,Keep,Retained
+C12 H22 Br N O S3_5.68,R-route,0.0065,Passed,0.1825,Passed,Keep,Retained
+C15 H17 N O3 S_5.681,R-route,0.0151,Passed,0.1411,Passed,Keep,Retained
+293.69521_5.692,R-route,0.0006,Passed,0.2369,Passed,Keep,Retained
+299.68609_5.694,R-route,0.0006,Passed,0.2054,Passed,Keep,Retained
+295.69045_5.694,R-route,0.0002,Passed,0.2153,Passed,Keep,Retained
+302.77285_5.695,R-route,0.0056,Passed,0.2068,Passed,Keep,Retained
+390.66011_5.699,R-route,0.0013,Passed,0.2126,Passed,Keep,Retained
+C7 H14 O8_5.704,R-route,0.0107,Passed,0.1371,Passed,Keep,Retained
+C6 H13 Br O6_5.705,R-route,0.0012,Passed,0.2048,Passed,Keep,Retained
+225.85583_5.706,R-route,0.0038,Passed,0.1848,Passed,Keep,Retained
+372.60081_5.708,R-route,0.0005,Passed,0.2092,Passed,Keep,Retained
+388.66199_5.708,R-route,0.001,Passed,0.2005,Passed,Keep,Retained
+376.59664_5.709,R-route,0.0002,Passed,0.2105,Passed,Keep,Retained
+297.6883_5.71,R-route,0.0002,Passed,0.2088,Passed,Keep,Retained
+79.92603_5.711,R-route,0.0001,Passed,0.2087,Passed,Keep,Retained
+C H3 Br O2_5.711,R-route,0.0004,Passed,0.2139,Passed,Keep,Retained
+374.59883_5.713,R-route,0.0002,Passed,0.2083,Passed,Keep,Retained
+392.65801_5.713,R-route,0.0022,Passed,0.1984,Passed,Keep,Retained
+378.59452_5.714,R-route,0.0004,Passed,0.2056,Passed,Keep,Retained
+296.69078_5.716,R-route,0.0005,Passed,0.2062,Passed,Keep,Retained
+178.87622_5.716,R-route,0.0063,Passed,0.1789,Passed,Keep,Retained
+C4 H2 Br N4 O18 P3 S4_5.72,R-route,0.0047,Passed,0.2815,Passed,Keep,Retained
+C12 H15 O8 P_5.727,R-route,0.082,Passed,0.0857,Passed,Keep,Retained
+330.65622_5.729,R-route,0.0018,Passed,0.2043,Passed,Keep,Retained
+332.65392_5.733,R-route,0.0011,Passed,0.2201,Passed,Keep,Retained
+348.71217_5.734,R-route,0.008,Passed,0.2319,Passed,Keep,Retained
+81.92396_5.74,R-route,0.0001,Passed,0.2108,Passed,Keep,Retained
+328.65804_5.741,R-route,0.0016,Passed,0.1995,Passed,Keep,Retained
+334.65165_5.741,R-route,0.0031,Passed,0.1876,Passed,Keep,Retained
+C6 H12 O6_5.756,R-route,0.0044,Passed,0.1823,Passed,Keep,Retained
+278.76247_5.761,R-route,0.0047,Passed,0.1654,Passed,Keep,Retained
+346.71453_5.774,R-route,0.0043,Passed,0.2003,Passed,Keep,Retained
+276.76443_5.774,R-route,0.0024,Passed,0.1899,Passed,Keep,Retained
+C9 H20 Br O6 P_5.778,R-route,0.058,Passed,0.1133,Passed,Keep,Retained
+C15 H22 N5 O3 P_5.778,R-route,0.0138,Passed,0.1534,Passed,Keep,Retained
+C9 H22 N2 O5 P2_5.78,R-route,0.0748,Passed,0.0253,Passed,Keep,Retained
+255.74083_5.787,R-route,0.0032,Passed,0.192,Passed,Keep,Retained
+253.74347_5.789,R-route,0.0006,Passed,0.207,Passed,Keep,Retained
+251.74575_5.796,R-route,0.0004,Passed,0.2073,Passed,Keep,Retained
+C11 H9 Br N4 O3_5.801,R-route,0.0018,Passed,0.2021,Passed,Keep,Retained
+249.74781_5.801,R-route,0.001,Passed,0.2068,Passed,Keep,Retained
+"1-Pentofuranosyl-2,4(1H,3H)-pyrimidinedione_5.81",R-route,0.0006,Passed,0.2042,Passed,Keep,Retained
+286.71217_5.811,R-route,0.0084,Passed,0.2179,Passed,Keep,Retained
+176.87797_5.811,R-route,0.0083,Passed,0.1701,Passed,Keep,Retained
+C5 H11 Br O5_5.824,R-route,0.0224,Passed,0.1544,Passed,Keep,Retained
+C6 H12 O7_5.824,R-route,0.0244,Passed,0.0383,Passed,Keep,Retained
+C3 H11 N2 O2 P3 S_5.826,R-route,0.0481,Passed,0.1104,Passed,Keep,Retained
+232.81722_5.833,R-route,0.003,Passed,0.1904,Passed,Keep,Retained
+234.81502_5.838,R-route,0.0055,Passed,0.1629,Passed,Keep,Retained
+C9 H13 Br N5 P_5.88,R-route,0.0058,Passed,0.1841,Passed,Keep,Retained
+C9 H17 N O8_5.885,R-route,0.0142,Passed,0.1437,Passed,Keep,Retained
+C8 H16 Cl N O6_5.89,R-route,0.0134,Passed,0.061,Passed,Keep,Retained
+C9 H18 O9_5.927,R-route,0.084,Passed,0.1046,Passed,Keep,Retained
+C6 H8 O9 S_5.97,R-route,0.0054,Passed,0.1495,Passed,Keep,Retained
+C9 H13 N O4 S_6.09,R-route,0.1503,Passed,0.0361,Passed,Keep,Retained
+C8 H4 O P2 S2_6.095,R-route,0.0911,Passed,0.052,Passed,Keep,Retained
+C4 H3 N3 O3_6.095,R-route,0.0309,Passed,0.1292,Passed,Keep,Retained
+C7 H7 Br N8_6.098,R-route,0.0147,Passed,0.1228,Passed,Keep,Retained
+316.19476_6.153,R-route,0.0957,Passed,0.0605,Passed,Keep,Retained
+C16 H22 N2 O P2 S2_6.165,R-route,0.0436,Passed,0.0871,Passed,Keep,Retained
+C7 H4 N6 O_6.166,R-route,0.0118,Passed,0.1509,Passed,Keep,Retained
+C9 H N2 O2 P3 S_6.234,R-route,0.0074,Passed,0.1585,Passed,Keep,Retained
+C6 H6 N2 O18 S_6.243,R-route,0.0121,Passed,0.1712,Passed,Keep,Retained
+C14 H24 N2 O14_6.247,R-route,0.0771,Passed,0.0303,Passed,Keep,Retained
+C6 H8 N2 O7 P2 S_6.256,R-route,0.0034,Passed,0.1641,Passed,Keep,Retained
+C5 H5 Br N4 O3_6.266,R-route,0.0081,Passed,0.0967,Passed,Keep,Retained
+C6 H14 O7_6.271,R-route,0.0087,Passed,0.1168,Passed,Keep,Retained
+C11 H11 N4 O7 P3 S_6.271,R-route,0.006,Passed,0.1594,Passed,Keep,Retained
+RIBITOL (or ARIBITOL or XYLITOL),R-route,0.0102,Passed,0.1066,Passed,Keep,Retained
+C19 H7 N4 O14 P3 S2_6.284,R-route,0.0236,Passed,0.063,Passed,Keep,Retained
+C11 H17 N2 O18 P3_6.285,R-route,0.006,Passed,0.1584,Passed,Keep,Retained
+C5 H5 N10 O6 P3 S_6.289,R-route,0.0063,Passed,0.1712,Passed,Keep,Retained
+C13 H6 N8 O4_6.29,R-route,0.0041,Passed,0.1557,Passed,Keep,Retained
+1848.26822_6.291,R-route,0.0138,Passed,0.1131,Passed,Keep,Retained
+C H N8 O5 P S_6.291,R-route,0.0108,Passed,0.133,Passed,Keep,Retained
+C14 H22 N2 O14 P2_6.292,R-route,0.0046,Passed,0.1527,Passed,Keep,Retained
+3-Carboxy-1-(5-O-phosphonopentofuranosyl)pyridinium_6.292,R-route,0.0,Passed,0.22,Passed,Keep,Retained
+C22 H30 N2 O16 P2 S_6.292,R-route,0.0054,Passed,0.1715,Passed,Keep,Retained
+URATE,R-route,0.0,Passed,0.2379,Passed,Keep,Retained
+Famotidine_6.295,R-route,0.0013,Passed,0.1882,Passed,Keep,Retained
+C9 H12 N8 O2 P2 S_6.297,R-route,0.0063,Passed,0.1399,Passed,Keep,Retained
+C30 H12 Cl N5 O P2_6.3,R-route,0.0211,Passed,0.1783,Passed,Keep,Retained
+C13 H13 N3 O10 P2_6.309,R-route,0.0137,Passed,0.1535,Passed,Keep,Retained
+PHENYLALANINE,R-route,0.0012,Passed,0.2233,Passed,Keep,Retained
+C7 H4 N6 O_6.32,R-route,0.0211,Passed,0.1048,Passed,Keep,Retained
+C5 H9 N10 O7 P_6.322,R-route,0.0202,Passed,0.1008,Passed,Keep,Retained
+C10 H5 N3 O9_6.326,R-route,0.0153,Passed,0.1024,Passed,Keep,Retained
+C12 H5 N4 O8 P3_6.329,R-route,0.0051,Passed,0.154,Passed,Keep,Retained
+C5 H5 Cl N4 O3_6.332,R-route,0.006,Passed,0.1519,Passed,Keep,Retained
+C5 H5 Cl N2 O7 S2_6.332,R-route,0.014,Passed,0.122,Passed,Keep,Retained
+5-hydroxyisouric acid_6.333,R-route,0.001,Passed,0.1943,Passed,Keep,Retained
+C9 H N2 O2 P3 S_6.341,R-route,0.0106,Passed,0.1527,Passed,Keep,Retained
+C H Cl3 N O2 P3_6.346,R-route,0.0312,Passed,0.2026,Passed,Keep,Retained
+C9 H20 N2 O7 S_6.346,R-route,0.0986,Passed,0.0585,Passed,Keep,Retained
+258.82612_6.349,R-route,0.0113,Passed,0.2112,Passed,Keep,Retained
+C10 H7 Cl O2 S_6.35,R-route,0.0111,Passed,0.1138,Passed,Keep,Retained
+C2 H4 Cl N2 O7 P3_6.351,R-route,0.0124,Passed,0.1119,Passed,Keep,Retained
+293.89827_6.351,R-route,0.0053,Passed,0.1534,Passed,Keep,Retained
+260.82289_6.352,R-route,0.0233,Passed,0.1489,Passed,Keep,Retained
+C13 H25 O P S_6.36,R-route,0.0119,Passed,0.098,Passed,Keep,Retained
+C5 H11 Cl O5_6.44,R-route,0.0469,Passed,0.0852,Passed,Keep,Retained
+C12 H10 Cl N S2_6.461,R-route,0.0171,Passed,0.1019,Passed,Keep,Retained
+72.02069_6.468,R-route,0.0887,Passed,0.0514,Passed,Keep,Retained
+C6 H14 Cl N_6.469,R-route,0.0265,Passed,0.1026,Passed,Keep,Retained
+C7 H14 Cl N O2_6.469,R-route,0.0197,Passed,0.1202,Passed,Keep,Retained
+C10 H10 N7 O P_6.474,R-route,0.0085,Passed,0.1367,Passed,Keep,Retained
+239.09203_6.476,R-route,0.0097,Passed,0.1385,Passed,Keep,Retained
+"2,3,4-Trihydroxy-3-methylbutyl dihydrogen phosphate_6.476",R-route,0.0002,Passed,0.1626,Passed,Keep,Retained
+C17 H27 Cl N3 O5 P_6.477,R-route,0.031,Passed,0.1004,Passed,Keep,Retained
+C4 H6 O5_6.48,R-route,0.0518,Passed,0.16,Passed,Keep,Retained
+C10 H9 N2 O2 P_6.482,R-route,0.0284,Passed,0.0958,Passed,Keep,Retained
+LEUCINE,R-route,0.0086,Passed,0.1532,Passed,Keep,Retained
+C6 H8 O4_6.486,R-route,0.0199,Passed,0.1045,Passed,Keep,Retained
+C11 H17 Cl N O3 P_6.487,R-route,0.0209,Passed,0.1086,Passed,Keep,Retained
+C8 H5 N5 O3_6.488,R-route,0.0054,Passed,0.1647,Passed,Keep,Retained
+FRUCTOSE,R-route,0.0004,Passed,0.115,Passed,Keep,Retained
+C6 H10 O5_6.492,R-route,0.0272,Passed,0.054,Passed,Keep,Retained
+C7 H12 N2 O2 P2_6.495,R-route,0.0004,Passed,0.1832,Passed,Keep,Retained
+C3 H4 O2_6.496,R-route,0.0238,Passed,0.1089,Passed,Keep,Retained
+C7 H14 O8_6.497,R-route,0.0042,Passed,0.1344,Passed,Keep,Retained
+102.03124_6.498,R-route,0.0453,Passed,0.066,Passed,Keep,Retained
+C5 H6 O3_6.504,R-route,0.0249,Passed,0.0811,Passed,Keep,Retained
+C9 H13 Cl N O P_6.527,R-route,0.0023,Passed,0.1696,Passed,Keep,Retained
+ALLANTOIN,R-route,0.0026,Passed,0.1946,Passed,Keep,Retained
+C4 H7 Cl N4 O3_6.568,R-route,0.009,Passed,0.1619,Passed,Keep,Retained
+365.09256_6.63,R-route,0.0532,Passed,0.1056,Passed,Keep,Retained
+C17 H21 Cl N O4 P S_6.631,R-route,0.0295,Passed,0.1376,Passed,Keep,Retained
+C16 H14 Cl N O4_6.642,R-route,0.1337,Passed,0.0741,Passed,Keep,Retained
+C15 H30 Cl O6 P3_6.648,R-route,0.0408,Passed,0.1263,Passed,Keep,Retained
+C8 H18 N4 O6 S_6.679,R-route,0.1396,Passed,0.0792,Passed,Keep,Retained
+C15 H16 Cl N2 P_6.71,R-route,0.0063,Passed,0.1816,Passed,Keep,Retained
+C8 H16 Cl N O6_6.729,R-route,0.0069,Passed,0.0706,Passed,Keep,Retained
+C11 H22 N6 O2 P2 S_6.731,R-route,0.0478,Passed,0.125,Passed,Keep,Retained
+C24 H37 Cl O10 P2_6.739,R-route,0.0604,Passed,0.1067,Passed,Keep,Retained
+C41 H32 O3 P2 S_6.741,R-route,0.0231,Passed,0.1676,Passed,Keep,Retained
+C22 H21 N3 O10 P2_6.742,R-route,0.0213,Passed,0.1546,Passed,Keep,Retained
+C17 H26 N6 O2 P2_6.745,R-route,0.0103,Passed,0.1738,Passed,Keep,Retained
+TRYPTOPHAN,R-route,0.0024,Passed,0.1988,Passed,Keep,Retained
+C9 H7 Cl N8_6.746,R-route,0.0114,Passed,0.1754,Passed,Keep,Retained
+C9 H8 Cl2 O9_6.746,R-route,0.0067,Passed,0.1934,Passed,Keep,Retained
+C18 H16 Cl2 N6 O7_6.746,R-route,0.0048,Passed,0.1935,Passed,Keep,Retained
+C10 H22 Cl O7 P_6.751,R-route,0.0792,Passed,0.0854,Passed,Keep,Retained
+C15 H9 Cl N6 O_6.751,R-route,0.1109,Passed,0.087,Passed,Keep,Retained
+C11 H13 Cl N2 O2_6.752,R-route,0.0025,Passed,0.1977,Passed,Keep,Retained
+C17 H29 Cl O15_6.753,R-route,0.0147,Passed,0.1407,Passed,Keep,Retained
+503.83684_6.754,R-route,0.0032,Passed,0.0652,Passed,Keep,Retained
+C4 H6 O5_6.755,R-route,0.0143,Passed,0.0819,Passed,Keep,Retained
+C12 H20 Cl N6 O P S_6.771,R-route,0.0359,Passed,0.1012,Passed,Keep,Retained
+C7 H22 Cl N4 P3_6.843,R-route,0.0065,Passed,0.0796,Passed,Keep,Retained
+C11 H14 N2 O3_6.856,R-route,0.0184,Passed,0.1132,Passed,Keep,Retained
+C12 H23 O P S_6.858,R-route,0.01,Passed,0.0802,Passed,Keep,Retained
+C8 H11 N O5 S_6.881,R-route,0.0973,Passed,0.0504,Passed,Keep,Retained
+C14 H18 N2 S2_6.901,R-route,0.0219,Passed,0.0503,Passed,Keep,Retained
+C9 H15 N O3_6.919,R-route,0.0261,Passed,0.0372,Passed,Keep,Retained
+C4 H6 O5_6.976,R-route,0.053,Passed,0.0928,Passed,Keep,Retained
+C7 H15 Cl O7_6.977,R-route,0.0282,Passed,0.076,Passed,Keep,Retained
+METHIONINE,R-route,0.0202,Passed,0.0787,Passed,Keep,Retained
+C6 H13 Br O6_6.98,R-route,0.0684,Passed,0.0931,Passed,Keep,Retained
+C11 H3 Cl N P3_6.982,R-route,0.0365,Passed,0.0594,Passed,Keep,Retained
+C3 H3 N O10 P2_6.988,R-route,0.013,Passed,0.1156,Passed,Keep,Retained
+C3 H7 Cl N10 O3_6.998,R-route,0.017,Passed,0.0768,Passed,Keep,Retained
+C7 H13 N5 O2 S_7.014,R-route,0.0368,Passed,0.0858,Passed,Keep,Retained
+C8 H18 Cl N O2_7.015,R-route,0.0595,Passed,0.0695,Passed,Keep,Retained
+C3 H7 Br N10_7.026,R-route,0.0087,Passed,0.1886,Passed,Keep,Retained
+ALLOSE (or GALACTOSE or GULOSE),R-route,0.0,Passed,0.214,Passed,Keep,Retained
+C2 H7 N9 O4_7.047,R-route,0.0174,Passed,0.1508,Passed,Keep,Retained
+C3 H N5 O10_7.049,R-route,0.0228,Passed,0.1859,Passed,Keep,Retained
+C7 H16 O8_7.049,R-route,0.0008,Passed,0.2049,Passed,Keep,Retained
+C4 H8 Cl N O9 S3_7.053,R-route,0.0104,Passed,0.1482,Passed,Keep,Retained
+MANNITOL (or SORBITOL or GALACTITOL),R-route,0.0001,Passed,0.2137,Passed,Keep,Retained
+C4 H3 Cl N9 P S2_7.056,R-route,0.0068,Passed,0.1648,Passed,Keep,Retained
+C8 H7 Cl2 N3 O2 S3_7.058,R-route,0.0069,Passed,0.1733,Passed,Keep,Retained
+C6 H5 Cl N3 O4 P3 S_7.066,R-route,0.006,Passed,0.2369,Passed,Keep,Retained
+102.03129_7.087,R-route,0.0118,Passed,0.0465,Passed,Keep,Retained
+135.90152_7.089,R-route,0.0037,Passed,0.1981,Passed,Keep,Retained
+271.80316_7.09,R-route,0.0089,Passed,0.1294,Passed,Keep,Retained
+C5 H8 O4_7.091,R-route,0.0109,Passed,0.017,Passed,Keep,Retained
+C4 H7 Cl2 N5 O P2 S_7.093,R-route,0.0076,Passed,0.115,Passed,Keep,Retained
+C5 H6 O3_7.095,R-route,0.0077,Passed,0.0214,Passed,Keep,Retained
+C3 H4 O2_7.096,R-route,0.0159,Passed,0.0325,Passed,Keep,Retained
+GALACTOSE (Peak 1) (or GULOSE),R-route,0.0004,Passed,0.0524,Passed,Keep,Retained
+C2 H5 N9 O4_7.096,R-route,0.0339,Passed,0.105,Passed,Keep,Retained
+C6 H8 Cl3 N O5 P2_7.096,R-route,0.0026,Passed,0.1938,Passed,Keep,Retained
+Glucoheptonic Acid_7.097,R-route,0.001,Passed,0.0446,Passed,Keep,Retained
+D-(_)-Erythrose_7.098,R-route,0.0037,Passed,0.0126,Passed,Keep,Retained
+C6 H10 O5_7.101,R-route,0.0074,Passed,0.037,Passed,Keep,Retained
+C6 H13 Cl O6_7.102,R-route,0.0003,Passed,0.059,Passed,Keep,Retained
+219.05836_7.105,R-route,0.0002,Passed,0.2076,Passed,Keep,Retained
+C6 H5 Cl N3 O4 P3 S_7.107,R-route,0.0037,Passed,0.1848,Passed,Keep,Retained
+C18 H19 Cl N2 O2 S_7.142,R-route,0.0335,Passed,0.1136,Passed,Keep,Retained
+C12 H22 N2 O5_7.187,R-route,0.0315,Passed,0.0837,Passed,Keep,Retained
+C6 H13 N O3_7.214,R-route,0.0144,Passed,0.0955,Passed,Keep,Retained
+C5 H10 N8 O S3_7.234,R-route,0.0108,Passed,0.1063,Passed,Keep,Retained
+C18 H15 N5 O2_7.236,R-route,0.0547,Passed,0.0619,Passed,Keep,Retained
+NORVALINE (or VALINE),R-route,0.0123,Passed,0.1161,Passed,Keep,Retained
+C7 H15 Cl O7_7.299,R-route,0.0198,Passed,0.0326,Passed,Keep,Retained
+C2 H6 N O11 P3 S_7.339,R-route,0.0261,Passed,0.1727,Passed,Keep,Retained
+C4 H6 Cl N O9 S3_7.351,R-route,0.0088,Passed,0.2511,Passed,Keep,Retained
+C6 H8 Cl3 N O5 P2_7.353,R-route,0.0063,Passed,0.2142,Passed,Keep,Retained
+C9 H13 Cl N8 O5_7.364,R-route,0.0128,Passed,0.1006,Passed,Keep,Retained
+C H Cl3 N O2 P3_7.411,R-route,0.0313,Passed,0.1494,Passed,Keep,Retained
+260.82292_7.412,R-route,0.0252,Passed,0.1615,Passed,Keep,Retained
+C9 H3 Cl4 N3 O3_7.458,R-route,0.0056,Passed,0.123,Passed,Keep,Retained
+"2,3,4-Trihydroxy-3-methylbutyl dihydrogen phosphate_7.47",R-route,0.0,Passed,0.2541,Passed,Keep,Retained
+135.90153_7.475,R-route,0.0032,Passed,0.1001,Passed,Keep,Retained
+Glucoheptonic Acid_7.477,R-route,0.0007,Passed,0.1582,Passed,Keep,Retained
+C6 H8 O4_7.478,R-route,0.0095,Passed,0.025,Passed,Keep,Retained
+C5 H8 O4_7.479,R-route,0.0134,Passed,0.0173,Passed,Keep,Retained
+C6 H10 O5_7.479,R-route,0.0109,Passed,0.027,Passed,Keep,Retained
+GALACTOSE (Peak 2) (or GULOSE)_7.479,R-route,0.0002,Passed,0.0703,Passed,Keep,Retained
+102.03127_7.482,R-route,0.0227,Passed,0.0608,Passed,Keep,Retained
+C2 H5 N9 O4_7.487,R-route,0.008,Passed,0.1556,Passed,Keep,Retained
+C3 H4 O2_7.487,R-route,0.0096,Passed,0.0285,Passed,Keep,Retained
+C12 H16 Cl2 N8 O3 P2_7.489,R-route,0.0155,Passed,0.2566,Passed,Keep,Retained
+C5 H2 N10 O_7.489,R-route,0.0009,Passed,0.1791,Passed,Keep,Retained
+C7 H6 Cl N7 O_7.49,R-route,0.0096,Passed,0.1073,Passed,Keep,Retained
+TYROSINE,R-route,0.0028,Passed,0.1749,Passed,Keep,Retained
+C10 H24 N3 O9 P_7.491,R-route,0.0005,Passed,0.2291,Passed,Keep,Retained
+C H3 Cl O2_7.495,R-route,0.0015,Passed,0.2815,Passed,Keep,Retained
+C7 H19 N10 P_7.523,R-route,0.0298,Passed,0.0905,Passed,Keep,Retained
+C7 H14 Cl N O2_7.525,R-route,0.0098,Passed,0.1184,Passed,Keep,Retained
+C3 H5 N8 P S3_7.559,R-route,0.0091,Passed,0.1591,Passed,Keep,Retained
+C7 H14 Cl N O3_7.568,R-route,0.0182,Passed,0.0802,Passed,Keep,Retained
+2-AMINOISOBUTYRATE,R-route,0.0168,Passed,0.0674,Passed,Keep,Retained
+C5 H12 Cl N O2_7.628,R-route,0.0011,Passed,0.1776,Passed,Keep,Retained
+C4 H6 O5_7.63,R-route,0.0146,Passed,0.0519,Passed,Keep,Retained
+C3 H6 O4_7.665,R-route,0.0217,Passed,0.1333,Passed,Keep,Retained
+C5 H10 O5_7.668,R-route,0.0364,Passed,0.0488,Passed,Keep,Retained
+C6 H13 N6 P3 S_7.686,R-route,0.0371,Passed,0.2217,Passed,Keep,Retained
+C17 H19 Cl N2 P2_7.716,R-route,0.0216,Passed,0.0357,Passed,Keep,Retained
+394.14803_7.764,R-route,0.005,Passed,0.0803,Passed,Keep,Retained
+C6 H13 N O3_7.77,R-route,0.0011,Passed,0.0723,Passed,Keep,Retained
+C7 H16 Cl N O3_7.77,R-route,0.0008,Passed,0.1681,Passed,Keep,Retained
+C10 H28 Cl N8 O2 P_7.773,R-route,0.0205,Passed,0.0288,Passed,Keep,Retained
+C14 H25 Cl N4 O7_7.773,R-route,0.0108,Passed,0.0491,Passed,Keep,Retained
+C8 H8 N7 P_7.774,R-route,0.0041,Passed,0.0887,Passed,Keep,Retained
+C15 H38 Cl N9 O3 P2_7.789,R-route,0.0106,Passed,0.0562,Passed,Keep,Retained
+C8 H16 N2 O3_7.797,R-route,0.022,Passed,0.0271,Passed,Keep,Retained
+C8 H14 N2 O5_7.805,R-route,0.0593,Passed,0.0945,Passed,Keep,Retained
+C4 H7 Cl N10 O_7.821,R-route,0.0261,Passed,0.2414,Passed,Keep,Retained
+CREATINE,R-route,0.001,Passed,0.1709,Passed,Keep,Retained
+C7 H19 Cl N8 O S_7.825,R-route,0.0053,Passed,0.1101,Passed,Keep,Retained
+C11 H26 Cl N2 O6 P S_7.825,R-route,0.0301,Passed,0.1031,Passed,Keep,Retained
+D-lysopine_7.833,R-route,0.0253,Passed,0.0651,Passed,Keep,Retained
+5-Nitrilonorvaline_7.834,R-route,0.0245,Passed,0.0546,Passed,Keep,Retained
+C20 H52 Cl N9 O11 P2_7.834,R-route,0.0509,Passed,0.2566,Passed,Keep,Retained
+C2 H7 N O2 S2_7.842,R-route,0.0414,Passed,0.0273,Passed,Keep,Retained
+N-METHYLGLUTAMATE,R-route,0.0182,Passed,0.113,Passed,Keep,Retained
+C10 H17 Cl N2 O4_7.895,R-route,0.0072,Passed,0.1428,Passed,Keep,Retained
+C11 H16 N4 O4_7.899,R-route,0.0106,Passed,0.0984,Passed,Keep,Retained
+C10 H16 N2 O4_7.899,R-route,0.0057,Passed,0.1272,Passed,Keep,Retained
+C4 H8 Cl N3 O_7.906,R-route,0.0022,Passed,0.1829,Passed,Keep,Retained
+C12 H22 S4_7.915,R-route,0.0248,Passed,0.0478,Passed,Keep,Retained
+C7 H14 N2 O3_7.916,R-route,0.0087,Passed,0.1212,Passed,Keep,Retained
+C3 H7 N5 O4_7.916,R-route,0.0023,Passed,0.1855,Passed,Keep,Retained
+C7 H14 N2 O4_7.918,R-route,0.1667,Passed,0.0419,Passed,Keep,Retained
+C4 H9 N5 O S_7.918,R-route,0.0012,Passed,0.2075,Passed,Keep,Retained
+C5 H4 O3_7.923,R-route,0.023,Passed,0.144,Passed,Keep,Retained
+C15 H30 Cl2 N9 O3 P S_7.924,R-route,0.0356,Passed,0.207,Passed,Keep,Retained
+Citric acid (confident)_7.925,R-route,0.0128,Passed,0.1982,Passed,Keep,Retained
+C13 H16 Cl N3 S_7.927,R-route,0.0942,Passed,0.1254,Passed,Keep,Retained
+C14 H8 N10 O4_7.927,R-route,0.0062,Passed,0.1412,Passed,Keep,Retained
+C12 H25 Cl O7 P2_7.93,R-route,0.0019,Passed,0.1797,Passed,Keep,Retained
+C7 H17 P3 S2_7.931,R-route,0.0396,Passed,0.0878,Passed,Keep,Retained
+TRANS-4-HYDROXY-L-PROLINE,R-route,0.0202,Passed,0.1408,Passed,Keep,Retained
+Demethylphosphinothricin_7.94,R-route,0.0128,Passed,0.1362,Passed,Keep,Retained
+C H3 Cl O2_7.946,R-route,0.001,Passed,0.0685,Passed,Keep,Retained
+C7 H7 N7 O7_7.969,R-route,0.0344,Passed,0.1014,Passed,Keep,Retained
+C8 H12 N O10 P S_7.99,R-route,0.0512,Passed,0.1361,Passed,Keep,Retained
+C4 H15 Cl N6 O6_7.997,R-route,0.0148,Passed,0.125,Passed,Keep,Retained
+135.90154_7.997,R-route,0.0059,Passed,0.2485,Passed,Keep,Retained
+96.98323_8,R-route,0.0061,Passed,0.1378,Passed,Keep,Retained
+C3 H7 N O5 S3_8.011,R-route,0.021,Passed,0.1082,Passed,Keep,Retained
+C8 H10 O3 P2 S2_8.018,R-route,0.0019,Passed,0.1646,Passed,Keep,Retained
+C4 H6 O7 S_8.034,R-route,0.0304,Passed,0.0599,Passed,Keep,Retained
+C12 H18 Cl2 N2 O11_8.054,R-route,0.0247,Passed,0.0897,Passed,Keep,Retained
+C7 H18 N9 O5 P_8.061,R-route,0.1025,Passed,0.1125,Passed,Keep,Retained
+C9 H11 N O6 S_8.086,R-route,0.0053,Passed,0.0957,Passed,Keep,Retained
+C12 H25 Cl O7 P2_8.086,R-route,0.0016,Passed,0.1548,Passed,Keep,Retained
+C10 H20 N4 O12_8.099,R-route,0.0207,Passed,0.0496,Passed,Keep,Retained
+C10 H15 Cl N8 O5_8.187,R-route,0.0235,Passed,0.1193,Passed,Keep,Retained
+C5 H6 N4 O5_8.23,R-route,0.0092,Passed,0.1075,Passed,Keep,Retained
+C6 H11 N O3 S_8.237,R-route,0.1984,Passed,0.0976,Passed,Keep,Retained
+C8 H11 N O2 S2_8.304,R-route,0.0561,Passed,0.1835,Passed,Keep,Retained
+C12 H27 Cl O7 P2_8.312,R-route,0.0081,Passed,0.0948,Passed,Keep,Retained
+C12 H27 N2 O8 P S_8.315,R-route,0.0559,Passed,0.0942,Passed,Keep,Retained
+C12 H19 Cl O3 S_8.331,R-route,0.0062,Passed,0.1095,Passed,Keep,Retained
+C8 H18 O8_8.332,R-route,0.0274,Passed,0.0934,Passed,Keep,Retained
+C8 H14 N2 O5_8.333,R-route,0.0052,Passed,0.175,Passed,Keep,Retained
+C12 H25 Cl O7 P2_8.399,R-route,0.002,Passed,0.1652,Passed,Keep,Retained
+C3 H7 N O5 S2_8.406,R-route,0.0081,Passed,0.1529,Passed,Keep,Retained
+C13 H26 O9 P2_8.408,R-route,0.0092,Passed,0.1906,Passed,Keep,Retained
+C7 H2 Cl N O3_8.413,R-route,0.0077,Passed,0.1558,Passed,Keep,Retained
+C11 H27 N5 O9 P2 S_8.418,R-route,0.0049,Passed,0.1847,Passed,Keep,Retained
+C7 H21 N3 O4 P2 S_8.423,R-route,0.0498,Passed,0.0734,Passed,Keep,Retained
+C22 H27 N8 O4 P3 S_8.428,R-route,0.0875,Passed,0.1028,Passed,Keep,Retained
+252.88377_8.449,R-route,0.0578,Passed,0.1374,Passed,Keep,Retained
+C12 H20 N4 O11 P2 S2_8.453,R-route,0.0113,Passed,0.1593,Passed,Keep,Retained
+1750.16196_8.455,R-route,0.0336,Passed,0.1403,Passed,Keep,Retained
+C5 H5 N O8 S2_8.456,R-route,0.0163,Passed,0.1641,Passed,Keep,Retained
+TAURINE,R-route,0.0001,Passed,0.2136,Passed,Keep,Retained
+C13 H36 N8 O16 P2 S4_8.457,R-route,0.014,Passed,0.1546,Passed,Keep,Retained
+Bisphenol S_8.458,R-route,0.0007,Passed,0.2134,Passed,Keep,Retained
+C7 H23 N10 O4 P3 S3_8.459,R-route,0.0039,Passed,0.1812,Passed,Keep,Retained
+C10 H29 N9 O10 P2 S4_8.459,R-route,0.0105,Passed,0.1532,Passed,Keep,Retained
+C5 H5 Cl O13 S_8.459,R-route,0.047,Passed,0.1046,Passed,Keep,Retained
+C6 H Cl2 N O2 P2_8.463,R-route,0.0125,Passed,0.2193,Passed,Keep,Retained
+80.96459_8.464,R-route,0.0088,Passed,0.1565,Passed,Keep,Retained
+C26 H42 N3 O18 P S5_8.467,R-route,0.024,Passed,0.1549,Passed,Keep,Retained
+C7 H19 N7 O P2 S3_8.469,R-route,0.0205,Passed,0.1364,Passed,Keep,Retained
+C7 H2 Cl N O4 P2_8.469,R-route,0.0183,Passed,0.1739,Passed,Keep,Retained
+C4 H13 N6 P S3_8.47,R-route,0.0038,Passed,0.1997,Passed,Keep,Retained
+METHIONINE SULFONE,R-route,0.039,Passed,0.1068,Passed,Keep,Retained
+C7 H2 Cl N O3_8.52,R-route,0.0054,Passed,0.1714,Passed,Keep,Retained
+AMINOADIPATE,R-route,0.0076,Passed,0.0632,Passed,Keep,Retained
+C5 H10 Cl N O3_8.656,R-route,0.0051,Passed,0.0738,Passed,Keep,Retained
+CIS-4-HYDROXY-D-PROLINE,R-route,0.0017,Passed,0.078,Passed,Keep,Retained
+C6 H6 Cl N7 O S_8.666,R-route,0.0124,Passed,0.1311,Passed,Keep,Retained
+C8 H11 N O3 S_8.668,R-route,0.0011,Passed,0.2025,Passed,Keep,Retained
+C15 H17 N6 O3 P S2_8.668,R-route,0.0837,Passed,0.1141,Passed,Keep,Retained
+258.82611_8.689,R-route,0.0025,Passed,0.0933,Passed,Keep,Retained
+C H Cl3 N O2 P3_8.701,R-route,0.0024,Passed,0.1023,Passed,Keep,Retained
+260.82304_8.763,R-route,0.0037,Passed,0.0765,Passed,Keep,Retained
+5-Nitrilonorvaline (peak 2)_8.769,R-route,0.0256,Passed,0.0438,Passed,Keep,Retained
+C22 H32 O12 P2_8.782,R-route,0.0094,Passed,0.151,Passed,Keep,Retained
+C15 H32 Cl N4 O9 P3_8.784,R-route,0.006,Passed,0.1606,Passed,Keep,Retained
+MYOINOSITOL,R-route,0.0008,Passed,0.1247,Passed,Keep,Retained
+C9 H13 Cl N O P_8.793,R-route,0.0038,Passed,0.1276,Passed,Keep,Retained
+Glucoheptonic Acid_8.798,R-route,0.0005,Passed,0.1803,Passed,Keep,Retained
+C6 H10 N3 O4 P_8.806,R-route,0.0128,Passed,0.1048,Passed,Keep,Retained
+C7 H14 N2 O3_8.863,R-route,0.0069,Passed,0.1294,Passed,Keep,Retained
+C5 H13 N10 O2 P_8.872,R-route,0.0575,Passed,0.1549,Passed,Keep,Retained
+C8 H N6 O3 P_8.877,R-route,0.0197,Passed,0.1049,Passed,Keep,Retained
+C2 H4 Cl N7 O_8.885,R-route,0.0122,Passed,0.1296,Passed,Keep,Retained
+C3 H8 Br N3 O S2_8.887,R-route,0.0075,Passed,0.1676,Passed,Keep,Retained
+THREONINE,R-route,0.0007,Passed,0.2049,Passed,Keep,Retained
+C11 H23 P3_8.916,R-route,0.0183,Passed,0.1403,Passed,Keep,Retained
+C15 H33 N O8 P2_8.94,R-route,0.1082,Passed,0.0459,Passed,Keep,Retained
+C3 H4 Cl N7 O2_8.959,R-route,0.0052,Passed,0.172,Passed,Keep,Retained
+C11 H16 N4 O4_8.982,R-route,0.0109,Passed,0.1479,Passed,Keep,Retained
+760.79555_8.993,R-route,0.0471,Passed,0.1056,Passed,Keep,Retained
+147.05181_8.998,R-route,0.0148,Passed,0.14,Passed,Keep,Retained
+C9 H6 N10 O2 P2_9,R-route,0.0099,Passed,0.1432,Passed,Keep,Retained
+C8 H21 N6 P3_9.001,R-route,0.0152,Passed,0.137,Passed,Keep,Retained
+C3 H12 N10 O8_9.001,R-route,0.0021,Passed,0.1997,Passed,Keep,Retained
+C2 H3 Cl2 N7 O P2_9.002,R-route,0.0092,Passed,0.1776,Passed,Keep,Retained
+GAMMA-AMINOBUTYRATE,R-route,0.001,Passed,0.2103,Passed,Keep,Retained
+C10 H7 N P2 S_9.003,R-route,0.01,Passed,0.1822,Passed,Keep,Retained
+GLUTAMATE,R-route,0.0001,Passed,0.2078,Passed,Keep,Retained
+C9 H15 N4 O8 P_9.003,R-route,0.0079,Passed,0.1697,Passed,Keep,Retained
+113.94429_9.004,R-route,0.0171,Passed,0.0213,Passed,Keep,Retained
+C3 H3 N7 O3 P2_9.004,R-route,0.0099,Passed,0.1757,Passed,Keep,Retained
+C6 H8 O11 S_9.004,R-route,0.0062,Passed,0.1819,Passed,Keep,Retained
+C4 H5 N7 O4_9.007,R-route,0.0179,Passed,0.1193,Passed,Keep,Retained
+C8 H Cl N3 O2 P_9.022,R-route,0.0049,Passed,0.1853,Passed,Keep,Retained
+C5 H11 N3 O11 S_9.025,R-route,0.0049,Passed,0.1728,Passed,Keep,Retained
+C3 H6 N7 O6 P_9.027,R-route,0.0416,Passed,0.1087,Passed,Keep,Retained
+C3 H4 Cl N7 O2_9.029,R-route,0.004,Passed,0.1782,Passed,Keep,Retained
+C21 H37 N7 O12 P2 S_9.032,R-route,0.1767,Passed,0.0748,Passed,Keep,Retained
+C23 H33 N5 O17_9.033,R-route,0.0085,Passed,0.1578,Passed,Keep,Retained
+C4 H9 N O3 S_9.034,R-route,0.0137,Passed,0.1003,Passed,Keep,Retained
+C22 H32 O12 P2_9.045,R-route,0.0095,Passed,0.1346,Passed,Keep,Retained
+C5 H12 N O8 P_9.059,R-route,0.0294,Passed,0.1423,Passed,Keep,Retained
+C16 H26 Cl N8 O7 P S_9.06,R-route,0.0093,Passed,0.1667,Passed,Keep,Retained
+C10 H24 O4 P2 S2_9.064,R-route,0.0286,Passed,0.0891,Passed,Keep,Retained
+C19 H27 O16 P_9.066,R-route,0.0347,Passed,0.2174,Passed,Keep,Retained
+C6 H16 N4 O9_9.078,R-route,0.0191,Passed,0.1156,Passed,Keep,Retained
+C7 H14 N2 O6 S_9.081,R-route,0.0148,Passed,0.1144,Passed,Keep,Retained
+C9 H25 N3 O4 P2_9.094,R-route,0.0626,Passed,0.0752,Passed,Keep,Retained
+HOMOSERINE,R-route,0.0001,Passed,0.2123,Passed,Keep,Retained
+C H2 Cl N7 P2_9.1,R-route,0.0112,Passed,0.1828,Passed,Keep,Retained
+C9 H23 N3 O4 P2_9.105,R-route,0.0293,Passed,0.0759,Passed,Keep,Retained
+C6 H12 N8 O4_9.106,R-route,0.0185,Passed,0.1145,Passed,Keep,Retained
+C3 H5 N7 O3_9.107,R-route,0.0093,Passed,0.1397,Passed,Keep,Retained
+C3 H3 Cl N O8 P_9.108,R-route,0.0123,Passed,0.1412,Passed,Keep,Retained
+C3 H5 Cl N10 O7_9.108,R-route,0.0149,Passed,0.114,Passed,Keep,Retained
+C5 H10 O8 P2_9.109,R-route,0.0079,Passed,0.1449,Passed,Keep,Retained
+C2 H4 Cl N7 O_9.111,R-route,0.0081,Passed,0.1326,Passed,Keep,Retained
+C7 H14 N2 O4_9.112,R-route,0.0184,Passed,0.1118,Passed,Keep,Retained
+C3 H12 N5 O7 P S_9.114,R-route,0.0085,Passed,0.1319,Passed,Keep,Retained
+C5 H5 Cl2 N O4 S_9.115,R-route,0.0066,Passed,0.1792,Passed,Keep,Retained
+C4 H12 N O7 P_9.12,R-route,0.1324,Passed,0.1208,Passed,Keep,Retained
+C10 H16 N2 O4_9.138,R-route,0.0081,Passed,0.1473,Passed,Keep,Retained
+C8 H Cl N3 O2 P_9.145,R-route,0.0094,Passed,0.2412,Passed,Keep,Retained
+C8 H16 N2 O4_9.155,R-route,0.07,Passed,0.0671,Passed,Keep,Retained
+C7 H12 N2 O5_9.157,R-route,0.0088,Passed,0.0924,Passed,Keep,Retained
+C5 H11 N O3_9.161,R-route,0.0293,Passed,0.0874,Passed,Keep,Retained
+258.82613_9.287,R-route,0.001,Passed,0.0726,Passed,Keep,Retained
+C H Cl3 N O2 P3_9.29,R-route,0.0018,Passed,0.0919,Passed,Keep,Retained
+C6 H8 N2 O4_9.291,R-route,0.0302,Passed,0.1515,Passed,Keep,Retained
+C H4 Cl2 N3 O2 P3 S2_9.301,R-route,0.1486,Passed,0.0895,Passed,Keep,Retained
+318.82939_9.303,R-route,0.1115,Passed,0.1222,Passed,Keep,Retained
+C9 H15 N3 O2 S_9.31,R-route,0.0232,Passed,0.1054,Passed,Keep,Retained
+C5 H6 N2 S_9.315,R-route,0.0192,Passed,0.125,Passed,Keep,Retained
+C5 H14 N O6 P_9.346,R-route,0.0059,Passed,0.1787,Passed,Keep,Retained
+METHIONINE SULFOXIDE,R-route,0.0034,Passed,0.1861,Passed,Keep,Retained
+C8 H19 N O5_9.358,R-route,0.1878,Passed,0.0479,Passed,Keep,Retained
+245.10257_9.378,R-route,0.0213,Passed,0.1165,Passed,Keep,Retained
+C5 H8 N2 O3 S_9.388,R-route,0.0456,Passed,0.0928,Passed,Keep,Retained
+C2 H4 Cl2 N8 P2_9.388,R-route,0.0071,Passed,0.166,Passed,Keep,Retained
+ASPARTATE,R-route,0.0019,Passed,0.216,Passed,Keep,Retained
+C7 H14 N O8 P3_9.416,R-route,0.0212,Passed,0.1475,Passed,Keep,Retained
+C3 H5 Cl N8 O_9.439,R-route,0.0028,Passed,0.2028,Passed,Keep,Retained
+C5 H11 Cl N2 O3_9.444,R-route,0.0013,Passed,0.2187,Passed,Keep,Retained
+146.06781_9.449,R-route,0.0004,Passed,0.208,Passed,Keep,Retained
+GLUTAMINE,R-route,0.0001,Passed,0.2089,Passed,Keep,Retained
+pyroglutamine_9.45,R-route,0.0006,Passed,0.1228,Passed,Keep,Retained
+"(3R,4R)-4-(3,4-Dihydroxybenzyl)-3-(3-hydroxybenzyl)dihydro-2(3H)-furanone_9.45",R-route,0.0016,Passed,0.2065,Passed,Keep,Retained
+C13 H22 N10 O5 P2 S_9.45,R-route,0.0045,Passed,0.2139,Passed,Keep,Retained
+C7 H17 N2 O6 P S2_9.45,R-route,0.005,Passed,0.1815,Passed,Keep,Retained
+147.06558_9.451,R-route,0.0029,Passed,0.1825,Passed,Keep,Retained
+C6 H19 N8 O4 P3 S_9.452,R-route,0.0076,Passed,0.1467,Passed,Keep,Retained
+C6 H16 N10 O4_9.452,R-route,0.0004,Passed,0.2082,Passed,Keep,Retained
+C5 H6 N2 O2_9.454,R-route,0.007,Passed,0.1653,Passed,Keep,Retained
+C4 H10 N2 O_9.454,R-route,0.0115,Passed,0.1325,Passed,Keep,Retained
+C5 H13 N2 O7 P_9.46,R-route,0.0163,Passed,0.107,Passed,Keep,Retained
+C5 H12 N6 O P2 S_9.463,R-route,0.0457,Passed,0.0955,Passed,Keep,Retained
+Norophthalmic acid_9.468,R-route,0.0009,Passed,0.2126,Passed,Keep,Retained
+C5 H17 N2 O P3_9.469,R-route,0.0038,Passed,0.1702,Passed,Keep,Retained
+C13 H14 Cl N6 P3_9.473,R-route,0.0036,Passed,0.2391,Passed,Keep,Retained
+C14 H21 N P2 S_9.474,R-route,0.0161,Passed,0.1191,Passed,Keep,Retained
+C22 H11 N O9_9.478,R-route,0.0094,Passed,0.1615,Passed,Keep,Retained
+C4 H8 N5 O11 P_9.499,R-route,0.0115,Passed,0.151,Passed,Keep,Retained
+C3 H8 N6 O P2_9.501,R-route,0.0084,Passed,0.1535,Passed,Keep,Retained
+C7 H15 N3 O3_9.511,R-route,0.0158,Passed,0.1233,Passed,Keep,Retained
+C6 H5 Cl N2 O4 S_9.516,R-route,0.0045,Passed,0.2324,Passed,Keep,Retained
+C2 H4 Cl2 N8 P2_9.545,R-route,0.0055,Passed,0.1753,Passed,Keep,Retained
+C8 H14 N2 O6_9.571,R-route,0.0156,Passed,0.0464,Passed,Keep,Retained
+258.8261_9.588,R-route,0.0105,Passed,0.0316,Passed,Keep,Retained
+GUANIDINOSUCCINATE,R-route,0.0253,Passed,0.0743,Passed,Keep,Retained
+GUANIDINOACETATE,R-route,0.0239,Passed,0.0251,Passed,Keep,Retained
+C5 H11 N O4_9.624,R-route,0.0118,Passed,0.1129,Passed,Keep,Retained
+C6 H20 N5 P3 S_9.634,R-route,0.0046,Passed,0.1554,Passed,Keep,Retained
+220.96171_9.67,R-route,0.0087,Passed,0.157,Passed,Keep,Retained
+C4 H15 N2 O P3_9.677,R-route,0.0152,Passed,0.1245,Passed,Keep,Retained
+210.93304_9.686,R-route,0.0635,Passed,0.1377,Passed,Keep,Retained
+C7 H19 N4 O4 P S_9.69,R-route,0.0309,Passed,0.0857,Passed,Keep,Retained
+C3 H11 N6 O7 P S_9.69,R-route,0.0079,Passed,0.1177,Passed,Keep,Retained
+C2 H3 Cl N8 O_9.691,R-route,0.0079,Passed,0.1303,Passed,Keep,Retained
+C4 H6 N2 O2_9.693,R-route,0.0018,Passed,0.1838,Passed,Keep,Retained
+C4 H5 N O3_9.695,R-route,0.0043,Passed,0.157,Passed,Keep,Retained
+C4 H4 N2 O2_9.696,R-route,0.0208,Passed,0.0866,Passed,Keep,Retained
+ASPARAGINE,R-route,0.0005,Passed,0.2021,Passed,Keep,Retained
+C4 H9 Cl N2 O3_9.699,R-route,0.0042,Passed,0.1556,Passed,Keep,Retained
+C4 H11 N2 O7 P_9.707,R-route,0.1165,Passed,0.0954,Passed,Keep,Retained
+C7 H9 Cl2 P S2_9.709,R-route,0.0894,Passed,0.1741,Passed,Keep,Retained
+C8 H16 N4 O6_9.713,R-route,0.0354,Passed,0.0653,Passed,Keep,Retained
+C7 H22 N5 O P3_9.731,R-route,0.0227,Passed,0.0872,Passed,Keep,Retained
+C7 H14 N7 P S_9.731,R-route,0.0138,Passed,0.1121,Passed,Keep,Retained
+133.05649_9.739,R-route,0.003,Passed,0.176,Passed,Keep,Retained
+SERINE,R-route,0.0001,Passed,0.2072,Passed,Keep,Retained
+C8 H9 N O8 S_9.745,R-route,0.0091,Passed,0.134,Passed,Keep,Retained
+C3 H10 N O7 P_9.745,R-route,0.1998,Passed,0.0576,Passed,Keep,Retained
+C3 H10 Cl N2 O10 P_9.747,R-route,0.0091,Passed,0.1586,Passed,Keep,Retained
+C4 H8 N8 O4_9.748,R-route,0.0096,Passed,0.126,Passed,Keep,Retained
+C2 H3 N7 O3_9.748,R-route,0.0077,Passed,0.1449,Passed,Keep,Retained
+194.93802_9.751,R-route,0.0043,Passed,0.1841,Passed,Keep,Retained
+C H N7 O2 P2_9.752,R-route,0.01,Passed,0.1503,Passed,Keep,Retained
+C5 H4 N4 O4 P2_9.754,R-route,0.0074,Passed,0.1426,Passed,Keep,Retained
+C H2 Cl N7 O_9.759,R-route,0.0086,Passed,0.1331,Passed,Keep,Retained
+C2 H3 N O6 P2 S_9.77,R-route,0.0047,Passed,0.1882,Passed,Keep,Retained
+C6 H13 N O4_9.777,R-route,0.0303,Passed,0.0797,Passed,Keep,Retained
+C12 H23 P3_9.922,R-route,0.0202,Passed,0.1227,Passed,Keep,Retained
+C9 H16 N2 O6_9.938,R-route,0.0618,Passed,0.0835,Passed,Keep,Retained
+C4 H8 Cl N9 O_9.938,R-route,0.0062,Passed,0.1745,Passed,Keep,Retained
+C6 H20 N3 O P3_9.938,R-route,0.0093,Passed,0.1623,Passed,Keep,Retained
+CITRULLINE,R-route,0.0004,Passed,0.2072,Passed,Keep,Retained
+Ornithine_9.939,R-route,0.0006,Passed,0.2068,Passed,Keep,Retained
+C11 H27 Cl N4 O4 P2 S2_9.939,R-route,0.0101,Passed,0.1683,Passed,Keep,Retained
+C13 H26 N4 O7_9.94,R-route,0.0037,Passed,0.1863,Passed,Keep,Retained
+C5 H10 N9 O2 P3_9.942,R-route,0.013,Passed,0.1558,Passed,Keep,Retained
+C14 H24 N6 O4 S_9.942,R-route,0.0148,Passed,0.1355,Passed,Keep,Retained
+C6 H16 N3 O7 P_9.943,R-route,0.0375,Passed,0.1048,Passed,Keep,Retained
+C6 H14 Cl N3 O3_9.946,R-route,0.0016,Passed,0.1987,Passed,Keep,Retained
+C H Cl3 N O2 P3_9.982,R-route,0.0029,Passed,0.0611,Passed,Keep,Retained
+C8 H15 N O7_9.982,R-route,0.0184,Passed,0.1183,Passed,Keep,Retained
+C6 H12 N2 O4_9.984,R-route,0.0242,Passed,0.0987,Passed,Keep,Retained
+113.94438_10.04,R-route,0.0308,Passed,0.0815,Passed,Keep,Retained
+C H4 Cl2 N3 O2 P3 S2_10.048,R-route,0.0363,Passed,0.0492,Passed,Keep,Retained
+C10 H25 N O5 P2_10.053,R-route,0.0439,Passed,0.0453,Passed,Keep,Retained
+C2 H Cl N5 P3 S3_10.088,R-route,0.075,Passed,0.0458,Passed,Keep,Retained
+188.86773_10.097,R-route,0.1081,Passed,0.2377,Passed,Keep,Retained
+C10 H16 Cl N3 O5_10.112,R-route,0.0061,Passed,0.1852,Passed,Keep,Retained
+C7 H18 N O6 P_10.115,R-route,0.0073,Passed,0.1402,Passed,Keep,Retained
+Flumazenil_10.118,R-route,0.001,Passed,0.1974,Passed,Keep,Retained
+C8 H20 N7 O P3 S_10.119,R-route,0.1331,Passed,0.217,Passed,Keep,Retained
+C8 H4 Cl N4 O6 P3 S3_10.135,R-route,0.0123,Passed,0.1262,Passed,Keep,Retained
+C8 H20 N7 O4 P3_10.14,R-route,0.013,Passed,0.0941,Passed,Keep,Retained
+C7 H14 O8_10.144,R-route,0.1554,Passed,0.124,Passed,Keep,Retained
+C6 H14 O6_10.145,R-route,0.044,Passed,0.1968,Passed,Keep,Retained
+C4 H4 Cl N2 O3 P3_10.148,R-route,0.0093,Passed,0.1035,Passed,Keep,Retained
+1511.51004_10.15,R-route,0.0099,Passed,0.1129,Passed,Keep,Retained
+103.96394_10.151,R-route,0.0304,Passed,0.1336,Passed,Keep,Retained
+C6 H2 O12 P2_10.154,R-route,0.1999,Passed,0.0851,Passed,Keep,Retained
+C11 H19 N7 O6 P2 S_10.154,R-route,0.0519,Passed,0.0821,Passed,Keep,Retained
+C H3 N4 O9 P3 S_10.155,R-route,0.1049,Passed,0.0938,Passed,Keep,Retained
+C H3 N2 O17 P3_10.158,R-route,0.0526,Passed,0.0702,Passed,Keep,Retained
+C2 H2 Cl N6 O2 P S_10.16,R-route,0.013,Passed,0.1209,Passed,Keep,Retained
+C3 H7 Cl N2 O10 P2 S2_10.162,R-route,0.01,Passed,0.1139,Passed,Keep,Retained
+C5 H6 Cl O8 P S2_10.162,R-route,0.0074,Passed,0.1292,Passed,Keep,Retained
+411.85214_10.164,R-route,0.0315,Passed,0.1901,Passed,Keep,Retained
+C5 H4 Cl N2 O15 P3_10.165,R-route,0.0096,Passed,0.1325,Passed,Keep,Retained
+706.78513_10.166,R-route,0.0084,Passed,0.1212,Passed,Keep,Retained
+1035.57827_10.166,R-route,0.0049,Passed,0.2023,Passed,Keep,Retained
+889.6888_10.168,R-route,0.028,Passed,0.215,Passed,Keep,Retained
+1889.50979_10.168,R-route,0.0114,Passed,0.1518,Passed,Keep,Retained
+1799.44406_10.169,R-route,0.0138,Passed,0.1145,Passed,Keep,Retained
+C51 H104 N3 O5 P S2_10.175,R-route,0.0118,Passed,0.2188,Passed,Keep,Retained
+714.76851_10.178,R-route,0.0177,Passed,0.182,Passed,Keep,Retained
+C2 H5 N2 O2 P3 S_10.178,R-route,0.0157,Passed,0.0954,Passed,Keep,Retained
+679.77708_10.179,R-route,0.0108,Passed,0.1561,Passed,Keep,Retained
+1701.50584_10.181,R-route,0.0103,Passed,0.1178,Passed,Keep,Retained
+1935.43191_10.181,R-route,0.0118,Passed,0.1632,Passed,Keep,Retained
+1820.51303_10.183,R-route,0.008,Passed,0.1236,Passed,Keep,Retained
+899.72193_10.184,R-route,0.0094,Passed,0.1501,Passed,Keep,Retained
+1579.49605_10.184,R-route,0.0022,Passed,0.1819,Passed,Keep,Retained
+831.7294_10.184,R-route,0.0138,Passed,0.2179,Passed,Keep,Retained
+601.75088_10.185,R-route,0.0263,Passed,0.1057,Passed,Keep,Retained
+967.71603_10.185,R-route,0.01,Passed,0.1633,Passed,Keep,Retained
+C22 H11 O17 P3 S5_10.185,R-route,0.0019,Passed,0.1834,Passed,Keep,Retained
+C3 H2 Cl N2 O14 P3 S_10.186,R-route,0.0127,Passed,0.122,Passed,Keep,Retained
+858.74137_10.186,R-route,0.0103,Passed,0.1223,Passed,Keep,Retained
+C6 H Cl O8 P2_10.187,R-route,0.0105,Passed,0.13,Passed,Keep,Retained
+669.73997_10.188,R-route,0.0122,Passed,0.119,Passed,Keep,Retained
+1919.45684_10.188,R-route,0.0079,Passed,0.1312,Passed,Keep,Retained
+1227.66414_10.188,R-route,0.0119,Passed,0.1293,Passed,Keep,Retained
+1883.4165_10.188,R-route,0.008,Passed,0.1365,Passed,Keep,Retained
+1789.56289_10.188,R-route,0.0037,Passed,0.1888,Passed,Keep,Retained
+816.75551_10.188,R-route,0.0068,Passed,0.1476,Passed,Keep,Retained
+755.75414_10.188,R-route,0.0108,Passed,0.1372,Passed,Keep,Retained
+1427.5394_10.188,R-route,0.0087,Passed,0.1397,Passed,Keep,Retained
+797.73494_10.189,R-route,0.027,Passed,0.1622,Passed,Keep,Retained
+C10 H11 Cl2 N2 O16 P3 S5_10.189,R-route,0.0082,Passed,0.2266,Passed,Keep,Retained
+C7 H2 O17 S5_10.189,R-route,0.0054,Passed,0.1581,Passed,Keep,Retained
+1715.48117_10.189,R-route,0.0026,Passed,0.178,Passed,Keep,Retained
+713.7697_10.19,R-route,0.0076,Passed,0.1536,Passed,Keep,Retained
+823.74176_10.19,R-route,0.0073,Passed,0.1552,Passed,Keep,Retained
+1971.47119_10.19,R-route,0.0077,Passed,0.1369,Passed,Keep,Retained
+1495.5267_10.19,R-route,0.0041,Passed,0.1657,Passed,Keep,Retained
+C4 H2 Cl N2 O10 P3_10.19,R-route,0.0028,Passed,0.1772,Passed,Keep,Retained
+865.72786_10.19,R-route,0.0176,Passed,0.1489,Passed,Keep,Retained
+C65 H101 O2 P_10.19,R-route,0.0078,Passed,0.1925,Passed,Keep,Retained
+1684.53656_10.19,R-route,0.0045,Passed,0.1593,Passed,Keep,Retained
+805.72194_10.19,R-route,0.0059,Passed,0.158,Passed,Keep,Retained
+C8 H5 N4 O11 P3 S5_10.19,R-route,0.0034,Passed,0.1707,Passed,Keep,Retained
+1851.45734_10.191,R-route,0.0034,Passed,0.1692,Passed,Keep,Retained
+873.71461_10.191,R-route,0.0059,Passed,0.1599,Passed,Keep,Retained
+C8 H2 Cl O13 P3_10.191,R-route,0.0016,Passed,0.1867,Passed,Keep,Retained
+C14 H2 Cl N6 O9 P3 S4_10.191,R-route,0.0026,Passed,0.1775,Passed,Keep,Retained
+C6 H2 O9 S2_10.191,R-route,0.001,Passed,0.2014,Passed,Keep,Retained
+959.72842_10.191,R-route,0.0072,Passed,0.1425,Passed,Keep,Retained
+1563.52204_10.191,R-route,0.0044,Passed,0.24,Passed,Keep,Retained
+C14 H5 N4 O15 P3 S5_10.191,R-route,0.0022,Passed,0.1827,Passed,Keep,Retained
+891.73447_10.191,R-route,0.0074,Passed,0.1512,Passed,Keep,Retained
+941.70825_10.192,R-route,0.0066,Passed,0.1574,Passed,Keep,Retained
+C12 H9 O6 P3 S5_10.192,R-route,0.001,Passed,0.1943,Passed,Keep,Retained
+747.76356_10.192,R-route,0.0048,Passed,0.1653,Passed,Keep,Retained
+1631.50988_10.192,R-route,0.0041,Passed,0.1708,Passed,Keep,Retained
+910.75586_10.192,R-route,0.0047,Passed,0.1642,Passed,Keep,Retained
+671.78581_10.192,R-route,0.0076,Passed,0.1415,Passed,Keep,Retained
+731.78914_10.192,R-route,0.0023,Passed,0.1769,Passed,Keep,Retained
+C23 H4 O18 P2 S5_10.193,R-route,0.0019,Passed,0.187,Passed,Keep,Retained
+C H4 N4 O2 P2 S_10.193,R-route,0.0011,Passed,0.1932,Passed,Keep,Retained
+781.76099_10.193,R-route,0.0044,Passed,0.2548,Passed,Keep,Retained
+C8 H5 N2 O4 P3 S2_10.193,R-route,0.0005,Passed,0.2015,Passed,Keep,Retained
+C10 H4 O18 P2 S3_10.193,R-route,0.0009,Passed,0.1963,Passed,Keep,Retained
+774.77536_10.193,R-route,0.0052,Passed,0.1561,Passed,Keep,Retained
+1549.54953_10.193,R-route,0.0055,Passed,0.1549,Passed,Keep,Retained
+129.9665_10.193,R-route,0.0085,Passed,0.2027,Passed,Keep,Retained
+1327.5987_10.193,R-route,0.0051,Passed,0.1586,Passed,Keep,Retained
+C22 H5 O16 P3 S2_10.194,R-route,0.0017,Passed,0.1891,Passed,Keep,Retained
+C25 H7 O16 P3 S5_10.194,R-route,0.0036,Passed,0.1669,Passed,Keep,Retained
+1699.50673_10.194,R-route,0.0041,Passed,0.1683,Passed,Keep,Retained
+808.27025_10.194,R-route,0.008,Passed,0.1412,Passed,Keep,Retained
+790.74889_10.194,R-route,0.011,Passed,0.1402,Passed,Keep,Retained
+1987.44601_10.194,R-route,0.0078,Passed,0.2274,Passed,Keep,Retained
+1957.49936_10.194,R-route,0.0062,Passed,0.1653,Passed,Keep,Retained
+1767.49554_10.194,R-route,0.0048,Passed,0.2375,Passed,Keep,Retained
+1479.55255_10.194,R-route,0.0029,Passed,0.179,Passed,Keep,Retained
+978.74959_10.194,R-route,0.0063,Passed,0.1684,Passed,Keep,Retained
+C16 H3 N2 O14 P S5_10.194,R-route,0.0009,Passed,0.1987,Passed,Keep,Retained
+857.74052_10.194,R-route,0.0021,Passed,0.1855,Passed,Keep,Retained
+739.77621_10.194,R-route,0.0032,Passed,0.1797,Passed,Keep,Retained
+C11 H4 N2 O6 P2 S3_10.194,R-route,0.0004,Passed,0.202,Passed,Keep,Retained
+1835.48337_10.194,R-route,0.0047,Passed,0.1721,Passed,Keep,Retained
+985.73602_10.194,R-route,0.0072,Passed,0.1458,Passed,Keep,Retained
+1685.53494_10.195,R-route,0.0057,Passed,0.1648,Passed,Keep,Retained
+C48 H106 N9 O P S3_10.195,R-route,0.0044,Passed,0.2163,Passed,Keep,Retained
+883.74772_10.195,R-route,0.0038,Passed,0.183,Passed,Keep,Retained
+849.75355_10.195,R-route,0.004,Passed,0.1764,Passed,Keep,Retained
+1411.56553_10.195,R-route,0.0009,Passed,0.1977,Passed,Keep,Retained
+748.76307_10.195,R-route,0.007,Passed,0.1668,Passed,Keep,Retained
+C58 H108 N O3 P S3_10.195,R-route,0.0067,Passed,0.2235,Passed,Keep,Retained
+1668.55254_10.195,R-route,0.0037,Passed,0.172,Passed,Keep,Retained
+C11 H9 N4 O16 P3 S5_10.195,R-route,0.0009,Passed,0.1975,Passed,Keep,Retained
+775.77262_10.195,R-route,0.0058,Passed,0.1512,Passed,Keep,Retained
+1615.53521_10.196,R-route,0.0026,Passed,0.1818,Passed,Keep,Retained
+1903.48309_10.196,R-route,0.005,Passed,0.1702,Passed,Keep,Retained
+1717.48159_10.196,R-route,0.0175,Passed,0.0967,Passed,Keep,Retained
+C51 H99 N9 O S2_10.196,R-route,0.0045,Passed,0.167,Passed,Keep,Retained
+894.78132_10.196,R-route,0.0038,Passed,0.2405,Passed,Keep,Retained
+1837.48257_10.196,R-route,0.0097,Passed,0.138,Passed,Keep,Retained
+925.72877_10.196,R-route,0.0028,Passed,0.1834,Passed,Keep,Retained
+1853.45974_10.196,R-route,0.005,Passed,0.2123,Passed,Keep,Retained
+C23 H59 N8 O18 P3 S_10.196,R-route,0.0032,Passed,0.2095,Passed,Keep,Retained
+C9 H5 N4 O8 P3 S3_10.196,R-route,0.0004,Passed,0.1979,Passed,Keep,Retained
+1747.42813_10.196,R-route,0.0058,Passed,0.1568,Passed,Keep,Retained
+697.79608_10.196,R-route,0.0025,Passed,0.1804,Passed,Keep,Retained
+1905.48142_10.197,R-route,0.0087,Passed,0.139,Passed,Keep,Retained
+663.79932_10.197,R-route,0.0046,Passed,0.1559,Passed,Keep,Retained
+807.76783_10.197,R-route,0.0027,Passed,0.1823,Passed,Keep,Retained
+740.77595_10.197,R-route,0.0076,Passed,0.1512,Passed,Keep,Retained
+C5 H5 N2 O5 P3_10.197,R-route,0.0002,Passed,0.2043,Passed,Keep,Retained
+1753.52046_10.197,R-route,0.0064,Passed,0.1653,Passed,Keep,Retained
+952.74156_10.197,R-route,0.0083,Passed,0.1412,Passed,Keep,Retained
+C15 H5 N8 O14 P3 S5_10.197,R-route,0.0009,Passed,0.1974,Passed,Keep,Retained
+1805.53539_10.197,R-route,0.0074,Passed,0.144,Passed,Keep,Retained
+1751.52079_10.197,R-route,0.0034,Passed,0.184,Passed,Keep,Retained
+1395.59206_10.197,R-route,0.003,Passed,0.1699,Passed,Keep,Retained
+1547.54817_10.198,R-route,0.001,Passed,0.1957,Passed,Keep,Retained
+1783.46988_10.198,R-route,0.0094,Passed,0.1446,Passed,Keep,Retained
+808.76775_10.198,R-route,0.0066,Passed,0.1476,Passed,Keep,Retained
+C77 H94 N8 O14 P2 S_10.198,R-route,0.0095,Passed,0.1192,Passed,Keep,Retained
+918.74147_10.198,R-route,0.0086,Passed,0.1431,Passed,Keep,Retained
+1463.57892_10.198,R-route,0.0023,Passed,0.1859,Passed,Keep,Retained
+C22 H9 N2 O18 P3 S5_10.199,R-route,0.0011,Passed,0.1946,Passed,Keep,Retained
+1548.5523_10.199,R-route,0.0049,Passed,0.1587,Passed,Keep,Retained
+1585.58845_10.199,R-route,0.0053,Passed,0.1635,Passed,Keep,Retained
+553.8276_10.199,R-route,0.0004,Passed,0.2031,Passed,Keep,Retained
+690.31102_10.199,R-route,0.003,Passed,0.2253,Passed,Keep,Retained
+1683.53279_10.199,R-route,0.0013,Passed,0.1923,Passed,Keep,Retained
+C86 H103 N6 O8 P3 S5_10.2,R-route,0.0037,Passed,0.2431,Passed,Keep,Retained
+1531.57423_10.2,R-route,0.0019,Passed,0.1913,Passed,Keep,Retained
+875.76049_10.2,R-route,0.0031,Passed,0.19,Passed,Keep,Retained
+926.72896_10.2,R-route,0.0067,Passed,0.1612,Passed,Keep,Retained
+1887.50813_10.2,R-route,0.004,Passed,0.2461,Passed,Keep,Retained
+1532.57747_10.2,R-route,0.0062,Passed,0.1783,Passed,Keep,Retained
+1819.50924_10.201,R-route,0.0021,Passed,0.1839,Passed,Keep,Retained
+C5 H3 O15 P_10.201,R-route,0.0002,Passed,0.2052,Passed,Keep,Retained
+655.81227_10.201,R-route,0.0043,Passed,0.1776,Passed,Keep,Retained
+833.77394_10.201,R-route,0.0026,Passed,0.183,Passed,Keep,Retained
+1599.56179_10.201,R-route,0.0021,Passed,0.1944,Passed,Keep,Retained
+1464.58161_10.201,R-route,0.0075,Passed,0.2023,Passed,Keep,Retained
+842.76678_10.202,R-route,0.0053,Passed,0.1659,Passed,Keep,Retained
+876.75982_10.202,R-route,0.007,Passed,0.1689,Passed,Keep,Retained
+C48 H103 N9 O2 S2_10.202,R-route,0.0026,Passed,0.1792,Passed,Keep,Retained
+C5 H5 N8 O16 P3 S3_10.202,R-route,0.0005,Passed,0.2022,Passed,Keep,Retained
+1667.54929_10.202,R-route,0.0025,Passed,0.1871,Passed,Keep,Retained
+1533.57327_10.203,R-route,0.0067,Passed,0.1541,Passed,Keep,Retained
+909.75469_10.203,R-route,0.0016,Passed,0.1915,Passed,Keep,Retained
+1637.60169_10.203,R-route,0.0056,Passed,0.1682,Passed,Keep,Retained
+1465.57803_10.203,R-route,0.0057,Passed,0.1546,Passed,Keep,Retained
+C49 H105 N9 O4 P2 S_10.203,R-route,0.0024,Passed,0.1802,Passed,Keep,Retained
+1736.54993_10.203,R-route,0.0039,Passed,0.1779,Passed,Keep,Retained
+1752.5242_10.204,R-route,0.0062,Passed,0.1692,Passed,Keep,Retained
+C53 H106 N3 O6 P S_10.204,R-route,0.0034,Passed,0.1865,Passed,Keep,Retained
+613.83275_10.204,R-route,0.0076,Passed,0.1569,Passed,Keep,Retained
+1380.62271_10.204,R-route,0.0039,Passed,0.1664,Passed,Keep,Retained
+757.80015_10.204,R-route,0.0006,Passed,0.2002,Passed,Keep,Retained
+1955.49735_10.204,R-route,0.0029,Passed,0.1811,Passed,Keep,Retained
+1735.54689_10.204,R-route,0.0027,Passed,0.18,Passed,Keep,Retained
+1804.53816_10.205,R-route,0.0045,Passed,0.188,Passed,Keep,Retained
+C14 H3 N10 O12 P3 S4_10.205,R-route,0.0016,Passed,0.1922,Passed,Keep,Retained
+C8 H5 N8 O18 P3 S3_10.205,R-route,0.0005,Passed,0.2036,Passed,Keep,Retained
+1379.61859_10.205,R-route,0.0005,Passed,0.2017,Passed,Keep,Retained
+1447.60499_10.205,R-route,0.0018,Passed,0.1928,Passed,Keep,Retained
+1871.52375_10.205,R-route,0.0033,Passed,0.1773,Passed,Keep,Retained
+1821.50969_10.205,R-route,0.0045,Passed,0.1684,Passed,Keep,Retained
+1803.53497_10.206,R-route,0.0028,Passed,0.1726,Passed,Keep,Retained
+834.77406_10.206,R-route,0.0046,Passed,0.1691,Passed,Keep,Retained
+1433.63132_10.206,R-route,0.0056,Passed,0.1545,Passed,Keep,Retained
+C9 H N4 O9 P3_10.206,R-route,0.0002,Passed,0.2052,Passed,Keep,Retained
+935.76169_10.206,R-route,0.0032,Passed,0.175,Passed,Keep,Retained
+758.30205_10.206,R-route,0.0036,Passed,0.1758,Passed,Keep,Retained
+1516.60367_10.206,R-route,0.0029,Passed,0.1759,Passed,Keep,Retained
+1873.52299_10.207,R-route,0.0084,Passed,0.1437,Passed,Keep,Retained
+1551.54593_10.207,R-route,0.0058,Passed,0.1577,Passed,Keep,Retained
+C89 H101 O18 P S3_10.207,R-route,0.0034,Passed,0.2517,Passed,Keep,Retained
+1773.5856_10.207,R-route,0.0076,Passed,0.1771,Passed,Keep,Retained
+962.77559_10.207,R-route,0.0055,Passed,0.1665,Passed,Keep,Retained
+C44 H36 N10 O6_10.207,R-route,0.0061,Passed,0.2719,Passed,Keep,Retained
+1788.56465_10.207,R-route,0.0032,Passed,0.1899,Passed,Keep,Retained
+1939.52298_10.207,R-route,0.004,Passed,0.2107,Passed,Keep,Retained
+1856.55337_10.208,R-route,0.005,Passed,0.2381,Passed,Keep,Retained
+1720.57627_10.208,R-route,0.004,Passed,0.1707,Passed,Keep,Retained
+1583.58759_10.208,R-route,0.0017,Passed,0.2066,Passed,Keep,Retained
+1705.60159_10.208,R-route,0.0074,Passed,0.1522,Passed,Keep,Retained
+1515.60037_10.209,R-route,0.0006,Passed,0.2036,Passed,Keep,Retained
+1652.57877_10.209,R-route,0.0033,Passed,0.1802,Passed,Keep,Retained
+1669.54991_10.209,R-route,0.0057,Passed,0.1601,Passed,Keep,Retained
+1295.65117_10.21,R-route,0.0033,Passed,0.1849,Passed,Keep,Retained
+C6 H N8 O10 P3 S_10.21,R-route,0.0002,Passed,0.2065,Passed,Keep,Retained
+1872.52466_10.21,R-route,0.0046,Passed,0.1676,Passed,Keep,Retained
+995.76917_10.21,R-route,0.0074,Passed,0.1567,Passed,Keep,Retained
+1719.57261_10.21,R-route,0.0021,Passed,0.1902,Passed,Keep,Retained
+792.79396_10.21,R-route,0.005,Passed,0.1857,Passed,Keep,Retained
+1651.57528_10.211,R-route,0.0009,Passed,0.1992,Passed,Keep,Retained
+C23 H3 O16 P3 S2_10.211,R-route,0.005,Passed,0.162,Passed,Keep,Retained
+927.77463_10.211,R-route,0.003,Passed,0.1749,Passed,Keep,Retained
+C34 H5 N2 O18 P S5_10.211,R-route,0.003,Passed,0.2793,Passed,Keep,Retained
+1297.6535_10.211,R-route,0.014,Passed,0.1434,Passed,Keep,Retained
+C24 H4 N4 O18 P2 S4_10.211,R-route,0.0008,Passed,0.1998,Passed,Keep,Retained
+647.82532_10.211,R-route,0.0031,Passed,0.1957,Passed,Keep,Retained
+1857.54943_10.212,R-route,0.0078,Passed,0.1524,Passed,Keep,Retained
+1363.64462_10.212,R-route,0.0021,Passed,0.1891,Passed,Keep,Retained
+1703.59874_10.212,R-route,0.0021,Passed,0.2882,Passed,Keep,Retained
+1569.6148_10.212,R-route,0.0049,Passed,0.1724,Passed,Keep,Retained
+1925.55134_10.212,R-route,0.0054,Passed,0.171,Passed,Keep,Retained
+1737.54736_10.213,R-route,0.0066,Passed,0.1613,Passed,Keep,Retained
+860.78654_10.213,R-route,0.0056,Passed,0.1807,Passed,Keep,Retained
+C47 H105 N9 O7 P2_10.213,R-route,0.0038,Passed,0.1873,Passed,Keep,Retained
+C8 H4 N4 O16 P2 S2_10.213,R-route,0.0002,Passed,0.2077,Passed,Keep,Retained
+C32 H6 O16 P2 S5_10.213,R-route,0.0023,Passed,0.183,Passed,Keep,Retained
+1364.64786_10.213,R-route,0.0083,Passed,0.1579,Passed,Keep,Retained
+1787.56095_10.213,R-route,0.0015,Passed,0.1921,Passed,Keep,Retained
+1567.61385_10.213,R-route,0.0016,Passed,0.2406,Passed,Keep,Retained
+C76 H93 N10 O14 P S_10.214,R-route,0.0057,Passed,0.2232,Passed,Keep,Retained
+1991.53842_10.214,R-route,0.0075,Passed,0.1635,Passed,Keep,Retained
+C34 H5 N4 O17 P3 S4_10.214,R-route,0.0019,Passed,0.1885,Passed,Keep,Retained
+1296.65506_10.214,R-route,0.0052,Passed,0.2363,Passed,Keep,Retained
+1855.54934_10.215,R-route,0.0029,Passed,0.178,Passed,Keep,Retained
+1501.6264_10.215,R-route,0.0056,Passed,0.1636,Passed,Keep,Retained
+893.78054_10.215,R-route,0.0012,Passed,0.1958,Passed,Keep,Retained
+C23 H54 N10 O8 P2 S2_10.215,R-route,0.0068,Passed,0.237,Passed,Keep,Retained
+792.29559_10.215,R-route,0.0057,Passed,0.203,Passed,Keep,Retained
+C5 H5 N8 O17 P3 S2_10.215,R-route,0.0003,Passed,0.2416,Passed,Keep,Retained
+1923.54876_10.215,R-route,0.0019,Passed,0.1871,Passed,Keep,Retained
+1568.61711_10.215,R-route,0.0052,Passed,0.2294,Passed,Keep,Retained
+C58 H114 N7 O18 P3 S5_10.216,R-route,0.0054,Passed,0.1652,Passed,Keep,Retained
+953.78745_10.216,R-route,0.0034,Passed,0.1744,Passed,Keep,Retained
+674.83735_10.216,R-route,0.002,Passed,0.1899,Passed,Keep,Retained
+928.77585_10.216,R-route,0.0087,Passed,0.1533,Passed,Keep,Retained
+1635.60129_10.216,R-route,0.0018,Passed,0.2003,Passed,Keep,Retained
+1636.60446_10.217,R-route,0.0033,Passed,0.1898,Passed,Keep,Retained
+791.79388_10.217,R-route,0.0014,Passed,0.1974,Passed,Keep,Retained
+1500.62969_10.217,R-route,0.0052,Passed,0.2118,Passed,Keep,Retained
+C21 H9 N2 O14 P3 S5_10.218,R-route,0.0014,Passed,0.1969,Passed,Keep,Retained
+673.83173_10.218,R-route,0.0004,Passed,0.2255,Passed,Keep,Retained
+1772.59009_10.218,R-route,0.0043,Passed,0.2148,Passed,Keep,Retained
+1840.57842_10.218,R-route,0.005,Passed,0.181,Passed,Keep,Retained
+1771.58684_10.219,R-route,0.0023,Passed,0.1871,Passed,Keep,Retained
+1704.60202_10.219,R-route,0.0038,Passed,0.1758,Passed,Keep,Retained
+1721.57226_10.219,R-route,0.0056,Passed,0.1793,Passed,Keep,Retained
+1365.64519_10.22,R-route,0.0079,Passed,0.1549,Passed,Keep,Retained
+1279.67736_10.22,R-route,0.003,Passed,0.2066,Passed,Keep,Retained
+1907.57447_10.22,R-route,0.0032,Passed,0.1813,Passed,Keep,Retained
+639.8387_10.22,R-route,0.0028,Passed,0.1911,Passed,Keep,Retained
+1908.57731_10.22,R-route,0.0045,Passed,0.1664,Passed,Keep,Retained
+1825.60049_10.221,R-route,0.0066,Passed,0.2396,Passed,Keep,Retained
+674.33717_10.221,R-route,0.0036,Passed,0.1794,Passed,Keep,Retained
+1348.6743_10.221,R-route,0.0019,Passed,0.1931,Passed,Keep,Retained
+1975.5636_10.222,R-route,0.0065,Passed,0.2317,Passed,Keep,Retained
+1431.63125_10.222,R-route,0.0016,Passed,0.2086,Passed,Keep,Retained
+859.78623_10.223,R-route,0.0023,Passed,0.2454,Passed,Keep,Retained
+1415.65749_10.223,R-route,0.0013,Passed,0.1942,Passed,Keep,Retained
+987.78193_10.223,R-route,0.0065,Passed,0.188,Passed,Keep,Retained
+1517.60364_10.223,R-route,0.0037,Passed,0.1787,Passed,Keep,Retained
+1552.64339_10.223,R-route,0.0029,Passed,0.2124,Passed,Keep,Retained
+1347.66353_10.223,R-route,0.0003,Passed,0.2095,Passed,Keep,Retained
+1499.62622_10.223,R-route,0.0014,Passed,0.2365,Passed,Keep,Retained
+1483.64422_10.224,R-route,0.0004,Passed,0.2053,Passed,Keep,Retained
+1484.64753_10.224,R-route,0.0022,Passed,0.1855,Passed,Keep,Retained
+1839.57515_10.224,R-route,0.0029,Passed,0.2019,Passed,Keep,Retained
+1823.60045_10.225,R-route,0.0022,Passed,0.1871,Passed,Keep,Retained
+1551.63979_10.225,R-route,0.0014,Passed,0.1955,Passed,Keep,Retained
+C80 H105 N10 O16 P S4_10.225,R-route,0.0027,Passed,0.1821,Passed,Keep,Retained
+1619.62734_10.226,R-route,0.0006,Passed,0.2054,Passed,Keep,Retained
+1688.62796_10.226,R-route,0.0037,Passed,0.1838,Passed,Keep,Retained
+1416.66099_10.226,R-route,0.0056,Passed,0.1967,Passed,Keep,Retained
+945.8003_10.226,R-route,0.0013,Passed,0.1957,Passed,Keep,Retained
+1417.65837_10.226,R-route,0.0067,Passed,0.1828,Passed,Keep,Retained
+1824.60439_10.227,R-route,0.0048,Passed,0.2014,Passed,Keep,Retained
+1755.61267_10.227,R-route,0.001,Passed,0.1987,Passed,Keep,Retained
+1687.62467_10.227,R-route,0.0017,Passed,0.2292,Passed,Keep,Retained
+1756.61601_10.227,R-route,0.0035,Passed,0.1794,Passed,Keep,Retained
+1892.60357_10.228,R-route,0.0045,Passed,0.2495,Passed,Keep,Retained
+1891.60005_10.229,R-route,0.0013,Passed,0.1953,Passed,Keep,Retained
+597.85594_10.229,R-route,0.0073,Passed,0.2305,Passed,Keep,Retained
+1959.58954_10.23,R-route,0.0038,Passed,0.1737,Passed,Keep,Retained
+979.79471_10.23,R-route,0.0039,Passed,0.2485,Passed,Keep,Retained
+1195.7116_10.231,R-route,0.0068,Passed,0.2056,Passed,Keep,Retained
+1263.70368_10.233,R-route,0.0019,Passed,0.2528,Passed,Keep,Retained
+1553.64075_10.233,R-route,0.0055,Passed,0.1656,Passed,Keep,Retained
+1893.60461_10.233,R-route,0.0062,Passed,0.231,Passed,Keep,Retained
+809.8135_10.234,R-route,0.0006,Passed,0.2481,Passed,Keep,Retained
+1331.68979_10.234,R-route,0.001,Passed,0.2013,Passed,Keep,Retained
+C60 H106 N10 O17 P2 S_10.236,R-route,0.0054,Passed,0.1636,Passed,Keep,Retained
+1399.68368_10.236,R-route,0.0008,Passed,0.2017,Passed,Keep,Retained
+1467.67033_10.237,R-route,0.0008,Passed,0.2023,Passed,Keep,Retained
+1741.64175_10.237,R-route,0.007,Passed,0.2321,Passed,Keep,Retained
+1333.69189_10.237,R-route,0.0079,Passed,0.2158,Passed,Keep,Retained
+1537.66847_10.237,R-route,0.005,Passed,0.2296,Passed,Keep,Retained
+1535.66584_10.238,R-route,0.0008,Passed,0.2006,Passed,Keep,Retained
+1469.67281_10.238,R-route,0.0026,Passed,0.2729,Passed,Keep,Retained
+1689.62478_10.239,R-route,0.0064,Passed,0.1668,Passed,Keep,Retained
+1536.66935_10.239,R-route,0.0021,Passed,0.1963,Passed,Keep,Retained
+1401.68595_10.239,R-route,0.0055,Passed,0.2284,Passed,Keep,Retained
+1603.65326_10.239,R-route,0.0009,Passed,0.2023,Passed,Keep,Retained
+1468.67362_10.239,R-route,0.0022,Passed,0.1846,Passed,Keep,Retained
+1604.65666_10.239,R-route,0.0023,Passed,0.1867,Passed,Keep,Retained
+1672.64437_10.24,R-route,0.0026,Passed,0.1872,Passed,Keep,Retained
+1944.6182_10.24,R-route,0.0038,Passed,0.2389,Passed,Keep,Retained
+1671.64089_10.241,R-route,0.001,Passed,0.2035,Passed,Keep,Retained
+1807.62674_10.242,R-route,0.0013,Passed,0.1961,Passed,Keep,Retained
+1400.68719_10.242,R-route,0.0028,Passed,0.1805,Passed,Keep,Retained
+1808.63023_10.242,R-route,0.0035,Passed,0.1846,Passed,Keep,Retained
+1740.64186_10.242,R-route,0.003,Passed,0.1975,Passed,Keep,Retained
+1876.61842_10.243,R-route,0.0032,Passed,0.1848,Passed,Keep,Retained
+1739.63841_10.243,R-route,0.0011,Passed,0.1984,Passed,Keep,Retained
+741.82205_10.243,R-route,0.0004,Passed,0.2043,Passed,Keep,Retained
+673.83161_10.243,R-route,0.0004,Passed,0.2044,Passed,Keep,Retained
+1943.61473_10.244,R-route,0.002,Passed,0.2264,Passed,Keep,Retained
+C5 H5 N8 O17 P3 S2_10.244,R-route,0.0003,Passed,0.2388,Passed,Keep,Retained
+1673.64461_10.244,R-route,0.0054,Passed,0.1533,Passed,Keep,Retained
+C10 H N6 O13 P3 S_10.244,R-route,0.0002,Passed,0.207,Passed,Keep,Retained
+1877.61698_10.245,R-route,0.0098,Passed,0.1366,Passed,Keep,Retained
+1875.61575_10.246,R-route,0.0015,Passed,0.197,Passed,Keep,Retained
+1605.65651_10.255,R-route,0.0051,Passed,0.1797,Passed,Keep,Retained
+1809.63097_10.255,R-route,0.0055,Passed,0.1591,Passed,Keep,Retained
+957.81215_10.267,R-route,0.0107,Passed,0.1458,Passed,Keep,Retained
+1519.6907_10.297,R-route,0.0008,Passed,0.2223,Passed,Keep,Retained
+C75 H105 N5 O17 P2 S_10.298,R-route,0.0157,Passed,0.148,Passed,Keep,Retained
+249.96727_10.309,R-route,0.0003,Passed,0.2868,Passed,Keep,Retained
+C13 H4 N2 O15 P2 S_10.335,R-route,0.0001,Passed,0.2244,Passed,Keep,Retained
+C4 H12 N O16 P3 S_10.338,R-route,0.0016,Passed,0.1831,Passed,Keep,Retained
+997.81514_10.339,R-route,0.0023,Passed,0.1658,Passed,Keep,Retained
+C4 H7 O4 P S_10.343,R-route,0.001,Passed,0.2467,Passed,Keep,Retained
+589.86898_10.36,R-route,0.0001,Passed,0.2145,Passed,Keep,Retained
+C6 H9 O9 P3_10.399,R-route,0.0002,Passed,0.2354,Passed,Keep,Retained
+C5 H8 O16 P2_10.403,R-route,0.0001,Passed,0.2125,Passed,Keep,Retained
+C6 H8 N4 O12 P2 S2_10.424,R-route,0.0001,Passed,0.2321,Passed,Keep,Retained
+C2 H7 N5 O12 P2 S_10.442,R-route,0.0015,Passed,0.2434,Passed,Keep,Retained
+C9 H N O8_10.48,R-route,0.0013,Passed,0.1457,Passed,Keep,Retained
+C2 H4 Cl N6 O17 P3_10.537,R-route,0.009,Passed,0.155,Passed,Keep,Retained
+C5 H7 N O11 P2_10.623,R-route,0.001,Passed,0.1475,Passed,Keep,Retained
+C6 H2 Cl N2 O13 P_10.623,R-route,0.0081,Passed,0.1063,Passed,Keep,Retained
+C6 H4 N8 O13 P2 S2_10.644,R-route,0.0001,Passed,0.2208,Passed,Keep,Retained
+C10 H2 Cl O16 P_10.671,R-route,0.0066,Passed,0.2676,Passed,Keep,Retained
+C2 H2 Cl N4 O10 P_10.725,R-route,0.0087,Passed,0.177,Passed,Keep,Retained
+C5 H8 O16 P2_10.732,R-route,0.0001,Passed,0.0898,Passed,Keep,Retained
+C4 H7 O4 P S_10.739,R-route,0.0019,Passed,0.0718,Passed,Keep,Retained
+C6 H9 O9 P3_10.746,R-route,0.0003,Passed,0.1417,Passed,Keep,Retained
+C9 H11 N2 O P3 S2_10.795,R-route,0.0068,Passed,0.1438,Passed,Keep,Retained
+C6 H8 N4 O12 P2 S2_10.796,R-route,0.0001,Passed,0.1467,Passed,Keep,Retained
+386.93067_10.808,R-route,0.0016,Passed,0.0972,Passed,Keep,Retained
+C9 H N O8_10.839,R-route,0.0021,Passed,0.2054,Passed,Keep,Retained
+249.9672_10.847,R-route,0.001,Passed,0.2738,Passed,Keep,Retained
+C6 H15 O17 P3 S4_10.984,R-route,0.0046,Passed,0.0665,Passed,Keep,Retained
+715.81959_11.001,R-route,0.006,Passed,0.083,Passed,Keep,Retained
+C10 H8 Cl O14 P3 S_11.028,R-route,0.0031,Passed,0.0603,Passed,Keep,Retained
+C4 H5 Cl O16 S_11.072,R-route,0.0027,Passed,0.0633,Passed,Keep,Retained
+C10 H2 Cl O16 P_11.078,R-route,0.0023,Passed,0.1541,Passed,Keep,Retained
+C3 H6 Cl N4 O5 P S2_11.135,R-route,0.0046,Passed,0.072,Passed,Keep,Retained
+C2 H2 Cl N6 O2 P S_11.177,R-route,0.0093,Passed,0.1932,Passed,Keep,Retained
+C H2 N6 O4 P2 S_11.261,R-route,0.1191,Passed,0.0941,Passed,Keep,Retained
+C3 H6 Cl O2 P S_11.277,R-route,0.0176,Passed,0.1539,Passed,Keep,Retained
+C5 H5 N2 O3 P3_11.312,R-route,0.1422,Passed,0.1107,Passed,Keep,Retained
+C10 H6 N2 O6 S_11.37,R-route,0.1388,Passed,0.0833,Passed,Keep,Retained
+C4 H8 O5_11.622,R-route,0.01,Passed,0.107,Passed,Keep,Retained
+C3 H10 N4 O6 S2_12.082,R-route,0.0432,Passed,0.124,Passed,Keep,Retained
+C9 H16 N4 O3_13.201,R-route,0.1103,Passed,0.1117,Passed,Keep,Retained
+C11 H21 N3 O5_13.29,R-route,0.0414,Passed,0.1189,Passed,Keep,Retained
+C7 H15 N5 O2 S3_13.381,R-route,0.0176,Passed,0.2069,Passed,Keep,Retained
+C10 H24 N4 O3 P2_13.811,R-route,0.0154,Passed,0.2432,Passed,Keep,Retained
+C9 H6 N O6 P_13.811,R-route,0.0046,Passed,0.1931,Passed,Keep,Retained
+C15 H16 N4 O5_13.812,R-route,0.0098,Passed,0.1776,Passed,Keep,Retained
+C7 H5 N3 O3 S_13.812,R-route,0.017,Passed,0.1649,Passed,Keep,Retained
+HISTIDINE,R-route,0.0004,Passed,0.2072,Passed,Keep,Retained
+C4 H4 Cl N9_13.812,R-route,0.0122,Passed,0.1675,Passed,Keep,Retained
+C6 H16 N3 P3_13.812,R-route,0.0032,Passed,0.1908,Passed,Keep,Retained
+C7 H3 N3 O2 S_13.813,R-route,0.0197,Passed,0.1588,Passed,Keep,Retained
+C2 H Cl N O3 P3_13.866,R-route,0.0898,Passed,0.0775,Passed,Keep,Retained
+C7 H18 N3 P3_13.999,R-route,0.0283,Passed,0.1768,Passed,Keep,Retained
+3-METHYL-L-HISTIDINE,R-route,0.0031,Passed,0.1964,Passed,Keep,Retained
+C5 H6 Cl N9_14.008,R-route,0.1458,Passed,0.0552,Passed,Keep,Retained
+C7 H16 N4 O2_14.208,R-route,0.0214,Passed,0.1037,Passed,Keep,Retained
+C7 H16 N2 O2_14.239,R-route,0.1345,Passed,0.1048,Passed,Keep,Retained
+C8 H11 N10 O2 P_14.476,R-route,0.0379,Passed,0.0949,Passed,Keep,Retained
+C12 H31 N6 O3 P S_14.479,R-route,0.0439,Passed,0.0925,Passed,Keep,Retained
+C12 H31 Cl N8 P2_14.481,R-route,0.0595,Passed,0.0965,Passed,Keep,Retained
+394.21317_14.482,R-route,0.0394,Passed,0.0918,Passed,Keep,Retained
+C6 H15 Cl N4 O2_14.483,R-route,0.019,Passed,0.1314,Passed,Keep,Retained
+C13 H28 N6 O5_14.484,R-route,0.0216,Passed,0.123,Passed,Keep,Retained
+C6 H21 N4 P3_14.484,R-route,0.0042,Passed,0.1829,Passed,Keep,Retained
+ARGININE,R-route,0.0008,Passed,0.2049,Passed,Keep,Retained
+C5 H12 N2 O2_14.485,R-route,0.0063,Passed,0.2506,Passed,Keep,Retained
+C11 H17 Cl O S_14.487,R-route,0.0223,Passed,0.145,Passed,Keep,Retained
+C7 H18 N2 O5 S_14.559,R-route,0.0451,Passed,0.1027,Passed,Keep,Retained
+C6 H16 N4 O9 S_14.563,R-route,0.0644,Passed,0.1026,Passed,Keep,Retained
+C4 H8 N8 O P2_14.574,R-route,0.0271,Passed,0.2089,Passed,Keep,Retained
+LYSINE,R-route,0.0021,Passed,0.2008,Passed,Keep,Retained
+C5 H10 N8 O2_14.577,R-route,0.0087,Passed,0.173,Passed,Keep,Retained
+C5 H12 N8 O P2 S_14.578,R-route,0.015,Passed,0.2138,Passed,Keep,Retained
+C6 H10 N5 O7 P_14.58,R-route,0.0295,Passed,0.1615,Passed,Keep,Retained
+L-ORNITHINE,R-route,0.0098,Passed,0.1761,Passed,Keep,Retained
+C4 H8 N8 O2_14.663,R-route,0.0281,Passed,0.1272,Passed,Keep,Retained
+C3 H3 Cl N P S3_14.669,R-route,0.1995,Passed,0.129,Passed,Keep,Retained
+219.86048_18.322,R-route,0.1297,Passed,0.1313,Passed,Keep,Retained
+C4 H4 O3 P2 S_18.351,R-route,0.1814,Passed,0.0956,Passed,Keep,Retained
+147.93012_18.353,R-route,0.1868,Passed,0.0863,Passed,Keep,Retained
+341.85529_18.389,R-route,0.0474,Passed,0.1606,Passed,Keep,Retained
+C5 H3 N O8 P2 S4_18.391,R-route,0.1304,Passed,0.0935,Passed,Keep,Retained
+C3 H2 Cl N O10 S3_18.398,R-route,0.0671,Passed,0.1894,Passed,Keep,Retained
+C6 H O9 P S3_18.4,R-route,0.0307,Passed,0.2537,Passed,Keep,Retained
+392.83138_18.409,R-route,0.1217,Passed,0.1316,Passed,Keep,Retained
+314.8644_18.418,R-route,0.0662,Passed,0.1224,Passed,Keep,Retained
+311.85621_18.42,R-route,0.1299,Passed,0.0909,Passed,Keep,Retained
+393.8292_18.421,R-route,0.0886,Passed,0.0992,Passed,Keep,Retained
+C H3 O11 P3 S_18.426,R-route,0.0377,Passed,0.1846,Passed,Keep,Retained
+194.93339_18.427,R-route,0.0809,Passed,0.089,Passed,Keep,Retained
+344.84851_18.429,R-route,0.0932,Passed,0.1698,Passed,Keep,Retained
+150.94364_18.43,R-route,0.0932,Passed,0.1417,Passed,Keep,Retained
+C H Cl N3 P S2_18.434,R-route,0.0808,Passed,0.051,Passed,Keep,Retained
+C5 H10 Cl N2 O P S4_18.739,R-route,0.0181,Passed,0.1887,Passed,Keep,Retained
+C5 H7 Cl N2 O7 S_18.744,R-route,0.1504,Passed,0.057,Passed,Keep,Retained
+C3 H5 N2 P S_18.748,R-route,0.0412,Passed,0.0923,Passed,Keep,Retained
+C2 H4 N2 P2 S_18.779,R-route,0.0436,Passed,0.1307,Passed,Keep,Retained
+C7 H Cl N O9 P_18.78,R-route,0.0326,Passed,0.141,Passed,Keep,Retained
+160.98605_18.781,R-route,0.0189,Passed,0.1803,Passed,Keep,Retained
+159.98532_18.781,R-route,0.0034,Passed,0.1648,Passed,Keep,Retained
+C7 H4 Cl O P3_18.782,R-route,0.0275,Passed,0.1318,Passed,Keep,Retained
+C2 H5 N4 O5 P S_18.787,R-route,0.0305,Passed,0.1191,Passed,Keep,Retained
+C H N2 O6 P S_18.945,R-route,0.0951,Passed,0.0808,Passed,Keep,Retained
+565.80202_19.248,R-route,0.1422,Passed,0.0636,Passed,Keep,Retained
+C4 H8 Cl N2 O9 P S5_19.264,R-route,0.0432,Passed,0.0971,Passed,Keep,Retained
+454.82466_19.269,R-route,0.0401,Passed,0.2097,Passed,Keep,Retained
+C2 H N2 O4 P_19.273,R-route,0.0193,Passed,0.1974,Passed,Keep,Retained
+C7 H2 O16 P2 S_19.274,R-route,0.0116,Passed,0.1686,Passed,Keep,Retained
+C8 H4 O7 P2 S_19.275,R-route,0.0022,Passed,0.1979,Passed,Keep,Retained
+C8 H4 O5 S2_19.275,R-route,0.0356,Passed,0.1768,Passed,Keep,Retained
+C3 H N2 O5 P_19.276,R-route,0.0249,Passed,0.1322,Passed,Keep,Retained
+247.8932_19.277,R-route,0.024,Passed,0.1515,Passed,Keep,Retained
+C6 H5 N2 O9 P3 S_19.278,R-route,0.0139,Passed,0.1654,Passed,Keep,Retained
+C2 H2 N2 O7 P2_19.278,R-route,0.0461,Passed,0.1311,Passed,Keep,Retained
+C4 H6 Cl N2 O5 P S3_19.281,R-route,0.0396,Passed,0.2004,Passed,Keep,Retained
+165.93401_19.282,R-route,0.0225,Passed,0.1101,Passed,Keep,Retained
+C6 H N O9 P2 S_19.36,R-route,0.0737,Passed,0.1527,Passed,Keep,Retained

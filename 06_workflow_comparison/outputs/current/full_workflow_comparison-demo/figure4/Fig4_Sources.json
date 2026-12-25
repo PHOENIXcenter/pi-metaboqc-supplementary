@@ -1,0 +1,181 @@
+{
+  "input_records": {
+    "matrix_sha256": {
+      "path": "prepared_inputs/demo/base/intensity.csv",
+      "sha256": "4fd9cd6fb91bc45c00218edb1c485ec6b08c25281a5c973c6a10a887b6ff94a4"
+    },
+    "metadata_sha256": {
+      "path": "prepared_inputs/demo/metadata.csv",
+      "sha256": "ce274688677200d900b144a2061c3deadcdcbbb6842ba2398c8ec5b2badccf33"
+    },
+    "folds_sha256": {
+      "path": "prepared_inputs/demo/qc_fold_assignments.csv",
+      "sha256": "2ddce7191e14e965db1d6059279f16904129da0f05cc7e856466b2cc117c9e33"
+    }
+  },
+  "batch_role_counts": [
+    {
+      "Batch": "B1",
+      "Sample Type": "Blank",
+      "n": 8
+    },
+    {
+      "Batch": "B1",
+      "Sample Type": "QC",
+      "n": 14
+    },
+    {
+      "Batch": "B1",
+      "Sample Type": "Sample",
+      "n": 132
+    },
+    {
+      "Batch": "B2",
+      "Sample Type": "Blank",
+      "n": 8
+    },
+    {
+      "Batch": "B2",
+      "Sample Type": "QC",
+      "n": 14
+    },
+    {
+      "Batch": "B2",
+      "Sample Type": "Sample",
+      "n": 133
+    },
+    {
+      "Batch": "B3",
+      "Sample Type": "Blank",
+      "n": 8
+    },
+    {
+      "Batch": "B3",
+      "Sample Type": "QC",
+      "n": 16
+    },
+    {
+      "Batch": "B3",
+      "Sample Type": "Sample",
+      "n": 133
+    }
+  ],
+  "qc_folds": {
+    "cv_folds": 3,
+    "random_state": 123,
+    "strategy": "random",
+    "reserve_boundary_anchors": false,
+    "min_heldout_qc": 3
+  },
+  "workflows": {
+    "pi_auto": {
+      "status": {
+        "path": "workflows/demo/pi_auto/base/status.json",
+        "sha256": "10630b9437f1e15f6188d15c3e26eb199c02c4daf81f8db2ee97d18eb5bfd46b"
+      },
+      "qc_endpoint_source": {
+        "path": ".checkpoints/pi_auto/NormalizationStageRunner_03dade7456300e7a.pkl",
+        "sha256": "78a81e2a6c475d4730b4ddb677c96c41c27bad7df14d957d9ae3c9ed98aa0b4c"
+      },
+      "qc_endpoint": "After PQN normalization",
+      "retained_features": 250,
+      "final_study_source": {
+        "path": "workflows/demo/pi_auto/base/final_linear.csv.gz",
+        "sha256": "9234a207509564cf6c45a3cfcc6afc64ce01e09cd2d60812d9d5dd87edc85945"
+      }
+    },
+    "pmp": {
+      "status": {
+        "path": "workflows/demo/pmp/base/status.json",
+        "sha256": "d1c143e3473e826495cc21e4850c0da1885107a91a5bbce7f9187b05b5f2eb5b"
+      },
+      "qc_endpoint_source": {
+        "path": "workflows/demo/pmp/base/imputed.csv.gz",
+        "sha256": "c418c875a211aa03b5f05ead1531dbefa23f0ee55c2088a75fdc957e38b4b127"
+      },
+      "qc_endpoint": "After PQN and KNN imputation, before glog",
+      "retained_features": 294,
+      "final_study_source": {
+        "path": "workflows/demo/pmp/base/final_linear.csv.gz",
+        "sha256": "3834ab8bdf375a53f048b4b09b8d56e14c658a6a08d16f2bb358f68430c1d586"
+      }
+    },
+    "notame": {
+      "status": {
+        "path": "workflows/demo/notame/base/status.json",
+        "sha256": "00cc07063c9ebe1aa2c0df8ffef492df0cfd9030c7867d44bcc4df74bfb59e4e"
+      },
+      "qc_endpoint_source": {
+        "path": "workflows/demo/notame/base/corrected.csv.gz",
+        "sha256": "79c00734e26028a3beae4c5ffc5fc9e2476fdf7acbde09685e5b32b962d933e4"
+      },
+      "qc_endpoint": "Last matrix with QC, before Study-only random forest imputation",
+      "retained_features": 206,
+      "final_study_source": {
+        "path": "workflows/demo/notame/base/final_linear.csv.gz",
+        "sha256": "a8c05e31292409e477ffda16d0f651681c345374c307689a409230a3d3e8cfa3"
+      }
+    },
+    "pcpfm": {
+      "status": {
+        "path": "workflows/demo/pcpfm/base/status.json",
+        "sha256": "96adc42ad8ee1de92cf607f8a9da0dd2093624d79291d7c95efd31351e38644a"
+      },
+      "qc_endpoint_source": {
+        "path": "workflows/demo/pcpfm/base/corrected.csv.gz",
+        "sha256": "142b8c4037732934759ef74980a7a59768ac8d0ef116a0c03d2b730734070b37"
+      },
+      "qc_endpoint": "After median TIC scaling, imputation and ComBat, before log2(x + 1)",
+      "retained_features": 271,
+      "final_study_source": {
+        "path": "workflows/demo/pcpfm/base/final_linear.csv.gz",
+        "sha256": "8f00f74b7ff16b95f8389f6654289d90994749381f400f80983b42aa63ceab6d"
+      }
+    }
+  },
+  "correction_checkpoint": {
+    "path": ".checkpoints/pi_auto/CorrectionStageRunner_070e6d0adc92dae2.pkl",
+    "sha256": "5c17adcfda4cc85ffbf60fd0b147e95f55fcec0fe319f493b156783ef43fa3d2"
+  },
+  "pmp_holdout": {
+    "status": "verified",
+    "metrics": "workflows/demo/pmp/base/pmp_holdout_metrics.csv",
+    "pi_fold_match_verified": true,
+    "sha256": {
+      "workflows/demo/pmp/base/pmp_holdout_oof_qc.csv.gz": "0eb7f777e509457c7032290cd4b513f6b5a20d34fa45c1c5c3345eda8d499e82",
+      "workflows/demo/pmp/base/pmp_holdout_folds.csv": "11633b53616c17ce3acb203f0d4b77187c1c51e20873141f233da0a9a44fe832",
+      "workflows/demo/pmp/base/pmp_holdout_anchors.csv": "5dc12d285a3d43835e8711a3d3018b902a9eb6d70a8d5a51f9d34f33c1f6923b",
+      "workflows/demo/pmp/base/pmp_holdout_gain_units.csv": "e1a59ba0baaedb89fc094cc271d59a9c7ef2d9677bbc028bd9b1bd911e0e3041",
+      "workflows/demo/pmp/base/pmp_holdout_consistency_features.csv": "0dbc27fbd8dc45542df56a7d410e67626757945ed95c97abfbc01281b37fd111",
+      "workflows/demo/pmp/base/pmp_holdout_metrics.csv": "1b460cc654915813a9524e80228197d0d2dfb7b33b4b9a03e32bf240e54bfcfa"
+    }
+  },
+  "d_ratio": "100 × SD(QC) / sqrt(SD(QC)^2 + SD(Study)^2); sample SDs; π-MetaboQC convention",
+  "pi_selected_method": "TIGER",
+  "candidate_methods": [
+    "TIGER",
+    "SERRF",
+    "QC-RSC"
+  ],
+  "matched_candidate_features": 338,
+  "matched_candidate_qc_cells": 14765,
+  "pooled_candidate_qc_cells": 14765,
+  "refit_for_figure": false,
+  "data_support": "A uses each tool's retained features and all available positive observations in each state. The paired companion table uses common observations. B matches raw and held-out QC positions within each workflow. C uses 338 common features and 14,765 matched feature-QC injection observations across raw, full-fit, and held-out states, with batch-specific and pooled summaries.",
+  "source_code_sha256": {
+    "build_fig4.py": "aac053b1b56c268978ec2522aa496eca37ac0c6b8062c60431c6c2347d719d3c",
+    "fig4_metrics.py": "bdc73b11535ec8dea44320f77d798b6b1d7a59358cf00d89f3548663801f2536"
+  },
+  "output_sha256": {
+    "Fig4.pdf": "9bc6549c3182c7bec70bfbaf0c5000120d79732828df0e2db65aea74997c1415",
+    "Fig4.png": "b84a9dd0f8095ecbd917c8ddbfed65850f2fc9508ffe3a33604dedcedab1e779",
+    "Fig4.svg": "c6f85cf4c74a6a288b77e8a36560770743e1d7ca449398de081340a20d8c53f3",
+    "Fig4_Caption.md": "02e4cb17787b68c7db53363ca25fe1e4b3b23b3b64c24853b5d942542b53d89e",
+    "Fig4_Paired_Changes.csv": "011d0b3d7008239315d49d56c6d7f8835f691a6eede2a77ab64edf887da1d8fe",
+    "Fig4_QC_Support.csv.gz": "d8371c5d6f919189b9c4a9172a2df3af9527244bbe088cbfeefcb1218fd8eb0d",
+    "Fig4_Summary.csv": "48b90e647626de1d15b1138f531aa5c36f703335fffce2e98ac492533fe7808f",
+    "Fig4A_By_Feature.csv": "604aa6745fe668d5b0f7fe73c7df8fb238ad979139ed4ad9be080e750f7d15bc",
+    "Fig4B_Held_Out_By_Feature.csv": "ad62029ea44e82801875e661930a51f57c83edc37beab4cd4a60ec64dd67b518",
+    "Fig4C_Internal_By_Feature.csv": "1b01527af35012498031d5df9224f7309a60dab85cb8b1e7256b735cf07045cb"
+  }
+}

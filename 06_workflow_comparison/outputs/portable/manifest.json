@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "matrix_sha256": {
+      "path": "prepared_inputs/demo/base/intensity.csv",
+      "sha256": "4fd9cd6fb91bc45c00218edb1c485ec6b08c25281a5c973c6a10a887b6ff94a4"
+    },
+    "metadata_sha256": {
+      "path": "prepared_inputs/demo/metadata.csv",
+      "sha256": "ce274688677200d900b144a2061c3deadcdcbbb6842ba2398c8ec5b2badccf33"
+    },
+    "folds_sha256": {
+      "path": "prepared_inputs/demo/qc_fold_assignments.csv",
+      "sha256": "2ddce7191e14e965db1d6059279f16904129da0f05cc7e856466b2cc117c9e33"
+    }
+  },
+  "selected": "TIGER",
+  "pi_status_sha256": "10630b9437f1e15f6188d15c3e26eb199c02c4daf81f8db2ee97d18eb5bfd46b",
+  "normalization": "PQN",
+  "conditional_scores": {
+    "TIGER": 0.669542268917106,
+    "SERRF": 0.6141593743088625,
+    "QC-RSC": 0.5678468775199519
+  },
+  "methods": [
+    "TIGER",
+    "SERRF",
+    "QC-RSC"
+  ],
+  "sha256": {
+    "normalized_linear.csv.gz": "e0cf6c107b4079fb63cf51886c037d7c7278f16cccb4a8ea7cf722ad844e337d",
+    "QC-RSC_evidence.csv.gz": "c5f1b249af787d819d1defc547f36d8dc4d9b6f2b0c08a52c2b7709a8caf65e4",
+    "QC-RSC_full.csv.gz": "87342adfce6a9e76ef0c91c8ada70a05f5cb7123706ea738eb361a097ae4be3b",
+    "QC-RSC_full_mask.csv.gz": "d5e816638de62c1ca700b1a58625bfbb7aef08be16156f493fdb1bf9b9e0b34d",
+    "QC-RSC_oof.csv.gz": "c6a1eaa7aea843bcba026f1094c2d37a4f15b6be54fdded177a3bffa0d6bb2ee",
+    "QC-RSC_oof_mask.csv.gz": "9402449e3f1dd4915b8da83ff074660efb723f9ff9e39a91c440d4fee565f7ef",
+    "SERRF_evidence.csv.gz": "09e9e7f48dbff067bb31d4ffdb19080f1747e9fd501b560b344b28684d70de9f",
+    "SERRF_full.csv.gz": "fd584ad5627e3c1db75aa2d921ff3ef6da9ce0d40258d33d8ed5062e5e465aa3",
+    "SERRF_full_mask.csv.gz": "bddf29e11dde261eaaa94cbbf73189ad23c89541f0aac7ad70728e862e69da96",
+    "SERRF_oof.csv.gz": "e199f704b1f87a1bdce82cd556e6eac2274e26de220e0740e80858d996464e00",
+    "SERRF_oof_mask.csv.gz": "50801f407b9eea11034b4c6e92da63a6b78a46637d2a1549722cebfb309210b9",
+    "TIGER_evidence.csv.gz": "1df2440185965c2aee24dc5a39874cffc922d63589b86c5f85105dbee1f576d6",
+    "TIGER_full.csv.gz": "80700f1575b2d5af00779ed05551f3b2d2aa788340cb902d27eeeffd43069d6f",
+    "TIGER_full_mask.csv.gz": "c81e129f720bbe92849ebb0230ed2a9780ac7f57435e6f408454730b743c45f4",
+    "TIGER_oof.csv.gz": "e70b75292f4de54b5d5d4c771b4b9a07650dda7925cd448e7f4e7c6f1e0c4fe3",
+    "TIGER_oof_mask.csv.gz": "fb22d7b384406e9922aafd26e9a2c53a78addbc07fcc0ab0c154377abf146141"
+  }
+}

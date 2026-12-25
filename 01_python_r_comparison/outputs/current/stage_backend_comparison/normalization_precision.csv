@@ -1,0 +1,6 @@
+method,seed,scale,interpretation,rmse,spearman_pooled,spearman_feature_median,spearman_feature_count,paired_cells,phase,backend,population,protocol
+VSN,123,signed native glog2,"implementation agreement, not accuracy",9.745570266756667e-11,1.0,0.9999999999999999,250,99500,full,python vs r,Study,paired_public_full
+VSN,37,signed native glog2,"implementation agreement, not accuracy",9.745570266756667e-11,1.0,0.9999999999999999,250,99500,full,python vs r,Study,paired_public_full
+VSN,307,signed native glog2,"implementation agreement, not accuracy",9.745570266756667e-11,1.0,0.9999999999999999,250,99500,full,python vs r,Study,paired_public_full
+VSN,601,signed native glog2,"implementation agreement, not accuracy",9.745570266756667e-11,1.0,0.9999999999999999,250,99500,full,python vs r,Study,paired_public_full
+VSN,911,signed native glog2,"implementation agreement, not accuracy",9.745570266756667e-11,1.0,0.9999999999999999,250,99500,full,python vs r,Study,paired_public_full

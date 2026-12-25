@@ -1,0 +1,6 @@
+target,k,declared_controls,target_in_control_set,observed_supported_controls,qc_residual_rank,qc_for_target_calibration,study_responses_for_calibration,max_target_shift_change_after_study_mutation,study_injections,study_outside_qc_factor_range
+CA-d4,1,CDCA-d4; Carnitine C10:0-d3; Choline-d4; Phenylalanine-d5,False,4,4,44,0,7.105427357601002e-15,398,41
+CDCA-d4,1,CA-d4; Carnitine C10:0-d3; Choline-d4; Phenylalanine-d5,False,4,4,44,0,1.0658141036401503e-14,398,42
+Carnitine C10:0-d3,1,CA-d4; CDCA-d4; Choline-d4; Phenylalanine-d5,False,4,4,44,0,1.7763568394002505e-14,398,48
+Choline-d4,1,CA-d4; CDCA-d4; Carnitine C10:0-d3; Phenylalanine-d5,False,4,4,44,0,1.0658141036401503e-14,398,40
+Phenylalanine-d5,1,CA-d4; CDCA-d4; Carnitine C10:0-d3; Choline-d4,False,4,4,44,0,1.0658141036401503e-14,398,12

@@ -1,0 +1,95 @@
+{
+  "section": "03_imputation_and_missingness_validation",
+  "task": "native_plasma_missingness",
+  "run_id": "verify-plasma-1225a",
+  "requested_id": "verify-plasma-1225a",
+  "identity": {
+    "files": {
+      "03_imputation_and_missingness_validation/inputs/three_batch_subject_missing_counts.csv": "5d0584fb2cab22cb3f4dafdc2cd4548b961e9d5a0e9d18f3fda9162522cbf701",
+      "03_imputation_and_missingness_validation/inputs/three_batch_subject_missing_counts.json": "45ebba60d7163851206266395afb74e350d961ba19f084f36e9f00c05a9fb213",
+      "03_imputation_and_missingness_validation/scripts/metabimpute_native.R": "00e9bf820922dfdda2d8b55b90f47da497bb5b721cb71312e8077d3c2295b85b",
+      "03_imputation_and_missingness_validation/scripts/plasma_missingness_study.py": "8f5f8e894b19a81e3232a9e702ad6fad08c03f0a521c9144058b70affb1c4268",
+      "03_imputation_and_missingness_validation/scripts/simulate_plasma_missingness.R": "5a73d29c3354d60d4b04e289a7d7889ccf6f31f526569bb524a531a327970b46"
+    },
+    "settings": {
+      "complete_feature_levels": [
+        276,
+        188,
+        75
+      ],
+      "runtime": {
+        "MetabImpute": {
+          "remote_sha": "",
+          "version": "0.1.0"
+        },
+        "R": "4.5.2",
+        "mice": {
+          "remote_sha": "",
+          "version": "3.19.0"
+        },
+        "nonpar": {
+          "remote_sha": "",
+          "version": "0.1.3"
+        },
+        "psych": {
+          "remote_sha": "",
+          "version": "2.6.9"
+        },
+        "rpy2": "3.6.7",
+        "truncgof": {
+          "remote_sha": "",
+          "version": "0.6.0"
+        }
+      },
+      "seeds": [
+        1107,
+        2441,
+        3719,
+        5023,
+        6481
+      ]
+    }
+  },
+  "files": {
+    "background_label_sensitivity.csv": "34a3e2bd2358e1463e982e2cd78b1fefdc31180aa57bf1d9136607ec0ef8dd7d",
+    "confusion_by_seed.csv": "e870cb7d15ce43c47abba8886d68d30bb553192925ba1167c058878980db910c",
+    "confusion_pooled.csv": "30bfd3abde2b64d762384ce632e16e419e8f1ea8941980aca1a0759bbd98538e",
+    "coverage_by_seed.csv": "eccbc21f62110877e22f617520b8849106d8e72a8980910b44eb789bde095946",
+    "feature_classification.csv": "1b363c2929a85e35f9c30160388362d07d504786d56c434cf6e070d812b8b3b3",
+    "label_sources_by_seed.csv": "074b94390f3078cd28fbf63416398b9e710468b16cdb0181431ea2303e325e84",
+    "pair_agreement_by_seed.csv": "fb3313c3fe68fdedcdca24cdc00f080f920d23e3e1f4c04e644bbd97423aeeab",
+    "paired_label_crosstab.csv": "5009c7ee26131eb5eb9b2c6c718273e120da5387f45d7b5a85af62be1261eff4",
+    "paired_target_labels.csv": "34b4c77606f1dcdfe69c7e66af67619179ebaf0ab9da364082949a9aec7ea606",
+    "provenance.json": "b66577fb41f3dad1ffc9d08f8800fcf2d67284d896d6b6471d9b506ea7205a78",
+    "scenarios/seed_1107_complete_188.csv": "f712d8deafa9fd049888322a9855b2c9bd40b4bc137f57abbc615c79ddfdecb4",
+    "scenarios/seed_1107_complete_276.csv": "c43e15186acaa302b27670293e0b1cb6f732140bd7df76df73a4d0c8dd583777",
+    "scenarios/seed_1107_complete_75.csv": "7e3aba1f2392d93ec21d7f1b0fbdf35178c5213943b245043b59740a1d76b24e",
+    "scenarios/seed_2441_complete_188.csv": "0f1903f2f6655e8e72c8d593a3467466775d97423ddcb677040e147ad5ed178b",
+    "scenarios/seed_2441_complete_276.csv": "8c6a7bfe1bbbca0527e7b1a63bf87570d9d1f13afc57027fd45c0b281939ed93",
+    "scenarios/seed_2441_complete_75.csv": "39bba355c7535b08820d1fe72decb484ca186273e5eee464f01d95c174a05954",
+    "scenarios/seed_3719_complete_188.csv": "55b3cb5e0e0db18388305f579ddce0e348d22b1eeba2c89007efbfdc336b1f3c",
+    "scenarios/seed_3719_complete_276.csv": "9094ff6d748f3265a71f45008229332929ed759a4097d4f1d5e19bcd98577595",
+    "scenarios/seed_3719_complete_75.csv": "4e47ed6adc908a150c3c5ab5f617e3957855f482dd479321586beb38d8679481",
+    "scenarios/seed_5023_complete_188.csv": "78382d031e91a8c03577978894b82f58ee02a36415a4cccaf3f7e88fc5a9d9ed",
+    "scenarios/seed_5023_complete_276.csv": "be3d9314a13158b4338f537e6e19fafd0ee977731d4f95bad841893d1de191c3",
+    "scenarios/seed_5023_complete_75.csv": "fc6a8d12f8678d6ce872f5b62a397cd021f57f43d12426c929763e387551e9f9",
+    "scenarios/seed_6481_complete_188.csv": "84ea2e353285a5d6741534eb190d3312c7df4ccc852ebb7d7171ab2ea2ce7a79",
+    "scenarios/seed_6481_complete_276.csv": "83e427661d3d6d60949205ec27db3ad53dd13697162ce37717c3879700e08592",
+    "scenarios/seed_6481_complete_75.csv": "a11fcd387f5be59aa1a8ecc3d45e69b1a6e14695536036d534c5a61e314eec27",
+    "simulation_design.csv": "7bc85b05d7cc622f8222cb4cddb6d4b76e650f3b0ef6f0707b3fbebd154396d4"
+  },
+  "created_utc": "2026-12-25T05:15:02.455919+00:00",
+  "required": [
+    "feature_classification.csv",
+    "simulation_design.csv",
+    "confusion_by_seed.csv",
+    "confusion_pooled.csv",
+    "coverage_by_seed.csv",
+    "label_sources_by_seed.csv",
+    "paired_target_labels.csv",
+    "pair_agreement_by_seed.csv",
+    "paired_label_crosstab.csv",
+    "background_label_sensitivity.csv",
+    "provenance.json"
+  ]
+}

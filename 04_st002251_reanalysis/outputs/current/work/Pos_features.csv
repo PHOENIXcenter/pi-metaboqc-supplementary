@@ -1,0 +1,2502 @@
+feature_id,mode,QC,named,key,published
+"(3Z)-3-(3-Methylbutylidene)-3a,4-dihydro-2-benzofuran-1(3H)-one_1.73",Pos,removed_blank_qc,1,Pos0,0
+C22 H33 N P2_1.732,Pos,retained,0,Pos1,0
+C17 H38 Cl N6 O4 P S2_1.733,Pos,retained,0,Pos2,0
+C11 H23 N O5_1.734,Pos,retained,0,Pos3,0
+C16 H23 N8 P_1.734,Pos,retained,0,Pos4,0
+C26 H38 O4 S_1.734,Pos,retained,0,Pos5,0
+C13 H27 N O5_1.735,Pos,retained,0,Pos6,0
+521.17723_1.736,Pos,retained,0,Pos7,0
+C24 H38 O3_1.736,Pos,retained,0,Pos8,0
+C18 H30 O9_1.737,Pos,retained,0,Pos9,0
+C34 H50 N8 O2_1.737,Pos,removed_blank_qc,0,Pos10,0
+C19 H27 N3 O2 S_1.737,Pos,retained,0,Pos11,0
+2-Oxo-6-pentyltetrahydro-2H-pyran-3-carboxylic acid_1.738,Pos,retained,1,Pos12,0
+C3 H10 N5 P S2_1.738,Pos,retained,0,Pos13,0
+C34 H33 N6 P3_1.74,Pos,retained,0,Pos14,0
+C14 H32 N9 O3 P_1.74,Pos,retained,0,Pos15,0
+146.05948_1.74,Pos,retained,0,Pos16,0
+C15 H24 O8_1.741,Pos,retained,0,Pos17,0
+C9 H14 N6 O3_1.741,Pos,retained,0,Pos18,0
+C20 H34 O9_1.741,Pos,retained,0,Pos19,0
+"(2E,6E)-2,6-Nonadienal_1.741",Pos,retained,1,Pos20,0
+C11 H2 O13 S_1.741,Pos,retained,0,Pos21,0
+C32 H39 Cl N2 O10_1.741,Pos,retained,0,Pos22,0
+C14 H23 N3 O4_1.741,Pos,retained,0,Pos23,0
+C11 H14 O2_1.741,Pos,retained,0,Pos24,0
+Hexyl 2-furoate_1.741,Pos,retained,1,Pos25,0
+ADIPATE (less likely METHYLGLUTARATE) (may need manual integration),Pos,retained,1,Pos26,0
+carbazeran_1.742,Pos,retained,1,Pos27,0
+"(2S)-3-Hydroxy-1,2-propanediyl dibutanoate_1.742",Pos,retained,1,Pos28,0
+C16 H31 P S_1.742,Pos,removed_blank_qc,0,Pos29,0
+C18 H46 N9 O4 P_1.742,Pos,retained,0,Pos30,0
+C5 H14 N6 O2 S_1.742,Pos,retained,0,Pos31,0
+C10 H21 O5 P_1.742,Pos,retained,0,Pos32,0
+521.18523_1.742,Pos,retained,0,Pos33,0
+C20 H32 O8_1.742,Pos,retained,0,Pos34,0
+6-Hydroxy-2-hexynoic acid_1.742,Pos,retained,1,Pos35,0
+C11 H27 N4 O6 P_1.742,Pos,retained,0,Pos36,0
+C5 H12 O2_1.742,Pos,retained,0,Pos37,0
+C12 H21 N O4_1.742,Pos,retained,0,Pos38,0
+C12 H14 O2_1.742,Pos,retained,0,Pos39,0
+C5 H10 O_1.743,Pos,retained,0,Pos40,0
+C9 H12 O2_1.743,Pos,retained,0,Pos41,0
+C22 H30 O P2_1.743,Pos,retained,0,Pos42,0
+C16 H28 O2 S2_1.743,Pos,retained,0,Pos43,0
+C5 H10 N O3 P_1.743,Pos,retained,0,Pos44,0
+C24 H36 O2_1.743,Pos,retained,0,Pos45,0
+C21 H24 O P2_1.743,Pos,retained,0,Pos46,0
+"Hexa-2,4-dienedial (1)_1.743",Pos,retained,1,Pos47,0
+"cis-5,6-dihydroxy-4-isopropylcyclohexa-1,3-dienecarboxylic acid_1.744",Pos,retained,1,Pos48,0
+C20 H37 N O9_1.744,Pos,retained,0,Pos49,0
+C15 H35 N7 P2 S_1.744,Pos,retained,0,Pos50,0
+C5 H14 N8 O2 S_1.744,Pos,retained,0,Pos51,0
+C17 H38 N9 O4 P_1.744,Pos,retained,0,Pos52,0
+C9 H11 N O P2 S_1.744,Pos,retained,0,Pos53,0
+C12 H20 O4_1.744,Pos,removed_blank_qc,0,Pos54,0
+(2E)-2-Nonenoic acid_1.745,Pos,removed_blank_qc,1,Pos55,0
+2873_1.745,Pos,retained,0,Pos56,0
+C5 H15 N9 O2 P2 S_1.745,Pos,retained,0,Pos57,0
+522.17645_1.745,Pos,retained,0,Pos58,0
+"Phellamurin (mzLogic match, not predicted comp)_1.745",Pos,retained,1,Pos59,0
+SORBATE,Pos,retained,1,Pos60,0
+521.17881_1.745,Pos,retained,0,Pos61,0
+C30 H64 N5 O2 P3_1.745,Pos,retained,0,Pos62,0
+516.1859_1.745,Pos,retained,0,Pos63,0
+"4-Hydroxy-2,6,6-trimethyl-3-oxo-1,4-cyclohexadiene-1-carbaldehyde_1.745",Pos,retained,1,Pos64,0
+71.06133_1.745,Pos,retained,0,Pos65,0
+wine lactone_1.745,Pos,retained,1,Pos66,0
+"6-Hydroxy-5-methyl-4,11-dioxoundecanoic acid_1.745",Pos,retained,1,Pos67,0
+C15 H27 N O8_1.745,Pos,retained,0,Pos68,0
+100.0535_1.745,Pos,retained,0,Pos69,0
+C23 H56 N9 O6 P_1.745,Pos,retained,0,Pos70,0
+C18 H27 N5 O4_1.746,Pos,retained,0,Pos71,0
+C8 H13 N P2_1.746,Pos,retained,0,Pos72,0
+C22 H41 N P2_1.746,Pos,retained,0,Pos73,0
+C14 H29 N O6_1.746,Pos,retained,0,Pos74,0
+517.18439_1.746,Pos,retained,0,Pos75,0
+C4 H8 N2_1.746,Pos,retained,0,Pos76,0
+C11 H14 O3_1.746,Pos,retained,0,Pos77,0
+C7 H21 N8 P_1.746,Pos,retained,0,Pos78,0
+"4-(1,2-Dihydroxy-2-propanyl)-1-methyl-1,2-cyclohexanediol_1.747",Pos,retained,1,Pos79,0
+C10 H15 N7 O2 P2_1.747,Pos,retained,0,Pos80,0
+C6 H19 N4 O3 P_1.747,Pos,retained,0,Pos81,0
+C7 H22 N5 O3 P_1.747,Pos,retained,0,Pos82,0
+C12 H11 N8 O2 P_1.747,Pos,retained,0,Pos83,0
+"[3-(3,4-methylenedioxyphenyl)-2-(mercaptomethyl)-1-oxoprolyl]alanine_1.747",Pos,retained,1,Pos84,0
+2-Methyl-5-propionylfuran_1.747,Pos,retained,1,Pos85,0
+519.18441_1.747,Pos,retained,0,Pos86,0
+AZELATE,Pos,removed_blank_qc,1,Pos87,0
+Indole-3-carboxilic acid-O-sulphate (1)_1.747,Pos,retained,1,Pos88,0
+"5,8,12-Trihydroxy-2-oxododecanoic acid_1.747",Pos,retained,1,Pos89,0
+C11 H28 N8 O P2 S_1.748,Pos,retained,0,Pos90,0
+C25 H22 N6 O4_1.748,Pos,removed_blank_qc,0,Pos91,0
+C20 H43 N O8_1.748,Pos,retained,0,Pos92,0
+C35 H36 Cl N O3 S_1.748,Pos,removed_blank_qc,0,Pos93,0
+Bilirubin_1.749,Pos,retained,1,Pos94,0
+C13 H31 N4 O7 P_1.749,Pos,removed_blank_qc,0,Pos95,0
+C18 H30 O5_1.749,Pos,retained,0,Pos96,0
+"(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one_1.749",Pos,retained,1,Pos97,0
+C4 H14 N5 O2 P_1.75,Pos,retained,0,Pos98,0
+8-Nonynoic acid_1.75,Pos,removed_blank_qc,1,Pos99,0
+183.55325_1.751,Pos,retained,0,Pos100,0
+C27 H44_1.751,Pos,retained,0,Pos101,0
+C20 H50 N9 O5 P_1.752,Pos,retained,0,Pos102,0
+583.25539_1.752,Pos,retained,0,Pos103,0
+C5 H13 N9 O_1.752,Pos,retained,0,Pos104,0
+"Dibenzo-1,4-dioxin_1.752",Pos,retained,1,Pos105,0
+349.20952_1.753,Pos,removed_blank_qc,0,Pos106,0
+7-Octenoic acid_1.754,Pos,retained,1,Pos107,0
+C10 H27 N4 O5 P_1.754,Pos,retained,0,Pos108,0
+LU0875000_1.754,Pos,retained,0,Pos109,0
+C12 H14 O3_1.754,Pos,retained,0,Pos110,0
+C7 H22 N9 O P_1.754,Pos,retained,0,Pos111,0
+C12 H27 N O5_1.755,Pos,removed_blank_qc,0,Pos112,0
+C29 H60 N9 O2 P S_1.756,Pos,retained,0,Pos113,0
+C12 H31 N8 O2 P_1.756,Pos,retained,0,Pos114,0
+C17 H37 N O7_1.757,Pos,retained,0,Pos115,0
+"(2Z,4Z,6Z)-2,4,6-Nonatrienal_1.759",Pos,retained,1,Pos116,0
+C10 H23 N O4_1.759,Pos,retained,0,Pos117,0
+C10 H11 N O2_1.76,Pos,retained,0,Pos118,0
+C10 H18 O5_1.76,Pos,retained,0,Pos119,0
+C5 H8 O_1.76,Pos,retained,0,Pos120,0
+137.02016_1.761,Pos,retained,0,Pos121,0
+C12 H14 N10_1.761,Pos,retained,0,Pos122,0
+C9 H7 N O_1.761,Pos,retained,0,Pos123,0
+C10 H16 O4_1.761,Pos,retained,0,Pos124,0
+C20 H47 N4 O P3_1.762,Pos,retained,0,Pos125,0
+C22 H47 N O9_1.762,Pos,retained,0,Pos126,0
+C10 H11 N O3_1.763,Pos,retained,0,Pos127,0
+C35 H58 N4 O7_1.764,Pos,removed_blank_qc,0,Pos128,0
+C8 H12 O_1.764,Pos,retained,0,Pos129,0
+C33 H62 N9 O P S_1.766,Pos,retained,0,Pos130,0
+"Benzyl (2R,3S)-3-hydroxy-2-methylbutanoate_1.767",Pos,retained,1,Pos131,0
+1142.78659_1.767,Pos,retained,0,Pos132,0
+C7 H21 N4 O5 P_1.767,Pos,removed_blank_qc,0,Pos133,0
+C11 H11 N O2_1.769,Pos,retained,0,Pos134,0
+C25 H45 N O3 S_1.77,Pos,removed_blank_qc,0,Pos135,0
+C8 H18 O3_1.772,Pos,retained,0,Pos136,0
+491.15315_1.773,Pos,retained,0,Pos137,0
+201.13631_1.773,Pos,retained,0,Pos138,0
+C32 H53 N5 O2 S_1.774,Pos,retained,0,Pos139,0
+Ethyl 2-pyrrolecarboxylate_1.775,Pos,retained,1,Pos140,0
+C15 H24 N10_1.775,Pos,retained,0,Pos141,0
+C14 H5 N2 O4 P3_1.777,Pos,retained,0,Pos142,0
+C43 H96 N6 O9 P2 S_1.777,Pos,retained,0,Pos143,0
+3-(2-HYDROXYPHENYL)PROPANOATE,Pos,retained,1,Pos144,0
+C16 H35 Cl N4 O5 P2 S_1.779,Pos,retained,0,Pos145,0
+489.15284_1.779,Pos,retained,0,Pos146,0
+"2-(Hydroxymethyl)-3,5-dimethoxyphenol_1.779",Pos,retained,1,Pos147,0
+C12 H16 O5_1.779,Pos,retained,0,Pos148,0
+C15 H26 O5_1.779,Pos,removed_blank_qc,0,Pos149,0
+C19 H41 N O8_1.78,Pos,retained,0,Pos150,0
+81.04573_1.781,Pos,retained,0,Pos151,0
+C14 H22 O5_1.782,Pos,retained,0,Pos152,0
+C20 H34 N4 O4_1.782,Pos,retained,0,Pos153,0
+2-(Diethoxymethyl)furan_1.782,Pos,removed_blank_qc,1,Pos154,0
+Cinoxate_1.784,Pos,removed_blank_qc,1,Pos155,0
+C18 H24 N10 O3 P2_1.784,Pos,retained,0,Pos156,0
+C7 H13 N2 O2 P_1.784,Pos,retained,0,Pos157,0
+2444643WXK_1.785,Pos,retained,1,Pos158,0
+C17 H26 S2_1.788,Pos,retained,0,Pos159,0
+C8 H17 N8 P_1.788,Pos,retained,0,Pos160,0
+C25 H52 O5 S2_1.79,Pos,retained,0,Pos161,0
+Massoia lactone_1.79,Pos,retained,1,Pos162,0
+C12 H31 N7 O2 P2_1.791,Pos,removed_blank_qc,0,Pos163,0
+C15 H24 O6_1.792,Pos,retained,0,Pos164,0
+N-Nonanoylglycine_1.792,Pos,removed_blank_qc,1,Pos165,0
+C25 H47 N5 O6_1.793,Pos,retained,0,Pos166,0
+C10 H14 O3_1.795,Pos,retained,0,Pos167,0
+809.674_1.795,Pos,retained,0,Pos168,0
+C17 H20 N2 O5_1.795,Pos,retained,0,Pos169,0
+4-Methoxybenzaldehyde_1.795,Pos,retained,1,Pos170,0
+2-oxohex-4-enoic acid_1.795,Pos,retained,1,Pos171,0
+1743187_1.796,Pos,retained,0,Pos172,0
+CORTISOL,Pos,retained,1,Pos173,0
+C15 H31 N O9_1.797,Pos,removed_blank_qc,0,Pos174,0
+C17 H29 N5 O2_1.797,Pos,retained,0,Pos175,0
+C11 H21 N6 O5 P_1.798,Pos,retained,0,Pos176,0
+SALICYLAMIDE,Pos,removed_blank_qc,1,Pos177,0
+C11 H21 N O4_1.799,Pos,removed_blank_qc,0,Pos178,0
+cis-2-Carboxycyclohexyl-acetic acid_1.799,Pos,retained,1,Pos179,0
+C6 H6 O2_1.799,Pos,retained,0,Pos180,0
+282.14655_1.799,Pos,retained,0,Pos181,0
+C9 H17 N O4_1.8,Pos,removed_blank_qc,0,Pos182,0
+C30 H70 N5 O5 P3_1.8,Pos,retained,0,Pos183,0
+C14 H24 O5_1.8,Pos,retained,0,Pos184,0
+C37 H62 N4 O8_1.801,Pos,removed_blank_qc,0,Pos185,0
+C9 H10 O2_1.801,Pos,retained,0,Pos186,0
+Homovanillyl alcohol_1.801,Pos,retained,1,Pos187,0
+C11 H20 N2 O2_1.802,Pos,retained,0,Pos188,0
+C14 H22 O4_1.803,Pos,retained,0,Pos189,0
+C14 H26 O6_1.803,Pos,retained,0,Pos190,0
+C7 H5 N O_1.803,Pos,removed_blank_qc,0,Pos191,0
+3-(4-Hydroxy-3-methoxyphenyl)-2-methylpropanoic acid_1.803,Pos,retained,1,Pos192,0
+C8 H10 O3_1.803,Pos,retained,0,Pos193,0
+C16 H35 N O7_1.803,Pos,retained,0,Pos194,0
+Diethyl(2R_3R)-2-methyl-3-hydroxysuccinate_1.804,Pos,retained,1,Pos195,0
+226.08155_1.804,Pos,retained,0,Pos196,0
+4-(Acetyloxy)-�-ethenylbenzenemethanol_1.805,Pos,retained,1,Pos197,0
+465.11582_1.806,Pos,retained,0,Pos198,0
+C40 H69 N O7 S_1.806,Pos,retained,0,Pos199,0
+C24 H58 N9 O7 P_1.806,Pos,retained,0,Pos200,0
+C7 H10_1.807,Pos,removed_blank_qc,0,Pos201,0
+C13 H30 Cl N6 O4 P S2_1.807,Pos,retained,0,Pos202,0
+C16 H24 O S2_1.807,Pos,retained,0,Pos203,0
+1138.77927_1.807,Pos,retained,0,Pos204,0
+C9 H29 N10 O2 P3 S2_1.808,Pos,retained,0,Pos205,0
+NPPB_1.809,Pos,retained,1,Pos206,0
+C6 H18 N9 P_1.81,Pos,retained,0,Pos207,0
+461.12155_1.81,Pos,retained,0,Pos208,0
+C12 H23 N O5_1.811,Pos,retained,0,Pos209,0
+C4 H16 N9 P_1.811,Pos,retained,0,Pos210,0
+NP-014891 (loss of water)_1.811,Pos,retained,1,Pos211,0
+544.03307_1.812,Pos,retained,0,Pos212,0
+C4 H12 N7 O3 P3_1.812,Pos,retained,0,Pos213,0
+460.12318_1.813,Pos,retained,0,Pos214,0
+C8 H12 O2_1.813,Pos,retained,0,Pos215,0
+C19 H45 N4 O P3_1.813,Pos,retained,0,Pos216,0
+Isoscoparin_1.813,Pos,retained,1,Pos217,0
+C21 H45 N O9_1.814,Pos,retained,0,Pos218,0
+C29 H42 N6 O2 P2 S_1.815,Pos,retained,0,Pos219,0
+N-Acetylgalactosamine 6-sulfate_1.815,Pos,retained,1,Pos220,0
+(Z)-_-ocimene_1.816,Pos,retained,1,Pos221,0
+C27 H45 N S2_1.816,Pos,retained,0,Pos222,0
+"11,12-Dihydroxy-7-methoxy-6,20-epoxyabieta-8(14),9(11),12-trien-20-one_1.817",Pos,removed_blank_qc,1,Pos223,0
+158.52805_1.818,Pos,retained,0,Pos224,0
+C8 H17 O5 P_1.818,Pos,removed_blank_qc,0,Pos225,0
+149.52274_1.819,Pos,retained,0,Pos226,0
+C7 H16 N2 O7 P2_1.819,Pos,retained,0,Pos227,0
+9-Aminononanoic acid_1.82,Pos,retained,1,Pos228,0
+C12 H18 O6_1.821,Pos,retained,0,Pos229,0
+2-(1-Pyrrolidinyl)-3-pentanone_1.821,Pos,retained,1,Pos230,0
+9-oxodecenoic acid_1.822,Pos,retained,1,Pos231,0
+569.77951_1.823,Pos,retained,0,Pos232,0
+C47 H63 N3 O3_1.824,Pos,retained,0,Pos233,0
+C8 H13 N O_1.825,Pos,removed_blank_qc,0,Pos234,0
+Asparenomycin A_1.825,Pos,retained,1,Pos235,0
+C8 H11 N7 O2 P2_1.826,Pos,retained,0,Pos236,0
+123.07448_1.826,Pos,retained,0,Pos237,0
+C5 H7 N4 O P_1.826,Pos,retained,0,Pos238,0
+586.80608_1.827,Pos,retained,0,Pos239,0
+339.26181_1.827,Pos,removed_qc_rsd,0,Pos240,0
+C26 H55 N O11_1.828,Pos,retained,0,Pos241,0
+614.83745_1.829,Pos,retained,0,Pos242,0
+C9 H19 N8 O P_1.829,Pos,retained,0,Pos243,0
+C7 H12 N5 O P_1.83,Pos,retained,0,Pos244,0
+C9 H17 N8 P_1.83,Pos,retained,0,Pos245,0
+C18 H6 N6 O_1.831,Pos,retained,0,Pos246,0
+C9 H24 N9 O2 P_1.832,Pos,retained,0,Pos247,0
+C17 H30 N3 P S_1.834,Pos,removed_blank_qc,0,Pos248,0
+C10 H14_1.835,Pos,retained,0,Pos249,0
+C10 H3 N8 O P3 S_1.835,Pos,retained,0,Pos250,0
+Isobutylparaben_1.835,Pos,retained,1,Pos251,0
+C15 H39 N7 O S2_1.835,Pos,retained,0,Pos252,0
+C10 H16 O_1.836,Pos,removed_blank_qc,0,Pos253,0
+C13 H36 N9 O4 P_1.836,Pos,retained,0,Pos254,0
+Voglibose_1.837,Pos,retained,1,Pos255,0
+C39 H66 N4 O9_1.838,Pos,removed_blank_qc,0,Pos256,0
+C10 H18 N10 O_1.84,Pos,retained,0,Pos257,0
+161.03067_1.84,Pos,retained,0,Pos258,0
+C35 H65 N O8 S_1.841,Pos,retained,0,Pos259,0
+C13 H22 O5_1.842,Pos,retained,0,Pos260,0
+C9 H7 N_1.842,Pos,retained,0,Pos261,0
+C13 H24 O6_1.844,Pos,retained,0,Pos262,0
+N-ACETYLLEUCINE,Pos,retained,1,Pos263,0
+gamma-Heptalactone_1.845,Pos,removed_blank_qc,1,Pos264,0
+C43 H71 N5 O2 P2_1.845,Pos,retained,0,Pos265,0
+C11 H18 N2 O2_1.845,Pos,retained,0,Pos266,0
+C23 H49 N O10_1.846,Pos,retained,0,Pos267,0
+C11 H18 N2 O10 P2 S_1.847,Pos,retained,0,Pos268,0
+C20 H39 N5 O4_1.847,Pos,retained,0,Pos269,0
+C13 H29 N O7_1.847,Pos,retained,0,Pos270,0
+C11 H22 N10_1.848,Pos,retained,0,Pos271,0
+C9 H30 N9 O P_1.851,Pos,retained,0,Pos272,0
+C13 H20 O4_1.851,Pos,removed_blank_qc,0,Pos273,0
+C41 H81 N O3 S2_1.852,Pos,retained,0,Pos274,0
+C20 H43 N O10_1.854,Pos,removed_blank_qc,0,Pos275,0
+C9 H17 N O2_1.855,Pos,retained,0,Pos276,0
+C8 H12 O4_1.855,Pos,retained,0,Pos277,0
+C7 H10 O2_1.856,Pos,retained,0,Pos278,0
+C15 H26 N3 P S_1.856,Pos,retained,0,Pos279,0
+Gentianamine_1.858,Pos,removed_blank_qc,1,Pos280,0
+C10 H27 N8 O3 P_1.859,Pos,retained,0,Pos281,0
+C32 H59 N O7 S_1.863,Pos,retained,0,Pos282,0
+C10 H19 N O3_1.864,Pos,removed_blank_qc,0,Pos283,0
+C14 H27 N3 O3_1.866,Pos,removed_blank_qc,0,Pos284,0
+C15 H33 N O8_1.867,Pos,retained,0,Pos285,0
+C6 H14 O3_1.868,Pos,removed_blank_qc,0,Pos286,0
+C20 H43 N O9_1.871,Pos,retained,0,Pos287,0
+INDOLE-3-ACETATE,Pos,retained,1,Pos288,0
+145.04142_1.873,Pos,retained,0,Pos289,0
+Cyanohydroxy butene_1.877,Pos,retained,1,Pos290,0
+C8 H28 N9 P_1.878,Pos,retained,0,Pos291,0
+C11 H24 O5_1.879,Pos,retained,0,Pos292,0
+C43 H65 N3 O3 S_1.881,Pos,retained,0,Pos293,0
+C12 H34 N9 O3 P_1.882,Pos,retained,0,Pos294,0
+C16 H34 O7_1.882,Pos,retained,0,Pos295,0
+C17 H33 N5 O3_1.882,Pos,retained,0,Pos296,0
+"3,4-Methyleneazelaic acid_1.883",Pos,retained,1,Pos297,0
+C17 H30 N3 O P S_1.883,Pos,retained,0,Pos298,0
+C24 H36 O3_1.885,Pos,retained,0,Pos299,0
+C25 H53 N O11_1.886,Pos,retained,0,Pos300,0
+C24 H48 N3 O P S_1.887,Pos,retained,0,Pos301,0
+C7 H10 O3_1.888,Pos,retained,0,Pos302,0
+C25 H45 O4 P_1.888,Pos,retained,0,Pos303,0
+C12 H14 O5_1.89,Pos,retained,0,Pos304,0
+C36 H70 N6 O12_1.89,Pos,removed_blank_qc,0,Pos305,0
+6-Hydroxycaproic acid_1.89,Pos,retained,1,Pos306,0
+C5 H11 N5 P2_1.89,Pos,retained,0,Pos307,0
+(3E)-3-Methyl-3-pentenoic acid_1.89,Pos,retained,1,Pos308,0
+GLYCOCHENODEOXYCHOLATE (Peak 1),Pos,retained,1,Pos309,0
+C47 H78 N3 O P S2_1.891,Pos,removed_blank_qc,0,Pos310,0
+C22 H51 N6 O4 P_1.891,Pos,retained,0,Pos311,0
+C26 H41 N O4_1.891,Pos,retained,0,Pos312,0
+C8 H11 N O3 S_1.891,Pos,retained,0,Pos313,0
+"5-Acetyl-2,4-dimethylthiazole_1.892",Pos,retained,1,Pos314,1
+"4-{(Z)-[(4E,7Z,16Z,19Z)-1-Hydroxy-4,7,10,13,16,19-docosahexaen-1-ylidene]amino}butanoic acid_1.892",Pos,retained,1,Pos315,0
+C52 H86 N2 O10_1.893,Pos,retained,0,Pos316,0
+C12 H34 N9 O4 P_1.893,Pos,retained,0,Pos317,0
+C36 H61 O2 P3 S_1.893,Pos,retained,0,Pos318,0
+C28 H51 O P S_1.894,Pos,retained,0,Pos319,0
+C10 H19 N4 P S_1.894,Pos,retained,0,Pos320,0
+C46 H94 N2 O10 P2_1.896,Pos,retained,0,Pos321,0
+C10 H5 N2 P_1.897,Pos,retained,0,Pos322,0
+C28 H25 N O2 S2_1.897,Pos,removed_blank_qc,0,Pos323,0
+C14 H38 N9 O3 P_1.899,Pos,retained,0,Pos324,0
+C18 H32 N2 O3_1.899,Pos,retained,0,Pos325,0
+C31 H29 N5 O2_1.901,Pos,retained,0,Pos326,0
+235.56705_1.901,Pos,removed_blank_qc,0,Pos327,0
+C10 H20 O6_1.902,Pos,retained,0,Pos328,0
+C10 H23 N O6_1.902,Pos,retained,0,Pos329,0
+C20 H30_1.902,Pos,removed_blank_qc,0,Pos330,0
+C37 H81 N10 O4 P3_1.903,Pos,retained,0,Pos331,0
+C12 H18 O4_1.903,Pos,retained,0,Pos332,0
+C22 H53 N7 O9_1.903,Pos,removed_blank_qc,0,Pos333,0
+C9 H14 O2_1.903,Pos,retained,0,Pos334,0
+C31 H59 N5 O9_1.903,Pos,retained,0,Pos335,0
+C8 H9 N O2 S_1.904,Pos,retained,0,Pos336,0
+(+)-Retronecine_1.904,Pos,retained,1,Pos337,0
+C5 H18 N5 O2 P_1.905,Pos,removed_blank_qc,0,Pos338,0
+3448_1.906,Pos,retained,0,Pos339,0
+872.85714_1.906,Pos,removed_blank_qc,0,Pos340,0
+"(3Z,5Z)-6-(3,4-Dihydroxyphenyl)-4-hydroxy-3,5-hexadien-2-one_1.907",Pos,retained,1,Pos341,0
+"6-Deoxy-2,3-di-O-methyl-D-allopyranose_1.908",Pos,retained,1,Pos342,0
+C12 H18 O5_1.909,Pos,retained,0,Pos343,0
+C23 H43 N5 O6_1.91,Pos,retained,0,Pos344,0
+689.84107_1.911,Pos,retained,0,Pos345,0
+C42 H91 N10 O6 P3_1.912,Pos,retained,0,Pos346,0
+C7 H13 N O3_1.912,Pos,retained,0,Pos347,0
+644.80799_1.912,Pos,retained,0,Pos348,0
+671.81116_1.913,Pos,retained,0,Pos349,0
+C15 H2 N9 O14 P3 S2_1.913,Pos,retained,0,Pos350,0
+C8 H19 N O5_1.913,Pos,retained,0,Pos351,0
+C11 H30 N5 O7 P_1.914,Pos,removed_blank_qc,0,Pos352,0
+807.78297_1.914,Pos,retained,0,Pos353,0
+C19 H34 N4 O4_1.915,Pos,retained,0,Pos354,0
+C7 H10 O2_1.915,Pos,retained,0,Pos355,0
+C13 H23 Cl N4 S_1.916,Pos,removed_blank_qc,0,Pos356,0
+C17 H6 N9 O14 P3 S2_1.917,Pos,retained,0,Pos357,0
+C19 H37 N5 O4_1.918,Pos,retained,0,Pos358,0
+C8 H9 N O3 S_1.918,Pos,retained,0,Pos359,0
+C13 H28 O6_1.919,Pos,retained,0,Pos360,0
+403.89156_1.92,Pos,retained,0,Pos361,0
+C13 H28 O7_1.92,Pos,retained,0,Pos362,0
+C12 H27 N O7_1.921,Pos,retained,0,Pos363,0
+C8 H28 N9 O P_1.921,Pos,retained,0,Pos364,0
+C41 H65 N9 O2 S_1.922,Pos,retained,0,Pos365,0
+C12 H24 O7_1.922,Pos,retained,0,Pos366,0
+C10 H32 N9 O P_1.923,Pos,retained,0,Pos367,0
+C8 H6 N6 O5 P2 S_1.923,Pos,retained,0,Pos368,0
+C22 H48 N9 P S_1.924,Pos,retained,0,Pos369,0
+C11 H22 N6 O4_1.924,Pos,retained,0,Pos370,0
+CAFFEINE,Pos,retained,1,Pos371,0
+C29 H57 N5 O3 S2_1.926,Pos,retained,0,Pos372,0
+C18 H33 N P2_1.927,Pos,retained,0,Pos373,0
+81.04451_1.927,Pos,removed_blank_qc,0,Pos374,0
+FG7175000_1.927,Pos,retained,0,Pos375,0
+501.8342_1.928,Pos,retained,0,Pos376,0
+6-(1H-Pyrrol-1-yl)norleucine_1.929,Pos,retained,1,Pos377,0
+C19 H41 N O10_1.93,Pos,removed_blank_qc,0,Pos378,0
+C24 H36 O3_1.93,Pos,retained,0,Pos379,0
+Nicotinuricacid_1.931,Pos,retained,1,Pos380,0
+C9 H15 N O2_1.932,Pos,retained,0,Pos381,0
+C19 H40 N9 P_1.932,Pos,retained,0,Pos382,0
+Northienamycin_1.932,Pos,retained,1,Pos383,0
+C16 H8 N3 O8 P3 S_1.935,Pos,retained,0,Pos384,0
+C14 H28 O8_1.938,Pos,retained,0,Pos385,0
+1722018_1.938,Pos,retained,0,Pos386,0
+C10 H2 Cl N8 O2 P3_1.938,Pos,retained,0,Pos387,0
+C31 H41 N2 O10 P_1.939,Pos,retained,0,Pos388,0
+C14 H9 N3 O4 S_1.939,Pos,retained,0,Pos389,0
+C H4 N4 O3_1.939,Pos,retained,0,Pos390,0
+C29 H3 N10 O10 P3_1.939,Pos,retained,0,Pos391,0
+C22 H9 N4 O18 P S_1.94,Pos,retained,0,Pos392,0
+C31 H68 N3 O11 P_1.94,Pos,retained,0,Pos393,0
+141.54149_1.94,Pos,retained,0,Pos394,0
+140.54124_1.941,Pos,retained,0,Pos395,0
+C7 H15 N O4 P2_1.941,Pos,retained,0,Pos396,0
+Indole-3-carboxilic acid-O-sulphate (2)_1.941,Pos,retained,1,Pos397,0
+C9 H13 N O3 S_1.941,Pos,retained,0,Pos398,0
+157.51522_1.942,Pos,retained,0,Pos399,0
+C10 H32 N9 O2 P_1.942,Pos,retained,0,Pos400,0
+C12 H6 N2 O4 S_1.942,Pos,retained,0,Pos401,0
+C9 H28 N9 O3 P_1.942,Pos,retained,0,Pos402,0
+935.17157_1.943,Pos,retained,0,Pos403,0
+C12 H9 N7 O2_1.943,Pos,retained,0,Pos404,0
+C5 H4 Cl N9 O17 P2 S2_1.943,Pos,retained,0,Pos405,0
+662.85556_1.943,Pos,retained,0,Pos406,0
+621.82914_1.944,Pos,retained,0,Pos407,0
+C9 H17 N O3_1.944,Pos,retained,0,Pos408,0
+CYCLO(-SER-TYR)_1.944,Pos,retained,1,Pos409,0
+Isoprene (1)_1.945,Pos,retained,1,Pos410,0
+C15 H31 N4 O P S_1.945,Pos,retained,0,Pos411,0
+244.12839_1.945,Pos,retained,0,Pos412,0
+247.46252_1.945,Pos,retained,0,Pos413,0
+N-Methylcaprolactam_1.945,Pos,retained,1,Pos414,1
+C13 H7 N9 O11 P2 S_1.946,Pos,retained,0,Pos415,0
+C7 H4 O_1.946,Pos,retained,0,Pos416,0
+C8 H7 N_1.946,Pos,retained,0,Pos417,0
+108.51512_1.946,Pos,retained,0,Pos418,0
+C13 H27 N O9_1.947,Pos,retained,0,Pos419,0
+C9 H16 O7_1.947,Pos,retained,0,Pos420,0
+988.74117_1.947,Pos,retained,0,Pos421,0
+C15 H32 O7_1.947,Pos,retained,0,Pos422,0
+C5 H12 O2_1.947,Pos,retained,0,Pos423,0
+C12 H36 N9 O2 P_1.947,Pos,retained,0,Pos424,0
+C14 H5 N2 O8 P3 S_1.947,Pos,retained,0,Pos425,0
+C21 H16 N6 O_1.947,Pos,retained,0,Pos426,0
+C20 H47 N7 O9_1.947,Pos,retained,0,Pos427,0
+2-METHYLBUTANAL,Pos,retained,1,Pos428,1
+Pyridine_1.948,Pos,retained,1,Pos429,0
+C5 H7 N_1.948,Pos,retained,0,Pos430,0
+C6 H20 N9 O3 P_1.948,Pos,retained,0,Pos431,0
+"10-Hydroxy-7a-methyl-3-methylenedecahydro-2H-furo[3',2':7,8]cycloocta[1,2-b]pyran-2,6(7H)-dione_1.948",Pos,retained,1,Pos432,0
+195.14704_1.948,Pos,retained,0,Pos433,0
+C11 H4 N7 O7 P3 S2_1.949,Pos,retained,0,Pos434,0
+626.80825_1.949,Pos,retained,0,Pos435,0
+C21 H41 N5 O5_1.949,Pos,retained,0,Pos436,0
+C11 H25 N O6_1.949,Pos,retained,0,Pos437,0
+C8 H12 N3 O16 P3 S_1.949,Pos,retained,0,Pos438,0
+C17 H30 N2 O3_1.949,Pos,retained,0,Pos439,0
+HIPPURATE,Pos,retained,1,Pos440,1
+C10 H14 O4_1.95,Pos,retained,0,Pos441,0
+310.91455_1.95,Pos,retained,0,Pos442,0
+C7 H26 N9 P_1.95,Pos,retained,0,Pos443,0
+C8 H15 N O2_1.951,Pos,retained,0,Pos444,0
+C17 H7 N9 O14 P2 S2_1.951,Pos,retained,0,Pos445,0
+C10 H16 O5_1.951,Pos,retained,0,Pos446,0
+99.05509_1.951,Pos,retained,0,Pos447,0
+C37 H77 N O16_1.951,Pos,retained,0,Pos448,0
+C6 H20 N9 O2 P_1.952,Pos,retained,0,Pos449,0
+971.71443_1.952,Pos,retained,0,Pos450,0
+C29 H57 N O4 P2_1.952,Pos,retained,0,Pos451,0
+C9 H19 N O7_1.952,Pos,retained,0,Pos452,0
+C16 H8 N3 O8 P3 S_1.952,Pos,retained,0,Pos453,0
+C8 H15 N O3_1.952,Pos,retained,0,Pos454,0
+C33 H14 N4 O16 P2_1.953,Pos,retained,0,Pos455,0
+C17 H31 N5 O5_1.953,Pos,retained,0,Pos456,0
+C64 H131 N4 O17 P S_1.954,Pos,retained,0,Pos457,0
+C14 H40 N9 O3 P_1.954,Pos,retained,0,Pos458,0
+973.71997_1.954,Pos,retained,0,Pos459,0
+C8 H18 O4_1.954,Pos,retained,0,Pos460,0
+C30 H57 N5 O9_1.954,Pos,retained,0,Pos461,0
+944.63926_1.954,Pos,retained,0,Pos462,0
+C4 H13 Br N7 O14 P S4_1.955,Pos,retained,0,Pos463,0
+C7 H8 Cl N8 O P_1.955,Pos,retained,0,Pos464,0
+C11 H25 N O7_1.955,Pos,retained,0,Pos465,0
+485.85704_1.955,Pos,retained,0,Pos466,0
+C11 H22 O7_1.956,Pos,retained,0,Pos467,0
+C8 H17 N O7_1.956,Pos,retained,0,Pos468,0
+C7 H17 N O5_1.956,Pos,retained,0,Pos469,0
+C12 H16 O6_1.956,Pos,retained,0,Pos470,0
+C9 H18 O6_1.956,Pos,retained,0,Pos471,0
+C13 H26 O8_1.956,Pos,retained,0,Pos472,0
+C17 H18 N2 O3_1.956,Pos,retained,0,Pos473,0
+644.80779_1.956,Pos,retained,0,Pos474,0
+C4 H10 N2 O6 P2_1.956,Pos,retained,0,Pos475,0
+C46 H89 N O17_1.956,Pos,retained,0,Pos476,0
+C4 H8 N2 O_1.956,Pos,retained,0,Pos477,0
+C11 H8 N2 O4_1.956,Pos,retained,0,Pos478,0
+331.4279_1.957,Pos,retained,0,Pos479,0
+441.31191_1.957,Pos,retained,0,Pos480,0
+C10 H17 Cl O3 S2_1.957,Pos,retained,0,Pos481,0
+898.72962_1.957,Pos,retained,0,Pos482,0
+C44 H82 N10 O6 S2_1.957,Pos,retained,0,Pos483,0
+C8 H24 N9 O3 P_1.957,Pos,retained,0,Pos484,0
+C9 H30 N9 O P_1.957,Pos,retained,0,Pos485,0
+C22 H45 N3 O5 P2 S_1.957,Pos,retained,0,Pos486,0
+C18 H39 N O10_1.958,Pos,retained,0,Pos487,0
+C18 H35 N5 O4_1.958,Pos,retained,0,Pos488,0
+C17 H36 O8_1.958,Pos,retained,0,Pos489,0
+C19 H40 O9_1.958,Pos,retained,0,Pos490,0
+C3 H10 Cl N5 O2 P2_1.958,Pos,retained,0,Pos491,0
+C5 H4 N O13 P_1.958,Pos,retained,0,Pos492,0
+C22 H56 N9 O7 P_1.958,Pos,retained,0,Pos493,0
+C28 H60 N9 O3 P S_1.958,Pos,retained,0,Pos494,0
+C34 H71 N O15_1.958,Pos,retained,0,Pos495,0
+C7 H15 N O6_1.958,Pos,retained,0,Pos496,0
+C13 H22 N2 O4_1.958,Pos,retained,0,Pos497,0
+C7 H14 O5_1.958,Pos,retained,0,Pos498,0
+C23 H45 N5 O6_1.958,Pos,retained,0,Pos499,0
+C12 H26 O6_1.958,Pos,retained,0,Pos500,0
+1032.69284_1.959,Pos,retained,0,Pos501,0
+C6 H24 N9 P_1.959,Pos,retained,0,Pos502,0
+C8 H26 N9 O3 P_1.959,Pos,retained,0,Pos503,0
+C7 H5 N O3_1.959,Pos,removed_blank_qc,0,Pos504,0
+C8 H8 N3 O16 P3 S_1.959,Pos,retained,0,Pos505,0
+C9 H30 N9 O2 P_1.959,Pos,retained,0,Pos506,0
+C9 H N3 O13_1.959,Pos,retained,0,Pos507,0
+C5 H9 N O8 S_1.959,Pos,retained,0,Pos508,0
+C12 H20 N2 O4_1.96,Pos,retained,0,Pos509,0
+C20 H39 N P2_1.96,Pos,retained,0,Pos510,0
+C15 H33 N O9_1.96,Pos,retained,0,Pos511,0
+C11 H21 N6 O3 P_1.96,Pos,retained,0,Pos512,0
+C25 H62 N9 O9 P_1.96,Pos,retained,0,Pos513,0
+C28 H6 N5 O8 P3 S_1.96,Pos,retained,0,Pos514,0
+C12 H25 N O9_1.961,Pos,retained,0,Pos515,0
+C14 H30 O7_1.961,Pos,retained,0,Pos516,0
+C14 H29 N O10_1.961,Pos,retained,0,Pos517,0
+464.09626_1.961,Pos,retained,0,Pos518,0
+C2 H6 N6 O6 S_1.961,Pos,retained,0,Pos519,0
+C5 H10 N2 O5 P2_1.961,Pos,retained,0,Pos520,0
+C20 H39 N5 O5_1.961,Pos,retained,0,Pos521,0
+C28 H53 N O6 S_1.961,Pos,retained,0,Pos522,0
+C56 H108 N6 O10 P2_1.961,Pos,retained,0,Pos523,0
+C9 H12 O4_1.961,Pos,retained,0,Pos524,0
+C10 H12 N2 O3 S_1.961,Pos,retained,0,Pos525,0
+C5 H18 N9 O3 P_1.961,Pos,retained,0,Pos526,0
+C16 H33 N O11_1.961,Pos,retained,0,Pos527,0
+C12 H27 N O8_1.962,Pos,retained,0,Pos528,0
+588.78541_1.962,Pos,retained,0,Pos529,0
+C11 H3 N4 O P_1.962,Pos,retained,0,Pos530,0
+C26 H64 N9 O9 P_1.962,Pos,retained,0,Pos531,0
+C29 H68 N5 O6 P3_1.962,Pos,retained,0,Pos532,0
+C26 H58 N9 O P3_1.962,Pos,retained,0,Pos533,0
+C H4 N5 O3 P S_1.962,Pos,retained,0,Pos534,0
+C10 H23 N O7_1.962,Pos,retained,0,Pos535,0
+C6 H14 O3_1.962,Pos,retained,0,Pos536,0
+1043.66819_1.962,Pos,retained,0,Pos537,0
+C22 H43 N5 O6_1.962,Pos,retained,0,Pos538,0
+C30 H57 N O7 S_1.962,Pos,retained,0,Pos539,0
+C29 H57 N5 O9_1.962,Pos,retained,0,Pos540,0
+C10 H20 O7_1.963,Pos,retained,0,Pos541,0
+1783697_1.963,Pos,retained,0,Pos542,0
+C17 H30 N4 O4_1.963,Pos,retained,0,Pos543,0
+C6 H12 O2_1.963,Pos,retained,0,Pos544,0
+C19 H33 N5 O8_1.963,Pos,retained,0,Pos545,0
+802.45172_1.963,Pos,retained,0,Pos546,0
+C17 H33 N5 O4_1.963,Pos,retained,0,Pos547,0
+C23 H52 N9 P3_1.963,Pos,retained,0,Pos548,0
+C14 H31 N O9_1.963,Pos,retained,0,Pos549,0
+C11 H10 N2 O5 S_1.963,Pos,retained,0,Pos550,0
+C18 H38 O9_1.963,Pos,retained,0,Pos551,0
+Indole-3-carboxilic acid-O-sulphate (3)_1.963,Pos,retained,1,Pos552,0
+974.67109_1.963,Pos,retained,0,Pos553,0
+C24 H47 N5 O7_1.963,Pos,retained,0,Pos554,0
+C21 H7 N4 O18 P S_1.964,Pos,retained,0,Pos555,0
+644.81115_1.964,Pos,retained,0,Pos556,0
+C13 H38 N9 O4 P_1.964,Pos,retained,0,Pos557,0
+"3,6,9,12-tetraoxatridecan-1-ol_1.964",Pos,retained,1,Pos558,0
+C16 H35 N O10_1.964,Pos,retained,0,Pos559,0
+1202.67339_1.964,Pos,retained,0,Pos560,0
+C9 H18 O4_1.964,Pos,retained,0,Pos561,0
+C7 H10_1.964,Pos,removed_blank_qc,0,Pos562,0
+Dambonitol_1.964,Pos,retained,1,Pos563,0
+C26 H51 N5 O8_1.964,Pos,retained,0,Pos564,0
+C12 H24 O8_1.964,Pos,retained,0,Pos565,0
+C23 H34 N5 O P3_1.964,Pos,retained,0,Pos566,0
+C14 H6 N O14 P3_1.965,Pos,retained,0,Pos567,0
+802.52439_1.965,Pos,retained,0,Pos568,0
+C17 H33 N P2_1.965,Pos,retained,0,Pos569,0
+340.23616_1.965,Pos,retained,0,Pos570,0
+C8 H16 N10_1.965,Pos,retained,0,Pos571,0
+C9 H12 O3_1.965,Pos,retained,0,Pos572,0
+C23 H48 N3 P3_1.965,Pos,retained,0,Pos573,0
+C13 H28 O7_1.965,Pos,retained,0,Pos574,0
+C24 H45 Cl N O2 P_1.965,Pos,retained,0,Pos575,0
+C10 H32 N9 O3 P_1.965,Pos,retained,0,Pos576,0
+C19 H35 N5 O7_1.965,Pos,retained,0,Pos577,0
+C11 H18 N2 O4_1.965,Pos,retained,0,Pos578,0
+C19 H35 N3 O4 P2 S_1.965,Pos,retained,0,Pos579,0
+C20 H40 N3 O P S_1.966,Pos,retained,0,Pos580,0
+C7 H13 N O3_1.966,Pos,retained,0,Pos581,0
+310.41602_1.966,Pos,retained,0,Pos582,0
+C17 H46 N9 O6 P_1.966,Pos,retained,0,Pos583,0
+135.03331_1.966,Pos,retained,0,Pos584,0
+C11 H21 N4 P3 S_1.966,Pos,retained,0,Pos585,0
+C16 H39 N7 O10_1.966,Pos,retained,0,Pos586,0
+C23 H43 N2 O2 P3_1.966,Pos,removed_blank_qc,0,Pos587,0
+576.77273_1.967,Pos,retained,0,Pos588,0
+627.78497_1.967,Pos,retained,0,Pos589,0
+Paracetamol-cysteine_1.967,Pos,retained,1,Pos590,0
+C26 H30 N4 O4_1.967,Pos,retained,0,Pos591,0
+C8 H N O15 P2 S_1.967,Pos,retained,0,Pos592,0
+C6 H6 O2_1.968,Pos,retained,0,Pos593,0
+N-ACETYL-N-FORMYL-5-METHOXYKYNURENAMINE (AFMK),Pos,retained,1,Pos594,0
+571.75888_1.968,Pos,retained,0,Pos595,0
+C36 H76 N7 O3 P3_1.968,Pos,retained,0,Pos596,0
+"1-hexadecanoyl-2-(8Z,11Z,14Z-icosatrienoyl)-sn-glycero-3-phosphoethanolamine_1.968",Pos,retained,1,Pos597,0
+486.86539_1.968,Pos,retained,0,Pos598,0
+C46 H67 N7 O3_1.968,Pos,retained,0,Pos599,0
+C46 H69 N3 O6 P2_1.968,Pos,retained,0,Pos600,0
+1-(1Z-octadecenyl)-2-linoleoyl-sn-glycero-3-phosphoethanolamine_1.968,Pos,retained,1,Pos601,0
+C49 H80 N P3_1.968,Pos,retained,0,Pos602,0
+C44 H74 N5 O4 P_1.969,Pos,retained,0,Pos603,0
+C6 H7 N O_1.969,Pos,retained,0,Pos604,0
+C45 H76 N O P3_1.969,Pos,retained,0,Pos605,0
+C6 H7 N2 O16 P3 S_1.969,Pos,retained,0,Pos606,0
+1-(1Z-octadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_1.969,Pos,retained,1,Pos607,0
+402.73529_1.969,Pos,retained,0,Pos608,0
+C35 H77 N5 O14_1.969,Pos,retained,0,Pos609,0
+C46 H76 N5 O3 P_1.969,Pos,retained,0,Pos610,0
+C7 H10 N9 O P S_1.969,Pos,retained,0,Pos611,0
+C39 H76 N5 O3 P S_1.969,Pos,retained,0,Pos612,0
+C38 H75 N3 O5 P2_1.969,Pos,retained,0,Pos613,0
+C42 H84 N O P3 S_1.969,Pos,retained,0,Pos614,0
+1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_1.97,Pos,retained,1,Pos615,0
+C34 H69 N9 O10_1.97,Pos,retained,0,Pos616,0
+C31 H73 N9 O4 S2_1.97,Pos,retained,0,Pos617,0
+4193_1.97,Pos,retained,0,Pos618,0
+C14 H7 N2 O5 P3_1.97,Pos,removed_blank_qc,0,Pos619,0
+744.55007_1.97,Pos,retained,0,Pos620,0
+C H N5 O16 P2_1.97,Pos,retained,0,Pos621,0
+1-hexadecanoyl-2-[(Z)-octadec-9-enoyl]-sn-glycerol 3-(2-aminoethylphosphonate)_1.971,Pos,retained,1,Pos622,0
+C49 H71 N O4_1.971,Pos,retained,0,Pos623,0
+747.86339_1.971,Pos,retained,0,Pos624,0
+C2 H6 N2 O10 P2 S_1.971,Pos,retained,0,Pos625,0
+C38 H82 N7 O5 P S_1.971,Pos,retained,0,Pos626,0
+C6 H6 Cl N2 O16 P3 S_1.972,Pos,retained,0,Pos627,0
+C8 H10 O6 S_1.972,Pos,retained,0,Pos628,0
+C43 H78 N O P3_1.972,Pos,retained,0,Pos629,0
+353.86541_1.972,Pos,retained,0,Pos630,0
+973.73029_1.973,Pos,retained,0,Pos631,0
+813.74647_1.974,Pos,retained,0,Pos632,0
+1153.54565_1.974,Pos,retained,0,Pos633,0
+C35 H37 N3_1.974,Pos,removed_blank_qc,0,Pos634,0
+"3-Acetyl-7-methyl-1,4,5,6,7,7a-hexahydro-2H-pyrrolo[3,2-b]pyridin-2-one_1.974",Pos,retained,1,Pos635,0
+707.73075_1.975,Pos,retained,0,Pos636,0
+401.72737_1.975,Pos,retained,0,Pos637,0
+814.81542_1.975,Pos,retained,0,Pos638,0
+C30 H68 N9 O8 P S2_1.975,Pos,retained,0,Pos639,0
+C11 H11 N3 O8 S_1.975,Pos,retained,0,Pos640,0
+C47 H63 N7 O P2_1.976,Pos,retained,0,Pos641,0
+328.90287_1.976,Pos,retained,0,Pos642,0
+C40 H78 N3 O3 P3 S2_1.977,Pos,retained,0,Pos643,0
+C7 H5 N O_1.977,Pos,retained,0,Pos644,0
+C8 H18 N O7 P S_1.978,Pos,retained,0,Pos645,0
+MM3670000_1.979,Pos,removed_blank_qc,0,Pos646,0
+388.71928_1.979,Pos,retained,0,Pos647,0
+C15 H29 N5 O4_1.979,Pos,removed_blank_qc,0,Pos648,0
+Dihydrothymine (1)_1.981,Pos,removed_blank_qc,1,Pos649,0
+C7 H26 N9 O2 P_1.981,Pos,removed_blank_qc,0,Pos650,0
+C17 H19 N3 O4 S_1.983,Pos,removed_blank_qc,0,Pos651,0
+C7 H16 Br Cl N3 O17 P3 S4_1.983,Pos,retained,0,Pos652,0
+C14 H30 O8_1.984,Pos,removed_blank_qc,0,Pos653,0
+C17 H33 N5 O5_1.986,Pos,removed_blank_qc,0,Pos654,0
+793.83407_1.986,Pos,retained,0,Pos655,0
+C8 H11 N3 S_1.986,Pos,retained,0,Pos656,0
+374.3723_1.986,Pos,retained,0,Pos657,0
+C42 H66 N4_1.987,Pos,retained,0,Pos658,0
+C6 H3 Br N4 O17 P2 S3_1.988,Pos,retained,0,Pos659,0
+C16 H34 O9_1.989,Pos,removed_blank_qc,0,Pos660,0
+C49 H91 N8 O17 P3 S4_1.989,Pos,retained,0,Pos661,0
+713.69414_1.989,Pos,retained,0,Pos662,0
+673.8263_1.99,Pos,retained,0,Pos663,0
+C42 H80 N8 O8 P2_1.991,Pos,retained,0,Pos664,0
+C63 H72 O S3_1.991,Pos,retained,0,Pos665,0
+C7 H10 N2 O9 P2 S_1.992,Pos,retained,0,Pos666,0
+615.77435_1.992,Pos,retained,0,Pos667,0
+654.79583_1.993,Pos,retained,0,Pos668,0
+Diatrizoic acid_1.993,Pos,retained,1,Pos669,0
+1280.46153_1.994,Pos,retained,0,Pos670,0
+753.73636_1.994,Pos,retained,0,Pos671,0
+631.77962_1.994,Pos,retained,0,Pos672,0
+352.19466_1.995,Pos,retained,0,Pos673,0
+640.2308_1.995,Pos,retained,0,Pos674,0
+C19 H37 N5 O6_1.995,Pos,removed_blank_qc,0,Pos675,0
+C9 H10 N2 O3_1.997,Pos,removed_blank_qc,0,Pos676,0
+1896.23029_1.997,Pos,retained,0,Pos677,0
+C35 H61 O12 P_1.997,Pos,retained,0,Pos678,0
+C7 H9 Br N2 O3 P2 S2_1.998,Pos,retained,0,Pos679,0
+752.73923_1.999,Pos,retained,0,Pos680,0
+1895.22803_1.999,Pos,retained,0,Pos681,0
+1281.45752_1.999,Pos,retained,0,Pos682,0
+749.74144_1.999,Pos,retained,0,Pos683,0
+C18 H38 O10_1.999,Pos,removed_blank_qc,0,Pos684,0
+C55 H91 N5 O15 P2 S5_1.999,Pos,retained,0,Pos685,0
+708.71423_2,Pos,retained,0,Pos686,0
+726.72535_2.002,Pos,retained,0,Pos687,0
+751.74175_2.002,Pos,retained,0,Pos688,0
+647.80034_2.002,Pos,retained,0,Pos689,0
+C21 H41 N5 O7_2.003,Pos,retained,0,Pos690,0
+C21 H38 N4 O7_2.01,Pos,removed_blank_qc,0,Pos691,0
+C21 H48 N9 P3_2.011,Pos,removed_blank_qc,0,Pos692,0
+645.79533_2.012,Pos,retained,0,Pos693,0
+672.80641_2.012,Pos,retained,0,Pos694,0
+C18 H42 N6 O10_2.017,Pos,removed_blank_qc,0,Pos695,0
+631.77955_2.049,Pos,retained,0,Pos696,0
+645.79534_2.067,Pos,retained,0,Pos697,0
+646.79867_2.072,Pos,retained,0,Pos698,0
+C7 H26 N9 O P_2.074,Pos,retained,0,Pos699,0
+656.81142_2.079,Pos,retained,0,Pos700,0
+621.82914_2.229,Pos,retained,0,Pos701,0
+C14 H4 N O14 P3_2.253,Pos,retained,0,Pos702,0
+485.85709_2.255,Pos,retained,0,Pos703,0
+494.92504_2.256,Pos,retained,0,Pos704,0
+C54 H94 N O17 P3 S_2.262,Pos,retained,0,Pos705,0
+C10 H3 N2 O15 P S_2.263,Pos,retained,0,Pos706,0
+C2 H7 N7 O3 P2_2.299,Pos,retained,0,Pos707,0
+813.74674_2.306,Pos,retained,0,Pos708,0
+C7 H8 N8 O P2_2.309,Pos,retained,0,Pos709,0
+C9 H7 N O5 S_2.316,Pos,retained,0,Pos710,0
+C8 H9 N O2_2.355,Pos,retained,0,Pos711,0
+C33 H41 O4 P_2.417,Pos,retained,0,Pos712,0
+C12 H27 N O8_2.431,Pos,removed_blank_qc,0,Pos713,0
+794.83702_2.441,Pos,retained,0,Pos714,0
+1283.46042_2.452,Pos,removed_blank_qc,0,Pos715,0
+4-Piperidone_2.467,Pos,retained,1,Pos716,0
+THEOBROMINE (Peak 2),Pos,retained,1,Pos717,0
+BILIVERDIN (Peak 1),Pos,removed_blank_qc,1,Pos718,0
+C14 H31 N O9_2.495,Pos,removed_blank_qc,0,Pos719,0
+C8 H5 Cl N O2 P_2.553,Pos,retained,0,Pos720,0
+C10 H22 O6_2.608,Pos,retained,0,Pos721,0
+707.73053_2.622,Pos,retained,0,Pos722,0
+C4 H2 N8 P2_2.638,Pos,retained,0,Pos723,0
+C7 H26 N9 O2 P_2.659,Pos,removed_blank_qc,0,Pos724,0
+167.11566_2.679,Pos,retained,0,Pos725,0
+588.78539_2.681,Pos,retained,0,Pos726,0
+C6 H14 O4_2.685,Pos,retained,0,Pos727,0
+C12 H26 O7_2.688,Pos,removed_blank_qc,0,Pos728,0
+571.75883_2.691,Pos,retained,0,Pos729,0
+707.73069_2.697,Pos,retained,0,Pos730,0
+C8 H N O15 P2 S_2.698,Pos,retained,0,Pos731,0
+1239.44723_2.7,Pos,retained,0,Pos732,0
+C18 H39 N O11_2.702,Pos,removed_blank_qc,0,Pos733,0
+C9 H10 N2 O3_2.704,Pos,retained,0,Pos734,0
+C8 H11 N7 O2 P2_2.723,Pos,removed_blank_qc,0,Pos735,0
+C9 H N6 O6 P3 S2_2.734,Pos,retained,0,Pos736,0
+149.52274_2.735,Pos,removed_blank_qc,0,Pos737,0
+"5-Ethyl-3-methoxy-1,2-benzenediol_2.737",Pos,retained,1,Pos738,0
+C8 H9 N7 O P2_2.737,Pos,removed_blank_qc,0,Pos739,0
+C52 H110 N3 P S2_2.737,Pos,retained,0,Pos740,0
+C11 H9 N O5 S_2.737,Pos,retained,0,Pos741,0
+C4 H13 P3_2.739,Pos,retained,0,Pos742,0
+C9 H16 O5_2.74,Pos,retained,0,Pos743,0
+C9 H14 O4_2.744,Pos,retained,0,Pos744,0
+Metrizoic acid (peak 1)_2.748,Pos,retained,1,Pos745,0
+644.81151_2.753,Pos,retained,0,Pos746,0
+763.75674_2.755,Pos,retained,0,Pos747,0
+C18 H20 N2 O6_2.756,Pos,removed_blank_qc,0,Pos748,0
+C18 H46 N5 O4 P3_2.756,Pos,removed_blank_qc,0,Pos749,0
+1175.91939_2.758,Pos,removed_blank_qc,0,Pos750,0
+C9 H30 N9 O3 P_2.759,Pos,retained,0,Pos751,0
+4-ACETAMIDOBUTANOATE (Peak 2),Pos,retained,1,Pos752,0
+C10 H18 N2 O2_2.759,Pos,retained,0,Pos753,0
+C4 H7 N O_2.759,Pos,retained,0,Pos754,0
+1769.33091_2.763,Pos,retained,0,Pos755,0
+627.78496_2.763,Pos,retained,0,Pos756,0
+623.84475_2.764,Pos,retained,0,Pos757,0
+C8 H14 N3 O16 P3 S_2.764,Pos,retained,0,Pos758,0
+C20 H40 O12_2.764,Pos,removed_blank_qc,0,Pos759,0
+1155.56109_2.764,Pos,retained,0,Pos760,0
+C4 H3 N4 O7 P3_2.764,Pos,retained,0,Pos761,0
+C11 H3 N6 O7 P3 S2_2.764,Pos,retained,0,Pos762,0
+C22 H35 N7 O8_2.765,Pos,retained,0,Pos763,0
+C6 H13 N O6_2.766,Pos,retained,0,Pos764,0
+698.82205_2.766,Pos,retained,0,Pos765,0
+138.0336_2.767,Pos,retained,0,Pos766,0
+C26 H30 N4 O4_2.767,Pos,retained,0,Pos767,0
+C11 H11 N O3_2.768,Pos,retained,0,Pos768,0
+C14 H6 N O14 P3_2.772,Pos,retained,0,Pos769,0
+C11 H16 O6 S_2.773,Pos,retained,0,Pos770,0
+C5 H11 N O2_2.774,Pos,retained,0,Pos771,0
+C16 H34 O9_2.775,Pos,removed_blank_qc,0,Pos772,0
+C17 H33 N5 O5_2.776,Pos,removed_blank_qc,0,Pos773,0
+C14 H3 Cl N O16 P S_2.778,Pos,retained,0,Pos774,0
+GLYCOCHOLATE (Peak 2),Pos,retained,1,Pos775,0
+712.83774_2.779,Pos,retained,0,Pos776,0
+alpha-N-Phenylacetyl-L-glutamine_2.78,Pos,retained,1,Pos777,0
+N-ACETYLALANINE (Peak 2),Pos,retained,1,Pos778,0
+C33 H5 N8 O15 P3 S_2.781,Pos,retained,0,Pos779,0
+328.90283_2.783,Pos,retained,0,Pos780,0
+C6 H6 Cl N2 O16 P3 S_2.784,Pos,retained,0,Pos781,0
+C21 H5 Cl O13 P2 S3_2.784,Pos,retained,0,Pos782,0
+C21 H32 N5 O P3_2.785,Pos,retained,0,Pos783,0
+632.78337_2.788,Pos,retained,0,Pos784,0
+C19 H37 N5 O6_2.79,Pos,removed_blank_qc,0,Pos785,0
+C18 H38 O10_2.794,Pos,removed_blank_qc,0,Pos786,0
+PANTOTHENATE (Peak 2),Pos,removed_blank_qc,1,Pos787,0
+631.77962_2.831,Pos,retained,0,Pos788,0
+672.80629_2.837,Pos,retained,0,Pos789,0
+654.79575_2.838,Pos,retained,0,Pos790,0
+615.77426_2.84,Pos,retained,0,Pos791,0
+C10 H3 N O16 P2 S_2.841,Pos,retained,0,Pos792,0
+C8 H6 N6 O5 P2 S_2.841,Pos,retained,0,Pos793,0
+Diatrizoic acid_2.843,Pos,retained,1,Pos794,0
+C5 H7 N O2_2.845,Pos,retained,0,Pos795,0
+C43 H89 N7 O4 P2 S_2.851,Pos,removed_blank_qc,0,Pos796,0
+656.81146_2.863,Pos,retained,0,Pos797,0
+630.79559_2.866,Pos,retained,0,Pos798,0
+1896.23101_2.866,Pos,retained,0,Pos799,0
+C10 H N6 O5 P3 S2_2.867,Pos,retained,0,Pos800,0
+C7 H4 N6 O3 P2 S_2.87,Pos,retained,0,Pos801,0
+639.73098_2.876,Pos,retained,0,Pos802,0
+640.23078_2.877,Pos,retained,0,Pos803,0
+C18 H45 N7 O10_2.878,Pos,removed_blank_qc,0,Pos804,0
+C10 H14 N2 O3_2.879,Pos,removed_blank_qc,0,Pos805,0
+C5 H14 Br O4 P3 S2_2.879,Pos,retained,0,Pos806,0
+1283.4597_2.88,Pos,retained,0,Pos807,0
+708.71391_2.881,Pos,retained,0,Pos808,0
+750.74411_2.882,Pos,retained,0,Pos809,0
+1895.22788_2.884,Pos,retained,0,Pos810,0
+374.37235_2.887,Pos,retained,0,Pos811,0
+1281.45761_2.888,Pos,retained,0,Pos812,0
+730.8119_2.888,Pos,retained,0,Pos813,0
+N-ACETYLGLYCINE,Pos,retained,1,Pos814,0
+1282.46002_2.901,Pos,retained,0,Pos815,0
+C17 H2 N9 O16 P3 S2_2.902,Pos,retained,0,Pos816,0
+C5 H9 N O3_2.903,Pos,retained,0,Pos817,0
+C51 H68 N6 O9 S_2.932,Pos,retained,0,Pos818,0
+C9 H9 N O4_2.932,Pos,removed_blank_qc,0,Pos819,0
+C7 H4 O2_2.933,Pos,removed_blank_qc,0,Pos820,0
+C8 H14 N9 P3_2.934,Pos,retained,0,Pos821,0
+C35 H77 N9 O14 P2 S_2.934,Pos,retained,0,Pos822,0
+765.82787_2.935,Pos,retained,0,Pos823,0
+164.52865_2.938,Pos,retained,0,Pos824,0
+KYNURENATE,Pos,retained,1,Pos825,1
+C25 H49 N5 O9_2.955,Pos,removed_blank_qc,0,Pos826,0
+N-(3-acetamidopropyl)pyrrolidin-2-one_2.976,Pos,retained,1,Pos827,0
+C6 H11 N O4_2.984,Pos,retained,0,Pos828,0
+C12 H10 N4 O4 S_2.989,Pos,retained,0,Pos829,0
+742.81196_2.992,Pos,retained,0,Pos830,0
+139.02316_2.994,Pos,retained,0,Pos831,0
+C4 H5 N O_2.994,Pos,retained,0,Pos832,0
+D-PYROGLUTAMATE,Pos,retained,1,Pos833,0
+C4 H9 N O2_2.995,Pos,retained,0,Pos834,0
+C7 H10 N2 O3_2.995,Pos,retained,0,Pos835,0
+837.75724_2.995,Pos,retained,0,Pos836,0
+132.50738_2.995,Pos,retained,0,Pos837,0
+153.52241_2.995,Pos,retained,0,Pos838,0
+C10 H16 N6 O7 P2_2.995,Pos,retained,0,Pos839,0
+C9 H7 N3 O3 S_2.996,Pos,retained,0,Pos840,0
+C5 H14 N O P3_2.997,Pos,retained,0,Pos841,0
+C6 H5 N9 P2_2.997,Pos,retained,0,Pos842,0
+153.02067_2.997,Pos,retained,0,Pos843,0
+C5 H4 N8 O2 P2_2.999,Pos,retained,0,Pos844,0
+C3 H N7 O2 P2_2.999,Pos,retained,0,Pos845,0
+C10 H9 P S2_2.999,Pos,retained,0,Pos846,0
+C2 H6 O S_3.042,Pos,retained,0,Pos847,0
+C5 H9 N O2_3.05,Pos,removed_blank_qc,0,Pos848,0
+779.81851_3.052,Pos,retained,0,Pos849,0
+C6 H6 N4 O2_3.052,Pos,retained,0,Pos850,0
+413.72722_3.069,Pos,retained,0,Pos851,0
+C39 H77 N5 O6 P2_3.07,Pos,retained,0,Pos852,0
+C40 H75 N9 O2 P2_3.08,Pos,retained,0,Pos853,0
+C34 H74 N9 O6 P3 S_3.082,Pos,retained,0,Pos854,0
+C35 H75 N O16 P2_3.09,Pos,retained,0,Pos855,0
+"(7Z,17Z,21R)-27-Amino-24-hydroxy-24-oxido-19,23,25-trioxa-24lambda~5~-phosphaheptacosa-7,17-dien-21-yl (5Z,8Z,11Z,14Z)-5,8,11,14-icosatetraenoate_3.118",Pos,retained,1,Pos856,0
+C44 H70 N O8 P S_3.121,Pos,retained,0,Pos857,0
+401.72734_3.123,Pos,retained,0,Pos858,0
+"(19R)-25-Amino-22-hydroxy-22-oxido-17,21,23-trioxa-22lambda~5~-phosphapentacosan-19-yl (4Z,7Z,10Z,13Z,16Z)-4,7,10,13,16-docosapentaenoate_3.127",Pos,retained,1,Pos859,0
+C37 H67 N5 O14_3.132,Pos,retained,0,Pos860,0
+C38 H71 N9 O2 P2_3.15,Pos,retained,0,Pos861,0
+URACIL,Pos,removed_blank_qc,1,Pos862,0
+400.71941_3.155,Pos,retained,0,Pos863,0
+C36 H64 N7 O11 P_3.175,Pos,retained,0,Pos864,0
+C7 H13 N O3_3.18,Pos,removed_blank_qc,0,Pos865,0
+1-(1Z-hexadecenyl)-2-arachidonoyl-sn-glycero-3-phosphoethanolamine_3.199,Pos,retained,1,Pos866,0
+C35 H63 N5 O14_3.203,Pos,retained,0,Pos867,0
+C40 H73 N9 O5 S_3.232,Pos,retained,0,Pos868,0
+C34 H72 N9 O9 P S2_3.239,Pos,retained,0,Pos869,0
+C9 H14 N2 O3_3.268,Pos,removed_blank_qc,0,Pos870,0
+C46 H69 N7 O3_3.271,Pos,retained,0,Pos871,0
+C47 H68 N O9 P_3.272,Pos,retained,0,Pos872,0
+409.72475_3.277,Pos,retained,0,Pos873,0
+C38 H71 N9 O5 S_3.278,Pos,retained,0,Pos874,0
+C5 H9 N O2_3.301,Pos,removed_blank_qc,0,Pos875,0
+C34 H69 N9 O10_3.301,Pos,retained,0,Pos876,0
+408.71683_3.303,Pos,retained,0,Pos877,0
+C46 H65 N3 O6 P2_3.31,Pos,retained,0,Pos878,0
+C35 H79 N5 O6 P2_3.32,Pos,retained,0,Pos879,0
+C37 H67 N9 O5 S2_3.322,Pos,retained,0,Pos880,0
+C41 H76 N O7 P_3.324,Pos,retained,0,Pos881,0
+C14 H6 N4 O10_3.327,Pos,retained,0,Pos882,0
+389.72724_3.33,Pos,retained,0,Pos883,0
+C38 H66 N7 O6 P S_3.331,Pos,retained,0,Pos884,0
+390.73522_3.342,Pos,retained,0,Pos885,0
+C44 H65 N7 O3_3.347,Pos,retained,0,Pos886,0
+C30 H68 N9 O9 P S2_3.347,Pos,retained,0,Pos887,0
+C21 H3 N O3 S_3.357,Pos,retained,0,Pos888,0
+C8 H11 N2 P S_3.367,Pos,retained,0,Pos889,0
+C34 H69 N9 O4 S_3.383,Pos,retained,0,Pos890,0
+376.71933_3.388,Pos,retained,0,Pos891,0
+C35 H63 N9 O5 S2_3.389,Pos,retained,0,Pos892,0
+C32 H71 N9 O10_3.425,Pos,retained,0,Pos893,0
+397.72478_3.428,Pos,retained,0,Pos894,0
+C30 H72 N9 O7 P3 S_3.433,Pos,retained,0,Pos895,0
+C42 H74 N5 O4 P_3.435,Pos,retained,0,Pos896,0
+C43 H68 N5 O5 P S_3.437,Pos,retained,0,Pos897,0
+C8 H12 N2 O2_3.452,Pos,retained,0,Pos898,0
+C34 H61 N9 O11_3.458,Pos,retained,0,Pos899,0
+C34 H73 N9 O3 P2_3.475,Pos,retained,0,Pos900,0
+C7 H8 N2 O2_3.477,Pos,retained,0,Pos901,0
+C32 H76 N7 O4 P3_3.487,Pos,retained,0,Pos902,0
+C30 H67 N5 O15 S_3.49,Pos,retained,0,Pos903,0
+NICOTINAMIDE,Pos,retained,1,Pos904,0
+735.81757_3.564,Pos,retained,0,Pos905,0
+C13 H2 N6 O17 P2 S2_3.627,Pos,retained,0,Pos906,0
+503.86758_3.627,Pos,retained,0,Pos907,0
+598.81332_3.632,Pos,retained,0,Pos908,0
+646.79075_3.652,Pos,retained,0,Pos909,0
+765.73605_3.662,Pos,retained,0,Pos910,0
+629.76416_3.664,Pos,retained,0,Pos911,0
+C20 H43 N_3.671,Pos,removed_blank_qc,0,Pos912,0
+382.86775_3.671,Pos,retained,0,Pos913,0
+1297.4524_3.675,Pos,removed_blank_qc,0,Pos914,0
+C27 H57 N7 O2_3.684,Pos,retained,0,Pos915,0
+C5 H9 N_3.699,Pos,removed_blank_qc,0,Pos916,0
+C7 H13 N O2 S_3.764,Pos,removed_blank_qc,0,Pos917,0
+C12 H27 N_3.789,Pos,retained,0,Pos918,0
+C5 H6 N8 O P2_3.802,Pos,retained,0,Pos919,0
+C7 H9 N9 O P2_3.818,Pos,retained,0,Pos920,0
+128.00724_3.821,Pos,retained,0,Pos921,0
+C47 H94 N7 P_3.822,Pos,retained,0,Pos922,0
+C3 H3 N7 O P2_3.825,Pos,retained,0,Pos923,0
+C25 H49 N O4_3.839,Pos,retained,0,Pos924,0
+C17 H37 N_3.84,Pos,removed_blank_qc,0,Pos925,0
+263.88454_3.841,Pos,retained,0,Pos926,0
+"NAE 23:2;O2 (60, 85, M+H-59 m/z)_3.864",Pos,retained,1,Pos927,0
+C7 H N O9 P2_3.877,Pos,retained,0,Pos928,0
+C11 H15 N3 O6_3.879,Pos,retained,0,Pos929,0
+263.88454_3.89,Pos,retained,0,Pos930,0
+"CAR 18:2 (85 m/z, no M+H-59 m/z)_3.899",Pos,retained,1,Pos931,0
+C5 H11 N O2 S_3.9,Pos,retained,0,Pos932,0
+C2 H8 N2 O7_3.904,Pos,retained,0,Pos933,0
+PALMITOYLCARNITINE (Peak 1),Pos,retained,1,Pos934,0
+573.62809_3.909,Pos,retained,0,Pos935,0
+875.78269_3.91,Pos,retained,0,Pos936,0
+C14 H17 O8 P_3.911,Pos,retained,0,Pos937,0
+154.96688_3.918,Pos,removed_blank_qc,0,Pos938,0
+C23 H43 N O4_3.925,Pos,retained,0,Pos939,0
+C21 H41 N O4_3.98,Pos,retained,0,Pos940,0
+C12 H7 O8 P_3.981,Pos,removed_blank_qc,0,Pos941,0
+C8 H3 N O5 S_3.983,Pos,retained,0,Pos942,0
+C21 H39 N O4_4.024,Pos,retained,0,Pos943,0
+C9 H7 N O6 S_4.059,Pos,retained,0,Pos944,0
+C22 H33 N5_4.069,Pos,retained,0,Pos945,0
+C21 H23 N O2_4.075,Pos,removed_blank_qc,0,Pos946,0
+C20 H43 N O2_4.076,Pos,removed_blank_qc,0,Pos947,0
+C20 H37 N O4_4.078,Pos,retained,0,Pos948,0
+C21 H25 Cl N2 O3_4.081,Pos,retained,0,Pos949,0
+149.01248_4.084,Pos,retained,0,Pos950,0
+169.52575_4.085,Pos,retained,0,Pos951,0
+C12 H11 O7 P_4.088,Pos,retained,0,Pos952,0
+829.74099_4.089,Pos,retained,0,Pos953,0
+C7 H16 N7 O3 P3_4.089,Pos,retained,0,Pos954,0
+870.76747_4.094,Pos,removed_blank_qc,0,Pos955,0
+LAUROYLCARNITINE (Peak 1),Pos,retained,1,Pos956,0
+C19 H21 Cl N2 O2_4.134,Pos,retained,0,Pos957,0
+C5 H5 N O_4.138,Pos,removed_blank_qc,0,Pos958,0
+C20 H31 N5_4.143,Pos,retained,0,Pos959,0
+C7 H10 N2 O4_4.158,Pos,removed_blank_qc,0,Pos960,0
+C19 H33 N O4_4.171,Pos,retained,0,Pos961,0
+C15 H33 N O_4.18,Pos,removed_blank_qc,0,Pos962,0
+C18 H33 N O4_4.207,Pos,retained,0,Pos963,0
+C17 H37 N O2_4.213,Pos,retained,0,Pos964,0
+Decanoylcarnitine_4.226,Pos,retained,1,Pos965,0
+C3 H6 N7 O3 P_4.242,Pos,removed_blank_qc,0,Pos966,0
+280.13367_4.25,Pos,retained,0,Pos967,0
+C22 H41 N8 O5 P S_4.254,Pos,retained,0,Pos968,0
+C22 H47 N3 O5 S_4.255,Pos,retained,0,Pos969,0
+601.29364_4.255,Pos,retained,0,Pos970,0
+"NAE 15:2;O2 (60, 85, M+H-59 m/z)_4.264",Pos,retained,1,Pos971,0
+C22 H45 N3 O5 S_4.272,Pos,retained,0,Pos972,0
+C22 H33 N9 O2 P2_4.272,Pos,retained,0,Pos973,0
+258.61266_4.273,Pos,retained,0,Pos974,0
+C14 H32 N9 P_4.281,Pos,removed_blank_qc,0,Pos975,0
+C16 H31 N O4_4.286,Pos,retained,0,Pos976,0
+C13 H20 Cl N O_4.3,Pos,retained,0,Pos977,0
+184.48539_4.305,Pos,retained,0,Pos978,0
+C7 H9 N5 O7 P2 S_4.307,Pos,retained,0,Pos979,0
+286.6314_4.309,Pos,retained,0,Pos980,0
+759.73544_4.31,Pos,retained,0,Pos981,0
+800.762_4.31,Pos,retained,0,Pos982,0
+93.49651_4.31,Pos,retained,0,Pos983,0
+113.51138_4.31,Pos,retained,0,Pos984,0
+C3 H6 N2 P2 S_4.311,Pos,retained,0,Pos985,0
+C7 H20 N6 O P2_4.311,Pos,retained,0,Pos986,0
+C10 H13 P S2_4.312,Pos,retained,0,Pos987,0
+114.00979_4.313,Pos,retained,0,Pos988,0
+C10 H11 N3 O4 S_4.313,Pos,retained,0,Pos989,0
+168.98246_4.313,Pos,retained,0,Pos990,0
+C6 H7 N O5 S_4.313,Pos,retained,0,Pos991,0
+102.50182_4.313,Pos,retained,0,Pos992,0
+C27 H32 N8 O2 S_4.313,Pos,retained,0,Pos993,0
+C21 H44 N O6 P_4.313,Pos,retained,0,Pos994,0
+C8 H6 N2 O3 S_4.313,Pos,retained,0,Pos995,0
+C6 H5 N O4 S_4.313,Pos,retained,0,Pos996,0
+113.01215_4.313,Pos,retained,0,Pos997,0
+C30 H36 N7 O3 P_4.314,Pos,retained,0,Pos998,0
+C7 H14 N O8 P_4.314,Pos,retained,0,Pos999,0
+123.01512_4.315,Pos,retained,0,Pos1000,0
+C18 H37 N P2_4.316,Pos,retained,0,Pos1001,0
+133.52541_4.316,Pos,retained,0,Pos1002,0
+379.86754_4.318,Pos,retained,0,Pos1003,0
+400.38105_4.318,Pos,retained,0,Pos1004,0
+124.01531_4.32,Pos,retained,0,Pos1005,0
+760.73819_4.323,Pos,retained,0,Pos1006,0
+C6 H7 N4 O4 P_4.335,Pos,retained,0,Pos1007,0
+C8 H13 N O2 S_4.34,Pos,retained,0,Pos1008,0
+C26 H35 N3 O12_4.346,Pos,retained,0,Pos1009,0
+1-linoleoyl-sn-glycero-3-phosphoethanolamine (2)_4.346,Pos,retained,1,Pos1010,0
+C16 H29 N O4_4.35,Pos,retained,0,Pos1011,0
+954.57091_4.35,Pos,retained,0,Pos1012,0
+C21 H45 N5 O8 S_4.352,Pos,retained,0,Pos1013,0
+C24 H34 N7 O6 P S_4.357,Pos,retained,0,Pos1014,0
+PE O-22:6_4.359,Pos,retained,1,Pos1015,0
+C20 H39 N O2 S_4.36,Pos,retained,0,Pos1016,0
+C13 H13 N3_4.36,Pos,removed_blank_qc,0,Pos1017,0
+289.60209_4.364,Pos,retained,0,Pos1018,0
+C22 H36 N7 O4 P3_4.374,Pos,retained,0,Pos1019,0
+C9 H15 N O2_4.376,Pos,retained,0,Pos1020,0
+2-arachidonyl-sn-glycero-3-phosphoethanolamine_4.378,Pos,retained,1,Pos1021,0
+C13 H36 N9 O13 P_4.388,Pos,retained,0,Pos1022,0
+C24 H45 N3 O6 S_4.391,Pos,retained,0,Pos1023,0
+C29 H41 N2 O8 P_4.392,Pos,retained,0,Pos1024,0
+C20 H44 N9 O11 P_4.393,Pos,retained,0,Pos1025,0
+C6 H21 N6 O5 P_4.394,Pos,retained,0,Pos1026,0
+"NAE 13:1;O2 (60, 85, M+H-59 m/z)_4.394",Pos,retained,1,Pos1027,0
+308.64428_4.394,Pos,retained,0,Pos1028,0
+C45 H78 N7 O4 P3_4.395,Pos,retained,0,Pos1029,0
+C33 H36 N4 O6_4.396,Pos,retained,0,Pos1030,0
+C45 H76 N7 O4 P3_4.398,Pos,retained,0,Pos1031,0
+1-Stearoyl-2-hydroxy-sn-glycero-3-PE_4.398,Pos,retained,1,Pos1032,0
+C18 H41 N5 O7 P2 S_4.403,Pos,retained,0,Pos1033,0
+C22 H49 N4 O3 P3 S2_4.404,Pos,retained,0,Pos1034,0
+C43 H79 N9 O2 P2_4.405,Pos,retained,0,Pos1035,0
+C8 H22 N3 O6 P_4.406,Pos,retained,0,Pos1036,0
+XANTHINE,Pos,retained,1,Pos1037,0
+1-Oleoyl-2-hydroxy-sn-glycero-3-PE_4.408,Pos,retained,1,Pos1038,0
+C35 H78 N9 O6 P3 S_4.411,Pos,retained,0,Pos1039,0
+422.75077_4.411,Pos,retained,0,Pos1040,0
+C17 H27 N O4_4.412,Pos,retained,0,Pos1041,0
+C50 H69 N7 O3 S_4.413,Pos,retained,0,Pos1042,0
+C34 H76 N10 O10 S2_4.414,Pos,retained,0,Pos1043,0
+C45 H67 N9 O3 P2_4.415,Pos,retained,0,Pos1044,0
+C17 H29 N O4_4.418,Pos,retained,0,Pos1045,0
+421.74294_4.418,Pos,retained,0,Pos1046,0
+"2-[(4E,7E,10E,13E,16E,19E)-4,7,10,13,16,19-Docosahexaenoyloxy]-3-(hexadecyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.427",Pos,retained,1,Pos1047,0
+795.60472_4.429,Pos,retained,0,Pos1048,0
+442.74833_4.43,Pos,retained,0,Pos1049,0
+C52 H96 N O7 P_4.43,Pos,retained,0,Pos1050,0
+C20 H36 N7 O4 P3_4.431,Pos,retained,0,Pos1051,0
+C44 H75 N9 O6 S2_4.432,Pos,retained,0,Pos1052,0
+C45 H76 N7 O5 P3_4.433,Pos,retained,0,Pos1053,0
+C40 H81 N5 O6 P2_4.433,Pos,retained,0,Pos1054,0
+875.67665_4.433,Pos,retained,0,Pos1055,0
+264.60457_4.434,Pos,retained,0,Pos1056,0
+C43 H77 N9 O3 P2_4.434,Pos,retained,0,Pos1057,0
+1-linoleoyl-sn-glycero-3-phosphoethanolamine (1)_4.435,Pos,retained,1,Pos1058,0
+C38 H69 N5 O14_4.438,Pos,retained,0,Pos1059,0
+C42 H85 N5 O6 P2_4.44,Pos,retained,0,Pos1060,0
+C45 H89 N9 O2 P2_4.444,Pos,retained,0,Pos1061,0
+767.57231_4.446,Pos,retained,0,Pos1062,0
+"1-[(9Z)-octadecenoyl]-2-[(4Z,7Z,10Z,13Z,16Z,19Z)-docosahexaenoyl]-sn-glycero-3-phosphocholine_4.447",Pos,retained,1,Pos1063,0
+1-STEAROYL-2-DOCOSAHEXANOYL-SN-GLYCERO-3-PHOSPHOCHOLINE_4.449,Pos,retained,1,Pos1064,0
+"PC(14:1(9Z)/22:2(13Z,16Z))_4.45",Pos,retained,1,Pos1065,0
+C45 H87 N9 O2 P2_4.45,Pos,retained,0,Pos1066,0
+C44 H78 N O7 P_4.453,Pos,retained,0,Pos1067,0
+"3-(Hexadecyloxy)-2-[(5E,8E,11E,14E,17E)-5,8,11,14,17-icosapentaenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.453",Pos,retained,1,Pos1068,0
+SM 40:4;O4 (184 m/z) (1)_4.454,Pos,retained,1,Pos1069,0
+C16 H41 N9 O2 P2_4.455,Pos,retained,0,Pos1070,0
+430.74856_4.455,Pos,retained,0,Pos1071,0
+C43 H74 N7 O7 P S_4.456,Pos,retained,0,Pos1072,0
+C43 H77 N6 O8 P_4.458,Pos,retained,0,Pos1073,0
+837.05461_4.459,Pos,retained,0,Pos1074,0
+C43 H74 N7 O5 P3_4.46,Pos,retained,0,Pos1075,0
+811.60196_4.46,Pos,retained,0,Pos1076,0
+SHexCer 37:2;O3 (184 m/z)_4.461,Pos,retained,1,Pos1077,0
+"1-octadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3- phosphocholine_4.463",Pos,retained,1,Pos1078,0
+C42 H87 N5 O6 P2_4.464,Pos,retained,0,Pos1079,0
+C42 H73 N9 O5 S2_4.466,Pos,retained,0,Pos1080,0
+C42 H79 N9 O3 P2_4.469,Pos,retained,0,Pos1081,0
+C48 H88 N O8 P_4.469,Pos,retained,0,Pos1082,0
+PC 38:4_4.471,Pos,retained,1,Pos1083,0
+429.74048_4.471,Pos,retained,0,Pos1084,0
+C43 H85 N9 O2 P2_4.471,Pos,retained,0,Pos1085,0
+C49 H94 N O2 P S2_4.472,Pos,retained,0,Pos1086,0
+SM 40:4;O4_4.472,Pos,retained,1,Pos1087,0
+C8 H10 O5 P2_4.472,Pos,retained,0,Pos1088,0
+190.02086_4.473,Pos,retained,0,Pos1089,0
+C43 H75 N6 O8 P_4.474,Pos,retained,0,Pos1090,0
+C45 H67 N9 O4 P2_4.475,Pos,retained,0,Pos1091,0
+C15 H13 N2 O8 P_4.475,Pos,retained,0,Pos1092,0
+"1-hexadecanoyl-2-(4Z,7Z,10Z,13Z,16Z-docosapentaenoyl)-sn-glycero-3-phosphocholine_4.476",Pos,retained,1,Pos1093,0
+URIDINE,Pos,retained,1,Pos1094,0
+1-Palmitoyl-2-docosahexaenoyl-sn-glycero-3-phosphocholine_4.481,Pos,retained,1,Pos1095,0
+"PC(P-16:0/22:4(7Z,10Z,13Z,16Z))_4.482",Pos,retained,1,Pos1096,0
+C36 H77 N5 O14_4.484,Pos,retained,0,Pos1097,0
+C86 H154 N9 O15 P3_4.485,Pos,retained,0,Pos1098,0
+C46 H77 N6 O P3_4.485,Pos,retained,0,Pos1099,0
+C39 H77 N10 O5 P_4.485,Pos,retained,0,Pos1100,0
+C32 H73 N9 O12 P2_4.486,Pos,retained,0,Pos1101,0
+"(2R)-2-[(7Z,10Z,13Z,16Z)-7,10,13,16-Docosatetraenoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.487",Pos,retained,1,Pos1102,0
+C87 H154 N8 O15 P2 S_4.488,Pos,retained,0,Pos1103,0
+C64 H77 N3 O12_4.489,Pos,retained,0,Pos1104,0
+C41 H71 N9 O10_4.493,Pos,retained,0,Pos1105,0
+1-O-octadecyl-2-arachidonoyl-sn-glycero-3-phosphocholine_4.497,Pos,retained,1,Pos1106,0
+417.24314_4.499,Pos,retained,0,Pos1107,0
+833.48536_4.499,Pos,retained,0,Pos1108,0
+C32 H21 N5 O15 P2 S_4.5,Pos,retained,0,Pos1109,0
+C33 H76 N9 O7 P3 S_4.501,Pos,retained,0,Pos1110,0
+416.74284_4.501,Pos,retained,0,Pos1111,0
+5212188_4.503,Pos,retained,0,Pos1112,0
+C40 H81 N10 O4 P_4.503,Pos,retained,0,Pos1113,0
+836.48386_4.504,Pos,retained,0,Pos1114,0
+808.52183_4.504,Pos,retained,0,Pos1115,0
+416.73275_4.508,Pos,retained,0,Pos1116,0
+C41 H70 N7 O5 P3_4.509,Pos,retained,0,Pos1117,0
+"PC(14:0/22:5(4Z,7Z,10Z,13Z,16Z))_4.509",Pos,retained,1,Pos1118,0
+C50 H71 N7 O4 S_4.51,Pos,retained,0,Pos1119,0
+"1-(9Z)-hexadecenoyl-2-(13Z,16Z)-docosadienoyl-sn-glycero-3-phosphocholine_4.511",Pos,retained,1,Pos1120,0
+C39 H85 N6 O9 P_4.511,Pos,retained,0,Pos1121,0
+1-palmitoyl-2-oleoyl-sn-glycero-3-phosphocholine_4.512,Pos,retained,1,Pos1122,0
+C33 H78 N9 O6 P3 S_4.515,Pos,retained,0,Pos1123,0
+"PC(P-16:0/20:3(5Z,8Z,11Z))_4.517",Pos,retained,1,Pos1124,0
+"1-pentadecanoyl-2-[(5Z,8Z,11Z,14Z)-eicosatetraenoyl]-sn-glycero-3-phosphocholine_4.517",Pos,retained,1,Pos1125,0
+C31 H74 N9 O8 P S2_4.522,Pos,retained,0,Pos1126,0
+811.03809_4.524,Pos,retained,0,Pos1127,0
+C44 H81 N2 O5 P3_4.524,Pos,retained,0,Pos1128,0
+C40 H79 N9 O5 S_4.524,Pos,retained,0,Pos1129,0
+"1-(1Z-hexadecenyl)-2-(9Z,12Z-octadecadienoyl)-sn-glycero-3-phosphocholine_4.527",Pos,retained,1,Pos1130,0
+"1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine (2)_4.527",Pos,retained,1,Pos1131,0
+769.59134_4.528,Pos,retained,0,Pos1132,0
+814.62853_4.53,Pos,retained,0,Pos1133,0
+C40 H73 N9 O4 P2 S_4.533,Pos,retained,0,Pos1134,0
+HexCer 38:5;O6_4.533,Pos,retained,1,Pos1135,0
+783.57045_4.533,Pos,retained,0,Pos1136,0
+418.74844_4.534,Pos,retained,0,Pos1137,0
+C43 H72 N5 O4 P_4.535,Pos,retained,0,Pos1138,0
+C35 H77 N5 O15 S_4.536,Pos,retained,0,Pos1139,0
+C35 H78 N10 O7 P2_4.537,Pos,retained,0,Pos1140,0
+"PC(16:1(9Z)/20:2(11Z,14Z))_4.537",Pos,retained,1,Pos1141,0
+C32 H15 N9 O18_4.541,Pos,retained,0,Pos1142,0
+SM 38:2;O4_4.542,Pos,retained,1,Pos1143,0
+Dioleoylphosphatidylcholine_4.543,Pos,retained,1,Pos1144,0
+C38 H81 N10 O5 P_4.543,Pos,retained,0,Pos1145,0
+(2R)-2-[(15Z)-15-Tetracosenoyloxy]-3-[(9Z)-9-tetradecenoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_4.545,Pos,retained,1,Pos1146,0
+1-Oleoyl-2-Stearoyl-sn-Glycero-3-Phosphocholine_4.548,Pos,retained,1,Pos1147,0
+797.5288_4.551,Pos,retained,0,Pos1148,0
+(4S)-4-[(2E)-2-Octenoyloxy]-4-(trimethylammonio)butanoate_4.553,Pos,retained,1,Pos1149,0
+C58 H70 O2_4.554,Pos,retained,0,Pos1150,0
+"PC(o-18:1(9Z)/18:2(9Z,12Z))_4.557",Pos,retained,1,Pos1151,0
+770.6018_4.557,Pos,retained,0,Pos1152,0
+C89 H155 N4 O14 P3_4.559,Pos,retained,0,Pos1153,0
+C90 H148 N7 O15 P_4.559,Pos,retained,0,Pos1154,0
+C54 H79 N S_4.56,Pos,retained,0,Pos1155,0
+"(2R)-2-[(11Z,14Z)-11,14-Icosadienoyloxy]-3-(pentadecanoyloxy)propyl 2-(trimethylammonio)ethyl phosphate_4.562",Pos,retained,1,Pos1156,0
+PC O-35:3_4.564,Pos,retained,1,Pos1157,0
+1595.11386_4.568,Pos,removed_blank_qc,0,Pos1158,0
+"PC(o-18:0/18:2(9Z,12Z))_4.569",Pos,retained,1,Pos1159,0
+C48 H82 N O2 P3_4.573,Pos,retained,0,Pos1160,0
+C38 H78 N7 O6 P_4.578,Pos,retained,0,Pos1161,0
+760.58096_4.581,Pos,retained,0,Pos1162,0
+"PC(14:0/20:3(5Z,8Z,11Z))_4.582",Pos,retained,1,Pos1163,0
+PC 34:2_4.583,Pos,retained,1,Pos1164,0
+C16 H33 N P2_4.584,Pos,retained,0,Pos1165,0
+405.24293_4.59,Pos,retained,0,Pos1166,0
+C45 H71 N3 O8 S_4.59,Pos,retained,0,Pos1167,0
+814.50067_4.591,Pos,retained,0,Pos1168,0
+"HexCer 36:4;O6 (86, 184 m/z)_4.591",Pos,retained,1,Pos1169,0
+C48 H70 N5 P3_4.592,Pos,retained,0,Pos1170,0
+813.485_4.592,Pos,retained,0,Pos1171,0
+404.74281_4.593,Pos,retained,0,Pos1172,0
+811.48088_4.594,Pos,retained,0,Pos1173,0
+812.48401_4.594,Pos,retained,0,Pos1174,0
+785.02269_4.595,Pos,retained,0,Pos1175,0
+784.5212_4.596,Pos,retained,0,Pos1176,0
+786.03001_4.597,Pos,retained,0,Pos1177,0
+1-Pentadecanoyl-2-oleoyl-sn-glycero-3-phosphocholine_4.597,Pos,retained,1,Pos1178,0
+744.58605_4.601,Pos,retained,0,Pos1179,0
+1-Pentadecanoyl-2-linoleoyl-sn-glycero-3-phosphocholine_4.601,Pos,retained,1,Pos1180,0
+"1-hexadecyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine (1)_4.604",Pos,retained,1,Pos1181,0
+1-[(9Z)-octadecenyl]-2-hexadecanoyl-sn-glycero-3-phosphocholine_4.605,Pos,retained,1,Pos1182,0
+C35 H77 N9 O2 P2_4.606,Pos,retained,0,Pos1183,0
+C48 H64 N9 P_4.609,Pos,retained,0,Pos1184,0
+1-Palmitoyl-2-palmitoleoyl-sn-glycero-3-phosphocholine_4.61,Pos,retained,1,Pos1185,0
+"1-tetradecanoyl-2-[(9Z,12Z)-octadecadienoyl]-sn-glycero-3-phosphocholine_4.613",Pos,retained,1,Pos1186,0
+C38 H83 N5 O8 P2_4.616,Pos,retained,0,Pos1187,0
+DL-Dipalmitoylphosphatidylcholine_4.619,Pos,retained,1,Pos1188,0
+C48 H86 N O2 P3_4.621,Pos,retained,0,Pos1189,0
+C44 H65 N7 O2 P2_4.623,Pos,retained,0,Pos1190,0
+C47 H57 N7 O4_4.624,Pos,retained,0,Pos1191,0
+391.72469_4.625,Pos,retained,0,Pos1192,0
+C35 H74 N7 O6 P_4.628,Pos,retained,0,Pos1193,0
+C29 H69 N9 O10_4.631,Pos,retained,0,Pos1194,0
+C42 H77 N3 O6_4.633,Pos,retained,0,Pos1195,0
+1714.97318_4.636,Pos,retained,0,Pos1196,0
+C39 H73 N9 O6 P2 S_4.637,Pos,retained,0,Pos1197,0
+1543.02676_4.638,Pos,retained,0,Pos1198,0
+C81 H147 N10 O12 P3_4.638,Pos,retained,0,Pos1199,0
+HYPOXANTHINE,Pos,retained,1,Pos1200,0
+C45 H74 N4 O6 P2_4.642,Pos,retained,0,Pos1201,0
+C42 H78 N O P3_4.643,Pos,retained,0,Pos1202,0
+C40 H78 N9 O5 P3_4.643,Pos,retained,0,Pos1203,0
+421.74091_4.643,Pos,retained,0,Pos1204,0
+422.74881_4.645,Pos,retained,0,Pos1205,0
+C18 H37 N O2_4.646,Pos,retained,0,Pos1206,0
+C43 H77 N O11 P2_4.647,Pos,retained,0,Pos1207,0
+947.51937_4.649,Pos,retained,0,Pos1208,0
+C34 H74 N9 O13 P_4.65,Pos,retained,0,Pos1209,0
+435.2585_4.653,Pos,retained,0,Pos1210,0
+871.51332_4.656,Pos,retained,0,Pos1211,0
+C47 H71 N6 O4 P_4.658,Pos,retained,0,Pos1212,0
+416.76687_4.658,Pos,retained,0,Pos1213,0
+C34 H73 N8 O7 P S2_4.659,Pos,retained,0,Pos1214,0
+870.51663_4.659,Pos,retained,0,Pos1215,0
+C48 H77 N5 O P2 S_4.659,Pos,retained,0,Pos1216,0
+C44 H80 N3 O10 P S_4.66,Pos,retained,0,Pos1217,0
+C43 H75 N5 O2 P2 S2_4.661,Pos,retained,0,Pos1218,0
+404.73265_4.663,Pos,retained,0,Pos1219,0
+183.51135_4.663,Pos,removed_blank_qc,0,Pos1220,0
+C H N8 O3 P S_4.663,Pos,retained,0,Pos1221,0
+145.50829_4.663,Pos,retained,0,Pos1222,0
+136.00551_4.663,Pos,retained,0,Pos1223,0
+156.5187_4.664,Pos,retained,0,Pos1224,0
+C10 H6 N5 O4 P_4.666,Pos,retained,0,Pos1225,0
+C8 H9 N O6 P2_4.667,Pos,retained,0,Pos1226,0
+C33 H71 N5 O15 S_4.669,Pos,retained,0,Pos1227,0
+C9 H16 N O7 P S_4.669,Pos,retained,0,Pos1228,0
+448.76459_4.671,Pos,retained,0,Pos1229,0
+C13 H5 N10 P_4.671,Pos,removed_blank_qc,0,Pos1230,0
+C37 H82 N5 O17 P_4.671,Pos,retained,0,Pos1231,0
+C42 H76 N9 O6 P3_4.673,Pos,retained,0,Pos1232,0
+C7 H10 N2 O7 P2_4.674,Pos,removed_blank_qc,0,Pos1233,0
+C36 H81 N5 O8 P2_4.675,Pos,retained,0,Pos1234,0
+C18 H35 N O2_4.676,Pos,removed_blank_qc,0,Pos1235,0
+447.75657_4.676,Pos,retained,0,Pos1236,0
+129.98287_4.678,Pos,retained,0,Pos1237,0
+C3 H7 N3 O_4.678,Pos,retained,0,Pos1238,0
+C18 H39 N O2_4.678,Pos,removed_blank_qc,0,Pos1239,0
+C39 H77 N5 O10 S2_4.679,Pos,retained,0,Pos1240,0
+C40 H72 N O3 P S_4.68,Pos,removed_blank_qc,0,Pos1241,0
+107.50523_4.681,Pos,retained,0,Pos1242,0
+C7 H13 N O4 P2_4.681,Pos,retained,0,Pos1243,0
+C3 H8 P2_4.681,Pos,retained,0,Pos1244,0
+C45 H64 N4 O3 S2_4.681,Pos,removed_blank_qc,0,Pos1245,0
+107.0076_4.681,Pos,retained,0,Pos1246,0
+128.01847_4.681,Pos,retained,0,Pos1247,0
+117.51799_4.682,Pos,retained,0,Pos1248,0
+116.5105_4.682,Pos,retained,0,Pos1249,0
+C7 H8 N6 O3 S_4.682,Pos,retained,0,Pos1250,0
+C41 H66 N3 O10 P_4.682,Pos,removed_blank_qc,0,Pos1251,0
+C2 H8 N4 O2_4.683,Pos,retained,0,Pos1252,0
+C6 H4 N4 O2 S_4.683,Pos,retained,0,Pos1253,0
+119.0159_4.683,Pos,retained,0,Pos1254,0
+154.97805_4.683,Pos,retained,0,Pos1255,0
+C7 H2 N O3 P_4.683,Pos,retained,0,Pos1256,0
+C50 H67 N7 S2_4.683,Pos,retained,0,Pos1257,0
+106.50916_4.683,Pos,retained,0,Pos1258,0
+C9 H4 N2 P2_4.684,Pos,retained,0,Pos1259,0
+C6 H2 N2 O_4.684,Pos,retained,0,Pos1260,0
+127.52003_4.685,Pos,retained,0,Pos1261,0
+C44 H80 N9 O6 P3_4.685,Pos,retained,0,Pos1262,0
+C4 H3 N3 O3 S_4.685,Pos,retained,0,Pos1263,0
+116.01207_4.686,Pos,retained,0,Pos1264,0
+413.73764_4.687,Pos,retained,0,Pos1265,0
+C4 H4 N4 O5 S_4.687,Pos,retained,0,Pos1266,0
+200.98351_4.687,Pos,retained,0,Pos1267,0
+177.96757_4.688,Pos,retained,0,Pos1268,0
+C4 H O5 P_4.688,Pos,retained,0,Pos1269,0
+C3 H6 N O7 P_4.688,Pos,retained,0,Pos1270,0
+C41 H67 N9 O5 P2_4.688,Pos,retained,0,Pos1271,0
+C H3 O7 P_4.689,Pos,retained,0,Pos1272,0
+C6 H12 O6 P2_4.689,Pos,retained,0,Pos1273,0
+C7 H13 Cl O2 S2_4.689,Pos,retained,0,Pos1274,0
+C H N9 O3 S_4.689,Pos,retained,0,Pos1275,0
+115.96724_4.691,Pos,retained,0,Pos1276,0
+673.80167_4.692,Pos,retained,0,Pos1277,0
+C7 H8 Cl N S2_4.693,Pos,retained,0,Pos1278,0
+C7 H5 O5 P_4.694,Pos,retained,0,Pos1279,0
+C2 H7 N2 O5 P S_4.694,Pos,retained,0,Pos1280,0
+C3 H2 N5 O4 P_4.695,Pos,retained,0,Pos1281,0
+C7 H6 Cl N2 O3 P_4.709,Pos,retained,0,Pos1282,0
+C5 H3 Cl N O3 P_4.711,Pos,retained,0,Pos1283,0
+C14 H22 N2 O_4.721,Pos,retained,0,Pos1284,0
+C13 H25 N O4_4.726,Pos,retained,0,Pos1285,0
+C17 H33 N O5_4.745,Pos,retained,0,Pos1286,0
+C7 H10 N6 O5_4.746,Pos,removed_blank_qc,0,Pos1287,0
+C5 H2 N2 O4 S_4.75,Pos,removed_qc_rsd,0,Pos1288,0
+993.70646_4.751,Pos,retained,0,Pos1289,0
+C43 H84 N10 O4 S2_4.843,Pos,retained,0,Pos1290,0
+C18 H16 N2 O3 S2_4.851,Pos,retained,0,Pos1291,0
+C47 H95 N2 O6 P_4.851,Pos,retained,0,Pos1292,0
+C5 H7 N4 O2 P_4.854,Pos,retained,0,Pos1293,0
+C14 H17 N O8_4.859,Pos,removed_blank_qc,0,Pos1294,0
+C8 H9 N O2_4.86,Pos,retained,0,Pos1295,0
+430.27454_4.869,Pos,retained,0,Pos1296,0
+429.26649_4.871,Pos,retained,0,Pos1297,0
+403.31486_4.872,Pos,retained,0,Pos1298,0
+402.30697_4.878,Pos,retained,0,Pos1299,0
+868.60093_4.886,Pos,retained,0,Pos1300,0
+C42 H88 N6 O6 P2 S_4.894,Pos,retained,0,Pos1301,0
+C47 H91 N2 O5 P_4.898,Pos,retained,0,Pos1302,0
+432.29009_4.898,Pos,retained,0,Pos1303,0
+C41 H76 N10 O9_4.901,Pos,retained,0,Pos1304,0
+N-[(15Z)-tetracosenoyl]sphing-4-enine-1-phosphocholine_4.903,Pos,retained,1,Pos1305,0
+795.6695_4.903,Pos,retained,0,Pos1306,0
+814.68197_4.903,Pos,retained,0,Pos1307,0
+C36 H87 N10 O5 P3 S_4.904,Pos,retained,0,Pos1308,0
+396.32514_4.904,Pos,retained,0,Pos1309,0
+405.33047_4.904,Pos,retained,0,Pos1310,0
+C41 H90 N6 O4 P2_4.905,Pos,retained,0,Pos1311,0
+793.65342_4.906,Pos,retained,0,Pos1312,0
+799.66458_4.907,Pos,retained,0,Pos1313,0
+810.66104_4.909,Pos,retained,0,Pos1314,0
+C48 H88 N O5 P S2_4.91,Pos,retained,0,Pos1315,0
+SM 41:2;O2_4.919,Pos,retained,1,Pos1316,0
+431.28237_4.92,Pos,retained,0,Pos1317,0
+404.32264_4.921,Pos,retained,0,Pos1318,0
+C41 H90 N6 O5 P2_4.922,Pos,retained,0,Pos1319,0
+C42 H88 N6 O3 S4_4.93,Pos,retained,0,Pos1320,0
+C46 H89 N2 O5 P_4.933,Pos,retained,0,Pos1321,0
+N-[(13Z)-docosenoyl]sphing-4-enine-1-phosphocholine_4.936,Pos,retained,1,Pos1322,0
+C40 H84 N6 O6 P2 S_4.938,Pos,retained,0,Pos1323,0
+C39 H88 N6 O4 P2_4.938,Pos,retained,0,Pos1324,0
+C17 H42 N8 S_4.938,Pos,retained,0,Pos1325,0
+C43 H90 O2 P2 S_4.939,Pos,removed_blank_qc,0,Pos1326,0
+C48 H91 N3 O P2_4.942,Pos,retained,0,Pos1327,0
+C22 Sphingomyelin (d18:1/22:0)_4.942,Pos,retained,1,Pos1328,0
+C39 H88 N6 O5 P2_4.944,Pos,retained,0,Pos1329,0
+785.6489_4.944,Pos,retained,0,Pos1330,0
+C45 H89 N2 O5 P_4.944,Pos,retained,0,Pos1331,0
+C50 H83 N5 O6 S_4.944,Pos,retained,0,Pos1332,0
+391.31482_4.947,Pos,retained,0,Pos1333,0
+767.63822_4.947,Pos,retained,0,Pos1334,0
+769.65372_4.948,Pos,retained,0,Pos1335,0
+418.27447_4.949,Pos,retained,0,Pos1336,0
+C47 H80 N8 O_4.95,Pos,retained,0,Pos1337,0
+399.76433_4.961,Pos,retained,0,Pos1338,0
+C13 H36 N8 O3_4.963,Pos,retained,0,Pos1339,0
+C20 H40 N O5 P_4.963,Pos,retained,0,Pos1340,0
+C15 H21 N O4_4.964,Pos,retained,0,Pos1341,0
+C42 H85 N3 O8_4.965,Pos,retained,0,Pos1342,0
+C20 Sphingomyelin (d18:1/20:0)_4.965,Pos,retained,1,Pos1343,0
+377.31716_4.966,Pos,retained,0,Pos1344,0
+C38 H80 N10 O2 S_4.966,Pos,retained,0,Pos1345,0
+C46 H78 N3 O2 P S2_4.967,Pos,retained,0,Pos1346,0
+739.60696_4.967,Pos,retained,0,Pos1347,0
+C40 H85 N7 O6 P2 S_4.967,Pos,retained,0,Pos1348,0
+369.30163_4.967,Pos,retained,0,Pos1349,0
+C37 H84 N6 O4 P2_4.968,Pos,retained,0,Pos1350,0
+C17 H41 N5 O4_4.968,Pos,retained,0,Pos1351,0
+SM 38:2;O2_4.968,Pos,retained,1,Pos1352,0
+N-PALMITOYLDIHYDROSPHINGOMYELIN_4.968,Pos,retained,1,Pos1353,0
+C42 H83 N3 O7_4.968,Pos,retained,0,Pos1354,0
+C40 H75 N8 O5 P S_4.968,Pos,retained,0,Pos1355,0
+378.30699_4.968,Pos,retained,0,Pos1356,0
+C35 H79 N9 O S2_4.969,Pos,retained,0,Pos1357,0
+C41 H84 Cl N6 O8 P_4.974,Pos,retained,0,Pos1358,0
+C37 H82 N10 O P2_4.978,Pos,retained,0,Pos1359,0
+C46 H65 N6 O3 P_4.981,Pos,retained,0,Pos1360,0
+390.24307_4.985,Pos,retained,0,Pos1361,0
+363.28346_4.986,Pos,retained,0,Pos1362,0
+354.27823_4.989,Pos,retained,0,Pos1363,0
+C41 H79 N2 O6 P_4.99,Pos,retained,0,Pos1364,0
+711.57518_4.99,Pos,retained,0,Pos1365,0
+C40 H76 N9 O5 P S_4.991,Pos,retained,0,Pos1366,0
+390.25329_4.991,Pos,retained,0,Pos1367,0
+C34 H72 N8 O10 S_4.991,Pos,retained,0,Pos1368,0
+C34 H71 N8 O10 P_4.992,Pos,retained,0,Pos1369,0
+"NAE 10:1;O2 (60, 85, M+H-59 m/z fragment)_4.992",Pos,retained,1,Pos1370,0
+C41 H81 N2 O5 P_4.993,Pos,retained,0,Pos1371,0
+355.28598_4.993,Pos,retained,0,Pos1372,0
+N-STEAROYLSPHINGOMYELIN_4.994,Pos,retained,1,Pos1373,0
+364.29138_4.994,Pos,retained,0,Pos1374,0
+C41 H79 N2 O5 P_4.994,Pos,retained,0,Pos1375,0
+N-oleoylsphingosine-1-phosphocholine_4.995,Pos,retained,1,Pos1376,0
+C7 H N3 O_5.004,Pos,retained,0,Pos1377,0
+1488.08773_5.008,Pos,retained,0,Pos1378,0
+C77 H157 N4 O16 P3_5.008,Pos,retained,0,Pos1379,0
+C82 H155 N2 O14 P3_5.008,Pos,retained,0,Pos1380,0
+1486.0725_5.009,Pos,retained,0,Pos1381,0
+C35 H76 N10 O3 S_5.013,Pos,retained,0,Pos1382,0
+C45 H75 N5 O4 P2_5.013,Pos,retained,0,Pos1383,0
+C40 H83 N O6 S4_5.028,Pos,retained,0,Pos1384,0
+C31 H72 N9 O8 P_5.03,Pos,retained,0,Pos1385,0
+504.32419_5.031,Pos,retained,0,Pos1386,0
+C28 H64 N5 P_5.033,Pos,retained,0,Pos1387,0
+Palmitoyl sphingomyelin_5.033,Pos,retained,1,Pos1388,0
+C39 H77 N2 O5 P_5.034,Pos,retained,0,Pos1389,0
+C40 H79 N2 O5 P_5.034,Pos,retained,0,Pos1390,0
+728.51849_5.034,Pos,retained,0,Pos1391,0
+C42 H68 N4 O6 S_5.035,Pos,retained,0,Pos1392,0
+C16 H39 N5 O S_5.035,Pos,retained,0,Pos1393,0
+398.25902_5.035,Pos,retained,0,Pos1394,0
+704.57325_5.035,Pos,retained,0,Pos1395,0
+C5 H14 N O4 P_5.035,Pos,retained,0,Pos1396,0
+397.75872_5.036,Pos,retained,0,Pos1397,0
+C73 H151 N8 O14 P S2_5.037,Pos,retained,0,Pos1398,0
+799.51764_5.037,Pos,retained,0,Pos1399,0
+C34 H74 N9 O3 P_5.039,Pos,retained,0,Pos1400,0
+C81 H145 N2 O17 P S2_5.04,Pos,retained,0,Pos1401,0
+SM 34:2;O2_5.041,Pos,retained,1,Pos1402,0
+341.77218_5.041,Pos,retained,0,Pos1403,0
+C73 H145 N9 O15 P2 S2_5.041,Pos,retained,0,Pos1404,0
+"(9Z,21R,33R,44Z)-24,27,30-Trihydroxy-24,30-dioxido-18,36-dioxo-19,23,25,29,31,35-hexaoxa-24lambda~5~,30lambda~5~-diphosphatripentaconta-9,44-diene-21,33-diyl (9Z,9'Z)bis(-9-octadecenoate)_5.042",Pos,retained,1,Pos1405,0
+350.27575_5.042,Pos,retained,0,Pos1406,0
+C44 H71 N5 O6 S_5.043,Pos,retained,0,Pos1407,0
+350.77736_5.044,Pos,retained,0,Pos1408,0
+341.27051_5.044,Pos,retained,0,Pos1409,0
+756.47476_5.045,Pos,retained,0,Pos1410,0
+C39 H75 N2 O5 P_5.046,Pos,retained,0,Pos1411,0
+376.73811_5.047,Pos,retained,0,Pos1412,0
+C38 H66 N4 O11_5.048,Pos,retained,0,Pos1413,0
+376.23758_5.048,Pos,retained,0,Pos1414,0
+C40 H72 Cl N5 O11 S2_5.055,Pos,retained,0,Pos1415,0
+"2-Aminoethyl (2S,3R,4E)-2-(docosanoylamino)-3-hydroxy-4-tetradecen-1-yl hydrogen phosphate_5.056",Pos,retained,1,Pos1416,0
+C33 H69 N9 O5_5.059,Pos,retained,0,Pos1417,0
+1429.00681_5.065,Pos,retained,0,Pos1418,0
+C39 H77 N O10 S2_5.067,Pos,retained,0,Pos1419,0
+C29 H70 N10 O7_5.067,Pos,retained,0,Pos1420,0
+C71 H147 N8 O14 P S2_5.068,Pos,retained,0,Pos1421,0
+335.77209_5.072,Pos,retained,0,Pos1422,0
+N-myristoylsphingosine-1-phosphocholine_5.073,Pos,retained,1,Pos1423,0
+C35 H77 N8 O3 P S3_5.074,Pos,retained,0,Pos1424,0
+C32 H73 N10 O P S_5.074,Pos,retained,0,Pos1425,0
+335.2704_5.077,Pos,retained,0,Pos1426,0
+C36 H73 N3 O8_5.077,Pos,retained,0,Pos1427,0
+C37 H73 N2 O5 P_5.078,Pos,retained,0,Pos1428,0
+909.61327_5.078,Pos,retained,0,Pos1429,0
+C10 H26 N9 P_5.078,Pos,retained,0,Pos1430,0
+771.48686_5.079,Pos,retained,0,Pos1431,0
+C35 H74 N6 P2 S_5.083,Pos,retained,0,Pos1432,0
+C34 H71 N7 O8 S2_5.083,Pos,retained,0,Pos1433,0
+336.26001_5.085,Pos,retained,0,Pos1434,0
+383.743_5.086,Pos,retained,0,Pos1435,0
+327.25472_5.087,Pos,retained,0,Pos1436,0
+C28 H66 N10 O7_5.09,Pos,retained,0,Pos1437,0
+C39 H66 O10 S_5.091,Pos,retained,0,Pos1438,0
+C49 H59 N9 S3_5.093,Pos,retained,0,Pos1439,0
+C10 H15 N3_5.101,Pos,retained,0,Pos1440,0
+C26 H64 N10 O7_5.114,Pos,retained,0,Pos1441,0
+C42 H66 N2 O3_5.114,Pos,retained,0,Pos1442,0
+C33 H73 N7 O P2 S3_5.118,Pos,retained,0,Pos1443,0
+C9 H17 N O3_5.164,Pos,retained,0,Pos1444,0
+C40 H38 N6_5.182,Pos,retained,0,Pos1445,0
+C26 H54 N O6 P_5.19,Pos,retained,0,Pos1446,0
+C7 H23 N9 O2 P2 S_5.213,Pos,retained,0,Pos1447,0
+C28 H41 N8 P S2_5.215,Pos,retained,0,Pos1448,0
+C27 H39 N3 O12_5.217,Pos,retained,0,Pos1449,0
+163.52579_5.221,Pos,retained,0,Pos1450,0
+C12 H24 N2 O3_5.227,Pos,retained,0,Pos1451,0
+C22 H51 N8 O6 P S2_5.229,Pos,retained,0,Pos1452,0
+C32 H56 N7 O4 P3 S_5.23,Pos,removed_blank_qc,0,Pos1453,0
+151.02819_5.238,Pos,retained,0,Pos1454,0
+573.27103_5.239,Pos,retained,0,Pos1455,0
+624.2941_5.243,Pos,retained,0,Pos1456,0
+C18 H20 N2 O3_5.244,Pos,retained,0,Pos1457,0
+C23 H50 N3 O5 P S3_5.249,Pos,retained,0,Pos1458,0
+286.63557_5.25,Pos,retained,0,Pos1459,0
+C14 H16 N6 O2_5.253,Pos,removed_blank_qc,0,Pos1460,0
+312.64131_5.257,Pos,retained,0,Pos1461,0
+C23 H55 N9 O2 P2_5.258,Pos,retained,0,Pos1462,0
+C27 H47 N2 O7 P S_5.259,Pos,retained,0,Pos1463,0
+287.14141_5.261,Pos,retained,0,Pos1464,0
+307.65467_5.262,Pos,retained,0,Pos1465,0
+LPC O-16:1 (but missing M+H-18 m/z)_5.263,Pos,retained,1,Pos1466,0
+361.65187_5.267,Pos,removed_blank_qc,0,Pos1467,0
+C22 H48 N3 O15 P_5.27,Pos,retained,0,Pos1468,0
+C29 H52 N O6 P3_5.273,Pos,retained,0,Pos1469,0
+C18 H44 N10 O8 P2 S_5.274,Pos,retained,0,Pos1470,0
+C29 H53 N3 O6 S_5.274,Pos,retained,0,Pos1471,0
+C27 H33 N9 O6 P2 S_5.275,Pos,retained,0,Pos1472,0
+C26 H45 N9 O15_5.278,Pos,removed_blank_qc,0,Pos1473,0
+C25 H56 N3 O13 P3_5.279,Pos,removed_blank_qc,0,Pos1474,0
+C25 H39 N3 O12_5.279,Pos,retained,0,Pos1475,0
+C34 H37 N7 O3 S_5.28,Pos,retained,0,Pos1476,0
+PC O-20:1_5.28,Pos,retained,1,Pos1477,0
+C23 H34 N10 O13 S_5.283,Pos,retained,0,Pos1478,0
+"(2R)-3-Hydroxy-2-[(9Z,12E)-9,12-octadecadienoyloxy]propyl 2-(trimethylammonio)ethyl phosphate_5.283",Pos,retained,1,Pos1479,0
+C31 H44 N O8 P S_5.285,Pos,retained,0,Pos1480,0
+310.62557_5.286,Pos,retained,0,Pos1481,0
+C33 H43 N7 O2_5.291,Pos,retained,0,Pos1482,0
+522.7935_5.292,Pos,removed_qc_rsd,0,Pos1483,0
+C22 H51 N9 O4 S_5.292,Pos,retained,0,Pos1484,0
+"1-(4Z,7Z,10Z,13Z,16Z,19Z-docosahexaenoyl)-sn-glycero-3-phosphocholine_5.293",Pos,retained,1,Pos1485,0
+C71 H91 N2 O5 P3_5.293,Pos,retained,0,Pos1486,0
+C15 H42 N10 O13_5.296,Pos,retained,0,Pos1487,0
+C9 H23 N6 O2 P_5.298,Pos,removed_blank_qc,0,Pos1488,0
+C27 H47 N2 O8 P S_5.298,Pos,retained,0,Pos1489,0
+C20 H49 N8 O4 P S3_5.299,Pos,retained,0,Pos1490,0
+C43 H39 N S_5.302,Pos,retained,0,Pos1491,0
+C7 H15 N_5.303,Pos,retained,0,Pos1492,0
+DL-_-Aminocaprylic acid_5.305,Pos,retained,1,Pos1493,0
+375.51109_5.306,Pos,retained,0,Pos1494,0
+1140.5831_5.309,Pos,retained,0,Pos1495,0
+1126.53293_5.31,Pos,retained,0,Pos1496,0
+C53 H93 N4 O14 P S_5.312,Pos,retained,0,Pos1497,0
+1122.63254_5.312,Pos,retained,0,Pos1498,0
+297.62804_5.313,Pos,retained,0,Pos1499,0
+LPC 20:2_5.313,Pos,retained,1,Pos1500,0
+C47 H98 N9 O8 P3 S2_5.314,Pos,retained,0,Pos1501,0
+C88 H145 N3 O16 S3_5.314,Pos,retained,0,Pos1502,0
+C46 H26 N10_5.315,Pos,retained,0,Pos1503,0
+C27 H37 N9 O3 P2_5.316,Pos,retained,0,Pos1504,0
+617.31331_5.316,Pos,retained,0,Pos1505,0
+C43 H48 N O3 P_5.318,Pos,retained,0,Pos1506,0
+C22 H52 N5 O6 P S_5.318,Pos,retained,0,Pos1507,0
+595.2562_5.318,Pos,retained,0,Pos1508,0
+C22 H45 N9 O3 P2 S_5.318,Pos,retained,0,Pos1509,0
+C46 H99 N7 O18 S2_5.319,Pos,retained,0,Pos1510,0
+1-arachidonoyl-sn-glycero-3-phosphocholine_5.319,Pos,retained,1,Pos1511,0
+600.2703_5.32,Pos,retained,0,Pos1512,0
+1625.01279_5.321,Pos,retained,0,Pos1513,0
+C65 H89 N2 O12 P_5.321,Pos,retained,0,Pos1514,0
+C88 H143 N9 O12 P2 S2_5.321,Pos,retained,0,Pos1515,0
+C56 H91 N4 O15 P S2_5.321,Pos,retained,0,Pos1516,0
+308.15692_5.322,Pos,retained,0,Pos1517,0
+C29 H58 N4 O S5_5.322,Pos,retained,0,Pos1518,0
+1121.61789_5.322,Pos,retained,0,Pos1519,0
+C27 H52 N6 O2 P2 S2_5.322,Pos,retained,0,Pos1520,0
+_5.323,Pos,retained,1,Pos1521,0
+C55 H97 N4 O14 P S_5.323,Pos,retained,0,Pos1522,0
+616.31382_5.323,Pos,retained,0,Pos1523,0
+C65 H91 N2 O12 P_5.324,Pos,retained,0,Pos1524,0
+328.67017_5.324,Pos,retained,0,Pos1525,0
+C13 H17 N O2_5.324,Pos,retained,0,Pos1526,0
+C80 H156 N9 O10 P3 S4_5.324,Pos,retained,0,Pos1527,0
+C11 H21 N O4_5.324,Pos,retained,0,Pos1528,0
+Platelet-activating factor (peak 1)_5.325,Pos,retained,1,Pos1529,0
+C25 H52 N3 O3 P3 S2_5.325,Pos,retained,0,Pos1530,0
+C5 H4 N4 O_5.326,Pos,retained,0,Pos1531,0
+308.65653_5.326,Pos,retained,0,Pos1532,0
+C85 H142 N7 O18 P3_5.326,Pos,retained,0,Pos1533,0
+C90 H148 N2 O17 P2 S_5.327,Pos,retained,0,Pos1534,0
+C27 H50 N5 O3 P_5.327,Pos,retained,0,Pos1535,0
+"1-[(8Z,11Z,14Z)-icosatrienoyl]-sn-glycero-3-phosphocholine_5.328",Pos,retained,1,Pos1536,0
+1639.94333_5.328,Pos,retained,0,Pos1537,0
+1097.61948_5.329,Pos,retained,0,Pos1538,0
+INOSINE,Pos,retained,1,Pos1539,1
+319.16011_5.33,Pos,retained,0,Pos1540,0
+1621.99258_5.331,Pos,retained,0,Pos1541,0
+1099.63396_5.333,Pos,retained,0,Pos1542,0
+1118.59892_5.333,Pos,retained,0,Pos1543,0
+1098.63091_5.335,Pos,retained,0,Pos1544,0
+1152.54989_5.335,Pos,retained,0,Pos1545,0
+1620.98123_5.335,Pos,retained,0,Pos1546,0
+C38 H41 N O7_5.335,Pos,retained,0,Pos1547,0
+C29 H53 N3 O16_5.336,Pos,retained,0,Pos1548,0
+C20 H50 N9 O7 P3_5.337,Pos,retained,0,Pos1549,0
+C85 H139 N9 O17 P2_5.339,Pos,retained,0,Pos1550,0
+1618.96654_5.339,Pos,retained,0,Pos1551,0
+C7 H22 N5 O5 P_5.34,Pos,retained,0,Pos1552,0
+574.27054_5.34,Pos,retained,0,Pos1553,0
+558.29064_5.342,Pos,retained,0,Pos1554,0
+C27 H35 N9 O3 P2_5.342,Pos,retained,0,Pos1555,0
+C25 H39 N9 O3 P2_5.343,Pos,retained,0,Pos1556,0
+348.66234_5.343,Pos,retained,0,Pos1557,0
+308.14676_5.343,Pos,retained,0,Pos1558,0
+1617.96111_5.344,Pos,retained,0,Pos1559,0
+1150.53365_5.344,Pos,retained,0,Pos1560,0
+4033747_5.345,Pos,retained,0,Pos1561,0
+C27 H54 N7 O8 P3_5.346,Pos,retained,0,Pos1562,0
+C27 H42 N10 O3 P2_5.346,Pos,retained,0,Pos1563,0
+1096.61528_5.347,Pos,retained,0,Pos1564,0
+548.3074_5.348,Pos,retained,0,Pos1565,0
+1614.93369_5.348,Pos,retained,0,Pos1566,0
+C11 H7 N4 O2 P_5.349,Pos,retained,0,Pos1567,0
+C12 H14 N O6 P_5.349,Pos,retained,0,Pos1568,0
+297.61777_5.35,Pos,retained,0,Pos1569,0
+1071.60385_5.35,Pos,retained,0,Pos1570,0
+807.97325_5.351,Pos,retained,0,Pos1571,0
+C27 H47 N3 O6 S_5.352,Pos,retained,0,Pos1572,0
+1094.59354_5.352,Pos,retained,0,Pos1573,0
+1615.94568_5.354,Pos,retained,0,Pos1574,0
+1616.95207_5.354,Pos,retained,0,Pos1575,0
+129.01512_5.355,Pos,retained,0,Pos1576,0
+C20 H42 Cl N7 O8 S_5.355,Pos,retained,0,Pos1577,0
+C89 H128 N10 O16_5.356,Pos,retained,0,Pos1578,0
+1094.59968_5.358,Pos,retained,0,Pos1579,0
+1070.59997_5.36,Pos,retained,0,Pos1580,0
+1-heptadecanoyl-sn-glycero-3-phosphocholine_5.36,Pos,retained,1,Pos1581,0
+C88 H143 N3 O14 P2 S2_5.361,Pos,retained,0,Pos1582,0
+546.29181_5.362,Pos,retained,0,Pos1583,0
+C79 H140 N7 O18 P3_5.362,Pos,retained,0,Pos1584,0
+C31 H48 N4 O2 S3_5.363,Pos,retained,0,Pos1585,0
+C25 H55 N5 O11 P2 S_5.364,Pos,retained,0,Pos1586,0
+1613.92775_5.365,Pos,retained,0,Pos1587,0
+C89 H141 O18 P3_5.367,Pos,retained,0,Pos1588,0
+C42 H92 N8 O18 P2_5.37,Pos,retained,0,Pos1589,0
+1611.91546_5.371,Pos,retained,0,Pos1590,0
+1589.92866_5.371,Pos,retained,0,Pos1591,0
+C6 H19 Cl N8 O3_5.372,Pos,retained,0,Pos1592,0
+C7 H23 N6 O5 P_5.373,Pos,retained,0,Pos1593,0
+C22 H41 N9 O3 P2 S_5.373,Pos,retained,0,Pos1594,0
+C42 H88 N10 O16 P2 S3_5.373,Pos,retained,0,Pos1595,0
+1092.58359_5.374,Pos,retained,0,Pos1596,0
+576.24889_5.374,Pos,retained,0,Pos1597,0
+285.62811_5.375,Pos,retained,0,Pos1598,0
+C20 H48 N8 O17_5.375,Pos,retained,0,Pos1599,0
+334.65654_5.376,Pos,retained,0,Pos1600,0
+C37 H39 N O S2_5.379,Pos,retained,0,Pos1601,0
+1-Linoleoyl-2-Hydroxy-sn-glycero-3-PC_5.379,Pos,retained,1,Pos1602,0
+571.25602_5.38,Pos,retained,0,Pos1603,0
+575.25756_5.38,Pos,retained,0,Pos1604,0
+335.65468_5.381,Pos,retained,0,Pos1605,0
+C80 H143 N5 O16 P2 S3_5.382,Pos,retained,0,Pos1606,0
+C23 H45 N9 O14_5.384,Pos,retained,0,Pos1607,0
+C82 H139 N6 O16 P3 S_5.384,Pos,retained,0,Pos1608,0
+C25 H50 N O7 P_5.384,Pos,retained,0,Pos1609,0
+C5 H13 N O_5.385,Pos,retained,0,Pos1610,0
+C3 H2 Cl N8 O10 P3 S3_5.387,Pos,retained,0,Pos1611,0
+533.29425_5.389,Pos,retained,0,Pos1612,0
+C50 H91 N10 O5 P3 S2_5.389,Pos,retained,0,Pos1613,0
+C79 H137 N7 O18 P2 S_5.391,Pos,retained,0,Pos1614,0
+C67 H67 N10 O5 P_5.391,Pos,retained,0,Pos1615,0
+C78 H143 N5 O16 P2 S3_5.394,Pos,retained,0,Pos1616,0
+1070.58761_5.397,Pos,retained,0,Pos1617,0
+C51 H91 N8 O9 P_5.397,Pos,retained,0,Pos1618,0
+374.16749_5.397,Pos,retained,0,Pos1619,0
+LPC 16:0_5.398,Pos,retained,1,Pos1620,0
+1071.58286_5.398,Pos,retained,0,Pos1621,0
+C40 H48 N P3_5.402,Pos,retained,0,Pos1622,0
+C21 H49 N5 O8 P2 S_5.402,Pos,retained,0,Pos1623,0
+C18 H40 N7 O11 P_5.403,Pos,retained,0,Pos1624,0
+C49 H92 N2 O17 S2_5.403,Pos,retained,0,Pos1625,0
+521.79581_5.403,Pos,retained,0,Pos1626,0
+C46 H96 N O17 P3 S3_5.403,Pos,retained,0,Pos1627,0
+C5 H6 Br N2 O14 P3 S_5.403,Pos,retained,0,Pos1628,0
+C22 H48 Cl N9 O8 S_5.404,Pos,retained,0,Pos1629,0
+C30 H46 Cl N P2 S_5.404,Pos,retained,0,Pos1630,0
+C30 H49 N O11 S_5.405,Pos,retained,0,Pos1631,0
+629.30902_5.405,Pos,retained,0,Pos1632,0
+294.64085_5.405,Pos,retained,0,Pos1633,0
+303.64573_5.405,Pos,retained,0,Pos1634,0
+2114.17152_5.406,Pos,retained,0,Pos1635,0
+521.29429_5.406,Pos,retained,0,Pos1636,0
+1046.5885_5.406,Pos,retained,0,Pos1637,0
+C68 H147 N7 O18 P2 S4_5.406,Pos,retained,0,Pos1638,0
+C23 H45 N8 O4 P3_5.406,Pos,retained,0,Pos1639,0
+C29 H55 Cl N2 O S4_5.406,Pos,retained,0,Pos1640,0
+314.65453_5.408,Pos,retained,0,Pos1641,0
+"(2S,3R,4E)-3-Hydroxy-2-(tricosanoylamino)-4-octadecen-1-yl 5-acetamido-6-[(1S,2R)-2-({5-acetamido-3,5-dideoxy-6-[(1R,2R)-1,2,3-trihydroxypropyl]-beta-L-threo-hex-2-ulopyranonosyl}oxy)-1,3-dihydroxypro
+pyl]-3,5-dideoxy-beta-L-threo-hex-2-ulopyranonosyl-(2->3)-beta-D-galactopyranosyl-(1->4)-beta-D-glucopyranoside_5.408",Pos,retained,1,Pos1642,0
+294.1414_5.408,Pos,removed_qc_rsd,0,Pos1643,0
+588.28292_5.408,Pos,retained,0,Pos1644,0
+"LysoPC(18:3(6Z,9Z,12Z))_5.409",Pos,retained,1,Pos1645,0
+589.28141_5.409,Pos,retained,0,Pos1646,0
+C11 H24 N5 O P S_5.41,Pos,retained,0,Pos1647,0
+C19 H42 Cl N7 O12_5.411,Pos,retained,0,Pos1648,0
+C6 H22 N9 O4 P_5.412,Pos,retained,0,Pos1649,0
+2113.16624_5.413,Pos,retained,0,Pos1650,0
+2089.16708_5.415,Pos,retained,0,Pos1651,0
+2090.17074_5.415,Pos,retained,0,Pos1652,0
+533.28369_5.417,Pos,retained,0,Pos1653,0
+C45 H90 N5 O15 P S4_5.417,Pos,retained,0,Pos1654,0
+C62 H80 Cl O13 P_5.418,Pos,retained,0,Pos1655,0
+589.28623_5.418,Pos,retained,0,Pos1656,0
+285.61796_5.42,Pos,retained,0,Pos1657,0
+2-palmitoyl-sn-glycero-3-phosphocholine_5.423,Pos,removed_qc_rsd,1,Pos1658,0
+Lyso-PAF C-18_5.425,Pos,retained,1,Pos1659,0
+521.28384_5.427,Pos,retained,0,Pos1660,0
+1-[(9Z)-hexadecenoyl]-sn-glycero-3-phosphocholine_5.428,Pos,retained,1,Pos1661,0
+C22 H44 N3 O8 P3_5.43,Pos,retained,0,Pos1662,0
+1537.89634_5.431,Pos,retained,0,Pos1663,0
+1042.5679_5.431,Pos,retained,0,Pos1664,0
+C9 H13 N_5.436,Pos,retained,0,Pos1665,0
+C20 H43 N4 O18 P S_5.438,Pos,retained,0,Pos1666,0
+515.2844_5.438,Pos,retained,0,Pos1667,0
+C32 H46 N8 P2_5.439,Pos,retained,0,Pos1668,0
+1-pentadecanoyl-sn-glycero-3-phosphocholine_5.44,Pos,retained,1,Pos1669,0
+C19 H33 N9 O10_5.44,Pos,retained,0,Pos1670,0
+LPC O-18:1_5.446,Pos,retained,1,Pos1671,0
+C24 H46 N6 O2 P2 S2_5.45,Pos,retained,0,Pos1672,0
+C9 H10_5.451,Pos,removed_blank_qc,0,Pos1673,0
+C6 H21 N6 O5 P_5.452,Pos,retained,0,Pos1674,0
+C27 H48 N O7 P S_5.453,Pos,retained,0,Pos1675,0
+C14 H39 N10 O3 P_5.453,Pos,retained,0,Pos1676,0
+C7 H6_5.454,Pos,removed_blank_qc,0,Pos1677,0
+C15 H42 Cl N10 O5 P_5.455,Pos,removed_blank_qc,0,Pos1678,0
+280.64388_5.456,Pos,retained,0,Pos1679,0
+C6 H20 N7 O3 P3_5.48,Pos,retained,0,Pos1680,0
+L-alpha-lysophosphatidylcholine_5.484,Pos,retained,1,Pos1681,0
+C38 H31 O9 P_5.484,Pos,retained,0,Pos1682,0
+280.1259_5.485,Pos,retained,0,Pos1683,0
+C21 H41 N8 O4 P3_5.486,Pos,retained,0,Pos1684,0
+C20 H46 N9 O6 P S2_5.486,Pos,retained,0,Pos1685,0
+C37 H48 N O5 P_5.495,Pos,retained,0,Pos1686,0
+C14 H18 N6 O_5.498,Pos,retained,0,Pos1687,0
+LPC O-16:0_5.499,Pos,retained,1,Pos1688,0
+"4-(2-Aminoethyl)benzenesulfonylfluoride (MS2 match, not predicted comp because of fluorine)_5.5",Pos,retained,1,Pos1689,1
+C18 H43 N9 O12_5.5,Pos,retained,0,Pos1690,0
+C5 H20 N8 O6_5.501,Pos,retained,0,Pos1691,0
+C27 H49 N2 O7 P S_5.501,Pos,retained,0,Pos1692,0
+C8 H15 N O2_5.529,Pos,retained,0,Pos1693,0
+C19 H43 N8 O12 P_5.544,Pos,retained,0,Pos1694,0
+hypaphorine_5.559,Pos,retained,1,Pos1695,0
+C11 H9 N O2_5.56,Pos,retained,0,Pos1696,0
+C3 H9 N3 O16 P2_5.568,Pos,retained,0,Pos1697,0
+171.53373_5.573,Pos,retained,0,Pos1698,0
+C8 H18 N3 O10 P3 S_5.573,Pos,retained,0,Pos1699,0
+C35 H9 O15 P_5.574,Pos,retained,0,Pos1700,0
+C10 H7 N6 O6 P3_5.574,Pos,retained,0,Pos1701,0
+154.96681_5.576,Pos,retained,0,Pos1702,0
+150.02035_5.579,Pos,retained,0,Pos1703,0
+220.49578_5.58,Pos,retained,0,Pos1704,0
+170.53357_5.58,Pos,retained,0,Pos1705,0
+C5 H15 N6 O3 P3_5.58,Pos,retained,0,Pos1706,0
+C9 H11 N9 O4 S_5.582,Pos,retained,0,Pos1707,0
+C17 H5 N3 O3_5.582,Pos,retained,0,Pos1708,0
+141.01508_5.582,Pos,retained,0,Pos1709,0
+C7 H4 N2 O3 S_5.583,Pos,retained,0,Pos1710,0
+C21 H36 N10 O_5.585,Pos,retained,0,Pos1711,0
+C10 H12 N2 O_5.586,Pos,removed_blank_qc,0,Pos1712,0
+C10 H15 N O_5.62,Pos,retained,0,Pos1713,0
+215.89843_5.622,Pos,retained,0,Pos1714,0
+C2 H3 N3 O6 P2 S_5.663,Pos,retained,0,Pos1715,0
+158.01777_5.672,Pos,retained,0,Pos1716,0
+C8 H15 N O3_5.673,Pos,retained,0,Pos1717,0
+169.52577_5.679,Pos,removed_blank_qc,0,Pos1718,0
+217.89637_5.682,Pos,retained,0,Pos1719,0
+C7 H4 Br N3 O S_5.683,Pos,retained,0,Pos1720,0
+C6 H2 Br O2 P_5.689,Pos,retained,0,Pos1721,0
+149.0125_5.689,Pos,retained,0,Pos1722,0
+C21 H40 N7 O7 P S_5.694,Pos,retained,0,Pos1723,0
+C13 H7 N4 O3 P_5.694,Pos,retained,0,Pos1724,0
+C19 H47 N9 O3 P2_5.702,Pos,retained,0,Pos1725,0
+C5 H15 N6 O4 P3_5.72,Pos,retained,0,Pos1726,0
+C7 H15 N O2_5.741,Pos,retained,0,Pos1727,0
+Phe-Trp_5.754,Pos,retained,1,Pos1728,0
+255.67202_5.767,Pos,retained,0,Pos1729,0
+Pseudouridine_5.788,Pos,retained,1,Pos1730,0
+C10 H8 N10 O5 S_5.789,Pos,retained,0,Pos1731,0
+169.50748_5.79,Pos,retained,0,Pos1732,0
+C11 H22 N2 O3_5.791,Pos,retained,0,Pos1733,0
+O-Propanoylcarnitine_5.791,Pos,retained,1,Pos1734,1
+154.96693_5.8,Pos,retained,0,Pos1735,0
+C10 H16 N2 O2_5.833,Pos,removed_blank_qc,0,Pos1736,0
+C11 H16 N2 O3 S_5.846,Pos,retained,0,Pos1737,0
+C9 H10 O3 S_5.849,Pos,retained,0,Pos1738,0
+C9 H13 N O3 S_5.878,Pos,retained,0,Pos1739,0
+C15 H13 N O2_5.903,Pos,retained,0,Pos1740,0
+C8 H4 N O2 P_6.003,Pos,removed_blank_qc,0,Pos1741,0
+C14 H18 N2 O3_6.003,Pos,retained,0,Pos1742,0
+181.97775_6.04,Pos,retained,0,Pos1743,0
+C6 H11 N O2 S_6.054,Pos,retained,0,Pos1744,0
+C11 H11 Br N2 O2_6.077,Pos,retained,0,Pos1745,0
+C11 H8 O7 S_6.078,Pos,retained,0,Pos1746,0
+C15 H28 N2 O5_6.133,Pos,removed_blank_qc,0,Pos1747,0
+140.95123_6.182,Pos,removed_blank_qc,0,Pos1748,0
+C4 H2 N10 P2_6.245,Pos,removed_blank_qc,0,Pos1749,0
+C4 H7 N7 O2 P2_6.256,Pos,retained,0,Pos1750,0
+C17 H7 N6 O P S_6.265,Pos,retained,0,Pos1751,0
+C7 H17 N2 O11 P_6.266,Pos,retained,0,Pos1752,0
+C3 H5 N4 O P_6.266,Pos,retained,0,Pos1753,0
+C5 H14 N7 O5 P3_6.267,Pos,retained,0,Pos1754,0
+C13 H18 N2 O13 P2_6.268,Pos,retained,0,Pos1755,0
+C3 H N6 P_6.269,Pos,retained,0,Pos1756,0
+1116.00772_6.27,Pos,retained,0,Pos1757,0
+C5 H11 N4 O P3_6.27,Pos,retained,0,Pos1758,0
+C10 H10 N2 O10 S_6.271,Pos,retained,0,Pos1759,0
+C9 H10 N2 O6 P2_6.271,Pos,retained,0,Pos1760,0
+C3 H9 N2 O4 P_6.271,Pos,retained,0,Pos1761,0
+C8 H9 N O8 P2_6.271,Pos,retained,0,Pos1762,0
+C7 H7 N5 O3_6.271,Pos,retained,0,Pos1763,0
+611.92302_6.272,Pos,retained,0,Pos1764,0
+C10 H8 N4 O9 P2_6.272,Pos,retained,0,Pos1765,0
+URATE,Pos,retained,1,Pos1766,0
+C6 H6 O8 P2_6.274,Pos,retained,0,Pos1767,0
+C9 H21 N8 O10 P3 S2_6.274,Pos,retained,0,Pos1768,0
+C21 H9 N3 O4 S2_6.274,Pos,retained,0,Pos1769,0
+172.51351_6.276,Pos,retained,0,Pos1770,0
+C6 H14 O15 P2_6.279,Pos,retained,0,Pos1771,0
+305.00441_6.283,Pos,retained,0,Pos1772,0
+C8 H9 N_6.284,Pos,retained,0,Pos1773,0
+PHENYLALANINE,Pos,retained,1,Pos1774,0
+C7 H6 O_6.294,Pos,retained,0,Pos1775,0
+C8 H6_6.295,Pos,retained,0,Pos1776,0
+trans-p-Coumaraldehyde_6.295,Pos,retained,1,Pos1777,0
+Indole_6.296,Pos,retained,1,Pos1778,0
+C9 H6 O_6.297,Pos,retained,0,Pos1779,0
+C5 H4 N4 O4_6.301,Pos,retained,0,Pos1780,0
+189.07893_6.312,Pos,retained,0,Pos1781,0
+C6 H10_6.33,Pos,removed_blank_qc,0,Pos1782,0
+C13 H25 O P S_6.332,Pos,retained,0,Pos1783,0
+C10 H17 N O3_6.335,Pos,removed_blank_qc,0,Pos1784,0
+C7 H4 Cl N3 O S_6.363,Pos,retained,0,Pos1785,0
+C19 H37 O2 P S_6.382,Pos,removed_blank_qc,0,Pos1786,0
+C5 H15 N6 O4 P3_6.389,Pos,retained,0,Pos1787,0
+C5 H9 N7 O4 P2_6.452,Pos,removed_blank_qc,0,Pos1788,0
+LEUCINE,Pos,retained,1,Pos1789,0
+Piperidine (1)_6.455,Pos,retained,1,Pos1790,0
+C9 H11 Cl N2 O3 S_6.456,Pos,retained,0,Pos1791,0
+O-ACETYLCARNITINE,Pos,retained,1,Pos1792,0
+C8 H16 N2 O2_6.46,Pos,retained,0,Pos1793,0
+158.01781_6.466,Pos,retained,0,Pos1794,0
+C9 H N4 P_6.469,Pos,removed_blank_qc,0,Pos1795,0
+C3 H11 P3_6.479,Pos,removed_blank_qc,0,Pos1796,0
+C13 H9 N4 O4 P_6.483,Pos,retained,0,Pos1797,0
+C21 H11 N O5_6.483,Pos,retained,0,Pos1798,0
+C7 H16 N4 O P2 S2_6.484,Pos,retained,0,Pos1799,0
+149.01257_6.487,Pos,retained,0,Pos1800,0
+KYNURENINE,Pos,retained,1,Pos1801,0
+C4 H4 O2_6.491,Pos,retained,0,Pos1802,0
+C6 H8 O4_6.492,Pos,retained,0,Pos1803,0
+169.5257_6.497,Pos,retained,0,Pos1804,0
+C12 H22 Cl N O5 S2_6.497,Pos,removed_blank_qc,0,Pos1805,0
+N2-Acetyl-L-aminoadipate_6.499,Pos,removed_blank_qc,1,Pos1806,0
+C9 H9 N9 O4 S_6.502,Pos,retained,0,Pos1807,0
+261.1575_6.516,Pos,retained,0,Pos1808,0
+C8 H5 O4 P_6.549,Pos,removed_blank_qc,0,Pos1809,0
+C4 H6 N O3 P_6.552,Pos,retained,0,Pos1810,0
+C11 H3 N8 O P_6.556,Pos,retained,0,Pos1811,0
+ALLANTOIN,Pos,retained,1,Pos1812,1
+C5 H2 N3 O5 P_6.575,Pos,removed_blank_qc,0,Pos1813,0
+C5 H4 O P2 S_6.609,Pos,retained,0,Pos1814,0
+C16 H16 N2 O5 S_6.614,Pos,removed_blank_qc,0,Pos1815,0
+C6 H13 N O3_6.617,Pos,retained,0,Pos1816,0
+C17 H15 N7 O S_6.632,Pos,retained,0,Pos1817,0
+ISOLEUCINE,Pos,retained,1,Pos1818,0
+C9 H11 Cl N2 O3 S_6.636,Pos,retained,0,Pos1819,0
+Isoprene (2)_6.636,Pos,retained,1,Pos1820,0
+C15 H23 P S2_6.663,Pos,removed_blank_qc,0,Pos1821,0
+C11 H19 N O6_6.716,Pos,retained,0,Pos1822,0
+C7 H11 N O2_6.716,Pos,removed_blank_qc,0,Pos1823,0
+TRYPTOPHAN,Pos,retained,1,Pos1824,0
+C9 H9 N_6.73,Pos,retained,0,Pos1825,0
+C10 H9 N_6.731,Pos,retained,0,Pos1826,0
+C9 H7 N O_6.731,Pos,retained,0,Pos1827,0
+C19 H15 Cl N10 O3 S_6.731,Pos,retained,0,Pos1828,0
+C9 H7 N_6.731,Pos,retained,0,Pos1829,0
+C12 H7 Cl N2 O3 S_6.732,Pos,retained,0,Pos1830,0
+C16 H33 N4 O2 P S2_6.734,Pos,removed_blank_qc,0,Pos1831,0
+C9 H21 N O3_6.755,Pos,retained,0,Pos1832,0
+171.94901_6.757,Pos,retained,0,Pos1833,0
+C9 H17 N O2_6.76,Pos,removed_blank_qc,0,Pos1834,0
+C9 H19 N O_6.771,Pos,retained,0,Pos1835,0
+C6 H15 N O2_6.789,Pos,retained,0,Pos1836,0
+C5 H11 N_6.8,Pos,retained,0,Pos1837,0
+Nitrosoguvacoline (1)_6.816,Pos,removed_blank_qc,1,Pos1838,0
+C11 H21 N O5_6.819,Pos,retained,0,Pos1839,0
+C5 H15 N6 O2 P_6.841,Pos,retained,0,Pos1840,0
+C10 H18 N2 O5_6.843,Pos,retained,0,Pos1841,0
+C10 H18 N2 O5 S_6.887,Pos,removed_blank_qc,0,Pos1842,0
+Ecgonine_6.908,Pos,retained,1,Pos1843,0
+C8 H11 N3 O3 S_6.912,Pos,removed_blank_qc,0,Pos1844,0
+C6 H13 N O2 S_6.927,Pos,removed_blank_qc,0,Pos1845,0
+THTA_6.93,Pos,removed_blank_qc,1,Pos1846,0
+3477_6.941,Pos,retained,0,Pos1847,0
+Prolylleucine_6.947,Pos,retained,1,Pos1848,0
+METHIONINE,Pos,retained,1,Pos1849,0
+C6 H6 Cl N O3 S2_6.963,Pos,retained,0,Pos1850,0
+2-Methylthiazolidine_6.97,Pos,retained,1,Pos1851,0
+3-Methylsulfolene_6.97,Pos,retained,1,Pos1852,0
+147.51764_6.987,Pos,retained,0,Pos1853,0
+C5 H16 N5 O13 P_6.991,Pos,removed_blank_qc,0,Pos1854,0
+154.96684_7.004,Pos,retained,0,Pos1855,0
+Acetyl-_-methylcholine_7.004,Pos,retained,1,Pos1856,1
+C12 H29 N4 O4 P3_7.006,Pos,retained,0,Pos1857,0
+159.52741_7.007,Pos,retained,0,Pos1858,0
+C5 H13 N6 O2 P_7.015,Pos,retained,0,Pos1859,0
+421.0807_7.017,Pos,retained,0,Pos1860,0
+C4 H8 N6 O4_7.018,Pos,retained,0,Pos1861,0
+C13 H26 N P S_7.019,Pos,removed_blank_qc,0,Pos1862,0
+420.07686_7.02,Pos,retained,0,Pos1863,0
+159.02565_7.027,Pos,retained,0,Pos1864,0
+453.05593_7.03,Pos,retained,0,Pos1865,0
+C26 H25 N6 O14 P_7.03,Pos,removed_blank_qc,0,Pos1866,0
+417.06921_7.031,Pos,retained,0,Pos1867,0
+C7 H9 N3 O5 P2_7.032,Pos,retained,0,Pos1868,0
+C8 H10 O9 S_7.032,Pos,retained,0,Pos1869,0
+C4 H4 O_7.032,Pos,retained,0,Pos1870,0
+299.57934_7.033,Pos,retained,0,Pos1871,0
+C11 H16 Cl N8 O8 P_7.033,Pos,retained,0,Pos1872,0
+452.05837_7.034,Pos,retained,0,Pos1873,0
+C13 H25 N3 O4 P2 S2_7.034,Pos,removed_blank_qc,0,Pos1874,0
+"(2E)-Penta-2,4-dienoic acid_7.035",Pos,retained,1,Pos1875,0
+5-Ethyl-4-hydroxy-3(2H)-furanone_7.035,Pos,retained,1,Pos1876,0
+C8 H19 N3 O5 P2_7.035,Pos,retained,0,Pos1877,0
+C5 H6 O_7.035,Pos,retained,0,Pos1878,0
+"Hexa-2,4-dienedial (2)_7.036",Pos,retained,1,Pos1879,0
+HEXITOL,Pos,retained,1,Pos1880,1
+2396_7.036,Pos,retained,0,Pos1881,0
+C7 H9 Cl O7 S_7.036,Pos,retained,0,Pos1882,0
+C6 H22 N6 O11 P2_7.036,Pos,retained,0,Pos1883,0
+Levulinic acid_7.036,Pos,retained,1,Pos1884,0
+2-DEOXY-D-GLUCOSE,Pos,retained,1,Pos1885,1
+417.08036_7.037,Pos,retained,0,Pos1886,0
+C3 H5 N8 O P_7.037,Pos,removed_blank_qc,0,Pos1887,0
+C4 H6 O2_7.038,Pos,retained,0,Pos1888,0
+400.06632_7.039,Pos,removed_blank_qc,0,Pos1889,0
+418.0771_7.039,Pos,retained,0,Pos1890,0
+C13 H24 Cl O11 P_7.04,Pos,retained,0,Pos1891,0
+C9 H21 N5 O10 P2_7.04,Pos,retained,0,Pos1892,0
+208.54014_7.04,Pos,retained,0,Pos1893,0
+C7 H14 O3 P2_7.041,Pos,retained,0,Pos1894,0
+C26 H31 N6 O5 P3_7.041,Pos,retained,0,Pos1895,0
+C6 H11 N O3_7.042,Pos,retained,0,Pos1896,0
+C5 H9 N7 O3 P2_7.042,Pos,retained,0,Pos1897,0
+C12 H17 Cl N4 O13_7.042,Pos,retained,0,Pos1898,0
+C21 H14 Cl2 N6 S5_7.043,Pos,retained,0,Pos1899,0
+C4 H16 N9 O P3_7.044,Pos,retained,0,Pos1900,0
+C9 H12 Cl N O7 S_7.044,Pos,retained,0,Pos1901,0
+UROCANATE (Peak 2),Pos,retained,1,Pos1902,0
+150.02036_7.046,Pos,retained,0,Pos1903,0
+C9 H18 N5 P3 S_7.046,Pos,retained,0,Pos1904,0
+C14 H18 N2 O4_7.047,Pos,retained,0,Pos1905,0
+C8 H13 N O4_7.047,Pos,retained,0,Pos1906,0
+138.51235_7.048,Pos,retained,0,Pos1907,0
+C5 H11 N3 O2 P2_7.048,Pos,removed_blank_qc,0,Pos1908,0
+C12 H25 Cl O12 P2_7.048,Pos,retained,0,Pos1909,0
+C5 H8 N O3 P_7.049,Pos,retained,0,Pos1910,0
+C4 H4 O2_7.049,Pos,retained,0,Pos1911,0
+595.12772_7.05,Pos,removed_blank_qc,0,Pos1912,0
+C15 H16 N6 O7 S2_7.05,Pos,retained,0,Pos1913,0
+C7 H18 Cl N9 O10 S_7.051,Pos,retained,0,Pos1914,0
+C15 H25 N O11 P2_7.052,Pos,retained,0,Pos1915,0
+C19 H21 N O7 S2_7.053,Pos,retained,0,Pos1916,0
+158.02799_7.053,Pos,retained,0,Pos1917,0
+147.51761_7.056,Pos,retained,0,Pos1918,0
+C3 H7 N5 O6_7.058,Pos,retained,0,Pos1919,0
+C18 H29 N8 O9 P S2_7.06,Pos,retained,0,Pos1920,0
+C6 H10 O5_7.06,Pos,retained,0,Pos1921,0
+199.10544_7.062,Pos,retained,0,Pos1922,0
+C7 H12 N8 O3 P2_7.065,Pos,retained,0,Pos1923,0
+C6 H9 N S2_7.067,Pos,retained,0,Pos1924,0
+C5 H17 Cl N6 O4 P2_7.069,Pos,retained,0,Pos1925,0
+C8 H6 N2 O4 S_7.069,Pos,retained,0,Pos1926,0
+478.08861_7.069,Pos,retained,0,Pos1927,0
+C8 H13 N O2_7.07,Pos,retained,0,Pos1928,0
+C5 H3 N3 O6 S_7.072,Pos,removed_blank_qc,0,Pos1929,0
+C6 H13 N O_7.072,Pos,retained,0,Pos1930,0
+157.02022_7.072,Pos,retained,0,Pos1931,0
+C13 H12 N5 O9 P_7.072,Pos,retained,0,Pos1932,0
+C4 H10 N O6 P_7.073,Pos,retained,0,Pos1933,0
+C8 H15 Cl2 N6 O14 P3_7.073,Pos,retained,0,Pos1934,0
+C4 H12 N2 O10_7.074,Pos,removed_blank_qc,0,Pos1935,0
+C H4 N8 O5_7.075,Pos,retained,0,Pos1936,0
+C7 H4 N2 O3 S_7.075,Pos,retained,0,Pos1937,0
+C6 H6 O3_7.075,Pos,retained,0,Pos1938,0
+C8 H17 N8 O8 P S_7.076,Pos,retained,0,Pos1939,0
+C9 H5 O4 P_7.076,Pos,retained,0,Pos1940,0
+C3 H8 N10 O7_7.077,Pos,retained,0,Pos1941,0
+C13 H16 O12 S_7.077,Pos,retained,0,Pos1942,0
+C5 H6 N9 O P_7.078,Pos,removed_blank_qc,0,Pos1943,0
+168.52817_7.079,Pos,retained,0,Pos1944,0
+149.01258_7.079,Pos,retained,0,Pos1945,0
+207.98012_7.079,Pos,removed_blank_qc,0,Pos1946,0
+158.01782_7.079,Pos,retained,0,Pos1947,0
+C6 H8 O4_7.079,Pos,retained,0,Pos1948,0
+169.52578_7.079,Pos,retained,0,Pos1949,0
+C30 H38 N4 O16 S2_7.079,Pos,removed_blank_qc,0,Pos1950,0
+C11 H21 N4 O5 P3 S_7.08,Pos,retained,0,Pos1951,0
+C3 H4 N6 O3 P2_7.08,Pos,retained,0,Pos1952,0
+D-(+)-Glucose (M+NH4)_7.08,Pos,retained,1,Pos1953,1
+C13 H9 N4 O4 P_7.08,Pos,retained,0,Pos1954,0
+C11 H15 N7 O7 P2_7.08,Pos,retained,0,Pos1955,0
+C3 H3 N8 O P_7.08,Pos,retained,0,Pos1956,0
+C6 H10 Cl N3 O S_7.08,Pos,retained,0,Pos1957,0
+149.51422_7.08,Pos,retained,0,Pos1958,0
+C7 H16 N7 O6 P S_7.08,Pos,retained,0,Pos1959,0
+C8 H14 N3 O17 P3 S_7.08,Pos,retained,0,Pos1960,0
+C16 H22 N10 O10 P2_7.081,Pos,retained,0,Pos1961,0
+C17 H20 N2 O11 S_7.081,Pos,retained,0,Pos1962,0
+C7 H16 N7 O3 P3_7.081,Pos,retained,0,Pos1963,0
+C22 H20 N6 O4 S2_7.081,Pos,retained,0,Pos1964,0
+C11 H19 N7 O9 P2_7.081,Pos,retained,0,Pos1965,0
+C5 H8 Cl N7 O3 P2_7.081,Pos,retained,0,Pos1966,0
+C11 H23 Cl S4_7.081,Pos,retained,0,Pos1967,0
+C2 H N7 P2_7.081,Pos,retained,0,Pos1968,0
+C25 H22 N8 O6 S2_7.081,Pos,retained,0,Pos1969,0
+C11 H17 N7 O8 P2_7.082,Pos,retained,0,Pos1970,0
+C9 H7 N O6 S_7.082,Pos,retained,0,Pos1971,0
+218.53095_7.082,Pos,retained,0,Pos1972,0
+C11 H10 N2 O6 S_7.082,Pos,retained,0,Pos1973,0
+C14 H6 N O15 P3_7.083,Pos,removed_blank_qc,0,Pos1974,0
+C5 H7 O11 P_7.083,Pos,retained,0,Pos1975,0
+C4 H14 N9 O P3_7.084,Pos,retained,0,Pos1976,0
+C9 H12 N10 O4_7.084,Pos,retained,0,Pos1977,0
+C8 H16 N2 O3_7.084,Pos,removed_blank_qc,0,Pos1978,0
+146.50969_7.084,Pos,retained,0,Pos1979,0
+C6 H N O3 S_7.085,Pos,retained,0,Pos1980,0
+C6 H13 N O5_7.085,Pos,removed_blank_qc,0,Pos1981,0
+C6 H9 N3 O2_7.086,Pos,retained,0,Pos1982,0
+C12 H23 N3 O5 P2 S2_7.087,Pos,retained,0,Pos1983,0
+209.52563_7.088,Pos,retained,0,Pos1984,0
+C8 H16 N2 O3 S_7.089,Pos,removed_blank_qc,0,Pos1985,0
+C7 H7 Cl O7 S_7.089,Pos,removed_blank_qc,0,Pos1986,0
+227.53625_7.09,Pos,retained,0,Pos1987,0
+178.53111_7.094,Pos,retained,0,Pos1988,0
+C10 H15 Cl N10 O5 P2_7.095,Pos,retained,0,Pos1989,0
+C3 H7 Cl N6 O3 P2_7.097,Pos,retained,0,Pos1990,0
+C12 H25 N4 O4 P3_7.102,Pos,removed_blank_qc,0,Pos1991,0
+C9 H18 N2 O4_7.103,Pos,retained,0,Pos1992,0
+C6 H19 N3 O P2 S_7.104,Pos,retained,0,Pos1993,0
+826.07633_7.107,Pos,retained,0,Pos1994,0
+C8 H16 Cl2 N8 O10_7.107,Pos,retained,0,Pos1995,0
+C4 H8 N6 O4_7.107,Pos,retained,0,Pos1996,0
+C11 H20 N2 O4_7.108,Pos,retained,0,Pos1997,0
+C4 H6 N6 O4_7.109,Pos,retained,0,Pos1998,0
+C10 H18 N2 O3_7.11,Pos,retained,0,Pos1999,0
+C5 H14 Cl N5 O2_7.114,Pos,retained,0,Pos2000,0
+1-Methylguanine_7.118,Pos,retained,1,Pos2001,0
+C8 H18 N2 O_7.131,Pos,removed_blank_qc,0,Pos2002,0
+C10 H16 N2 O3_7.134,Pos,removed_blank_qc,0,Pos2003,0
+C7 H13 N O2_7.135,Pos,retained,0,Pos2004,0
+C6 H13 N O3_7.139,Pos,retained,0,Pos2005,0
+C11 H23 N O2_7.145,Pos,retained,0,Pos2006,0
+C14 H27 O P S_7.149,Pos,retained,0,Pos2007,0
+Piperidine (2)_7.18,Pos,retained,1,Pos2008,0
+C22 H5 N7 O10 P2_7.184,Pos,removed_blank_qc,0,Pos2009,0
+C10 H23 Cl N2_7.186,Pos,retained,0,Pos2010,0
+C17 H34 Cl3 N S3_7.187,Pos,removed_blank_qc,0,Pos2011,0
+C22 H19 Cl2 N5 O2_7.189,Pos,removed_blank_qc,0,Pos2012,0
+C6 H13 N O3_7.202,Pos,retained,0,Pos2013,0
+118.08222_7.208,Pos,retained,0,Pos2014,0
+C6 H8 N2 O2_7.218,Pos,retained,0,Pos2015,0
+C8 H9 Cl N2 O3 S_7.222,Pos,retained,0,Pos2016,0
+VALINE,Pos,retained,1,Pos2017,0
+3-Buten-1-amine_7.223,Pos,retained,1,Pos2018,0
+C6 H6 Cl N O3 S_7.225,Pos,retained,0,Pos2019,0
+2-(Diethylamino)ethanol_7.231,Pos,retained,1,Pos2020,0
+C9 H17 N O3_7.252,Pos,retained,0,Pos2021,0
+C8 H15 N O2_7.268,Pos,retained,0,Pos2022,0
+DEOXYCARNITINE,Pos,retained,1,Pos2023,1
+C5 H2 N3 O5 P_7.322,Pos,retained,0,Pos2024,0
+PROPANOLAMINE_7.337,Pos,retained,1,Pos2025,0
+150.13677_7.343,Pos,retained,0,Pos2026,0
+C9 H20 N2 O3_7.36,Pos,removed_blank_qc,0,Pos2027,0
+C6 H10 N2 O2_7.364,Pos,retained,0,Pos2028,0
+4-Sulfanyldihydro-3(2H)-furanone_7.381,Pos,retained,1,Pos2029,0
+C7 H14 N2 O3_7.381,Pos,removed_blank_qc,0,Pos2030,0
+C7 H14 N2 O_7.383,Pos,retained,0,Pos2031,0
+HOMOCYSTEINE,Pos,retained,1,Pos2032,0
+4-guanidinobutanal_7.389,Pos,removed_blank_qc,1,Pos2033,0
+PIPECOLATE,Pos,retained,1,Pos2034,0
+C8 H15 N O4 S_7.402,Pos,retained,0,Pos2035,0
+C3 H8 N10 O7_7.404,Pos,removed_blank_qc,0,Pos2036,0
+4-hydroxy-3-methoxyamphetamine_7.405,Pos,retained,1,Pos2037,0
+C11 H6 N3 O4 P_7.416,Pos,retained,0,Pos2038,0
+C7 H4 Cl N3 O S_7.42,Pos,retained,0,Pos2039,0
+C7 H11 N O2_7.422,Pos,removed_blank_qc,0,Pos2040,0
+C8 H15 N O3 S_7.422,Pos,removed_blank_qc,0,Pos2041,0
+288.04943_7.426,Pos,removed_blank_qc,0,Pos2042,0
+C6 H10 O5_7.429,Pos,retained,0,Pos2043,0
+C6 H6 O3_7.431,Pos,removed_blank_qc,0,Pos2044,0
+C6 H15 N O6_7.433,Pos,removed_blank_qc,0,Pos2045,0
+C4 H4 O2_7.433,Pos,retained,0,Pos2046,0
+C5 H4 O2_7.434,Pos,retained,0,Pos2047,0
+C3 H7 N O_7.436,Pos,retained,0,Pos2048,0
+C9 H3 N3 O10_7.439,Pos,retained,0,Pos2049,0
+C4 H7 Cl N6 S3_7.441,Pos,retained,0,Pos2050,0
+C11 H22 Cl N4 O5 P3 S_7.442,Pos,retained,0,Pos2051,0
+C38 H34 N2 O14 S_7.444,Pos,retained,0,Pos2052,0
+C5 H8 Cl N7 O3 P2_7.448,Pos,retained,0,Pos2053,0
+C6 H8 O4_7.45,Pos,retained,0,Pos2054,0
+C5 H5 N3 O4 P2_7.451,Pos,removed_blank_qc,0,Pos2055,0
+C6 H9 N S2_7.451,Pos,retained,0,Pos2056,0
+C12 H20 O10_7.453,Pos,retained,0,Pos2057,0
+DA9185000_7.453,Pos,retained,0,Pos2058,0
+C11 H17 N3 O10 P2_7.454,Pos,retained,0,Pos2059,0
+C18 H27 N8 O6 P3 S_7.454,Pos,removed_blank_qc,0,Pos2060,0
+C13 H15 N3 O7 S_7.454,Pos,retained,0,Pos2061,0
+158.01782_7.454,Pos,retained,0,Pos2062,0
+4-GUANIDINOBUTANOATE,Pos,retained,1,Pos2063,0
+C6 H19 N3 O P2 S_7.455,Pos,retained,0,Pos2064,0
+C17 H18 O8 S2_7.455,Pos,retained,0,Pos2065,0
+C15 H28 N6 O15 P2_7.456,Pos,retained,0,Pos2066,0
+C5 H12 N O9 P S_7.456,Pos,retained,0,Pos2067,0
+C5 H11 N5 P2_7.456,Pos,retained,0,Pos2068,0
+Ala-Leu_7.456,Pos,retained,1,Pos2069,0
+C6 H11 N5 O9_7.457,Pos,retained,0,Pos2070,0
+C18 H22 N3 O5 P S2_7.457,Pos,retained,0,Pos2071,0
+227.5362_7.457,Pos,retained,0,Pos2072,0
+207.02287_7.46,Pos,retained,0,Pos2073,0
+C13 H9 N4 O4 P_7.462,Pos,retained,0,Pos2074,0
+C8 H13 N O5_7.464,Pos,retained,0,Pos2075,0
+C9 H18 N4 O3_7.466,Pos,removed_blank_qc,0,Pos2076,0
+178.53105_7.466,Pos,retained,0,Pos2077,0
+"2,4,6-Octatriyn-1-ol_7.467",Pos,retained,1,Pos2078,0
+C7 H6_7.467,Pos,retained,0,Pos2079,0
+Indole_7.468,Pos,retained,1,Pos2080,0
+Benzenol_7.468,Pos,retained,1,Pos2081,0
+4-Hydroxybenzaldehyde_7.468,Pos,retained,1,Pos2082,0
+N-Benzylformamide_7.468,Pos,retained,1,Pos2083,0
+2-Hydroxycinnamic acid_7.468,Pos,retained,1,Pos2084,0
+phenylpropiolic acid_7.469,Pos,retained,1,Pos2085,0
+C8 H8 O_7.47,Pos,retained,0,Pos2086,0
+TYROSINE,Pos,retained,1,Pos2087,0
+C6 H4 Cl N7 P2_7.482,Pos,retained,0,Pos2088,0
+C14 H6 Cl N4 O P_7.483,Pos,retained,0,Pos2089,0
+Stachydrine_7.485,Pos,retained,1,Pos2090,0
+N-Acetylleucylleucine_7.492,Pos,retained,1,Pos2091,0
+C12 H22 N2 O5_7.495,Pos,retained,0,Pos2092,0
+Allysine_7.498,Pos,retained,1,Pos2093,0
+TRIGONELLINE,Pos,retained,1,Pos2094,0
+C4 H8 N6 O4_7.501,Pos,removed_blank_qc,0,Pos2095,0
+C10 H20 N2 O3_7.51,Pos,retained,0,Pos2096,0
+C7 H15 N O3_7.514,Pos,retained,0,Pos2097,0
+C7 H13 N O3_7.549,Pos,retained,0,Pos2098,0
+C4 H11 N O2_7.574,Pos,retained,0,Pos2099,0
+C9 H22 N2 O4_7.602,Pos,retained,0,Pos2100,0
+BETAINE,Pos,retained,1,Pos2101,0
+C12 H24 N2 O4_7.617,Pos,retained,0,Pos2102,0
+C10 H22 N2 O4_7.625,Pos,retained,0,Pos2103,0
+C8 H16 N8 O2_7.625,Pos,retained,0,Pos2104,0
+C2 H8 Cl N6 O2 P S_7.666,Pos,retained,0,Pos2105,0
+C10 H11 N O2_7.667,Pos,retained,0,Pos2106,0
+C4 H7 N_7.669,Pos,retained,0,Pos2107,0
+PROLINE,Pos,retained,1,Pos2108,0
+C16 H21 N3 O7 S_7.675,Pos,retained,0,Pos2109,0
+C7 H11 Cl N8 O P2_7.675,Pos,retained,0,Pos2110,0
+230.12636_7.677,Pos,removed_blank_qc,0,Pos2111,0
+C8 H Cl N3 P_7.678,Pos,retained,0,Pos2112,0
+C9 H18 N2 O3_7.685,Pos,removed_blank_qc,0,Pos2113,0
+4-chlorobenzenesulfonylurea_7.701,Pos,retained,1,Pos2114,0
+N-METHYL-ALANINE,Pos,retained,1,Pos2115,0
+C14 H31 O P S_7.708,Pos,removed_blank_qc,0,Pos2116,0
+C7 H13 N O3_7.73,Pos,retained,0,Pos2117,0
+C10 H9 N O_7.739,Pos,removed_blank_qc,0,Pos2118,0
+L-CARNITINE,Pos,retained,1,Pos2119,1
+C9 H27 N10 O P_7.759,Pos,removed_blank_qc,0,Pos2120,0
+CREATINE (peak 2),Pos,retained,1,Pos2121,0
+Dihydrothymine (2)_7.822,Pos,retained,1,Pos2122,0
+C6 H7 N_7.851,Pos,removed_blank_qc,0,Pos2123,0
+C4 H11 N O_7.852,Pos,removed_blank_qc,0,Pos2124,0
+N-METHYLGLUTAMATE,Pos,removed_blank_qc,1,Pos2125,0
+C10 H16 N2 O4_7.883,Pos,retained,0,Pos2126,0
+C13 H21 Cl N3 O9 P_7.884,Pos,retained,0,Pos2127,0
+CREATININE,Pos,retained,1,Pos2128,0
+C6 H11 Cl O4 P2_7.886,Pos,retained,0,Pos2129,0
+C6 H11 N O3_7.888,Pos,removed_blank_qc,0,Pos2130,0
+C4 H11 Cl N8 O3 P2_7.891,Pos,retained,0,Pos2131,0
+C6 H5 Cl N2 O3 S_7.904,Pos,retained,0,Pos2132,0
+CHOLINE,Pos,retained,1,Pos2133,0
+beta-Alanine_7.906,Pos,retained,1,Pos2134,0
+242.17601_7.907,Pos,retained,0,Pos2135,0
+C7 H8 N2 O_7.931,Pos,retained,0,Pos2136,0
+C10 H16 N6 O9_7.932,Pos,removed_blank_qc,0,Pos2137,0
+C5 H9 N O3_7.945,Pos,retained,0,Pos2138,0
+C8 H14 N6 O2_7.951,Pos,retained,0,Pos2139,0
+C2 H6 Cl N O3 P2_8.005,Pos,removed_blank_qc,0,Pos2140,0
+C5 H Cl N2 O S_8.025,Pos,retained,0,Pos2141,0
+C8 H6 Cl O3 P_8.026,Pos,retained,0,Pos2142,0
+C3 H8 Cl P S2_8.032,Pos,retained,0,Pos2143,0
+174.94714_8.039,Pos,retained,0,Pos2144,0
+C13 H18 N8 O10 S_8.061,Pos,removed_blank_qc,0,Pos2145,0
+C13 H17 Cl O12 S_8.078,Pos,removed_blank_qc,0,Pos2146,0
+108.01522_8.29,Pos,removed_blank_qc,0,Pos2147,0
+C8 H14 N2 O5_8.327,Pos,retained,0,Pos2148,0
+C19 H25 O7 P S2_8.371,Pos,removed_blank_qc,0,Pos2149,0
+C14 H16 N O8 P_8.397,Pos,removed_blank_qc,0,Pos2150,0
+178.53093_8.408,Pos,removed_blank_qc,0,Pos2151,0
+150.50838_8.424,Pos,retained,0,Pos2152,0
+C4 H12 N5 O15 P_8.433,Pos,removed_blank_qc,0,Pos2153,0
+C7 H17 N7 O5 S3_8.436,Pos,removed_blank_qc,0,Pos2154,0
+C4 H10 N2 O3 S_8.436,Pos,retained,0,Pos2155,0
+C12 H20 O4 P2 S3_8.438,Pos,retained,0,Pos2156,0
+C8 H3 N O5_8.439,Pos,retained,0,Pos2157,0
+C4 H4 N2 O12 S_8.44,Pos,retained,0,Pos2158,0
+N-ALPHA-ACETYLLYSINE,Pos,retained,1,Pos2159,0
+C3 H7 O7 P S_8.441,Pos,retained,0,Pos2160,0
+C4 H8 N10 O P2 S_8.443,Pos,retained,0,Pos2161,0
+C10 H8 N9 O3 P S3_8.444,Pos,retained,0,Pos2162,0
+C17 H26 Cl N10 O17 P S3_8.445,Pos,removed_blank_qc,0,Pos2163,0
+C13 H4 N3 O3 P_8.445,Pos,retained,0,Pos2164,0
+C H3 Cl N8 P2 S_8.447,Pos,retained,0,Pos2165,0
+TAURINE,Pos,retained,1,Pos2166,0
+139.49873_8.447,Pos,retained,0,Pos2167,0
+130.49346_8.447,Pos,retained,0,Pos2168,0
+C10 H11 N2 O5 P S_8.447,Pos,retained,0,Pos2169,0
+C6 H5 O5 P S_8.448,Pos,retained,0,Pos2170,0
+172.48745_8.448,Pos,retained,0,Pos2171,0
+C8 H12 N O4 P3_8.449,Pos,retained,0,Pos2172,0
+C8 H12 N O8 P S2_8.449,Pos,retained,0,Pos2173,0
+C8 H8 N O5 P S_8.449,Pos,retained,0,Pos2174,0
+138.50108_8.449,Pos,retained,0,Pos2175,0
+Bisphenol S_8.45,Pos,retained,1,Pos2176,0
+METHIONINE SULFONE,Pos,retained,1,Pos2177,0
+C5 H3 N4 P_8.46,Pos,retained,0,Pos2178,0
+AMINOADIPATE,Pos,retained,1,Pos2179,0
+C6 H15 N O3_8.602,Pos,retained,0,Pos2180,0
+C6 H11 N O3_8.622,Pos,retained,0,Pos2181,0
+C4 H7 N O_8.653,Pos,retained,0,Pos2182,0
+TRANS-4-HYDROXY-L-PROLINE,Pos,retained,1,Pos2183,0
+C8 H11 N O3 S_8.659,Pos,retained,0,Pos2184,0
+C6 H18 N3 O5 P3 S_8.661,Pos,retained,0,Pos2185,0
+C13 H14 O13_8.661,Pos,retained,0,Pos2186,0
+168.50906_8.663,Pos,retained,0,Pos2187,0
+C5 H9 N3 O P2_8.664,Pos,retained,0,Pos2188,0
+C5 H11 N O3_8.672,Pos,retained,0,Pos2189,0
+CREATINE (peak 3)_8.71,Pos,retained,1,Pos2190,0
+C18 H23 N8 O7 P S2_8.77,Pos,retained,0,Pos2191,0
+C18 H27 Cl N7 O12 P_8.77,Pos,removed_blank_qc,0,Pos2192,0
+Dihydrothymine (3)_8.773,Pos,retained,1,Pos2193,0
+158.0178_8.791,Pos,retained,0,Pos2194,0
+C7 H16 N7 O6 P S_8.794,Pos,retained,0,Pos2195,0
+C7 H10 N8 O3 P2_8.798,Pos,retained,0,Pos2196,0
+178.53099_8.803,Pos,retained,0,Pos2197,0
+C7 H14 N2 O3_8.855,Pos,retained,0,Pos2198,0
+C4 H13 N10 O P_8.896,Pos,retained,0,Pos2199,0
+THREONINE,Pos,retained,1,Pos2200,0
+C3 H7 N O_8.903,Pos,retained,0,Pos2201,0
+C3 H5 N6 O16 P3_8.98,Pos,retained,0,Pos2202,0
+C10 H20 O8_8.989,Pos,retained,0,Pos2203,0
+C8 H Cl N3 O2 P_8.99,Pos,retained,0,Pos2204,0
+483.99778_8.996,Pos,retained,0,Pos2205,0
+130.04585_8.999,Pos,retained,0,Pos2206,0
+Tetrahydro-5-oxo-2- furancarboxyli_9.002,Pos,retained,1,Pos2207,0
+C11 H12 N2 O9 S_9.002,Pos,retained,0,Pos2208,0
+C4 H5 N O_9.002,Pos,retained,0,Pos2209,0
+GLUTAMATE,Pos,retained,1,Pos2210,0
+C4 H4 N8 O P2_9.003,Pos,retained,0,Pos2211,0
+L-ALANINE,Pos,retained,1,Pos2212,0
+C4 H9 N O3 S_9.019,Pos,retained,0,Pos2213,0
+1-AMINOCYCLOPROPANECARBOXYLATE,Pos,retained,1,Pos2214,0
+C23 H26 N3 O14 P_9.064,Pos,retained,0,Pos2215,0
+C3 H6 N7 O3 P_9.096,Pos,removed_blank_qc,0,Pos2216,0
+HOMOSERINE,Pos,retained,1,Pos2217,1
+C3 H7 N O_9.102,Pos,retained,0,Pos2218,0
+C7 H14 N2 O4_9.105,Pos,retained,0,Pos2219,0
+C3 H4 N8 P2_9.108,Pos,retained,0,Pos2220,0
+C10 H16 N2 O4_9.112,Pos,retained,0,Pos2221,0
+C5 H11 N O3_9.163,Pos,retained,0,Pos2222,0
+C7 H12 N2 O5_9.166,Pos,retained,0,Pos2223,0
+C7 H12 N2 O3_9.208,Pos,retained,0,Pos2224,0
+C6 H10 N2 O5_9.307,Pos,retained,0,Pos2225,0
+C9 H15 N3 O2 S_9.318,Pos,retained,0,Pos2226,0
+C9 H15 N3 O3 S_9.325,Pos,retained,0,Pos2227,0
+122.5416_9.33,Pos,retained,0,Pos2228,0
+C5 H14 N O6 P_9.346,Pos,retained,0,Pos2229,0
+METHIONINE SULFOXIDE,Pos,retained,1,Pos2230,1
+C6 H5 Cl N2 O4 S_9.393,Pos,retained,0,Pos2231,0
+C8 H19 N O5_9.393,Pos,retained,0,Pos2232,0
+C31 H11 N6 O P S_9.451,Pos,retained,0,Pos2233,0
+1092.09114_9.458,Pos,retained,0,Pos2234,0
+C3 H4 N5 P_9.458,Pos,retained,0,Pos2235,0
+C5 H15 N8 O6 P S_9.46,Pos,retained,0,Pos2236,0
+C8 H7 N3 O4 S_9.46,Pos,retained,0,Pos2237,0
+120.50738_9.46,Pos,retained,0,Pos2238,0
+C4 H5 N O_9.46,Pos,retained,0,Pos2239,0
+GLUTAMINE,Pos,retained,1,Pos2240,0
+C18 H25 Cl N4 O10_9.462,Pos,retained,0,Pos2241,0
+C20 H21 P_9.464,Pos,retained,0,Pos2242,0
+Nitrosoguvacoline (2)_9.465,Pos,retained,1,Pos2243,0
+�-L-Glutamyl-L-glutamine_9.482,Pos,retained,1,Pos2244,0
+C7 H15 N3 O3_9.52,Pos,retained,0,Pos2245,0
+DIETHANOLAMINE,Pos,removed_blank_qc,1,Pos2246,0
+C8 H14 N2 O6_9.592,Pos,retained,0,Pos2247,0
+GUANIDINOSUCCINATE,Pos,retained,1,Pos2248,0
+C5 H11 N O4_9.634,Pos,retained,0,Pos2249,0
+GUANIDINOACETATE,Pos,retained,1,Pos2250,0
+C8 H17 N O8 S_9.645,Pos,retained,0,Pos2251,0
+GLYCINE,Pos,retained,1,Pos2252,0
+C3 H3 N9 P2_9.699,Pos,retained,0,Pos2253,0
+C5 H8 N10 O3 P2_9.709,Pos,retained,0,Pos2254,0
+C3 H6 N2 O_9.71,Pos,retained,0,Pos2255,0
+ASPARAGINE,Pos,retained,1,Pos2256,1
+C4 H5 N O3_9.712,Pos,retained,0,Pos2257,0
+C6 H12 N2 O_9.718,Pos,removed_blank_qc,0,Pos2258,0
+C2 H2 N8 O_9.744,Pos,retained,0,Pos2259,0
+C7 H12 N2 O4_9.752,Pos,retained,0,Pos2260,0
+SERINE,Pos,retained,1,Pos2261,1
+dehydroalanine_9.763,Pos,retained,1,Pos2262,0
+C6 H13 N O4_9.794,Pos,retained,0,Pos2263,0
+Phosphoric acid_9.906,Pos,removed_blank_qc,1,Pos2264,0
+CITRULLINE,Pos,retained,1,Pos2265,0
+4-Methylene-L-glutamine_9.96,Pos,retained,1,Pos2266,0
+C5 H8 N2 O_9.962,Pos,retained,0,Pos2267,0
+C12 H23 P3_9.97,Pos,retained,0,Pos2268,0
+C7 H12 N2 O3_9.989,Pos,retained,0,Pos2269,0
+C6 H10 N2 O4_10.002,Pos,retained,0,Pos2270,0
+C6 H12 N2 O4_10.009,Pos,retained,0,Pos2271,0
+C12 H17 N P2_10.019,Pos,retained,0,Pos2272,0
+C7 H12 N2 O5_10.025,Pos,retained,0,Pos2273,0
+233.9491_10.047,Pos,removed_blank_qc,0,Pos2274,0
+C13 H23 N3 O S2_10.086,Pos,retained,0,Pos2275,0
+C6 H9 O4 P_10.141,Pos,retained,0,Pos2276,0
+L-alpha-Glycerylphosphorylcholine_10.144,Pos,retained,1,Pos2277,0
+C5 H18 N6 O6 P2 S_10.145,Pos,retained,0,Pos2278,0
+C5 H7 N O3_10.147,Pos,retained,0,Pos2279,0
+1939.42893_10.159,Pos,retained,0,Pos2280,0
+C4 H10 N2 O6_10.196,Pos,removed_blank_qc,0,Pos2281,0
+1531.5033_10.198,Pos,retained,0,Pos2282,0
+C3 H2 Cl O10 P3 S_10.199,Pos,retained,0,Pos2283,0
+1687.54354_10.201,Pos,retained,0,Pos2284,0
+C50 H110 N5 P3 S3_10.212,Pos,retained,0,Pos2285,0
+319.86088_10.212,Pos,retained,0,Pos2286,0
+C3 H2 Cl N6 O5 P3 S3_10.213,Pos,retained,0,Pos2287,0
+1803.45332_10.216,Pos,retained,0,Pos2288,0
+C52 H96 Cl N7 O3_10.217,Pos,retained,0,Pos2289,0
+1619.55714_10.217,Pos,retained,0,Pos2290,0
+205.87851_10.217,Pos,retained,0,Pos2291,0
+C7 H Cl N4 O10 P2 S3_10.217,Pos,retained,0,Pos2292,0
+387.84817_10.217,Pos,retained,0,Pos2293,0
+1667.47846_10.217,Pos,retained,0,Pos2294,0
+C11 H4 N2 O11 P2 S5_10.218,Pos,retained,0,Pos2295,0
+1551.56897_10.218,Pos,retained,0,Pos2296,0
+C7 H9 N2 O16 P3 S5_10.218,Pos,retained,0,Pos2297,0
+C4 H Cl O6 P2 S_10.219,Pos,retained,0,Pos2298,0
+C7 H3 Cl2 N8 O17 P3 S2_10.219,Pos,retained,0,Pos2299,0
+335.83452_10.219,Pos,retained,0,Pos2300,0
+C2 H N3 O5 P2_10.219,Pos,retained,0,Pos2301,0
+341.8532_10.219,Pos,retained,0,Pos2302,0
+C11 H20 N2 O3_10.22,Pos,retained,0,Pos2303,0
+833.73915_10.22,Pos,retained,0,Pos2304,0
+C5 H Cl N2 O12 P2 S_10.22,Pos,retained,0,Pos2305,0
+765.75162_10.22,Pos,retained,0,Pos2306,0
+C6 H2 Cl N6 O8 P3 S2_10.221,Pos,retained,0,Pos2307,0
+121.91715_10.221,Pos,retained,0,Pos2308,0
+189.90453_10.221,Pos,retained,0,Pos2309,0
+C8 H8 N2 O12 P2 S5_10.222,Pos,retained,0,Pos2310,0
+C10 H4 N6 O3_10.222,Pos,retained,0,Pos2311,0
+C14 H2 Cl N2 O16 P3 S_10.223,Pos,retained,0,Pos2312,0
+257.89206_10.223,Pos,retained,0,Pos2313,0
+C17 H2 N2 O18 S5_10.223,Pos,retained,0,Pos2314,0
+78.98236_10.224,Pos,retained,0,Pos2315,0
+C6 H O10 P3_10.224,Pos,retained,0,Pos2316,0
+C25 H5 O14 P3 S4_10.224,Pos,retained,0,Pos2317,0
+C56 H107 N O3 P2_10.225,Pos,retained,0,Pos2318,0
+C5 H5 N2 O9 P3 S2_10.225,Pos,retained,0,Pos2319,0
+C22 H4 N4 O17 P2 S5_10.225,Pos,retained,0,Pos2320,0
+885.75266_10.226,Pos,retained,0,Pos2321,0
+C11 H4 N4 O5 P2 S4_10.226,Pos,retained,0,Pos2322,0
+1635.53014_10.226,Pos,retained,0,Pos2323,0
+767.79738_10.227,Pos,retained,0,Pos2324,0
+C7 H N8 O11 P3 S2_10.227,Pos,retained,0,Pos2325,0
+1907.48015_10.227,Pos,retained,0,Pos2326,0
+1927.54554_10.227,Pos,removed_qc_rsd,0,Pos2327,0
+105.94324_10.228,Pos,retained,0,Pos2328,0
+C33 H5 N2 O17 P3 S5_10.228,Pos,retained,0,Pos2329,0
+1771.50521_10.228,Pos,retained,0,Pos2330,0
+C6 H5 N10 O10 P3 S4_10.229,Pos,retained,0,Pos2331,0
+C15 H9 O18 P3 S3_10.23,Pos,retained,0,Pos2332,0
+C3 H N2 O P3_10.23,Pos,retained,0,Pos2333,0
+835.78487_10.23,Pos,retained,0,Pos2334,0
+1499.55542_10.231,Pos,retained,0,Pos2335,0
+1671.56923_10.231,Pos,retained,0,Pos2336,0
+733.80376_10.232,Pos,retained,0,Pos2337,0
+877.76543_10.232,Pos,retained,0,Pos2338,0
+C18 H3 N6 O14 P3 S2_10.232,Pos,retained,0,Pos2339,0
+1467.60738_10.232,Pos,retained,0,Pos2340,0
+241.91809_10.233,Pos,retained,0,Pos2341,0
+C21 H5 N6 O15 P3 S4_10.234,Pos,retained,0,Pos2342,0
+1603.58236_10.235,Pos,retained,0,Pos2343,0
+C3 H5 O11 P3_10.235,Pos,retained,0,Pos2344,0
+869.77868_10.235,Pos,retained,0,Pos2345,0
+1739.55735_10.236,Pos,retained,0,Pos2346,0
+1875.53247_10.237,Pos,retained,0,Pos2347,0
+C6 H5 O13 P3_10.237,Pos,retained,0,Pos2348,0
+929.77898_10.238,Pos,retained,0,Pos2349,0
+937.76616_10.238,Pos,retained,0,Pos2350,0
+725.81666_10.238,Pos,retained,0,Pos2351,0
+1451.63338_10.238,Pos,retained,0,Pos2352,0
+C5 H9 N2 O12 P3 S2_10.238,Pos,retained,0,Pos2353,0
+759.8104_10.239,Pos,retained,0,Pos2354,0
+C11 H5 N2 O14 P3 S_10.239,Pos,retained,0,Pos2355,0
+581.85502_10.24,Pos,retained,0,Pos2356,0
+C16 H3 N6 O17 P3 S_10.241,Pos,retained,0,Pos2357,0
+1519.62078_10.241,Pos,retained,0,Pos2358,0
+1655.59594_10.242,Pos,retained,0,Pos2359,0
+1587.60829_10.242,Pos,retained,0,Pos2360,0
+1791.57069_10.242,Pos,retained,0,Pos2361,0
+1723.58319_10.242,Pos,retained,0,Pos2362,0
+C15 H4 N6 O14 P2 S3_10.243,Pos,retained,0,Pos2363,0
+717.82983_10.245,Pos,retained,0,Pos2364,0
+1367.67206_10.245,Pos,retained,0,Pos2365,0
+785.81718_10.247,Pos,retained,0,Pos2366,0
+921.7922_10.247,Pos,retained,0,Pos2367,0
+1435.65971_10.247,Pos,retained,0,Pos2368,0
+1571.63445_10.248,Pos,retained,0,Pos2369,0
+1707.60935_10.249,Pos,retained,0,Pos2370,0
+861.7922_10.249,Pos,retained,0,Pos2371,0
+1911.57165_10.249,Pos,retained,0,Pos2372,0
+853.80468_10.25,Pos,retained,0,Pos2373,0
+793.80401_10.25,Pos,retained,0,Pos2374,0
+1503.64679_10.25,Pos,retained,0,Pos2375,0
+989.77968_10.251,Pos,retained,0,Pos2376,0
+1843.58439_10.251,Pos,retained,0,Pos2377,0
+1979.55927_10.251,Pos,retained,0,Pos2378,0
+1639.6217_10.252,Pos,retained,0,Pos2379,0
+C62 H114 N3 O16 P S3_10.255,Pos,retained,0,Pos2380,0
+1775.59673_10.256,Pos,retained,0,Pos2381,0
+827.79766_10.256,Pos,retained,0,Pos2382,0
+895.78526_10.257,Pos,retained,0,Pos2383,0
+641.85542_10.258,Pos,retained,0,Pos2384,0
+1419.68542_10.262,Pos,retained,0,Pos2385,0
+1351.69791_10.263,Pos,retained,0,Pos2386,0
+1487.67295_10.263,Pos,retained,0,Pos2387,0
+1895.59775_10.263,Pos,retained,0,Pos2388,0
+1555.66033_10.266,Pos,retained,0,Pos2389,0
+1963.58527_10.266,Pos,retained,0,Pos2390,0
+1759.62255_10.266,Pos,retained,0,Pos2391,0
+1827.61054_10.266,Pos,retained,0,Pos2392,0
+1623.6478_10.267,Pos,retained,0,Pos2393,0
+1691.63515_10.267,Pos,retained,0,Pos2394,0
+C7 H8 N6 O4_10.373,Pos,retained,0,Pos2395,0
+C6 H6 O14 P2_10.379,Pos,retained,0,Pos2396,0
+C4 H4 O7 P2_10.492,Pos,retained,0,Pos2397,0
+89.96928_10.546,Pos,retained,0,Pos2398,0
+104.03499_10.663,Pos,retained,0,Pos2399,0
+C7 H8 N6 O4_10.729,Pos,retained,0,Pos2400,0
+104.03498_10.96,Pos,retained,0,Pos2401,0
+C7 H8 N6 O4_10.981,Pos,removed_qc_rsd,0,Pos2402,0
+C9 H16 N4 O5_11.342,Pos,removed_blank_qc,0,Pos2403,0
+C7 H13 N3 O5_11.44,Pos,retained,0,Pos2404,0
+C8 H14 N4 O5_11.603,Pos,retained,0,Pos2405,0
+C41 H70 N5 O15 P_11.619,Pos,retained,0,Pos2406,0
+88.06119_11.726,Pos,removed_blank_qc,0,Pos2407,0
+C44 H74 N5 O11 P3_11.775,Pos,retained,0,Pos2408,0
+CYSTINE,Pos,retained,1,Pos2409,0
+C43 H75 N3 O12 P2 S_12.09,Pos,retained,0,Pos2410,0
+120.01189_12.097,Pos,retained,0,Pos2411,0
+C24 H49 N6 O9 P_12.599,Pos,removed_blank_qc,0,Pos2412,0
+C10 H20 O9_12.872,Pos,retained,0,Pos2413,0
+SYMMETRIC DIMETHYLARGININE (SDMA),Pos,retained,1,Pos2414,1
+78.06864_13.119,Pos,retained,0,Pos2415,0
+C27 H40 N8 O6_13.186,Pos,retained,0,Pos2416,0
+C9 H16 N4 O3_13.199,Pos,retained,0,Pos2417,0
+"ASYMMETRIC N,N-DIMETHYLARGININE (ADMA)",Pos,retained,1,Pos2418,0
+151.57707_13.273,Pos,retained,0,Pos2419,0
+C11 H21 N5 O5_13.277,Pos,retained,0,Pos2420,0
+C8 H11 N3 O2_13.285,Pos,retained,0,Pos2421,0
+137.57403_13.287,Pos,retained,0,Pos2422,0
+C11 H21 N3 O5_13.287,Pos,retained,0,Pos2423,0
+C8 H15 N3 O5 S2_13.379,Pos,retained,0,Pos2424,0
+C19 H46 N10 O7 P2_13.754,Pos,retained,0,Pos2425,0
+1-METHYL-L-HISTIDINE,Pos,retained,1,Pos2426,0
+HISTIDINE,Pos,retained,1,Pos2427,1
+C4 H3 N9_13.814,Pos,retained,0,Pos2428,0
+3-METHYL-L-HISTIDINE,Pos,retained,1,Pos2429,0
+71.06091_14.211,Pos,retained,0,Pos2430,0
+C6 H14 N4_14.211,Pos,retained,0,Pos2431,0
+C7 H16 N4 O2_14.213,Pos,retained,0,Pos2432,0
+80.06054_14.241,Pos,retained,0,Pos2433,0
+N6-METHYLLYSINE_14.242,Pos,retained,1,Pos2434,0
+"N~6~,N~6~-Dimethyllysine_14.257",Pos,retained,1,Pos2435,0
+C19 H45 N3 O3 P2 S_14.427,Pos,removed_blank_qc,0,Pos2436,0
+84.56629_14.482,Pos,retained,0,Pos2437,0
+Glutaronitrile (1)_14.486,Pos,retained,1,Pos2438,0
+Betazole_14.489,Pos,retained,1,Pos2439,0
+C4 H7 N_14.489,Pos,retained,0,Pos2440,0
+107.56906_14.491,Pos,retained,0,Pos2441,0
+ARGININE,Pos,retained,1,Pos2442,0
+C12 H28 N8 O4_14.494,Pos,retained,0,Pos2443,0
+93.56601_14.511,Pos,retained,0,Pos2444,0
+C15 H23 N5 O3_14.514,Pos,retained,0,Pos2445,0
+160.58991_14.515,Pos,retained,0,Pos2446,0
+C6 H13 N O2 S_14.559,Pos,retained,0,Pos2447,0
+C5 H7 N_14.58,Pos,retained,0,Pos2448,0
+YV8195000_14.581,Pos,retained,0,Pos2449,0
+C8 H17 N3 O2_14.581,Pos,retained,0,Pos2450,0
+70.56326_14.582,Pos,retained,0,Pos2451,0
+LYSINE,Pos,retained,1,Pos2452,1
+C6 H12 N2 O_14.587,Pos,retained,0,Pos2453,0
+C9 H20 N2 O3_14.588,Pos,retained,0,Pos2454,0
+C5 H12 N2_14.59,Pos,retained,0,Pos2455,0
+C4 H7 N_14.66,Pos,retained,0,Pos2456,0
+L-ORNITHINE,Pos,retained,1,Pos2457,1
+"N,N,N-TRIMETHYLLYSINE",Pos,retained,1,Pos2458,0
+C4 H9 N_14.832,Pos,removed_blank_qc,0,Pos2459,0
+5-HYDROXYLYSINE,Pos,retained,1,Pos2460,0
+ANSERINE,Pos,retained,1,Pos2461,0
+170.57428_15.163,Pos,retained,0,Pos2462,0
+C17 H19 N5 O3_15.164,Pos,retained,0,Pos2463,0
+C11 H26 O2 P2 S_15.576,Pos,retained,0,Pos2464,0
+CARNOSINE,Pos,retained,1,Pos2465,0
+C9 H14 N4 O4_15.872,Pos,retained,0,Pos2466,0
+C51 H84 N9 O9 P3_17.118,Pos,retained,0,Pos2467,0
+C9 H21 N3 O_17.132,Pos,retained,0,Pos2468,0
+C9 H20 N2_17.208,Pos,removed_blank_qc,0,Pos2469,0
+Glutaronitrile (2)_17.79,Pos,retained,1,Pos2470,0
+HISTAMINE,Pos,retained,1,Pos2471,0
+221.02838_18.247,Pos,removed_blank_qc,0,Pos2472,0
+107.51017_18.496,Pos,removed_blank_qc,0,Pos2473,0
+145.02249_18.594,Pos,removed_blank_qc,0,Pos2474,0
+C H3 N O5_18.596,Pos,removed_blank_qc,0,Pos2475,0
+C3 H7 N6 O4 P_18.638,Pos,removed_blank_qc,0,Pos2476,0
+127.01189_18.683,Pos,removed_blank_qc,0,Pos2477,0
+C4 H9 N3 O4_18.729,Pos,removed_blank_qc,0,Pos2478,0
+C4 H7 N3 O3_18.742,Pos,removed_blank_qc,0,Pos2479,0
+C3 H8 N2 O6_18.744,Pos,removed_blank_qc,0,Pos2480,0
+C6 H13 O3 P_18.746,Pos,removed_blank_qc,0,Pos2481,0
+C12 H7 N_18.749,Pos,removed_blank_qc,0,Pos2482,0
+C2 H8 N2 O2 S_18.765,Pos,removed_blank_qc,0,Pos2483,0
+C2 H8 N2 O5_18.768,Pos,removed_blank_qc,0,Pos2484,0
+C6 H10 N4 O3_18.768,Pos,removed_blank_qc,0,Pos2485,0
+99.01697_18.768,Pos,removed_blank_qc,0,Pos2486,0
+C4 H11 N3 O5_18.769,Pos,removed_blank_qc,0,Pos2487,0
+123.03378_18.775,Pos,removed_blank_qc,0,Pos2488,0
+C2 H6 N2 O4_18.775,Pos,removed_blank_qc,0,Pos2489,0
+82.52856_18.78,Pos,removed_blank_qc,0,Pos2490,0
+C3 H6 N2 O5_18.78,Pos,removed_blank_qc,0,Pos2491,0
+90.53497_18.784,Pos,removed_blank_qc,0,Pos2492,0
+81.00643_18.796,Pos,removed_blank_qc,0,Pos2493,0
+C6 H10 N4 O3_18.927,Pos,removed_blank_qc,0,Pos2494,0
+81.52976_19.097,Pos,removed_blank_qc,0,Pos2495,0
+C H3 N O4 S_19.421,Pos,removed_blank_qc,0,Pos2496,0
+C3 H8 N2 O5 S_19.511,Pos,removed_blank_qc,0,Pos2497,0
+142.98946_19.533,Pos,removed_blank_qc,0,Pos2498,0
+78.01054_19.822,Pos,removed_blank_qc,0,Pos2499,0

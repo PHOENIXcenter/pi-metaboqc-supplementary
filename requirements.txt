@@ -1,12 +1,14 @@
 # Python dependencies for pi-metaboqc-supplementary.
 # Install with: python -m pip install -r requirements.txt
 
-# Workflow under evaluation. A local editable 1.5.0 install also satisfies this.
-pi-metaboqc==1.5.0
+# Revision used by the current notebooks. See README for the local editable installation.
+pi-metaboqc==1.6.0
 
 # Notebook runtime
 jupyterlab>=4.0
 ipykernel>=6.29
+nbclient>=0.10
+nbformat>=5.10
 
 # Data handling and scientific computing
 numpy>=1.26,<3
@@ -15,14 +17,16 @@ scipy>=1.11
 scikit-learn>=1.4
 statsmodels>=0.14
 openpyxl>=3.1.2
+pyreadr>=0.5  # Rebuild the WaveICA dataset from its original R data file.
 
 # Visualization and figure composition
 matplotlib>=3.8
 patchworklib>=0.6.5
+Pillow>=10.0
 
 # Utilities
 loguru>=0.7
 rapidfuzz>=3.0
 
 # Optional R bridge and R packages: see README.md, "Optional R dependencies".
-# Only Python/R comparisons and fresh ST002251 enrichment require them.
+# Replaying notame input preparation also requires R. See 02_case_studies/README.md.

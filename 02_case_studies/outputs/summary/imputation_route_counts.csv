@@ -1,0 +1,10 @@
+dataset,origin,role,action,method,delivery_action,delivery_method,cells,case
+Three-batch plasma dataset,original,QC,reconstruction,KNN,primary,KNN,60,pi-metaboqc
+Three-batch plasma dataset,original,Subject,reconstruction,KNN,primary,KNN,2262,pi-metaboqc
+notame dataset,original,QC,reconstruction,KNN,primary,KNN,59,notame
+notame dataset,original,Subject,reconstruction,KNN,primary,KNN,226,notame
+ST002251 dataset (ESI+),correction,Subject,reconstruction,LLS,primary,LLS,41,ST002251_Pos
+ST002251 dataset (ESI−),correction,Subject,reconstruction,LLS,primary,LLS,45,ST002251_Neg
+WaveICA dataset,correction,Subject,reconstruction,KNN,primary,KNN,21,WaveICA
+WaveICA dataset,original,QC,reconstruction,KNN,primary,KNN,5764,WaveICA
+WaveICA dataset,original,Subject,reconstruction,KNN,primary,KNN,71411,WaveICA

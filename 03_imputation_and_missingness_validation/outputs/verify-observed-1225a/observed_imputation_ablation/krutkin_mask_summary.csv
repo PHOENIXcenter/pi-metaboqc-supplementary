@@ -1,0 +1,3 @@
+scope,strategy,requested_fraction,mask_seeds,scored_seeds,modal_method,winner_count,win_fraction,win_ci_low,win_ci_high,paired_seeds,mean_margin,competitive_seeds,single_candidate_seeds,competitive_win_count,competitive_modal_method,runner_up_counts,margin_ci_half_width,input_missing_fraction,mean_masked_input_missing_fraction
+all_observed,random,0.05,2,2,KNN / LLS,1,0.5,0.09453120573423074,0.9054687942657693,2,0.013439398164894423,2,0,1,KNN / LLS,"KNN 1, BPCA 1",0.170543701155203,0.1425760114497155,0.18544699270429713
+all_observed,support_aware_random,0.05,2,2,LLS,2,1.0,0.34238022750665303,1.0,2,0.02229837294534076,2,0,2,LLS,KNN 2,0.25065522019821523,0.1425760114497155,0.18544699270429713

@@ -1,0 +1,1 @@
+{"seconds": 7.324687799962703, "timing_scope": "required preparation, Full fit, prediction and restoration; no OOF/scoring", "method": "SERRF", "backend": "python", "workers": 8, "estimator_n_jobs": 8, "provenance": {}}

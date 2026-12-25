@@ -1,0 +1,18 @@
+{
+  "accession": "MSV000082678",
+  "repository_commit": "3a07ebf6eb29bd45b8c8423a890eec17b7fad912",
+  "files": [
+    {
+      "filename": "MS-DIAL-GNPS_AG_test_featuretable.txt",
+      "bytes": 33111319,
+      "sha256": "88b5b66058546a7aa38e4f26fca645c51650bdd8b9322c81bbade9dbcfe03e44",
+      "url": "https://raw.githubusercontent.com/CCMS-UCSD/GNPSDocumentation/3a07ebf6eb29bd45b8c8423a890eec17b7fad912/docs/tutorials/AG_tutorial_files/MS-DIAL-GNPS_AG_test_featuretable.txt"
+    },
+    {
+      "filename": "metadata_GNPS_table_AMG_key_ones_cleaned_MS-DIAL.txt",
+      "bytes": 33053,
+      "sha256": "581fefc6f1dd12f3cfc598ee7625985982f8d55cb05082002307be453d9bee3e",
+      "url": "https://raw.githubusercontent.com/CCMS-UCSD/GNPSDocumentation/3a07ebf6eb29bd45b8c8423a890eec17b7fad912/docs/tutorials/AG_tutorial_files/metadata_GNPS_table_AMG_key_ones_cleaned_MS-DIAL.txt"
+    }
+  ]
+}

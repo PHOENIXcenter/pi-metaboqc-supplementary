@@ -1,0 +1,13 @@
+method,rank,selected,eligible,implementation,status,auto_score,qc_performance,sample_structure,reason
+QC-SVR,1,True,True,python,ok,0.7448,0.6654,0.9034,
+SERRF,2,False,True,python,ok,0.7424,0.6385,0.95,
+TIGER,3,False,True,python,ok,0.6995,0.5755,0.9474,
+QC-RFSC,4,False,True,python,ok,0.6761,0.5596,0.9091,
+RUV-III,5,False,True,python,ok,0.409,0.1412,0.9448,
+Cubic spline correction,6,False,True,python,ok,0.3311,0.0013,0.9907,
+WaveICA 2.0,7,False,True,python,ok,0.3019,0.0847,0.7362,
+QC-RLSC,,False,False,,skipped,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3"
+MetaNorm-rLOESS,,False,False,,skipped,,,,"requires at least 6 QC samples in every Batch, the least-supported Batch has 3"
+MetaNorm-rGAM,,False,False,,skipped,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3"
+MetaNorm-tGAM,,False,False,,skipped,,,,"requires at least 4 QC samples in every Batch, the least-supported Batch has 3"
+QC-RSC,,False,False,,skipped,,,,"requires at least 8 QC samples in every Batch, the least-supported Batch has 3"

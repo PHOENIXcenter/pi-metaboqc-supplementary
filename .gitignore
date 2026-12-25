@@ -2,6 +2,10 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+/.codex/
+**/.active/
+.pytest_cache/
+.ruff_cache/
 .venv/
 .env
 .vscode/
@@ -11,6 +15,16 @@ Thumbs.db
 *.log
 *.tmp
 *.bak
+*.pkl
+*.lock
+*.err
+*.dmp
+*.nbi
+*.nbc
+Rlib/
+logs/
+frozen_source/
+**/outputs/**/executed.ipynb
 .Rhistory
 .RData
 .Rproj.user/
@@ -18,5 +32,27 @@ Thumbs.db
 # Optional auxiliary exports; scientific figures, notebook outputs and inputs are tracked.
 **/exports/
 
+# Local review drafts, inventories and archived development materials.
+/archive/
+/review_response/
+/supplementary_utils/
+/MATERIALS_FILES.tsv
+/MATERIALS_TREE.md
+
 # Non-qualifying datasets are not part of these studies.
 \#*
+
+# Derived working files for the frozen internal-standard replay.
+/05_internal_standard_validation/cache/
+
+# Independent runs and local development copies. Keep the deposited reporting inputs.
+/.runs/
+**/.retired/
+**/outputs/refits/
+**/outputs/runs/
+**/outputs/boundary_anchors/
+/01_python_r_comparison/outputs/backend-*/
+
+# Preserve deposited 01 report inputs while ignoring locally recomputed benchmark runs
+/01_python_r_comparison/outputs/*/
+!/01_python_r_comparison/outputs/current/

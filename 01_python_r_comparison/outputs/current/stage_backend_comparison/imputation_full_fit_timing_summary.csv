@@ -1,0 +1,4 @@
+protocol,method,timing_scope,workers,paired_seeds,python_mean_seconds,r_mean_seconds,geometric_python_over_r,python_over_r_ci95_lower,python_over_r_ci95_upper
+paired_public_full,BPCA,"required routing, final imputation and completion; no masking/scoring",8,5,0.6245291200233624,1.434605779964477,0.43692715409821176,0.3837283705900134,0.49750123425805104
+paired_public_full,QRILC,"required routing, final imputation and completion; no masking/scoring",8,5,0.4306325399549678,0.6757959400070831,0.6385030978394944,0.5387394320380285,0.7567409803443779
+paired_public_full,RF,"required routing, final imputation and completion; no masking/scoring",8,5,19.875694540003316,4.888147180015221,4.053745506404769,3.1857311514077242,5.158267239040381

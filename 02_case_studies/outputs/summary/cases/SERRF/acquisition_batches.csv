@@ -1,0 +1,5 @@
+case,batch,injections,qc,samples,blanks,qc_fraction,first_qc_order,last_qc_order,largest_inter_qc_rank_gap,samples_outside_qc_range,batch_qc_count_allows_full,batch_qc_count_allows_oof
+SERRF,Batch-A,332,32,300,0,0.0963855421686747,1,335,11.0,0,True,True
+SERRF,Batch-B,333,33,300,0,0.0990990990990991,336,671,11.0,0,True,True
+SERRF,Batch-C,332,32,300,0,0.0963855421686747,672,1006,11.0,0,True,True
+SERRF,Batch-D,290,28,262,0,0.09655172413793103,1007,1299,11.0,0,True,True

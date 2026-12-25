@@ -1,0 +1,5 @@
+﻿arm,both,deposited_only,arm_only,neither
+Deposited,101,0,0,369
+Filtering only,101,0,0,369
+Filtering + PQN,97,4,19,350
+Full,91,10,17,352

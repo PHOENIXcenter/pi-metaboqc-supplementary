@@ -1,0 +1,18 @@
+{
+  "accession": "MSV000082678",
+  "repository_commit": "3a07ebf6eb29bd45b8c8423a890eec17b7fad912",
+  "files": [
+    {
+      "filename": "MZmine-GNPS_AG_test_featuretable.csv",
+      "bytes": 709178,
+      "sha256": "d5f8e903f16d001c400fd07d00b93d76113d441fe5ea83a46f46b9c294e616fd",
+      "url": "https://raw.githubusercontent.com/CCMS-UCSD/GNPSDocumentation/3a07ebf6eb29bd45b8c8423a890eec17b7fad912/docs/tutorials/AG_tutorial_files/MZmine-GNPS_AG_test_featuretable.csv"
+    },
+    {
+      "filename": "metadata_GNPS_table_AMG_key_ones_cleaned.txt",
+      "bytes": 36599,
+      "sha256": "78c1e372935b6bcefd4d985e5c7d7ec2b2e522f1dd92e94920b51dd117d6c7f0",
+      "url": "https://raw.githubusercontent.com/CCMS-UCSD/GNPSDocumentation/3a07ebf6eb29bd45b8c8423a890eec17b7fad912/docs/tutorials/AG_tutorial_files/metadata_GNPS_table_AMG_key_ones_cleaned.txt"
+    }
+  ]
+}

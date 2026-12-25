@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "stage": "normalization",
+  "profile": "full",
+  "components": [
+    "rle_alignment_change_score",
+    "variance_stabilization_score",
+    "qc_structure_change_score",
+    "sample_structure_score"
+  ],
+  "supported_components": [
+    "rle_alignment_change_score",
+    "variance_stabilization_score",
+    "qc_structure_change_score",
+    "sample_structure_score"
+  ],
+  "default_weights": {
+    "rle_alignment_change_score": 0.30000000000000004,
+    "variance_stabilization_score": 0.30000000000000004,
+    "qc_structure_change_score": 0.2,
+    "sample_structure_score": 0.2
+  },
+  "weight_provenance": {
+    "raw_ratios": {
+      "rle_alignment_change_score": 3.0,
+      "variance_stabilization_score": 3.0,
+      "qc_structure_change_score": 2.0,
+      "sample_structure_score": 2.0
+    },
+    "normalized": {
+      "rle_alignment_change_score": 0.30000000000000004,
+      "variance_stabilization_score": 0.30000000000000004,
+      "qc_structure_change_score": 0.2,
+      "sample_structure_score": 0.2
+    },
+    "components": [
+      "rle_alignment_change_score",
+      "variance_stabilization_score",
+      "qc_structure_change_score",
+      "sample_structure_score"
+    ],
+    "sum": 1.0,
+    "require_all": true
+  },
+  "tie_breakers": [
+    {
+      "column": "_conservative_order",
+      "ascending": true
+    },
+    {
+      "column": "method",
+      "ascending": true
+    }
+  ],
+  "candidates": [
+    {
+      "method": "ROBUST_LOG_ONLY",
+      "eligible": true,
+      "ineligibility_reason": null,
+      "components": {
+        "rle_alignment_change_score": 0.5,
+        "variance_stabilization_score": 0.5,
+        "qc_structure_change_score": 0.5,
+        "sample_structure_score": 1.0
+      },
+      "tie_break_values": {
+        "_conservative_order": 0,
+        "method": "ROBUST_LOG_ONLY"
+      }
+    },
+    {
+      "method": "TIC",
+      "eligible": true,
+      "ineligibility_reason": null,
+      "components": {
+        "rle_alignment_change_score": 0.5,
+        "variance_stabilization_score": 0.46553922682711596,
+        "qc_structure_change_score": 0.5,
+        "sample_structure_score": 0.9366798171901424
+      },
+      "tie_break_values": {
+        "_conservative_order": 2,
+        "method": "TIC"
+      }
+    },
+    {
+      "method": "MEDIAN",
+      "eligible": true,
+      "ineligibility_reason": null,
+      "components": {
+        "rle_alignment_change_score": 0.32326062347298734,
+        "variance_stabilization_score": 0.48120282477287374,
+        "qc_structure_change_score": 0.5,
+        "sample_structure_score": 0.9141983010244004
+      },
+      "tie_break_values": {
+        "_conservative_order": 1,
+        "method": "MEDIAN"
+      }
+    },
+    {
+      "method": "PQN",
+      "eligible": true,
+      "ineligibility_reason": null,
+      "components": {
+        "rle_alignment_change_score": 0.7641390824441053,
+        "variance_stabilization_score": 0.5,
+        "qc_structure_change_score": 0.5042437418287269,
+        "sample_structure_score": 0.9783003752290288
+      },
+      "tie_break_values": {
+        "_conservative_order": 3,
+        "method": "PQN"
+      }
+    },
+    {
+      "method": "MDFC",
+      "eligible": true,
+      "ineligibility_reason": null,
+      "components": {
+        "rle_alignment_change_score": 0.7102754259950369,
+        "variance_stabilization_score": 0.5,
+        "qc_structure_change_score": 0.5044544929079294,
+        "sample_structure_score": 0.9857451876469383
+      },
+      "tie_break_values": {
+        "_conservative_order": 4,
+        "method": "MDFC"
+      }
+    },
+    {
+      "method": "QUANTILE",
+      "eligible": true,
+      "ineligibility_reason": null,
+      "components": {
+        "rle_alignment_change_score": 0.7337905720180257,
+        "variance_stabilization_score": 0.34428500123730743,
+        "qc_structure_change_score": 0.2605294514597224,
+        "sample_structure_score": 0.9461021671653869
+      },
+      "tie_break_values": {
+        "_conservative_order": 6,
+        "method": "QUANTILE"
+      }
+    },
+    {
+      "method": "VSN",
+      "eligible": true,
+      "ineligibility_reason": null,
+      "components": {
+        "rle_alignment_change_score": 0.527595439702294,
+        "variance_stabilization_score": 0.4673832589191621,
+        "qc_structure_change_score": 0.469082226629747,
+        "sample_structure_score": 0.9408028305993221
+      },
+      "tie_break_values": {
+        "_conservative_order": 5,
+        "method": "VSN"
+      }
+    }
+  ],
+  "metadata": {
+    "baseline_method": "ROBUST_LOG_ONLY",
+    "sample_structure_max": 1.0,
+    "qc_rle_reference": "heldout_same_material"
+  }
+}
